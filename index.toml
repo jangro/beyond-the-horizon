@@ -5927,6 +5927,11 @@ hash = "0251916e857b0174d3340ea988f7bb228f5a44e3e3a4a43bfa0efa73cbbc9954"
 metafile = true
 
 [[files]]
+file = "mods/tetrawear.pw.toml"
+hash = "fde911da085233887cb278b8c912fee4a57857a1b26a84716d7990d11d7cb8fd"
+metafile = true
+
+[[files]]
 file = "mods/the-graveyard-forge.pw.toml"
 hash = "b191dc6cdf385d479741f4009a887c5df797135e32ddc41dfa9824cc83d2e8f1"
 metafile = true
@@ -6004,6 +6009,11 @@ metafile = true
 [[files]]
 file = "mods/villager-names.pw.toml"
 hash = "97fda72cc0e615ba286add24f8cd3b9e114e82a563feccdf830d0e5c04d245db"
+metafile = true
+
+[[files]]
+file = "mods/vista.pw.toml"
+hash = "6d50a30e770d310b41b6bc7b72ad1a133fe9836132c7b5a90d9efbb5358500f2"
 metafile = true
 
 [[files]]
