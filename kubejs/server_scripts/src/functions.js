@@ -112,9 +112,11 @@ global.terminus_singularity = (/** @type {Internal.CustomSpell$CastContext} */ c
   const i2 = uuid_array[2];
   const i3 = uuid_array[3];
   const radius = 12;
+  // Iron's 3.16+ reads lifetime from NBT and defaults to 0 (despawns instantly). 640 ticks = pre-3.16 lifetime.
+  const duration = 640;
 
   //console.log(`Summoning black hole at ${pos.x()}, ${pos.y()}, ${pos.z()}`);
-  ctx.level.server.runCommandSilent(`/execute at ${player.uuid} run summon irons_spellbooks:black_hole ${pos.x()} ${pos.y()} ${pos.z()} {"Owner": [I; ${i0},${i1},${i2},${i3}],"Radius": ${radius}}`);
+  ctx.level.server.runCommandSilent(`/execute at ${player.uuid} run summon irons_spellbooks:black_hole ${pos.x()} ${pos.y()} ${pos.z()} {"Owner": [I; ${i0},${i1},${i2},${i3}],"Radius": ${radius},"Duration": ${duration}}`);
 };
 
 // Terminus Space Fold spell (Teleport)

@@ -4092,7 +4092,7 @@ hash = "1f07be2dae9a30a979518dc43f8ef85fddbd8f2d2462cf7557f331a8f0a6891b"
 
 [[files]]
 file = "kubejs/server_scripts/src/functions.js"
-hash = "ad416c1548588969a7408c5e5aa5331f999edcf6922c7d0651a86ccfcac1e582"
+hash = "82dcc051e46d8583a583cce1fcb33b2a610bcae4e85261d81a45313fbcd9b370"
 
 [[files]]
 file = "kubejs/server_scripts/src/item_events.js"
