@@ -20,6 +20,7 @@ All notable changes to this project will be documented in this file.
 - Fix andesite chiseling recipe
 - New overworld structures from updated mods now use the pack's structure spacing: Ecologics desert ruins, Iron's Spells ice spider dens, and IDAS The Log, Tudor Pub and Wacky Wares
 - Fix CTOV pillager outposts spawning inside or right next to villages. CTOV was also adding its villages and outposts to the vanilla structure sets, bypassing the pack's structure spacing
+- Rustic Engineer vehicle keys (W/A/S/D/Space/F) are now unbound by default; pressing them before a world finished loading could crash the game. Bind them in Controls to drive its vehicles
 - Keep Luki's Grand Capitals on 1.1.2 because 1.1.3 removes its woodland mansion
 - Keep these mods on their 1.12 versions because newer versions remove blocks/items from existing worlds: Farmer's Delight (and its add-ons), Galosphere, Aquamirae, Every Compat, Exposure, The Graveyard, Sully's Mod, AstikorCarts, Tectonic
 
