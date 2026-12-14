@@ -1027,6 +1027,10 @@ file = "kubejs/data/afk_display/functions/uninstall.mcfunction"
 hash = "0f6195a6d2ec3dc0ffc3df8c4ca4d074c7aeefdd6791294faeada117f1516780"
 
 [[files]]
+file = "kubejs/data/alshanex_familiars/worldgen/structure_set/hunter_campsite.json"
+hash = "aa048f41406c532fde2e9760e600389ce6f3b4d03da86e66a42c27570a4e1209"
+
+[[files]]
 file = "kubejs/data/aquamirae/advancements/adventure/obtain_shell_horn.json"
 hash = "7775a70fa84535b91834a48077e892d218143fcc1775e900a26fd31d26da12b4"
 
@@ -1380,11 +1384,11 @@ hash = "c01b3aa2f1ed5fd87b7ce6d47078ce80a2343227dee25ac016877b7aaa97907d"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/camps.json"
-hash = "2333fd8b20f83c5c0747a7c2562a74f238ea5a006e328d3a2180840f301f6004"
+hash = "eb0e80111bf0281e498128af79aff56e4ed877e014dc21f8bdb73c5dea52932d"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/common.json"
-hash = "c8d77d00fd4dbe567005ed84f14f12ae77ab5200be36e80d727fd9b5067cde4f"
+hash = "cd91f182afdfa73c0c4fe665397d1c7bb2691e4e427b5cda16f22540cbafb966"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/pillager_outposts.json"
@@ -3031,6 +3035,10 @@ file = "kubejs/data/dragonmounts/dragonmounts/dragon_breeds/aether.json"
 hash = "ce556ef09c09a7f74e813e1cd4cdf92513800a9d3bb62c21e8a9e1dc5e937c48"
 
 [[files]]
+file = "kubejs/data/ecologics/worldgen/structure_set/desert_ruins.json"
+hash = "d9d8354359bb109e3ac1c60832813c2a5edd96e885d2a322e5664f03b6f88092"
+
+[[files]]
 file = "kubejs/data/eidolon/worldgen/structure_set/stray_tower.json"
 hash = "37999de265e0e57240567413f5e0a00766f8ef508ff723e745be2566f8d52bdd"
 
@@ -3593,6 +3601,10 @@ hash = "7a4bfa0812db4a7b91f1347928565b02dd664d1ae75e334e82d8bd5400fa37d2"
 [[files]]
 file = "kubejs/data/irons_spellbooks/worldgen/structure_set/evoker_fort.json"
 hash = "fa1d1ba2db8e7420572920eca405831ba558b48cd6f8451e3a98f744f718b8c0"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/ice_spider_den.json"
+hash = "9d17d227ac60d7bb350f45b8f8c6b4aa5e35baccb8f515554e9499ea47992ac6"
 
 [[files]]
 file = "kubejs/data/irons_spellbooks/worldgen/structure_set/impaled_icebreaker.json"
@@ -4377,6 +4389,11 @@ hash = "c6be4b8407a9f7307071cefc56dd7580ba054d86c94f57448479a360fa1a94bf"
 metafile = true
 
 [[files]]
+file = "mods/alshanexs-familiars.pw.toml"
+hash = "9e86803260c48a435885125074374b462520c29b59aed97388a2b8643614f1be"
+metafile = true
+
+[[files]]
 file = "mods/ambient-environment.pw.toml"
 hash = "a1c7519e89f90472d305259aff24fe00c67e0553aea531180be41747c559f1fb"
 metafile = true
@@ -4961,6 +4978,11 @@ hash = "eeca094798607a0393a5ec261a0f3298e20fa74b0daa879951aec47c2c7fe64b"
 metafile = true
 
 [[files]]
+file = "mods/familiarslib.pw.toml"
+hash = "3663b53414cae91a56d144f3f465e8c45d0fc62f6b269761e64d391e1e34b434"
+metafile = true
+
+[[files]]
 file = "mods/fancymenu.pw.toml"
 hash = "e8379c3a4265766da2799690fab65a543c4a9ba6173009103c7ca7bb5cbcb834"
 metafile = true
@@ -5367,7 +5389,7 @@ metafile = true
 
 [[files]]
 file = "mods/lukis-grand-capitals.pw.toml"
-hash = "13ffe9265e50d2bfe9b97c3fabb9c1c8893430091207c89acf21dc8946520e14"
+hash = "bdf037dae8c9ab9b56bf66fa11bdfd6af75f37ed500fdd69177cc0c257c0f900"
 metafile = true
 
 [[files]]

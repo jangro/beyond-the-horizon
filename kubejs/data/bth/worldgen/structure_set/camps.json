@@ -35,6 +35,10 @@
     {
       "structure": "idas:desert_camp/desert_camp",
       "weight": 10
+    },
+    {
+      "structure": "alshanex_familiars:hunter_campsite",
+      "weight": 10
     }
   ],
   "placement": {

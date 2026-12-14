@@ -7,7 +7,8 @@ All notable changes to this project will be documented in this file.
 ### Added
 - C2ME (Forge port) for faster chunk loading and generation
 - GLA (better OpenGL on Apple Silicon Macs, client only)
-- New library dependencies: Iron's Lib, MezzConfig, Fzzy Config, Simply Tooltips
+- Alshanex's Familiars (Iron's Spells add-on with magical pets). Its hunter campsites use the pack's camp spacing
+- New library dependencies: Iron's Lib, MezzConfig, Fzzy Config, Simply Tooltips, FamiliarsLib
 
 ### Changed
 - Update 154 mods, including Iron's Spells 3.16, Create add-ons, Ars Nouveau add-ons, Supplementaries, Moonlight, JEI, Lightman's Currency and End's Phantasm 1.4
@@ -16,6 +17,8 @@ All notable changes to this project will be documented in this file.
 - Port mod configs that changed format: coin minting/melting stays disabled, waystone warp cost fixed, Distant Horizons render distance and generation settings kept, Leaky notifications kept
 - Port Iron's Spells config and custom spellbook/Terminus to Iron's 3.16
 - Fix andesite chiseling recipe
+- New overworld structures from updated mods now use the pack's structure spacing: Ecologics desert ruins, Iron's Spells ice spider dens, and IDAS The Log, Tudor Pub and Wacky Wares
+- Keep Luki's Grand Capitals on 1.1.2 because 1.1.3 removes its woodland mansion
 - Keep these mods on their 1.12 versions because newer versions remove blocks/items from existing worlds: Farmer's Delight (and its add-ons), Galosphere, Aquamirae, Every Compat, Exposure, The Graveyard, Sully's Mod, AstikorCarts, Tectonic
 
 ### Removed

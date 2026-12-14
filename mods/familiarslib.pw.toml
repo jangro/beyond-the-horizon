@@ -1,0 +1,13 @@
+name = "FamiliarsLib"
+filename = "familiarslib-1.20.1-1.11.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "79df7c9cea9d788fcc925702cd3295b3d41146b4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9762521
+project-id = 1316458

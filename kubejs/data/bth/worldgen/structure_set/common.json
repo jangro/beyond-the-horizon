@@ -69,6 +69,10 @@
       "weight": 10
     },
     {
+      "structure": "ecologics:desert_ruin",
+      "weight": 10
+    },
+    {
       "structure": "graveyard:dead_tree",
       "weight": 10
     },
@@ -169,6 +173,18 @@
       "weight": 10
     },
     {
+      "structure": "idas:the_log",
+      "weight": 10
+    },
+    {
+      "structure": "idas:tudor_pub",
+      "weight": 10
+    },
+    {
+      "structure": "idas:wacky_wares",
+      "weight": 10
+    },
+    {
       "structure": "idas:witches_treestump",
       "weight": 10
     },
@@ -178,6 +194,10 @@
     },
     {
       "structure": "irons_spellbooks:evoker_fort",
+      "weight": 10
+    },
+    {
+      "structure": "irons_spellbooks:ice_spider_den",
       "weight": 10
     },
     {
