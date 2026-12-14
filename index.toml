@@ -119,6 +119,10 @@ file = "config/bth.json"
 hash = "f26331d2a119362cb1d02e25cbbcacd6d9aedd450aa743ffb725e98f8c05101c"
 
 [[files]]
+file = "config/c2me.toml"
+hash = "8299fb841c8afc45df2881043de3d31ff0d1fdcfc4b6f733ed1d210c84e2b97b"
+
+[[files]]
 file = "config/carryon-common.toml"
 hash = "3e9a6b74277f8baeae2990f0d07de2f4dce62517a428175b79a134cd02d46cf7"
 
