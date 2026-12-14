@@ -6012,11 +6012,6 @@ hash = "97fda72cc0e615ba286add24f8cd3b9e114e82a563feccdf830d0e5c04d245db"
 metafile = true
 
 [[files]]
-file = "mods/vista.pw.toml"
-hash = "6d50a30e770d310b41b6bc7b72ad1a133fe9836132c7b5a90d9efbb5358500f2"
-metafile = true
-
-[[files]]
 file = "mods/visual-workbench.pw.toml"
 hash = "c1bf8d194ef2c39c6046fa53861571b7c569277923b35e6d95a58ee4644eedb6"
 metafile = true

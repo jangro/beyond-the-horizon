@@ -8,7 +8,6 @@ All notable changes to this project will be documented in this file.
 - C2ME (Forge port) for faster chunk loading and generation (its chunk storage replacement is turned off; it could hang the game when saving)
 - GLA (better OpenGL on Apple Silicon Macs, client only)
 - Alshanex's Familiars (Iron's Spells add-on with magical pets). Its hunter campsites use the pack's camp spacing
-- Vista (cameras, TVs and projectors with live video feeds)
 - Tetrawear (modular Tetra armor)
 - New library dependencies: Iron's Lib, MezzConfig, Fzzy Config, Simply Tooltips, FamiliarsLib
 
