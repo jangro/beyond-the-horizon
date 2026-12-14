@@ -1879,6 +1879,14 @@ file = "kubejs/data/ctov/lithostitched/worldgen_modifier/byg/taiga_fortified.jso
 hash = "c34c10c9ee8603261344206b555b237f034f70d8c2a4e92c2c66a5eec955923d"
 
 [[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/ctov/pillager_outpost.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/ctov/village.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
 file = "kubejs/data/ctov/lithostitched/worldgen_modifier/floralis/beach.json"
 hash = "a28a0d59e15313e5c08c43388f4d75d78044e54a7261077d1e1f664da9cd29c5"
 
