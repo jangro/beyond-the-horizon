@@ -1,13 +1,13 @@
-name = "Midnighttigger's Default Connected Textures Addons"
-filename = "Midnighttiggers-NT_CG-FCT-Default_1.17_V6.zip"
+name = "Midnighttigger's Connected Textures Addons"
+filename = "MT  Clear Glass Addon.zip"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "7fcf1696f3dad69a2cd9aaf8e6d908b631865ed2"
+hash = "b0abac0c3a3fe5441ec599cb7eab56c5f1134cdc"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6074813
+file-id = 8810872
 project-id = 939242

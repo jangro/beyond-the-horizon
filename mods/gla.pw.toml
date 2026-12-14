@@ -1,0 +1,13 @@
+name = "GLA"
+filename = "gla-1.2.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "a8e3f1e253557826516f78c3c2b294b20309265e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10171936
+project-id = 1850241

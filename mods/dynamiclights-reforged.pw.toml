@@ -1,13 +1,13 @@
 name = "Sodium/Embeddium Dynamic Lights"
-filename = "sodiumdynamiclights-forge-1.0.10-1.20.1.jar"
+filename = "sodium_dynamic_lights-2.0.0-1.20.1-forge.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "d27524e85bed0f0af83c03be46f9ca3eb02a1be9"
+hash = "cfda94d47e64f9e92243d139af06de7a4d4d45d7"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6044481
+file-id = 10148784
 project-id = 551736

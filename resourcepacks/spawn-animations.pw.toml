@@ -1,13 +1,13 @@
 name = "Spawn Animations [Data Pack]"
-filename = "spawnanimations-v1.11-mc1.17-1.21.8-datapack.zip"
+filename = "spawnanimations-v1.11.7-mc1.17-26.4.9-datapack.zip"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f54109e676e13d14215db6c6942c0d8d605d830a"
+hash = "8bc88db366237a5d0e9637c3edc6dc31c5033b53"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6855586
+file-id = 10145245
 project-id = 811803

@@ -1,13 +1,13 @@
 name = "More MobGriefing Options"
-filename = "MoreMobGriefingOptions-1.20.1-2.0.4.jar"
+filename = "MoreMobGriefingOptions-1.20.1-2.0.5.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e2f8a81a7220b226720040d3345e08bedb888c96"
+hash = "cd8a3e0903173f042fd1e7204c02ea0bf70bfb4c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 4670103
+file-id = 9122948
 project-id = 389013

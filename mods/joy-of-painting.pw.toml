@@ -1,13 +1,13 @@
 name = "Joy of Painting"
-filename = "xercapaint-1.20.1-1.0.1.jar"
+filename = "xercapaint-1.20.1-2.0.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d8447a6f13406c0be84ac3037210a97b44158539"
+hash = "6310a9d55ae2dbd8af8f8d526d332aa9dbc413fb"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5591990
+file-id = 8521309
 project-id = 350727

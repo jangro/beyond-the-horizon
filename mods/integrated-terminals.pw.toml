@@ -1,13 +1,13 @@
 name = "Integrated Terminals"
-filename = "IntegratedTerminals-1.20.1-1.6.9.jar"
+filename = "IntegratedTerminals-1.20.1-1.7.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "dfd0648ec72a632ddf3b061921b5e8a1c9a2c3a7"
+hash = "6ae57f73c91c209acf8176e5b412d833e094f1dc"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6888597
+file-id = 9732447
 project-id = 295910

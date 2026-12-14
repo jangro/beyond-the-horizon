@@ -1,13 +1,13 @@
-name = "Music Maker Mod"
-filename = "xercamusic-1.20.1-1.0.2.jar"
+name = "Music Maker"
+filename = "xercamusic-1.20.1-1.2.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "716f95c5974d946fc482f54ffa2938082cab9267"
+hash = "3ed2560e75265126b52dd66a9882c9f86ed5320d"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5591986
+file-id = 8526449
 project-id = 341448

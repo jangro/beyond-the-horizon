@@ -1,13 +1,13 @@
 name = "Cyclops Core"
-filename = "CyclopsCore-1.20.1-1.20.1.jar"
+filename = "CyclopsCore-1.20.1-1.22.5.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e53a517f45eb31518deda696cb5c78b9965e2937"
+hash = "cc9bc5abc9d9a65228a0462577f529ea1d6664a6"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6602273
+file-id = 9607385
 project-id = 232758

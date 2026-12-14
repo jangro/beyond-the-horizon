@@ -1,13 +1,13 @@
 name = "Integrated API"
-filename = "integrated_api-1.5.3+1.20.1-forge.jar"
+filename = "integrated_api-forge-1.20.1-1.10.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "833ce48294c14129ef233b2a4ad86d8d622d0854"
+hash = "750c4070433f8f25923e88b940f8334c94749896"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6369317
+file-id = 10047676
 project-id = 817709

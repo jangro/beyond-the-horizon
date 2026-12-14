@@ -1,13 +1,13 @@
 name = "Better Advancements"
-filename = "BetterAdvancements-Forge-1.20.1-0.4.2.25.jar"
+filename = "BetterAdvancements-Forge-1.20.1-0.6.0.73.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "c747ebbb7654b67c2b62b669605bcda041970ca4"
+hash = "a62ed641fe95d9fea041dea8689f5a037aece597"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6010300
+file-id = 8569648
 project-id = 272515

@@ -1,13 +1,13 @@
 name = "Villager Names"
-filename = "villagernames-1.20.1-8.2.jar"
+filename = "villagernames-1.20.1-9.0.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "249a964cc0f21c5c4dc339f4b2221eeebd6e1b4b"
+hash = "be31be9378b90fe95ec3476dd91e52d581ce3f14"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6184881
+file-id = 9510913
 project-id = 345854

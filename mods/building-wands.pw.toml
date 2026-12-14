@@ -1,13 +1,13 @@
 name = "Building Wands"
-filename = "BuildingWands-mc1.20.1-2.7-forge-beta.jar"
+filename = "BuildingWands_3.3.4_release_forge_1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "55153e36c4064fb421b8121c2af61473261d40cc"
+hash = "023d41fbd93c11244f95fe79dd9b7510d3caf825"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5654676
+file-id = 10077962
 project-id = 363392

@@ -1,13 +1,13 @@
 name = "Artifacts"
-filename = "artifacts-forge-9.5.16.jar"
+filename = "artifacts-forge-9.5.20.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "41b0751ec3f1410f1bee668f4e68e4c5c43f8fac"
+hash = "b4c61542d49b300b76141a3645dbc472aaa092a2"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6399828
+file-id = 9773756
 project-id = 312353

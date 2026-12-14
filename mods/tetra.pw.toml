@@ -1,13 +1,13 @@
 name = "Tetra"
-filename = "tetra-1.20.1-6.10.1.jar"
+filename = "tetra-1.20.1-6.17.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "bb4d474323799f5a4a1281b9088b578f3bc43cfc"
+hash = "8da82a8f2c289fb1e731134a6af891503f2d1a4a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6855614
+file-id = 8570756
 project-id = 289712

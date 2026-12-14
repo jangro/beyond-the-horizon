@@ -1,13 +1,13 @@
 name = "LCompat"
-filename = "lcompat-1.20-0.1.0a.jar"
+filename = "lcompat-1.20-0.1.2a.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "cb1999442b4d67bea4e2ad3b13f01e09485ad0d8"
+hash = "ede878a57b0598e8d7d6cc2d57e0fce8f53b362e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6870913
+file-id = 7942921
 project-id = 1267119

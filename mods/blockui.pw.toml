@@ -1,13 +1,13 @@
 name = "BlockUI"
-filename = "blockui-1.20.1-1.0.193.jar"
+filename = "blockui-1.20.1-1.0.194-snapshot.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b3b361140fbe5c5f96b56df22f8db2e8c6ac4a9c"
+hash = "7081dc1fa98a0d5a86f7f2e125a367f923a5ee52"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6646544
+file-id = 7606230
 project-id = 522992

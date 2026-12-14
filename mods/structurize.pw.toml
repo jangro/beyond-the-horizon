@@ -1,13 +1,13 @@
 name = "Structurize"
-filename = "structurize-1.20.1-1.0.781-snapshot.jar"
+filename = "structurize-1.20.1-1.0.826.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e9fabb5b01d91c5bc030687b443f85bc4a0d9862"
+hash = "8961c0983e1bcc1c70a399135c24d86ef59b4c88"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6887040
+file-id = 9680013
 project-id = 298744

@@ -1,13 +1,13 @@
 name = "Ecologics"
-filename = "ecologics-forge-1.20.1-2.2.2.jar"
+filename = "ecologics-forge-1.20.1-2.2.7.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "709fba5e3fc727944b66e2d1a556cff6fc5d591e"
+hash = "733bf5965a3b7153fa261051a29f700258f9715c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6733908
+file-id = 8350221
 project-id = 570463

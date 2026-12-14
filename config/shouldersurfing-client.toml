@@ -1,25 +1,28 @@
 
 [camera]
-	#The distance multiplier on whether or not to hide the player model if the camera gets too close to it. Set to 0 to disable.
+	#The distance multiplier on whether to hide the player model if the camera gets too close to it. Set to 0 to disable.
 	#Range: 0.0 ~ 1.7976931348623157E308
 	keep_camera_out_of_head_distance_multiplier = 0.75
-	#Size of the camera adjustment per step.
-	#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	camera_step_size = 0.025
-	#Whether or not to temporarily center the camera when climbing.
-	center_camera_when_climbing = true
-	#Whether or not to temporarily center the camera when using Elytra.
-	center_camera_when_fall_flying = false
 	#The speed multiplier at which the camera transitions between positions.
 	#Range: 0.05 ~ 1.0
 	camera_transition_speed_multiplier = 0.25
 	#The angle at which the camera will be centered when looking down. Set to 0 to disable.
 	#Range: 0.0 ~ 90.0
 	center_camera_when_looking_down_angle = 1.0
-	#Whether or not to dynamically adjust camera offsets depending on space constraints.
-	dynamically_adjust_offsets = true
-	#Whether or not to decouple the camera rotation from the player rotation.
+	#Whether to decouple the camera rotation from the player rotation.
 	decoupled_camera = true
+	#Whether to orient the camera rotation when the player is teleported. This includes passenger (dis-)mounting and traveling through portals.
+	orient_camera_on_teleport = true
+	#Whether to apply view bobbing in shoulder surfing perspective. Set to INHERIT to inherit vanilla setting.
+	#Allowed Values: INHERIT, ON, OFF
+	view_bobbing_mode = "INHERIT"
+	#Whether to turn the camera with the player when camera is decoupled.
+	turn_with_player = false
+	#The delay in ticks after which the camera will turn with the player.
+	#Range: > 1
+	turn_with_player_delay = 40
+	#The list of blocks that do not collide with the camera. Must be transparent blocks or blocks that do not take up a full block. This config option supports regular expressions. Example: 'minecraft:.*leaves' matches 'minecraft:oak_leaves' and 'minecraft:spruce_leaves'.
+	non_collidable_blocks = []
 
 	[camera.offset]
 		#Third person camera x-offset.
@@ -31,103 +34,305 @@
 		#Third person camera z-offset.
 		#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 		offset_z = 4.0
+		#Whether to dynamically adjust camera offsets depending on space constraints.
+		dynamic_offsets = true
+		#Size of the offset adjustment per step.
+		#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+		step_size = 0.025
+		#Whether to ignore block pillars, such as tree trunks, when calculating camera offsets. This improves overall immersion at the cost of block targeting accessibility.
+		ignore_block_pillars = false
 
 		[camera.offset.min]
-			#If x-offset is limited this is the minimum amount.
+			#When x-offset is limited this is the minimum amount.
 			#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 			min_offset_x = -3.0
-			#If y-offset is limited this is the minimum amount.
+			#When y-offset is limited this is the minimum amount.
 			#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 			min_offset_y = -1.0
-			#If z-offset is limited this is the minimum amount.
+			#When z-offset is limited this is the minimum amount.
 			#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 			min_offset_z = -3.0
 
 		[camera.offset.max]
-			#If x-offset is limited this is the maximum amount.
+			#When x-offset is limited this is the maximum amount.
 			#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 			max_offset_x = 3.0
-			#If y-offset is limited this is the maximum amount.
+			#When y-offset is limited this is the maximum amount.
 			#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 			max_offset_y = 1.5
-			#If z-offset is limited this is the maximum amount.
+			#When z-offset is limited this is the maximum amount.
 			#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 			max_offset_z = 5.0
 
 		[camera.offset.limits]
-			#Whether or not x-offset adjustment has limits.
+			#Whether x-offset adjustment has limits.
 			unlimited_offset_x = false
-			#Whether or not y-offset adjustment has limits.
+			#Whether y-offset adjustment has limits.
 			unlimited_offset_y = false
-			#Whether or not z-offset adjustment has limits.
+			#Whether z-offset adjustment has limits.
 			unlimited_offset_z = false
 
 		[camera.offset.multiplier]
 
 			[camera.offset.multiplier.passenger]
 				#x-offset multiplier for when the player is a passenger.
-				#Range: 0.0 ~ 1.7976931348623157E308
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				multiplier_offset_x = 1.0
 				#y-offset multiplier for when the player is a passenger.
-				#Range: 0.0 ~ 1.7976931348623157E308
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				multiplier_offset_y = 1.0
 				#z-offset multiplier for when the player is a passenger.
-				#Range: 0.0 ~ 1.7976931348623157E308
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				multiplier_offset_z = 1.0
 
 			[camera.offset.multiplier.sprint]
 				#x-offset multiplier for when the player is sprinting.
-				#Range: 0.0 ~ 1.7976931348623157E308
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				multiplier_offset_x = 1.0
 				#y-offset multiplier for when the player is sprinting.
-				#Range: 0.0 ~ 1.7976931348623157E308
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				multiplier_offset_y = 1.0
 				#z-offset multiplier for when the player is sprinting.
-				#Range: 0.0 ~ 1.7976931348623157E308
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				multiplier_offset_z = 1.0
+
+			[camera.offset.multiplier.aiming]
+				#x-offset multiplier for when the player is aiming.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				multiplier_offset_x = 1.0
+				#y-offset multiplier for when the player is aiming.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				multiplier_offset_y = 1.0
+				#z-offset multiplier for when the player is aiming.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				multiplier_offset_z = 1.0
+
+			[camera.offset.multiplier.fall_flying]
+				#x-offset multiplier for when using Elytra.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				multiplier_offset_x = 1.0
+				#y-offset multiplier for when using Elytra.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				multiplier_offset_y = 1.0
+				#z-offset multiplier for when using Elytra.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				multiplier_offset_z = 1.0
+
+			[camera.offset.multiplier.climbing]
+				#x-offset multiplier for when the player is climbing.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				multiplier_offset_x = 0.0
+				#y-offset multiplier for when the player is climbing.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				multiplier_offset_y = 1.0
+				#z-offset multiplier for when the player is climbing.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				multiplier_offset_z = 1.0
+
+		[camera.offset.presets]
+			#A list of x-offset presets that can be toggled via the 'Toggle X-Offset Presets' keybind. WARNING: Duplicate entries can result in undefined behavior!
+			presets_offset_x = []
+			#A list of y-offset presets that can be toggled via the 'Toggle Y-Offset Presets' keybind. WARNING: Duplicate entries can result in undefined behavior!
+			presets_offset_y = []
+			#A list of z-offset presets that can be toggled via the 'Toggle Z-Offset Presets' keybind. WARNING: Duplicate entries can result in undefined behavior!
+			presets_offset_z = []
+
+		[camera.offset.modifiers]
+
+			[camera.offset.modifiers.passenger]
+				#x-offset modifier for when the player is a passenger.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				modifier_offset_x = 0.0
+				#y-offset modifier for when the player is a passenger.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				modifier_offset_y = 0.0
+				#z-offset modifier for when the player is a passenger.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				modifier_offset_z = 0.0
+
+			[camera.offset.modifiers.sprint]
+				#x-offset modifier for when the player is sprinting.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				modifier_offset_x = 0.0
+				#y-offset modifier for when the player is sprinting.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				modifier_offset_y = 0.0
+				#z-offset modifier for when the player is sprinting.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				modifier_offset_z = 0.0
+
+			[camera.offset.modifiers.aiming]
+				#x-offset modifier for when the player is aiming.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				modifier_offset_x = 0.0
+				#y-offset modifier for when the player is aiming.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				modifier_offset_y = 0.0
+				#z-offset modifier for when the player is aiming.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				modifier_offset_z = 0.0
+
+			[camera.offset.modifiers.fall_flying]
+				#x-offset modifier for when using Elytra.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				modifier_offset_x = 0.0
+				#y-offset modifier for when using Elytra.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				modifier_offset_y = 0.0
+				#z-offset modifier for when using Elytra.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				modifier_offset_z = 0.0
+
+			[camera.offset.modifiers.climbing]
+				#x-offset modifier for when the player is climbing.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				modifier_offset_x = 0.0
+				#y-offset modifier for when the player is climbing.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				modifier_offset_y = 0.0
+				#z-offset modifier for when the player is climbing.
+				#Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+				modifier_offset_z = 0.0
+
+	[camera.fov]
+		#Whether to apply the FOV override when in shoulder surfing perspective.
+		fov_override_enabled = false
+		#The camera FOV when in shoulder surfing perspective. Depends on config option 'fov_override_enabled'.
+		#Range: 30.0 ~ 110.0
+		fov_override = 70.0
+
+	[camera.camera_drag]
+		#x-axis multiplier for camera drag.
+		#Range: 0.0 ~ 5.0
+		multiplier_axis_x = 0.0
+		#y-axis multiplier for camera drag.
+		#Range: 0.0 ~ 5.0
+		multiplier_axis_y = 0.0
+		#z-axis multiplier for camera drag.
+		#Range: 0.0 ~ 5.0
+		multiplier_axis_z = 0.0
+
+	[camera.camera_sway]
+		#The maximum x-axis angle in degrees. Set to 0 to disable.
+		#Range: -30.0 ~ 30.0
+		max_angle_axis_x = 0.0
+		#The maximum x-axis angle in degrees. Set to 0 to disable.
+		#Range: -30.0 ~ 30.0
+		max_angle_axis_z = 0.0
+		#The velocity of the player in blocks per second, where the maximum camera x-axis sway is applied.
+		#Range: 0.05 ~ 1000.0
+		max_velocity_axis_x = 5.0
+		#The velocity of the player in blocks per second, where the maximum camera z-axis sway is applied.
+		#Range: 0.05 ~ 1000.0
+		max_velocity_axis_z = 5.0
 
 [perspective]
 	#The default perspective when you load the game.
 	#Allowed Values: FIRST_PERSON, THIRD_PERSON_BACK, THIRD_PERSON_FRONT, SHOULDER_SURFING
 	default_perspective = "FIRST_PERSON"
-	#Whether or not to remember the last perspective used.
+	#Whether to remember the last perspective used.
 	remember_last_perspective = true
-	#Whether or not to replace the default third person perspective.
+	#Whether to replace the default third person perspective.
 	replace_default_perspective = true
-	#Whether or not to skip the third person front perspective.
-	skip_third_person_front_perspective = false
-	#Whether or not to adjust the player model transparency when view is obstructed.
-	adjust_player_transparency = true
-	#The angle at which the player will no longer be rendered when looking up. Set to 0 to disable.
-	#Range: 0.0 ~ 90.0
-	hide_player_when_looking_up_angle = 0.0
-	#Whether or not to turn the player when using an item. This config option only applies when camera is decoupled.
-	turn_player_when_using_item = true
-	#Whether or not to turn the player when attacking. This config option only applies when camera is decoupled.
-	turn_player_when_attacking = true
-	#Whether or not to turn the player when interacting with blocks. This config option only applies when camera is decoupled.
-	turn_player_when_interacting = true
-	#Whether or not to turn the player when picking blocks or entities. This config option only applies when camera is decoupled.
-	turn_player_when_picking = true
-	#Whether or not turning the player when attacking requires a target.
-	turn_player_when_attacking_requires_target = false
-	#Whether or not turning the player when interacting with blocks requires a target.
-	turn_player_when_interacting_requires_target = true
-	#Whether or not turning the player when picking blocks or entities requires a target.
-	turn_player_when_picking_requires_target = true
+	#Whether the first person perspective is enabled.
+	first_person_enabled = true
+	#Whether the third person front perspective is enabled.
+	third_person_front_enabled = true
+	#Whether the third person back perspective is enabled.
+	third_person_back_enabled = true
+
+	[perspective.temporary_first_person]
+
+		[perspective.temporary_first_person.when_aiming]
+			#Whether to temporarily switch to first person when aiming.
+			enabled = false
+			#The minium time in ticks temporary first person will be active when aiming.
+			#Range: > 0
+			minimum_time = 60
+			#The additional time in ticks the perspective will stay in temporary first person after aiming.
+			#Range: > 0
+			additional_time = 20
+
+		[perspective.temporary_first_person.when_climbing]
+			#Whether to temporarily switch to first person when climbing.
+			enabled = false
+			#The minium time in ticks temporary first person will be active when climbing.
+			#Range: > 0
+			minimum_time = 60
+			#The additional time in ticks the perspective will stay in temporary first person after climbing.
+			#Range: > 0
+			additional_time = 20
+
+		[perspective.temporary_first_person.when_fall_flying]
+			#Whether to temporarily switch to first person when the fall flying.
+			enabled = false
+			#The minium time in ticks temporary first person will be active when the fall flying.
+			#Range: > 0
+			minimum_time = 0
+			#The additional time in ticks the perspective will stay in temporary first person after landing.
+			#Range: > 0
+			additional_time = 0
+
+		[perspective.temporary_first_person.when_in_constrained_space]
+			#Whether to temporarily switch to first person perspective when entering areas with limited height. For example, small buildings or caves.
+			enabled = false
+			#The minium time in ticks temporary first person will be active when entering a constrained space.
+			#Range: > 0
+			minimum_time = 60
+			#The additional time in ticks the perspective will stay in temporary first person after leaving a constrained space.
+			#Range: > 0
+			additional_time = 20
+			#The time in ticks temporary first person will be on cooldown before it can be entered again.
+			#Range: > 0
+			cooldown_time = 60
+
+			[perspective.temporary_first_person.when_in_constrained_space.offset_threshold]
+				#The x-axis camera offset threshold. When the x-axis camera offset falls below the configured threshold, the perspective will switch to temporary first person.
+				#Range: 0.0 ~ 1.7976931348623157E308
+				offset_x = 0.1
+				#The y-axis camera offset threshold. When the y-axis camera offset falls below the configured threshold, the perspective will switch to temporary first person.
+				#Range: 0.0 ~ 1.7976931348623157E308
+				offset_y = 0.0
+				#The z-axis camera offset threshold. When the z-axis camera offset falls below the configured threshold, the perspective will switch to temporary first person.
+				#Range: 0.0 ~ 1.7976931348623157E308
+				offset_z = 0.1
+
+		[perspective.temporary_first_person.when_indoors]
+			#Whether to temporarily switch to first person when indoors.
+			enabled = false
+			#The minium time in ticks temporary first person will be active when going indoors.
+			#Range: > 0
+			minimum_time = 60
+			#The additional time in ticks the perspective will stay in temporary first person after going outdoors.
+			#Range: > 0
+			additional_time = 20
+			#The time in ticks temporary first person will be on cooldown before it can be entered again.
+			#Range: > 0
+			cooldown_time = 60
+			#The size of the ceiling in blocks that needs to exist above the player in order to be considered indoors.
+			#Allowed Values: SIZE_3X3, SIZE_5X5
+			ceiling_size = "SIZE_3X3"
+			#The maximum height above the player to check for a ceiling. Set to 0 to check for ceilings at any height.
+			#Range: > 0
+			max_ceiling_height = 0
+
+		[perspective.temporary_first_person.when_passenger]
+			#Whether to temporarily switch to first person when the player is a passenger.
+			enabled = false
+			#The minium time in ticks temporary first person will be active when the player is a passenger.
+			#Range: > 0
+			minimum_time = 0
+			#The additional time in ticks the perspective will stay in temporary first person after the player is no longer a passenger.
+			#Range: > 0
+			additional_time = 0
 
 [crosshair]
 	#Crosshair type to use for shoulder surfing.
-	#Allowed Values: ADAPTIVE, DYNAMIC, STATIC, STATIC_WITH_1PP, DYNAMIC_WITH_1PP
+	#Allowed Values: ADAPTIVE, DYNAMIC, STATIC
 	crosshair_type = "STATIC"
-	#The raytrace distance used for the dynamic crosshair.
-	#Range: 0.0 ~ 1.7976931348623157E308
-	custom_raytrace_distance = 400.0
-	#Whether or not to use the custom raytrace distance used for the dynamic crosshair.
-	use_custom_raytrace_distance = true
-	#Items that when held, trigger the dynamic crosshair in adaptive mode. This config option supports regex expressions. Example: 'minecraft:.*stone' matches 'minecraft:stone' and 'minecraft:cobblestone'.
+	#Items that when held, trigger the dynamic crosshair in adaptive mode. This config option supports regular expressions. Example: 'minecraft:.*sword' matches 'minecraft:wooden_sword' and 'minecraft:netherite_sword'.
 	adaptive_crosshair_hold_items = ["minecraft:snowball", "minecraft:egg", "minecraft:experience_bottle", "minecraft:ender_pearl", "minecraft:splash_potion", "minecraft:fishing_rod", "minecraft:lingering_potion"]
-	#Items that when used, trigger the dynamic crosshair in adaptive mode. This config option supports regex expressions. Example: 'minecraft:.*stone' matches 'minecraft:stone' and 'minecraft:cobblestone'.
+	#Items that when used, trigger the dynamic crosshair in adaptive mode. This config option supports regular expressions. Example: 'minecraft:.*sword' matches 'minecraft:wooden_sword' and 'minecraft:netherite_sword'.
 	adaptive_crosshair_use_items = []
 	#Item properties of an item, that when held, trigger the dynamic crosshair in adaptive mode.
 	adaptive_crosshair_hold_item_properties = ["minecraft:charged"]
@@ -135,16 +340,134 @@
 	adaptive_crosshair_use_item_properties = ["minecraft:pull", "minecraft:throwing"]
 
 	[crosshair.visibility]
-		#Crosshair visibility for first_person.
+		#Crosshair visibility for first person.
 		#Allowed Values: ALWAYS, NEVER, WHEN_AIMING, WHEN_IN_RANGE, WHEN_AIMING_OR_IN_RANGE
 		first_person = "ALWAYS"
-		#Crosshair visibility for third_person_back.
+		#Crosshair visibility for third person back.
 		#Allowed Values: ALWAYS, NEVER, WHEN_AIMING, WHEN_IN_RANGE, WHEN_AIMING_OR_IN_RANGE
 		third_person_back = "NEVER"
-		#Crosshair visibility for third_person_front.
+		#Crosshair visibility for third person front.
 		#Allowed Values: ALWAYS, NEVER, WHEN_AIMING, WHEN_IN_RANGE, WHEN_AIMING_OR_IN_RANGE
 		third_person_front = "NEVER"
-		#Crosshair visibility for shoulder_surfing.
+		#Crosshair visibility for shoulder surfing.
 		#Allowed Values: ALWAYS, NEVER, WHEN_AIMING, WHEN_IN_RANGE, WHEN_AIMING_OR_IN_RANGE
 		shoulder_surfing = "ALWAYS"
+
+	[crosshair.obstruction]
+		#When the crosshair type is static, shows an additional indicator on obstacles that stand between you and your target.
+		obstruction_indicator = true
+		#Only show the obstruction indicator when using items that would trigger the adaptive crosshair.
+		only_when_aiming = true
+		#Hide the obstruction indicator when it is too close to the main crosshair. Distance measured in scaled pixels.
+		#Range: > 0
+		min_distance_to_crosshair = 8
+		#Ignore obstructions that are too far away from the player. Distance measured in blocks. Set to 0 to disable.
+		#Range: 0.0 ~ 1.7976931348623157E308
+		max_distance_to_obstruction = 20.0
+
+[audio]
+	#Whether to center sounds made by the player.
+	center_player_sounds = false
+
+[gui]
+
+	[gui.maps]
+		#Whether to render map previews in the hud when a map item is held.
+		map_item_overlay_enabled = true
+		#The directional anchor to use for map item overlay rendering.
+		#Allowed Values: TOP, BOTTOM
+		map_item_overlay_anchor = "BOTTOM"
+		#The scale to use for map item overlay rendering.
+		#Range: 5 ~ 100
+		map_item_overlay_scale = 40
+
+		[gui.maps.insets]
+			#The inset from the top of the screen.
+			#Range: 0 ~ 500
+			top = 1
+			#The inset from the right of the screen.
+			#Range: 0 ~ 500
+			right = 1
+			#The inset from the bottom of the screen.
+			#Range: 0 ~ 500
+			bottom = 1
+			#The inset from the left of the screen.
+			#Range: 0 ~ 500
+			left = 1
+
+[integrations]
+
+	[integrations.curios]
+		#Items that when equipped in a curios slot, trigger the dynamic crosshair in adaptive mode. This config option supports regular expressions. The curios slot must be specified before the expression and is separated by an '@' character. Example: 'ring@angelring:.*_ring' matches 'angelring:diamond_ring' and 'angelring:angel_ring' when equipped in the 'ring' slot.
+		adaptive_crosshair_items = []
+		#Item properties of an item, that when equipped in a curios slot, trigger the dynamic crosshair in adaptive mode. Example: 'necklace@charged'
+		adaptive_crosshair_item_properties = []
+
+	[integrations.epicfight]
+		#Whether to allow target lock-on when camera is decoupled.
+		decoupled_camera_lock_on = false
+
+[object_picker]
+	#The raytrace distance used for the dynamic crosshair.
+	#Range: 0.0 ~ 1.7976931348623157E308
+	custom_raytrace_distance = 400.0
+	#Whether to use the custom raytrace distance used for the dynamic crosshair.
+	use_custom_raytrace_distance = true
+	#The list of invisible entities to ignore while picking. This config option supports regular expressions. Example: 'minecraft:oak_.*' matches 'minecraft:oak_boat' and 'minecraft:oak_chest_boat'.
+	unpickable_invisible_entities = ["minecraft:armor_stand", "minecraft:block_display", "minecraft:item_display", "minecraft:text_display"]
+
+	[object_picker.pick_origin]
+		#The origin where the entity pick starts when using the static crosshair.
+		#Allowed Values: PLAYER, CAMERA
+		entity_pick_origin = "PLAYER"
+		#The origin where the block pick starts when using the static crosshair.
+		#Allowed Values: PLAYER, CAMERA
+		block_pick_origin = "PLAYER"
+
+	[object_picker.pick_vector]
+		#The vector direction of the raytrace when picking objects. This config option only applies when using the dynamic crosshair.
+		#Allowed Values: PLAYER, CAMERA
+		pick_vector = "CAMERA"
+
+[player]
+	#The angle at which the player will no longer be rendered when looking up. Set to 0 to disable.
+	#Range: 0.0 ~ 90.0
+	hide_player_when_looking_up_angle = 0.0
+
+	[player.transparency]
+		#Whether to adjust the player model transparency when view is obstructed. Changing this value may require a game restart to take full effect.
+		adjust_transparency = true
+		#Whether to turn the player model transparent when aiming. This config option only applies when adjust player transparency is enabled.
+		when_aiming = false
+		#Whether to turn the player model transparent when climbing. This config option only applies when adjust player transparency is enabled.
+		when_climbing = false
+
+	[player.turning]
+		#Whether to turn the player when using an item. This config option only applies when camera is decoupled.
+		#Allowed Values: ALWAYS, NEVER, REQUIRES_TARGET
+		when_using_item = "ALWAYS"
+		#Whether to turn the player when attacking. This config option only applies when camera is decoupled.
+		#Allowed Values: ALWAYS, NEVER, REQUIRES_TARGET
+		when_attacking = "REQUIRES_TARGET"
+		#Whether to turn the player when interacting with blocks. This config option only applies when camera is decoupled.
+		#Allowed Values: ALWAYS, NEVER, REQUIRES_TARGET
+		when_interacting = "ALWAYS"
+		#Whether to turn the player when picking blocks or entities. This config option only applies when camera is decoupled.
+		#Allowed Values: ALWAYS, NEVER, REQUIRES_TARGET
+		when_picking = "ALWAYS"
+		#The time in ticks the player will remain turned after the interaction has ended. Set to 0 to disable. This config option only applies when camera is decoupled.
+		#Range: > 0
+		turning_lock_time = 4
+		#The speed multiplier at which the player rotation converges to the movement direction of the player.
+		#Range: 0.05000000074505806 ~ 1.0
+		turning_speed_multiplier = 0.25
+		#Whether the x-rot of the player turns with the camera. This config option only applies when camera is decoupled.
+		turn_player_x_rot_with_camera = true
+		#Whether the x-rot of the player turns such that it is always facing the camera. This config option only applies when camera is decoupled and player x-rot turning with camera is enabled.
+		turn_player_x_rot_to_camera = false
+		#Whether the y-rot of the player turns with the camera. This config option only applies when camera is decoupled.
+		turn_player_y_rot_with_camera = true
+		#The maximum angle to turn the player y-rot with the camera. This config option only applies when 'Turn player y-rot with camera' is enabled.
+		#Range: 0.0 ~ 180.0
+		turn_player_y_rot_angle_limit = 90.0
 

@@ -1,6 +1,7 @@
 name = "Galosphere"
 filename = "Galosphere-1.20.1-1.4.1-Forge.jar"
 side = "both"
+pin = true
 
 [download]
 hash-format = "sha1"

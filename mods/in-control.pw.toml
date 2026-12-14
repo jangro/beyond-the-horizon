@@ -1,13 +1,13 @@
 name = "In Control!"
-filename = "incontrol-1.20-9.3.3.jar"
+filename = "incontrol-1.20-9.5.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "6be9f3fa3176fec45d1bf88d50ed12d287efaa5e"
+hash = "373879c03b5342dc13f42a2d394080600d14c578"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6677541
+file-id = 10281871
 project-id = 257356

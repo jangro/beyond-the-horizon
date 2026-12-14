@@ -1,13 +1,13 @@
 name = "ImmediatelyFast"
-filename = "ImmediatelyFast-Forge-1.5.1+1.20.4.jar"
+filename = "ImmediatelyFast-Forge-1.5.5+1.20.4.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "f1687e57a835e44a9ecf2f343cba5817936f8ae0"
+hash = "9eacd407b7dea636d375dc47335d92f616484ea2"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6745706
+file-id = 8348481
 project-id = 686911

@@ -1,21 +1,57 @@
 
 [time]
 	#The speed at which time passes during the day.
-	#Day is defined as any time between 23500 (middle of dawn) and 12500 (middle of dusk) the next day.
+	#Day is defined as any time between dayStart (see below) and nightStart (see below) the next day.
+	#This is the RATIO of time passing relative to vanilla.
 	#Vanilla speed: 1.0
 	#Range: 0.0 ~ 24000.0
-	# 0.333 = 3x slow down, 1 day is 30 minutes.
 	daySpeed = 0.333
 	#The speed at which time passes during the night.
-	#Night is defined as any time between 12500 (middle of dusk) and 23500 (middle of dawn).
+	#Night is defined as any time between dayStart (see below) and nightStart (see below).
+	#This is the RATIO of time passing relative to vanilla.
 	#Vanilla speed: 1.0
 	#Range: 0.0 ~ 24000.0
-	# 0.5 = 2x slow down, 1 night is 20 minutes.
 	nightSpeed = 0.5
-	#A reimplementation of 'Serene Seasons Fix' that overrides the fact that Serene Seasons doesn't honor the minecraft clock.
-	#If using this, Serene Seasons config value day_duration is set to 24000
-	#Set to true to override.
-	sereneSeasonsFix = false
+	#An alternative way to set day speed. This setting is mutually exclusive with daySpeed.
+	#If both are set, speedMethod (see below) determines which setting is used.
+	#This setting defines the length of the day in real-world minutes.
+	#Vanilla length: 10.0 minutes
+	#Range: 0.1 ~ 10000.0
+	daySpeedMinutes = 10.0
+	#An alternative way to set night speed. This setting is mutually exclusive with nightSpeed.
+	#If both are set, speedMethod (see below) determines which setting is used.
+	#This setting defines the length of the night in real-world minutes.
+	#Vanilla length: 10.0 minutes
+	#Range: 0.1 ~ 10000.0
+	nightSpeedMinutes = 10.0
+	#Determines which method is used to set day and night speed.
+	#RATIO: Uses daySpeed and nightSpeed settings.
+	#MINUTES: Uses daySpeedMinutes and nightSpeedMinutes settings.
+	#REALTIME: Sets day and night to 12 real-world hours each.
+	#Allowed Values: RATIO, MINUTES, REALTIME
+	speedMethod = "RATIO"
+	#The time to start day. This is configurable within the time the sun appears and day starts.
+	#Default: 23500
+	#Range: 22300.0 ~ 24000.0
+	dayStart = 23500.0
+	#The time to start night. This is configurable within the time sunset starts and night starts.
+	#Default: 12500
+	#Range: 12000.0 ~ 13000.0
+	nightStart = 12500.0
+	#Enabling this will allow the setting of an infinite amount of time speeds defined as pairs in the form:
+	#(currentTick, desiredSpeed)
+	#where between each value bezier spline interpolation is performed for smooth transitioning
+	#The two default pairs at 0 and 24000 are necessary as they act as bounds. However 
+	#The time speed value for each of them can be freely modified
+	enableInterpolatedTime = false
+	#The value that determines the smoothing factor in the interpolation algorithm.
+	#A high value will make the interpolation softer and curvier
+	#A low value will make the interpolation closer to a piecewise function
+	#Range: 0.0 ~ 10.0
+	interpolatedTimeSmoothingFactor = 0.25
+	#These are the pairs that define what speed time should run at, at the specified day/night tick
+	#The two default pairs need to exist, but their time speed values can be modified
+	interpolatedTimeList = ["0,1.0", "24000,1.0"]
 
 	[time.effects]
 		#When applied, this effect syncs the passage of weather with the current speed of time.
@@ -27,9 +63,10 @@
 		#When applied, this effect syncs the random tick speed with the current speed of time, forcing
 		#crop, tree, and grass growth to occur at baseRandomTickSpeed multiplied by the current time-speed.
 		#When set to SLEEPING, randomTickSpeed is set to baseRandomTickSpeed unless at least one player is sleeping in a dimension.
-		#More information on the effects of random tick speed can be found here: https://minecraft.fandom.com/wiki/Tick#Random_tick
+		#More information on the effects of random tick speed can be found here: https://minecraft.wiki/w/Tick#Random_tick
 		#WARNING: This setting overwrites the randomTickSpeed game rule. To modify the base random tick speed,
 		#use the baseRandomTickSpeed setting instead of changing the game rule directly.
+		#This effect has a minimum randomTickSpeed of 1 if time speed is less than 1.0.
 		#Allowed Values: NEVER, ALWAYS, SLEEPING
 		randomTickEffect = "NEVER"
 		#The base random tick speed used by the randomTickEffect time effect.
@@ -90,9 +127,14 @@
 	allowDaySleep = false
 	#When true, a clock is displayed in the sleep interface.
 	displayBedClock = true
+	#The ratio of players in a dimension that must be sleeping to skip to morning.
+	#A value of 1 means all players must be sleeping, 0.5 means half the players must be sleeping, etc.
+	#A value of 0 effectively disables this feature.
+	#Range: 0.0 ~ 1.0
+	ratioPlayersForSleep = 0.0
 
 	#This section defines settings for notification messages.
-	#All messages support Minecraft formatting codes (https://minecraft.fandom.com/wiki/Formatting_codes).
+	#All messages support Minecraft formatting codes (https://minecraft.wiki/w/Formatting_codes).
 	#All messages have variables that can be inserted using the following format: ${variableName}
 	#The type option controls where the message appears:
 	#	SYSTEM: Appears as a message in the chat. (e.g., "Respawn point set")

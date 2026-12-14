@@ -1,0 +1,14 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="bthnullguard"
+version="1.1.0"
+displayName="BTH Null Model Guard"
+description="Ignores null extra-model registrations that otherwise crash The Aether and reset resource packs."
+[[dependencies.bthnullguard]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="CLIENT"

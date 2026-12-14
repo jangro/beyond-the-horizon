@@ -1,13 +1,13 @@
 name = "GraveStone Mod"
-filename = "gravestone-forge-1.20.1-1.0.32.jar"
+filename = "gravestone-forge-1.20.1-1.0.35.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "7b1bd6c2d86d8b3d5aafab9ab4b98c82ea2b5da3"
+hash = "a5592ab84eae317907e5003f590cc4a8ba9cbe49"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6740170
+file-id = 7099725
 project-id = 238551

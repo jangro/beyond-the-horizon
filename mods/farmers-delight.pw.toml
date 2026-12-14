@@ -1,13 +1,14 @@
 name = "Farmer's Delight"
-filename = "FarmersDelight-1.20.1-1.2.8.jar"
+filename = "FarmersDelight-1.20.1-1.2.11a.jar"
 side = "both"
+pin = true
 
 [download]
 hash-format = "sha1"
-hash = "a3402ee46cf12583416b8fbe84a97dd20ba1401a"
+hash = "8683e354b3d9d3c536902b884bfff9fea16c7f12"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6597298
+file-id = 7953735
 project-id = 398521

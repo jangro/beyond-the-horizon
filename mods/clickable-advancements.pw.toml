@@ -1,13 +1,13 @@
-name = "Clickable advancements[Forge/Fabric]"
-filename = "clickadv-1.20.1-3.8.jar"
+name = "Clickable advancements"
+filename = "clickadv-1.20.1-3.9.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "a348e4418676ed8b1ffea6c54755f1ee8656f559"
+hash = "32f1efb2a9dfd0da147387ba496b97289bebf937"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5293987
+file-id = 7886729
 project-id = 511733

@@ -1,13 +1,13 @@
 name = "Domum Ornamentum"
-filename = "domum_ornamentum-1.20.1-1.0.291-snapshot-universal.jar"
+filename = "domum_ornamentum-1.20.1-1.0.304-snapshot-universal.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3544e2197b7c376fbc7650fff8502a7a3397357e"
+hash = "166c70ed9f958aa79c3f30a0bd84e3bf6fc3b47f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6870756
+file-id = 8765962
 project-id = 527361

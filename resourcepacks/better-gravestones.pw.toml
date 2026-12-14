@@ -1,13 +1,13 @@
 name = "Better Gravestones"
-filename = "Better Gravestones.zip"
+filename = "Better Gravestones 1.1.zip"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ae20f0dc583633a97422456bc1a4b227251b1e3c"
+hash = "a870c1e89fc2ce8e313979677bd069c6f024d854"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6138537
+file-id = 7388827
 project-id = 1189749

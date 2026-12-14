@@ -1,13 +1,13 @@
 name = "Midnighttigger's Default Connected Textures"
-filename = "Midnighttiggers-FCT-Default_1.20_V7.zip"
+filename = "Midnighttigger's Default Connected Textures.zip"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "093b61002353d980fc3d8382bbc4268f7d8853ce"
+hash = "ccff4dd7354b7fdcc241e59ec770d194ccbd2ac7"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6747771
+file-id = 8810557
 project-id = 885553

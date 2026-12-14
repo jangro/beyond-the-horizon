@@ -1,13 +1,13 @@
 name = "Plushie Buddies"
-filename = "plushie_buddies-0.1.6-1.20.1.jar"
+filename = "plushie_buddies-1.0.2-1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "fc36e0ab5f15fad50ce933c5095a8e8bcf057990"
+hash = "4ed5f81c867460e38179daa3e847a0d3162f118c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6607420
+file-id = 9377507
 project-id = 990265

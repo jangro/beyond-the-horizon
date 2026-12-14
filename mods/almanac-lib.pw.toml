@@ -1,13 +1,13 @@
 name = "Almanac Lib"
-filename = "almanac-1.20.x-forge-1.0.2.jar"
+filename = "almanac-forge-1.20.1-1.26.11.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f0b711df59cd589b088e536ca4134c5e6e73fd58"
+hash = "b969a44446e2a4acbed231520682fc6037ce372c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5803518
+file-id = 9415971
 project-id = 1115285

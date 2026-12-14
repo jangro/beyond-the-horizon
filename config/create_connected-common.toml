@@ -8,14 +8,11 @@ migrateCopycatsOnInitialize = true
 #.
 #Enable/disable features. Values on server override clients
 [features]
-	#.
 	fluid_vessel = true
-	bamboo_window = true
 	item_silo = true
 	inverted_clutch = true
 	empty_fan_catalyst = true
 	parallel_gearbox = true
-	cherry_window = true
 	centrifugal_clutch = true
 	copycat_slab = false
 	overstress_clutch = true
@@ -29,7 +26,6 @@ migrateCopycatsOnInitialize = true
 	copycat_wall = false
 	six_way_gearbox = true
 	crank_wheel = true
-	fan_freezing_catalyst = true
 	encased_chain_cogwheel = true
 	sequenced_pulse_generator = true
 	freewheel_clutch = true
@@ -39,4 +35,33 @@ migrateCopycatsOnInitialize = true
 	copycat_beam = false
 	copycat_board = false
 	copycat_fence = false
+	#.
+	kinetic_bridge = true
+	cross_connector = true
+	redstone_link_wildcard = true
+	kinetic_battery = true
+	inventory_access_port = true
+	brass_chute = true
+	dashboard = true
+	inventory_bridge = true
+
+#.
+#Enable/disable categories of features. Disabling a category hides all related features. Values on server override clients
+[feature_categories]
+	#.
+	#.
+	#All kinetic components, such as gearboxes and crank wheels
+	kinetic = true
+	#.
+	#All redstone components, such as linked transmitter and sequenced pulse generator
+	redstone = true
+	#.
+	#All components related to item and fluid transport
+	logistics = true
+	#.
+	#All copycats (Install Create: Copycats+ to upgrade)
+	copycats = true
+	#.
+	#All building palette blocks
+	palette = true
 

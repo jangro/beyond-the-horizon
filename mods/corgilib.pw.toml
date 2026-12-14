@@ -1,13 +1,13 @@
 name = "CorgiLib"
-filename = "Corgilib-Forge-1.20.1-4.0.3.4.jar"
+filename = "Corgilib-Forge-1.20.1-4.0.3.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "4b08e5f8f2580842eacd5388458a0b52411a9fb2"
+hash = "dc26327631fa34c25139e2d3c95b3274e8978336"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6616784
+file-id = 9113598
 project-id = 693313

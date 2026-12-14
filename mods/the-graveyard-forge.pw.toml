@@ -1,6 +1,7 @@
 name = "The Graveyard (FORGE/NEOFORGE)"
 filename = "The_Graveyard_3.1_(FORGE)_for_1.20.1.jar"
 side = "both"
+pin = true
 
 [download]
 hash-format = "sha1"

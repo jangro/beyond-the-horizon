@@ -1,13 +1,13 @@
 name = "Integrated Scripting"
-filename = "IntegratedScripting-1.20.1-1.0.14.jar"
+filename = "IntegratedScripting-1.20.1-1.0.20.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "aec240d2c9a746267255d5eaeea739c5d4750c9d"
+hash = "472c58267365fc11f12059cf0911ec2a116f8f2a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6604403
+file-id = 9626911
 project-id = 889785

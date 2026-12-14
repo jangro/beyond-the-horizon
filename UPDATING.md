@@ -13,7 +13,7 @@ mv shaderpacks/ComplementaryReimagined_r5.2.2.zip.txt shaderpacks/ComplementaryR
 mv shaderpacks/ComplementaryUnbound_r5.2.2.zip.txt shaderpacks/ComplementaryUnbound_r5.2.3.zip.txt
 ```
 
-If there's a version change in resource packs, update options in kubejs/config/defaultoptions.txt to match new version. For example:
+If there's a version change in resource packs, update options in config/defaultoptions/options.txt to match new version. For example:
 ```diff
 --- kubejs/config/defaultoptions.txt.orig	2024-07-22 13:14:36
 +++ kubejs/config/defaultoptions.txt	2024-07-22 13:12:27
@@ -29,3 +29,21 @@ If there's a version change in resource packs, update options in kubejs/config/d
  soundCategory_master:0.5
  soundCategory_music:0.25
 ```
+
+Pinned mods (`pin = true`) are skipped by `update --all` on purpose; see the changelog for why each one is pinned.
+
+## Testing
+
+`tools/bthdev.py` installs the pack into a Prism Launcher instance (`bth-dev`) and launches it straight into a test world (muted, voice chat off). Run `python3 tools/bthdev.py --help` for all commands.
+
+```
+python3 tools/bthdev.py setup --world-from "<instance>/<world>"   # once: create instance + test world template
+python3 tools/bthdev.py test                                       # sync pack, launch, join world, report
+python3 tools/bthdev.py test --fresh                               # same, but regenerate terrain
+python3 tools/bthdev.py configdiff --diff                          # configs the game rewrote
+```
+
+After updating, check:
+- `test` reports OK and lists no new errors (missing dependencies, KubeJS errors, "Unidentified mapping").
+- "Unidentified mapping" lines mean blocks/items that existing worlds will lose. If a mod only renamed them, add a rule to `kubejs/startup_scripts/src/remap.js`; otherwise pin the mod or accept the loss.
+- `configdiff` lists configs the game rewrote. A new mod version may move or reset keys; carry the pack's values over to the new format and commit the regenerated file.

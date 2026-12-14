@@ -1,13 +1,13 @@
 name = "Data Anchor"
-filename = "Data_Anchor-forge-1.20.1-1.0.0.19.jar"
+filename = "Data_Anchor-forge-1.20.1-1.0.0.24.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8a6773632382d8fb8e8baa48ee5273a603f57701"
+hash = "bb841e6ae8ff537f7a568adfd1a3411e190fd494"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6507578
+file-id = 9372695
 project-id = 1203668

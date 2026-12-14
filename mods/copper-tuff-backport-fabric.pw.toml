@@ -1,13 +1,13 @@
 name = "Copper & Tuff Backport (from 1.21) [Fabric | Forge]"
-filename = "copperandtuffbackport-1.2.jar"
+filename = "CopperandTuffBackport-Forge-NeoForge-1.3.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5a4d0ab2034cdfb55c501b2184103b9cf82d79fd"
+hash = "85fd1d4a6484c7ee1fe92cbc66739637d1d48022"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5081431
+file-id = 9838035
 project-id = 950738

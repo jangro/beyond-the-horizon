@@ -1,13 +1,13 @@
 name = "Simple Discord RPC"
-filename = "SimpleRPC-4.0.4.jar"
+filename = "SimpleRPC-4.1.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "36b4246bb5ce216ecc3e3b92a56fa5eb103a9786"
+hash = "fe7e47214681cd724c4b8b346bb0aa11bea4e9c7"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6736722
+file-id = 8489200
 project-id = 411816

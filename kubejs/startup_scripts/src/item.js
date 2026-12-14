@@ -10,10 +10,10 @@ StartupEvents.registry("item", event => {
   // A spellbook for Iron's Spells and Spellbooks that comes filled with utility spells useful for explorers, such as recall.
   event.create('bth:adventurers_spell_book', 'irons_spells_js:spellbook')
     .setMaxSpellSlots(8)
-    .addDefaultAttribute('minecraft:generic.movement_speed', 'Movement Speed', 0.2, 'multiply_total')
-    .addDefaultAttribute('irons_spellbooks:max_mana', 'Max Mana', 100, 'addition')
-    .addDefaultSpell('irons_spellbooks:summon_horse', 1)
-    .addDefaultSpell('irons_spellbooks:recall', 1)
+    .addAttribute('minecraft:generic.movement_speed', 0.2, 'MULTIPLY_TOTAL')
+    .addAttribute('irons_spellbooks:max_mana', 100, 'ADDITION')
+    .addSpell('irons_spellbooks:summon_horse', 1)
+    .addSpell('irons_spellbooks:recall', 1)
     .translationKey('item.bth.adventurers_spell_book');
 
   // Coconut Maul
@@ -30,17 +30,22 @@ StartupEvents.registry("item", event => {
     .unstackable();
 
   // Terminus, Blade of the Dimensional Master
+  // Iron's magic swords apply the tier's damage/speed directly as attribute modifiers.
+  // 17 = old sword baseline 13 + netherite bonus 4; -2 speed as before. Other values match netherite.
   event.create('bth:terminus', 'irons_spells_js:magic_sword')
-    .attackDamageBaseline(13.0)
-    .speedBaseline(-2)
+    .setTier(tier => tier
+      .setDamage(17)
+      .setSpeed(-2)
+      .setUses(2031)
+      .setEnchantmentValue(15)
+      .setRepairIngredient(() => Ingredient.of('minecraft:netherite_ingot')))
     .fireResistant(true)
     .rarity('EPIC')
     .texture('bth:item/terminus')
-    .tier('netherite')
     .tooltip(Text.translate('tooltip.bth.terminus'))
     .translationKey('item.bth.terminus')
-    .addDefaultSpell('bth:terminus_singularity', 1)
-    .addDefaultSpell('bth:terminus_space_fold', 1)
+    .addSpell('bth:terminus_singularity', 1)
+    .addSpell('bth:terminus_space_fold', 1)
     .unstackable();
 
   // BTH mid game "super food" 2 hearts, 2.5 hours

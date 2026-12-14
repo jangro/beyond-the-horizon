@@ -1,13 +1,13 @@
-name = "Enchantment Disable Tag"
-filename = "enchantmentdisabletag-forge-1.1.0+1.20.1.jar"
+name = "project-1012987"
+filename = "enchantmentdisabletag-forge-2.0.3+1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "9095f28391d759eab1ee0a1c8211cf778dfaebd6"
+hash = "3b61adc059f86da7c208fa077992064d04bf096c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5480675
+file-id = 7821103
 project-id = 1012987

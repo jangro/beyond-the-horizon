@@ -1,13 +1,13 @@
-name = "Nyctophobia (FORGE)"
-filename = "Nyctophobia_1.6_(FORGE)_for_1.20+.jar"
+name = "Nyctophobia (Forge)"
+filename = "nyctophobia-forge-mc1.20.1-2.0.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ac73701cb9d6e736845e14330c107976c19f03f9"
+hash = "60a4702fb05012974988148381945d13050ae60a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 4593078
+file-id = 9748567
 project-id = 584868

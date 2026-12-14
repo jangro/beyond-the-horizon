@@ -1,13 +1,13 @@
 name = "Rebind Narrator"
-filename = "rebind_narrator-forge-1.20.1-2.0.2.jar"
+filename = "rebind_narrator-1.20.1-forge-2026.08.31.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "7f11b4a6aa81b26085857215e18b4ca8e6f2e749"
+hash = "29547eb72d33ceae3fe0b2200484eeb0cddd33c1"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 4646817
+file-id = 8781641
 project-id = 296996

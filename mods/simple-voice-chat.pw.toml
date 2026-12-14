@@ -1,13 +1,13 @@
 name = "Simple Voice Chat"
-filename = "voicechat-forge-1.20.1-2.5.36.jar"
+filename = "voicechat-forge-1.20.1-2.6.28.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "dbf49fe4ce5cd9dd6245fe1f4c1cd03e13ab94f4"
+hash = "5ccd65d9bba9a7b1929b3fde704a89c653b7973c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6863774
+file-id = 10250537
 project-id = 416089

@@ -1,13 +1,13 @@
 name = "Amendments"
-filename = "amendments-1.20-2.1.2.jar"
+filename = "amendments-1.20-2.2.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c0123ad617c57bf046c320272c0200d55211b790"
+hash = "dc79f8c5326b059c8f136765b4bca826147cf2d7"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6888943
+file-id = 8657397
 project-id = 896746

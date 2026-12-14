@@ -2,6 +2,30 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.13] - Unreleased
+
+### Added
+- C2ME (Forge port) for faster chunk loading and generation
+- GLA (better OpenGL on Apple Silicon Macs, client only)
+- New library dependencies: Iron's Lib, MezzConfig, Fzzy Config, Simply Tooltips
+
+### Changed
+- Update 154 mods, including Iron's Spells 3.16, Create add-ons, Ars Nouveau add-ons, Supplementaries, Moonlight, JEI, Lightman's Currency and End's Phantasm 1.4
+- Update Distant Horizons to 3.3.3 (pinned; 3.4 has bugs) and Complementary shaders to r5.10.1 + Euphoria Patches 1.11.7
+- Blocks renamed by mod updates are converted automatically in existing worlds, keeping their contents (End's Phantasm slabs/stairs and pream cabinet, archwood variants from Every Compat, Supplementaries and others)
+- Port mod configs that changed format: coin minting/melting stays disabled, waystone warp cost fixed, Distant Horizons render distance and generation settings kept, Leaky notifications kept
+- Port Iron's Spells config and custom spellbook/Terminus to Iron's 3.16
+- Fix andesite chiseling recipe
+- Keep these mods on their 1.12 versions because newer versions remove blocks/items from existing worlds: Farmer's Delight (and its add-ons), Galosphere, Aquamirae, Every Compat, Exposure, The Graveyard, Sully's Mod, AstikorCarts, Tectonic
+
+### Removed
+- End's Phantasm 1.4 no longer has obsidian towers, pome or pome slice
+- Pipe Organs stop master block and Small Ships sail item (removed by the mods)
+
+### Note for server owners
+- Iron's Spells 3.16 moved per-spell settings to `config/irons_spellbooks_spell_config/` (included in the pack).
+- The intended 100% scroll recycle chance never applied before (a config typo reset it to 50%). New worlds get 100%; for an existing world, set `scrollRecycleChance = 1.0` in `<world>/serverconfig/irons_spellbooks-server.toml`.
+
 ## [1.12.2] - 2025-11-15
 
 ### Removed

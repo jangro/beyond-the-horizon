@@ -1,13 +1,13 @@
 name = "End's Phantasm"
-filename = "phantasm-1.0.1.jar"
+filename = "phantasm-1.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c2b85872a2843a168a1c548c764250287caf317e"
+hash = "f4f7e99df55d3e361064123c3262b94fa4b2d737"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6149582
+file-id = 8457540
 project-id = 565254

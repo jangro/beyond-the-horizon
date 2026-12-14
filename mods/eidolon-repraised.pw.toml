@@ -1,13 +1,13 @@
 name = "Eidolon : Repraised"
-filename = "eidolon_repraised-1.20.1-0.3.8.15.jar"
+filename = "eidolon_repraised-1.20.1-0.3.13.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "31dfa408c2e20d0379a73c451aa5690d7021c676"
+hash = "323054485b7d511da2dfa7db71276f44794d1d24"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5877358
+file-id = 8723993
 project-id = 870250

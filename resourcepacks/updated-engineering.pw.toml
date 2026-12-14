@@ -1,13 +1,13 @@
 name = "Updated Engineering"
-filename = "Updated_Engineering_v1.7.zip"
+filename = "Updated_Engineering_1.20.1_v1.8.zip"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "63c38fd48f109d949ddcb0359073c2a16fe8d558"
+hash = "f3be7e403f3e1ab7e49ec15fe285e270d6d8e9b4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 4613047
+file-id = 7503368
 project-id = 410451

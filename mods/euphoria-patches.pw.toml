@@ -1,13 +1,13 @@
 name = "Euphoria Patches"
-filename = "EuphoriaPatcher-1.6.5-r5.5.1-forge.jar"
+filename = "EuphoriaPatcher-1.11.7-r5.10.1-forge.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "bbe53e53afa8ff726795600437fe25a01de43a71"
+hash = "826e543ce03380c52c41db348430bc1bc3384cf2"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6653766
+file-id = 10204696
 project-id = 915902

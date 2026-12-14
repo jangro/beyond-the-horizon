@@ -1,13 +1,13 @@
 name = "Visuality: Reforged"
-filename = "visuality-forge-2.0.2.jar"
-side = "client" # Verified as client-only.
+filename = "visuality-forge-2.2.0.jar"
+side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "1f0547f3ba508156cd4630bf793df464230e04f3"
+hash = "d2e97dc6e001757191beef81c17c5269a2cf5600"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 4684840
+file-id = 8558855
 project-id = 704256
