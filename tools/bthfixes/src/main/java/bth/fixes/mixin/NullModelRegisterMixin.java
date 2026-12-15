@@ -1,4 +1,4 @@
-package bth.nullguard.mixin;
+package bth.fixes.mixin;
 
 import net.minecraft.resources.ResourceLocation;
 import net.minecraftforge.client.event.ModelEvent;
@@ -10,8 +10,8 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(value = ModelEvent.RegisterAdditional.class, remap = false)
-public class RegisterAdditionalMixin {
-    private static final Logger BTH$LOG = LogManager.getLogger("BTH-NullGuard");
+public class NullModelRegisterMixin {
+    private static final Logger BTH$LOG = LogManager.getLogger("BTH-Fixes");
 
     // Drop null registrations; the stack trace names the mod that made one.
     @Inject(method = "register", at = @At("HEAD"), cancellable = true, remap = false)

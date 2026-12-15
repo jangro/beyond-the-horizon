@@ -1,8 +1,8 @@
 {
   "required": true,
   "minVersion": "0.8",
-  "package": "bth.nullguard.mixin",
+  "package": "bth.fixes.mixin",
   "compatibilityLevel": "JAVA_17",
-  "client": ["RegisterAdditionalMixin", "ForgeHooksClientMixin"],
+  "client": ["NullModelRegisterMixin", "NullModelHooksMixin"],
   "injectors": { "defaultRequire": 1 }
 }

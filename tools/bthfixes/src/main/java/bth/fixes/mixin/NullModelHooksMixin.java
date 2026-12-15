@@ -1,4 +1,4 @@
-package bth.nullguard.mixin;
+package bth.fixes.mixin;
 
 import java.util.Map;
 import java.util.Set;
@@ -14,8 +14,8 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(value = ForgeHooksClient.class, remap = false)
-public class ForgeHooksClientMixin {
-    private static final Logger BTH$LOG = LogManager.getLogger("BTH-NullGuard");
+public class NullModelHooksMixin {
+    private static final Logger BTH$LOG = LogManager.getLogger("BTH-Fixes");
 
     // A null extra model ends up as a null key in the baked model map, which crashes
     // The Aether's ModifyBakingResult handler and makes Minecraft deselect all resource packs.

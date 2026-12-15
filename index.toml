@@ -144,7 +144,7 @@ hash = "8c8b694f865f17baa2b856b538da1c58b50432e300f0ac5d73eff62412eab5d3"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "d619ce007bee5ef11dfcb8592230b213e0e52e3107fe2e097f8a3dff53ff0677"
+hash = "9251fcef6b6c0de4efec8f2b60c58b204a90212657522fafddb2a8cdbea2b627"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -4559,6 +4559,10 @@ metafile = true
 file = "mods/bountiful.pw.toml"
 hash = "2798fc9c61947e92e1e43c8b031429b811e45aa79a421b7fba9fe81754e319a2"
 metafile = true
+
+[[files]]
+file = "mods/bthfixes-2.0.0.jar"
+hash = "68a2cf48933bab6d9d197ea2df2093be98c8e8f7f9770fb20c478a7682bccad9"
 
 [[files]]
 file = "mods/building-but-better.pw.toml"

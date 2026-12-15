@@ -1,0 +1,14 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="bthfixes"
+version="2.0.0"
+displayName="BTH Fixes"
+description="Small crash fixes for Beyond the Horizon that configs and KubeJS cannot do."
+[[dependencies.bthfixes]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
