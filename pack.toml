@@ -9,7 +9,7 @@ hash-format = "sha256"
 hash = "b45bbc20d4b07a0f6f78797d9ebb598c7a7aa27fccc221489f728ee263a801e5"
 
 [versions]
-forge = "47.4.6"
+forge = "47.4.29"
 minecraft = "1.20.1"
 
 [options]

@@ -14,6 +14,7 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 - Update 154 mods, including Iron's Spells 3.16, Create add-ons, Ars Nouveau add-ons, Supplementaries, Moonlight, JEI, Lightman's Currency and End's Phantasm 1.4
+- Update Forge to 47.4.29
 - Update Distant Horizons to 3.3.3 (pinned; 3.4 has bugs) and Complementary shaders to r5.10.1 + Euphoria Patches 1.11.7
 - Blocks renamed by mod updates are converted automatically in existing worlds, keeping their contents (End's Phantasm slabs/stairs and pream cabinet, archwood variants from Every Compat, Supplementaries and others)
 - Port mod configs that changed format: coin minting/melting stays disabled, waystone warp cost fixed, Distant Horizons render distance and generation settings kept, Leaky notifications kept

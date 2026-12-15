@@ -9,7 +9,7 @@ ALLOCATED_RAM="8G"
 JVM_ARGUMENTS="-XX:+UseG1GC -XX:+UnlockExperimentalVMOptions -XX:MaxGCPauseMillis=100 -XX:+DisableExplicitGC -XX:TargetSurvivorRatio=90 -XX:G1NewSizePercent=50 -XX:G1MaxNewSizePercent=80 -XX:G1MixedGCLiveThresholdPercent=50 -XX:+AlwaysPreTouch"
 
 # Make sure this matches the Forge version of the server if you update.
-FORGE_VERSION="1.20.1-47.4.6"
+FORGE_VERSION="1.20.1-47.4.29"
 
 # Verify that java version is supported
 JAVA_VERSION=$(${JAVA_PATH} -version 2>&1 | head -n1 | sed -n 's/.*"\([0-9][0-9]*\)\..*/\1/p')
