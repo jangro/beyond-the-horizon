@@ -3,8 +3,12 @@ loaderVersion="[47,)"
 license="MIT"
 [[mods]]
 modId="bthfixes"
-version="2.0.0"
+version="1.0.0"
 displayName="BTH Fixes"
+logoFile="bthfixes_logo.png"
+logoBlur=false
+authors="BTH Team"
+displayURL="https://github.com/jangro/beyond-the-horizon/tree/main/tools/bthfixes"
 description="Small crash fixes for Beyond the Horizon that configs and KubeJS cannot do."
 [[dependencies.bthfixes]]
     modId="forge"
