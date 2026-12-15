@@ -3,7 +3,7 @@
   "minVersion": "0.8",
   "package": "bth.tweaks.mixin.compat",
   "compatibilityLevel": "JAVA_17",
-  "mixins": ["IEWireCollisionsMixin"],
+  "mixins": ["EnderIOSoulEngineMixin", "IEWireCollisionsMixin"],
   "client": ["RusticEngineerKeyMixin"],
   "injectors": { "defaultRequire": 1 }
 }
