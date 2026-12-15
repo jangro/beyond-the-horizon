@@ -1,7 +1,7 @@
 {
   "required": false,
   "minVersion": "0.8",
-  "package": "bth.fixes.mixin.compat",
+  "package": "bth.tweaks.mixin.compat",
   "compatibilityLevel": "JAVA_17",
   "mixins": ["IEWireCollisionsMixin"],
   "client": ["RusticEngineerKeyMixin"],

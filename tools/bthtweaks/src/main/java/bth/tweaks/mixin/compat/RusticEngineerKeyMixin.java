@@ -1,4 +1,4 @@
-package bth.fixes.mixin.compat;
+package bth.tweaks.mixin.compat;
 
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
@@ -24,7 +24,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
     "net.mcreator.rusticengineer.init.RusticEngineerModKeyMappings$6",
 }, remap = false)
 public abstract class RusticEngineerKeyMixin extends KeyMapping {
-    private static final Logger BTH$LOG = LogManager.getLogger("BTH-Fixes");
+    private static final Logger BTH$LOG = LogManager.getLogger("BTH-Tweaks");
     private static boolean bth$logged;
 
     @Shadow(remap = false) private boolean isDownOld;

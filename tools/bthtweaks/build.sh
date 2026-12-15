@@ -1,5 +1,5 @@
 #!/bin/sh
-# Builds bthfixes-<version>.jar with plain javac against the pack's Forge / MC 1.20.1 jars in
+# Builds bthtweaks-<version>.jar with plain javac against the pack's Forge / MC 1.20.1 jars in
 # Prism Launcher's library folder. Sources use SRG names directly, so no remapping is needed.
 # Compat mixins compile against mod jars from a Prism instance's mods folder (MODS_DIR).
 set -e
@@ -23,6 +23,6 @@ CP="$CP:$(ls "$MODS_DIR"/ImmersiveEngineering-1.20.1-*.jar | head -1)"
 rm -rf build && mkdir -p build/classes
 "$JAVA_HOME/bin/javac" --release 17 -proc:none -cp "$CP" -d build/classes $(find src/main/java -name '*.java')
 cp -R src/main/resources/. build/classes/
-"$JAVA_HOME/bin/jar" --create --file "build/bthfixes-$VERSION.jar" \
+"$JAVA_HOME/bin/jar" --create --file "build/bthtweaks-$VERSION.jar" \
   --manifest build/classes/META-INF/MANIFEST.MF -C build/classes .
-echo "built tools/bthfixes/build/bthfixes-$VERSION.jar"
+echo "built tools/bthtweaks/build/bthtweaks-$VERSION.jar"

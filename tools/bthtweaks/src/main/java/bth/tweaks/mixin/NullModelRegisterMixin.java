@@ -1,4 +1,4 @@
-package bth.fixes.mixin;
+package bth.tweaks.mixin;
 
 import net.minecraft.resources.ResourceLocation;
 import net.minecraftforge.client.event.ModelEvent;
@@ -11,7 +11,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(value = ModelEvent.RegisterAdditional.class, remap = false)
 public class NullModelRegisterMixin {
-    private static final Logger BTH$LOG = LogManager.getLogger("BTH-Fixes");
+    private static final Logger BTH$LOG = LogManager.getLogger("BTH-Tweaks");
 
     // Drop null registrations; the stack trace names the mod that made one.
     @Inject(method = "register", at = @At("HEAD"), cancellable = true, remap = false)

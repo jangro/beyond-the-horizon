@@ -1,0 +1,2 @@
+Manifest-Version: 1.0
+MixinConfigs: bthtweaks.mixins.json,bthtweaks.compat.mixins.json

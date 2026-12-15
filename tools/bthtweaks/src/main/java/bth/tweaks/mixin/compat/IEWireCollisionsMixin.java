@@ -1,4 +1,4 @@
-package bth.fixes.mixin.compat;
+package bth.tweaks.mixin.compat;
 
 import blusunrize.immersiveengineering.api.wires.NetHandlerCapability;
 import net.minecraft.core.BlockPos;
@@ -18,7 +18,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
  */
 @Mixin(targets = "blusunrize.immersiveengineering.common.wires.WireCollisions", remap = false)
 public class IEWireCollisionsMixin {
-    private static final Logger BTH$LOG = LogManager.getLogger("BTH-Fixes");
+    private static final Logger BTH$LOG = LogManager.getLogger("BTH-Tweaks");
 
     @Inject(method = "handleEntityCollision", at = @At("HEAD"), cancellable = true, remap = false)
     private static void bth$skipWithoutNetwork(BlockPos pos, Entity entity, CallbackInfo ci) {

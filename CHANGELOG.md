@@ -9,7 +9,7 @@ All notable changes to this project will be documented in this file.
 - GLA (better OpenGL on Apple Silicon Macs, client only)
 - Alshanex's Familiars (Iron's Spells add-on with magical pets). Its hunter campsites use the pack's camp spacing
 - Tetrawear (modular Tetra armor)
-- BTH Fixes, a small pack mod with crash fixes that can't be done with configs or scripts: resource packs no longer get randomly turned off at startup (a broken model registration crashed The Aether's model loading), pressing Rustic Engineer's vehicle keys while the game is loading no longer crashes it, and Immersive Engineering wires no longer crash a newly created world
+- BTH Tweaks, the pack's own mod for fixes and tweaks that can't be done with configs or scripts. In this release: resource packs no longer get randomly turned off at startup (a broken model registration crashed The Aether's model loading), pressing Rustic Engineer's vehicle keys while the game is loading no longer crashes it, and Immersive Engineering wires no longer crash a newly created world
 - New library dependencies: Iron's Lib, MezzConfig, Fzzy Config, Simply Tooltips, FamiliarsLib
 
 ### Changed

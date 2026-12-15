@@ -1,0 +1,18 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="GPL-3.0"
+[[mods]]
+modId="bthtweaks"
+version="1.0.0"
+displayName="BTH Tweaks"
+logoFile="bthtweaks_logo.png"
+logoBlur=false
+authors="BTH Team"
+displayURL="https://github.com/jangro/beyond-the-horizon/tree/main/tools/bthtweaks"
+description="Fixes and tweaks for the Beyond the Horizon modpack that configs and scripts can't do."
+[[dependencies.bthtweaks]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"

@@ -1,5 +1,5 @@
-"""Draws the BTH Fixes icon: the pack's pixel-art spyglass crossed with a wrench.
-Writes icon.png (512px, CurseForge) and the 128px in-game logo. Run from tools/bthfixes."""
+"""Draws the BTH Tweaks icon: the pack's pixel-art spyglass crossed with a wrench.
+Writes icon.png (512px, CurseForge) and the 128px in-game logo. Run from tools/bthtweaks."""
 from PIL import Image
 im=Image.open('../../kubejs/config/packicon.png').convert('RGBA')
 spy=im.resize((16,16),Image.NEAREST)
@@ -33,4 +33,4 @@ for y in range(16):
         p=spy.getpixel((x,y))
         if p[3]: out.putpixel((x,y),p)
 out.resize((512,512),Image.NEAREST).save('icon.png')
-out.resize((128,128),Image.NEAREST).save('src/main/resources/bthfixes_logo.png')
+out.resize((128,128),Image.NEAREST).save('src/main/resources/bthtweaks_logo.png')
