@@ -17,6 +17,7 @@ It currently adds no content and has no config, and it needs nothing besides For
 - **Rustic Engineer key crash.** Rustic Engineer's vehicle keys (W, A, S, D, Space and F by default) send a message to the server whenever they are pressed. Pressing one while the game is still starting up crashed the game. BTH Tweaks ignores these keys until you are in a world. Driving vehicles works as before.
 - **Immersive Engineering wire crash.** An entity touching an Immersive Engineering wire before the world's wire network had loaded crashed the server ("No net handler found for dimension"). BTH Tweaks skips the wire damage check in that case instead.
 - **Ender IO soul engine stops working.** In single player, a soul engine could stop generating power after you left and rejoined the world, showing it as not soulbound until it was broken and placed again. The engine only looked up its mob's soul data at one moment, and in single player that moment could be missed while the world was loading. BTH Tweaks makes the engine retry the lookup until it succeeds.
+- **Composter startup crash.** Mods register compostable items while the game loads, several of them at the same time on different threads. Two writes at once could corrupt the composter's item list and crash the game at startup. BTH Tweaks makes that list safe to write from several threads.
 
 ## Compatibility
 

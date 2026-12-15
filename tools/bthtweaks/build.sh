@@ -15,6 +15,7 @@ CP="$CP:$LIBS/net/minecraftforge/javafmllanguage/1.20.1-$FORGE/javafmllanguage-1
 CP="$CP:$LIBS/net/minecraftforge/eventbus/6.0.5/eventbus-6.0.5.jar"
 CP="$CP:$LIBS/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar"
 CP="$CP:$LIBS/org/apache/logging/log4j/log4j-api/2.19.0/log4j-api-2.19.0.jar"
+CP="$CP:$LIBS/it/unimi/dsi/fastutil/8.5.9/fastutil-8.5.9.jar"
 CP="$CP:$LIBS/net/minecraftforge/fmlloader/1.20.1-$FORGE/fmlloader-1.20.1-$FORGE.jar"
 # Forge-patched classes (e.g. capabilities on Level) first, then the rest of vanilla in SRG names.
 CP="$CP:$LIBS/net/minecraftforge/forge/1.20.1-$FORGE/forge-1.20.1-$FORGE-client.jar"

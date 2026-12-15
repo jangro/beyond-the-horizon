@@ -4080,7 +4080,7 @@ hash = "cee68bf039758094c8dee61b383f61f295258fd5d7cdf2106d8368738b285f99"
 
 [[files]]
 file = "kubejs/server_scripts/src/block_events.js"
-hash = "c50d0c1f9b1a73738a6bc163996cea182455fe00a87fc4778f5eab611d57446c"
+hash = "cb62289acacc3ad060cfd2058289d826d72b9530aad25189c9069ef3911dbe0d"
 
 [[files]]
 file = "kubejs/server_scripts/src/constants.js"
@@ -4148,7 +4148,7 @@ hash = "7501799916df6d1e0fc2a3caae68668fb53bec4c831175e853c87eb8be130e20"
 
 [[files]]
 file = "kubejs/server_scripts/src/player_events.js"
-hash = "c07dbebddbf4fe726015c00dff8ba45d967c6aa40812a35d838e87874a3ec620"
+hash = "7efccf35c4a6560ea1b6d9c220cbb9c75c18f705b2d8d9648d5e02e31a5f1fdf"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/arsnouveau.js"
@@ -4200,7 +4200,7 @@ hash = "d69bafdbbc78dbdfab27d191a842876e9f3567a5674ee459c3765c6380656b72"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/remove.js"
-hash = "65eb3322a83205bcce8a4110fb620f9725642d739e8c4c21034e50e8013961b4"
+hash = "09c44aff3487b7098270351f0d872a33525ff010103a7faedd6cee3bacbc937f"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/replace.js"
@@ -4236,7 +4236,7 @@ hash = "e29b0540da563290f9d8b44059387aa4b163285ab59cb7f7cd6c10147bdd79c0"
 
 [[files]]
 file = "kubejs/server_scripts/src/tags/block.js"
-hash = "8920357ff53ff2d45f9f92ac220dfe6e04d1e933caa22aca82d9edc5f40a2b33"
+hash = "dabccfd7c72ef1f7fbdd8bd91a9bf3c1237fc335337a786c49423998b9b7d8a1"
 
 [[files]]
 file = "kubejs/server_scripts/src/tags/block_entity_type.js"
@@ -4562,7 +4562,7 @@ metafile = true
 
 [[files]]
 file = "mods/bthtweaks-1.1.0.jar"
-hash = "504566e6dde8286cfc697cb25a5099d16b5cf0d7a585ad02f4109707a02e8c9b"
+hash = "ae9d9aa7daaed4f815f643d75d320171c181e4764c3e9e018276d38da0d003ca"
 
 [[files]]
 file = "mods/building-but-better.pw.toml"
