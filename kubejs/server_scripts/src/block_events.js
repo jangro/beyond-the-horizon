@@ -174,18 +174,3 @@ BlockEvents.leftClicked(event => {
     return;
   }
 });
-
-//
-// Workaround for bug with Nomadic Tents where you can fall through the world when entering
-// a tent if you have an Aether cold or golden parachutes in your inventory and high ping.
-// https://github.com/skyjay1/Nomadic-Tents/issues/93
-//
-BlockEvents.rightClicked("nomadictents:tent_door", event => {
-  let player = event.player;
-  if (!player || event.hand !== "MAIN_HAND") { return; }
-
-  if (player.inventory.contains("aether:golden_parachute") || player.inventory.contains("aether:cold_parachute")) {
-    player.tell("Due to a bug where you risk falling to the void, you can not enter a tent with an Aether Parachute in your inventory!");
-    event.cancel();
-  }
-});

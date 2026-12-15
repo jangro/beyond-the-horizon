@@ -115,6 +115,10 @@ ServerEvents.recipes(event => {
     'enderio:smelting/create/smelting/ingot_silver_compat_galosphere',
     'enderio:smelting/incubation/fried_egg',
     /everycomp:bbb.*trim$/,
+    // Domum Ornamentum's cactus wood types have no slabs, so these fall back to oak slabs and
+    // take over the oak recipes (2 oak slabs crafting cactus boards instead of oak boards).
+    /^everycomp:.*\/domum_ornamentum\/cactus(_extra)?_(boards|parquet|half_drawers_\d)$/,
+    /^suppsquared:domum_ornamentum\/item_shelf_cactus(_extra)?$/,
     'exposure:developing_color_film',
     'galosphere:raw_silver',
     'galosphere:raw_block',

@@ -9,7 +9,7 @@ All notable changes to this project will be documented in this file.
 - GLA (better OpenGL on Apple Silicon Macs, client only)
 - Alshanex's Familiars (Iron's Spells add-on with magical pets). Its hunter campsites use the pack's camp spacing
 - Tetrawear (modular Tetra armor)
-- BTH Tweaks, the pack's own mod for fixes and tweaks that can't be done with configs or scripts. In this release: resource packs no longer get randomly turned off at startup (a broken model registration crashed The Aether's model loading), pressing Rustic Engineer's vehicle keys while the game is loading no longer crashes it, Immersive Engineering wires no longer crash a newly created world, and Ender IO soul engines no longer stop generating power after leaving and rejoining a single player world
+- BTH Tweaks, the pack's own mod for fixes and tweaks that can't be done with configs or scripts. In this release: resource packs no longer get randomly turned off at startup (a broken model registration crashed The Aether's model loading), pressing Rustic Engineer's vehicle keys while the game is loading no longer crashes it, Immersive Engineering wires no longer crash a newly created world, Ender IO soul engines no longer stop generating power after leaving and rejoining a single player world, and mods adding compostables at the same time no longer crash the game at startup (seen with Miner's Delight)
 - New library dependencies: Iron's Lib, MezzConfig, Fzzy Config, Simply Tooltips, FamiliarsLib
 
 ### Changed
@@ -22,6 +22,9 @@ All notable changes to this project will be documented in this file.
 - Fix andesite chiseling recipe
 - New overworld structures from updated mods now use the pack's structure spacing: Ecologics desert ruins, Iron's Spells ice spider dens, and IDAS The Log, Tudor Pub and Wacky Wares
 - Fix CTOV pillager outposts spawning inside or right next to villages. CTOV was also adding its villages and outposts to the vanilla structure sets, bypassing the pack's structure spacing
+- Players who fall out of a Nomadic Tents tent into the void are put back at the tent entrance (this replaces the ban on entering tents with an Aether parachute)
+- Leaves can be used as copycat material again (Passable Foliage made Create and Copycats+ reject them)
+- Fix oak slabs crafting Every Compat cactus boards, parquet, item shelves and half drawers instead of the oak versions
 - Keep Luki's Grand Capitals on 1.1.2 because 1.1.3 removes its woodland mansion
 - Keep these mods on their 1.12 versions because newer versions remove blocks/items from existing worlds: Farmer's Delight (and its add-ons), Galosphere, Aquamirae, Every Compat, Exposure, The Graveyard, Sully's Mod, AstikorCarts, Tectonic
 

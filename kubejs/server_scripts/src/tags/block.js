@@ -19,6 +19,10 @@
  */
 ServerEvents.tags('block', event => {
 
+  // Passable Foliage removes the collision of leaves, and Create / Copycats+ refuse copycat
+  // materials without collision. Leaves are full blocks otherwise, so allow them explicitly.
+  event.add('create:copycat_allow', '#minecraft:leaves');
+
   // Minecraft Tags
   event.add('minecraft:mineable/pickaxe', [
     'bbb:wall_blackstone_block',
