@@ -242,6 +242,11 @@ ServerEvents.recipes(event => {
     'supplementaries:soap_clean_upgrade_aquatic_bedroll',
     'v_slab_compat:immersiveengineering/storage_uranium',
     'v_slab_compat:immersiveengineering/storage_uranium_stonecutter',
+    'vb:bike', // only the mountain bike is used in BTH (see shaped.js)
+    'vb:bike_dyed',
+    'vb:mountain_bike',
+    'vb:mountain_bike_dyed',
+    'vb:mountain_bike_from_bike',
     'vb:paraglider', // bikes use the Paraglider mod's glider instead (see tags/item.js)
     /wardrobe:.*backpack/,
     /woodworks:.*ladder$/,

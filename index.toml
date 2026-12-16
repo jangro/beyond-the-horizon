@@ -932,7 +932,7 @@ hash = "52e388a6fbaa726f0f7f32c85f6188e7376f665560c26d96da250fb76cd338ac"
 
 [[files]]
 file = "kubejs/client_scripts/src/jei_blacklist.js"
-hash = "141a7c2c33772113985a7775d91e7bba9e979e06dc0ab1315a82dbb8b2ba909d"
+hash = "1bb8c9db20e0f40614826bffa0febd9093023627ebcb853b1c6721bc68095c90"
 
 [[files]]
 file = "kubejs/client_scripts/src/jei_create_fix.js"
@@ -4112,7 +4112,7 @@ hash = "c80aaf2c5afa9e94b0810ad31829bb25ff146c5e696ccba4a79b222a91213546"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/enderio.js"
-hash = "3399f1769b5b8818196ebebcb0e60dc4f4488fccb77dc01dfbc2cd4a743f174e"
+hash = "8813edffa2b2d08cc7fc4db7eae20a806a96f332a5b22f9b23dcfd052cc6ce31"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/exposure.js"
@@ -4136,7 +4136,7 @@ hash = "d69bafdbbc78dbdfab27d191a842876e9f3567a5674ee459c3765c6380656b72"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/remove.js"
-hash = "2bfce3292b711aed7e6692146e341740dc9a6c0a188007f0c77849ad948cecc3"
+hash = "e7f6566c39ad0f26f67c9247eec9c3677ae75bac0a37b5237b4eec330d73237a"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/replace.js"
@@ -4144,7 +4144,7 @@ hash = "88afabe3c79651c11c0fd0a308de147a1b36e3cac90230e4fbe93687eb46cf88"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/shaped.js"
-hash = "67f07a38d9c4ed1365841c57e10263b11b1b7d3b5ec4fdfcfe3fb1c066fe742e"
+hash = "0e53843b07eab402e257f19e3eb89e23158cabe34079867b9868df5e028c82b1"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/shapeless.js"
@@ -4208,7 +4208,7 @@ hash = "f2076e5cd8927f57d95716977052bee2e1a8c3374f3a130e50af4497bc834827"
 
 [[files]]
 file = "kubejs/startup_scripts/src/creative_tabs.js"
-hash = "d0acc578ee70d656209cadf195040452c524c6bd2f3de631ba26669c563b504b"
+hash = "5f48607e367fee0cff96f699e3a3fada8ba89b9d8e590d128501bfb31d9edf98"
 
 [[files]]
 file = "kubejs/startup_scripts/src/fluid.js"

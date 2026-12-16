@@ -197,6 +197,31 @@ ServerEvents.recipes(event => {
     }
   }).id(`${ID_PREFIX}alloy_smelting/electrum_ingot`);
 
+  // Alloy smelting recipe for steel ingot (like IE's blast furnace: iron + coal)
+  event.custom({
+    "type": "enderio:alloy_smelting",
+    "energy": 4800,
+    "experience": 0.3,
+    "inputs": [
+      {
+        "count": 1,
+        "ingredient": {
+          "tag": "forge:ingots/iron"
+        }
+      },
+      {
+        "count": 1,
+        "ingredient": {
+          "tag": "minecraft:coals"
+        }
+      }
+    ],
+    "result": {
+      "count": 1,
+      "item": "immersiveengineering:ingot_steel"
+    }
+  }).id(`${ID_PREFIX}alloy_smelting/steel_ingot`);
+
 
   //
   // SAG MILLING

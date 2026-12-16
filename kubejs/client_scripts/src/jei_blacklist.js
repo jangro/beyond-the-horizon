@@ -140,6 +140,7 @@ JEIEvents.hideItems(event => {
     /rustic_engineer:book.*/,
     /upgrade_aquatic:.*bedroll/,
     'v_slab_compat:immersiveengineering/storage_uranium_vertical_slab',
+    'vb:bike',
     'vb:paraglider',
     /wardrobe:.*backpack/,
     /waystones:.*/,

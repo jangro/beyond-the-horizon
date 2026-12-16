@@ -9,11 +9,12 @@ All notable changes to this project will be documented in this file.
 - GLA (better OpenGL on Apple Silicon Macs, client only)
 - Alshanex's Familiars (Iron's Spells add-on with magical pets). Its hunter campsites use the pack's camp spacing
 - Tetrawear (modular Tetra armor)
-- Vulcan's Bikes (rideable bikes). Bikes glide with a regular Paraglider; the mod's own glider item is disabled. Riding a bike switches to third person like other vehicles
+- Vulcan's Bikes (rideable bikes). Only the mountain bike is used, with a new recipe (saddle, aluminum, industrial gears, mechanical belts, chain, optional dye for the colour). Bikes glide with a regular Paraglider; the mod's own glider item is disabled. Riding a bike switches to third person like other vehicles
 - BTH Tweaks, the pack's own mod for fixes and tweaks that can't be done with configs or scripts. In this release: resource packs no longer get randomly turned off at startup (a broken model registration crashed The Aether's model loading), pressing Rustic Engineer's vehicle keys while the game is loading no longer crashes it, Immersive Engineering wires no longer crash a newly created world, Ender IO soul engines no longer stop generating power after leaving and rejoining a single player world, mods adding compostables at the same time no longer crash the game at startup (seen with Miner's Delight), and Alex's Caves biomes no longer generate in the Nether
 - New library dependencies: Iron's Lib, MezzConfig, Fzzy Config, Simply Tooltips, FamiliarsLib
 
 ### Changed
+- Ender IO's Alloy Smelter can make steel from iron and coal, like IE's blast furnace
 - Sophisticated Backpacks feeding upgrades work with Spice of Life: they eat when a food slot is free. The Advanced Feeding Upgrade's health button switches between feeding only when hurt (default) and always feeding (BTH Tweaks)
 - Update 154 mods, including Iron's Spells 3.16, Create add-ons, Ars Nouveau add-ons, Supplementaries, Moonlight, JEI, Lightman's Currency and End's Phantasm 1.4
 - Update Forge to 47.4.29

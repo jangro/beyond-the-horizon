@@ -806,4 +806,30 @@ ServerEvents.recipes(event => {
     P: 'minecraft:oak_planks'
   }).id(`${ID_PREFIX}vanilla_ladder`);
 
+  // Vulcan's Bikes: only the mountain bike is craftable. Uses the mod's recipe type so the
+  // optional dye colours the bike. Only real dye items set the colour, so the dye slot takes the
+  // vanilla dyes rather than #forge:dyes (which also holds Chalk).
+  const MOUNTAIN_BIKE_KEY = {
+    S: {item: 'minecraft:saddle'},
+    R: {tag: 'forge:rods/aluminum'},
+    I: {tag: 'forge:ingots/aluminum'},
+    G: {item: 'immersive_aircraft:industrial_gears'},
+    B: {item: 'create:belt_connector'},
+    C: {item: 'minecraft:chain'}
+  };
+  event.custom({
+    type: 'vb:bike_shaped',
+    category: 'misc',
+    key: MOUNTAIN_BIKE_KEY,
+    pattern: ['S R', 'IGR', 'BCB'],
+    result: {item: 'vb:mountain_bike', count: 1}
+  }).id(`${ID_PREFIX}vb/mountain_bike`);
+  event.custom({
+    type: 'vb:bike_shaped',
+    category: 'misc',
+    key: Object.assign({D: COLORS.map(color => ({item: `minecraft:${color}_dye`}))}, MOUNTAIN_BIKE_KEY),
+    pattern: ['SDR', 'IGR', 'BCB'],
+    result: {item: 'vb:mountain_bike', count: 1}
+  }).id(`${ID_PREFIX}vb/mountain_bike_dyed`);
+
 });
