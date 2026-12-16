@@ -16,7 +16,7 @@ hash = "bdc53953e8bf37d8b715be9d3d188adaecc95d71b6c605987da91999da41d5f9"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "b0158c95f2f454a11686954e6ceea143ccb9942b4c1dec988f8adf7dbacb2c49"
+hash = "f6000b47344171bba73ac010c70e1b0513bad6fcc6dcd375fb2abc602615f2cd"
 
 [[files]]
 file = "config/PeacefulSurface_Rules/DefaultRule.json"
@@ -148,7 +148,7 @@ hash = "9251fcef6b6c0de4efec8f2b60c58b204a90212657522fafddb2a8cdbea2b627"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "df4017f511955b6e1d630aad9ccd1bdabc48f616b8a912ee689bb93ca7dd0f0b"
+hash = "8ff3beb866fd7a8cbeca37381754387943b722b126b3e87854dfc3fbfd077d97"
 
 [[files]]
 file = "config/dungeonconfig/dungeonconfig.json5"

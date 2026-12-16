@@ -27,7 +27,7 @@ _version = 5
 				# Note: this is a best effort number. 
 				# The actual render distance may be above or below this number 
 				# depending on your other graphic settings.
-				lodChunkRenderDistanceRadius = 64
+				lodChunkRenderDistanceRadius = 96
 				#
 				# This indicates how far apart drops in LOD quality are. 
 				# 
@@ -724,7 +724,7 @@ _version = 5
 		# 2.0 = 200%
 		# 
 		# Does nothing on a dedicated server.
-		surfaceRegenMaxDistancePercent = "-1.0"
+		surfaceRegenMaxDistancePercent = "0.75"
 		#
 		# How should distant generator progress be displayed? 
 		# 
