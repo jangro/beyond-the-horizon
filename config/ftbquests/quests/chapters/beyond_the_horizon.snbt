@@ -16,7 +16,7 @@
 		}
 		{
 			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/icons/config_button.png"
+			image: "jei:textures/gui/sprites/icons/config_button.png"
 			rotation: 0.0d
 			width: 1.0d
 			x: 14.5d
