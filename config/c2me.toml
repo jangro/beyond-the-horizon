@@ -18,7 +18,7 @@ version = 3
 #  This is used when the parallelism isn't overridden.
 #  Available variables: is_windows, is_j9vm, is_client, cpus, mem_gb
 # 
-defaultGlobalExecutorParallelismExpression = "default"
+defaultGlobalExecutorParallelismExpression = "max(1, cpus / 2)"
 # (Default: 12) Configures the parallelism of global executor
 globalExecutorParallelism = "default"
 

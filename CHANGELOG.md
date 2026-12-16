@@ -14,6 +14,7 @@ All notable changes to this project will be documented in this file.
 - New library dependencies: Iron's Lib, MezzConfig, Fzzy Config, Simply Tooltips, FamiliarsLib
 
 ### Changed
+- Distant Horizons generates new terrain about 5 times faster (CPU load "Low Impact" instead of "Minimal Impact"), and C2ME uses half of the CPU threads, leaving room for smooth gameplay. Tested: as smooth as before in a new world while LODs generate
 - Ender IO's Alloy Smelter can make steel from iron and coal, like IE's blast furnace
 - Sophisticated Backpacks feeding upgrades work with Spice of Life: they eat when a food slot is free. The Advanced Feeding Upgrade's health button switches between feeding only when hurt (default) and always feeding (BTH Tweaks)
 - Update 154 mods, including Iron's Spells 3.16, Create add-ons, Ars Nouveau add-ons, Supplementaries, Moonlight, JEI, Lightman's Currency and End's Phantasm 1.4

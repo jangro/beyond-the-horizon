@@ -16,7 +16,7 @@ hash = "bdc53953e8bf37d8b715be9d3d188adaecc95d71b6c605987da91999da41d5f9"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "394dac57087d8b7aa4ed730a6623c07ccb3f355b2138927220552d8682acf224"
+hash = "b0158c95f2f454a11686954e6ceea143ccb9942b4c1dec988f8adf7dbacb2c49"
 
 [[files]]
 file = "config/PeacefulSurface_Rules/DefaultRule.json"
@@ -120,7 +120,7 @@ hash = "f26331d2a119362cb1d02e25cbbcacd6d9aedd450aa743ffb725e98f8c05101c"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "8299fb841c8afc45df2881043de3d31ff0d1fdcfc4b6f733ed1d210c84e2b97b"
+hash = "c579972395ae5ed2389a4d552bea4827118ead78f446865585f4e661bfb23af6"
 
 [[files]]
 file = "config/carryon-common.toml"
