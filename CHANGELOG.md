@@ -50,6 +50,7 @@ All notable changes to this project will be documented in this file.
 ### Note for server owners
 - Iron's Spells 3.16 moved per-spell settings to `config/irons_spellbooks_spell_config/` (included in the pack).
 - The intended 100% scroll recycle chance never applied before (a config typo reset it to 50%). New worlds get 100%; for an existing world, set `scrollRecycleChance = 1.0` in `<world>/serverconfig/irons_spellbooks-server.toml`.
+- The server pack's Distant Horizons config is updated to the DH 3 format (it was left over from DH 2): 4 threads at full speed for LOD generation and the faster LZ4 compression. Each server now gets its own DH server ID instead of a shared one.
 
 ## [1.12.2] - 2025-11-15
 
