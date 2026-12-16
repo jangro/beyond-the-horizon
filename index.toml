@@ -151,6 +151,10 @@ file = "config/defaultoptions/options.txt"
 hash = "df4017f511955b6e1d630aad9ccd1bdabc48f616b8a912ee689bb93ca7dd0f0b"
 
 [[files]]
+file = "config/dungeonconfig/dungeonconfig.json5"
+hash = "ef7bed1f286e6040a4d2c5fc5b5e21ae938986375a9e89fe47b90ba5cd230796"
+
+[[files]]
 file = "config/dynamic_fps.json"
 hash = "598bbbd6fcab0aa0777e5ae92521f2cffac141b4f7173ad64ddff775fb85f66e"
 
