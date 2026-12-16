@@ -47,6 +47,7 @@ ServerEvents.recipes(event => {
   event.recipes.create.milling(['2x minecraft:pink_dye', Item.of('minecraft:magenta_dye').withChance(0.1), Item.of('minecraft:lime_dye').withChance(0.1)], 'buzzier_bees:pink_clover').id(`${ID_PREFIX}milling/buzzier_bees/pink_clover`);
   event.recipes.create.milling(['2x minecraft:white_dye', Item.of('minecraft:light_gray_dye').withChance(0.1), Item.of('minecraft:lime_dye').withChance(0.1)], 'buzzier_bees:white_clover').id(`${ID_PREFIX}milling/buzzier_bees/white_clover`);
   event.recipes.create.milling(['2x minecraft:magenta_dye', Item.of('2x minecraft:pink_dye').withChance(0.1)], 'ecologics:azalea_flower').id(`${ID_PREFIX}milling/ecologics/azalea_flower`);
+  event.recipes.create.milling(['minecraft:magenta_dye', Item.of('minecraft:magenta_dye').withChance(0.5)], 'ecologics:prickly_pear').id(`${ID_PREFIX}milling/ecologics/prickly_pear`);
   event.recipes.create.milling(['2x minecraft:yellow_dye', Item.of('minecraft:yellow_dye').withChance(0.05), Item.of('minecraft:lime_dye').withChance(0.1)], 'forbidden_arcanus:yellow_orchid').id(`${ID_PREFIX}milling/forbidden_arcanus/yellow_orchid`);
   event.recipes.create.milling(['2x minecraft:white_dye', Item.of('minecraft:light_gray_dye').withChance(0.2), Item.of('minecraft:yellow_dye').withChance(0.05)], 'ribbits:swamp_daisy').id(`${ID_PREFIX}milling/ribbits/swamp_daisy`);
   

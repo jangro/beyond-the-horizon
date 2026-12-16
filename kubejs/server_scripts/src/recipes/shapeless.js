@@ -11,6 +11,7 @@ ServerEvents.recipes(event => {
   const ID_PREFIX = 'bth:crafting/';
 
   // Beyond the Horizon
+  event.shapeless('minecraft:magenta_dye', 'ecologics:prickly_pear').id(`${ID_PREFIX}magenta_dye_from_prickly_pear`);
   event.shapeless('modularrouters:void_module', ['modularrouters:blank_module', 'ars_nouveau:void_prism']).id(`${ID_PREFIX}void_module`);
   event.shapeless('storagedrawers:void_upgrade', ['storagedrawers:upgrade_template', 'ars_nouveau:void_prism']).id(`${ID_PREFIX}void_upgrade`);
 

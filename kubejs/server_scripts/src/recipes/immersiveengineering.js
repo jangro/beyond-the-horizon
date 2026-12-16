@@ -24,6 +24,14 @@ ServerEvents.recipes(event => {
     event.recipes.immersiveengineering.metal_press(output, input, 'immersiveengineering:mold_unpacking').id(`${ID_PREFIX}metal_press/unpacking/${OutputItem.of(output).item.id.replace(':', '/')}_from_${InputItem.of(input).ingredient.first.id.replace(':', '_')}`);
   };
 
+  // Fermenter Recipes
+  event.custom({
+    type: 'immersiveengineering:fermenter',
+    energy: 6400,
+    fluid: { amount: 80, fluid: 'immersiveengineering:ethanol' },
+    input: { item: 'ecologics:prickly_pear' },
+  }).id(`${ID_PREFIX}fermenter/prickly_pear`);
+
   // Alloy Kiln Recipes
   if (Platform.isLoaded('enderio')) {
     event.recipes.immersiveengineering.alloy('enderio:copper_alloy_ingot', '#forge:ingots/copper', '#forge:silicon').id(`${ID_PREFIX}alloy/copper_alloy_ingot`);

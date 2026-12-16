@@ -23,7 +23,7 @@ All notable changes to this project will be documented in this file.
 - New overworld structures from updated mods now use the pack's structure spacing: Ecologics desert ruins, Iron's Spells ice spider dens, and IDAS The Log, Tudor Pub and Wacky Wares
 - Fix CTOV pillager outposts spawning inside or right next to villages. CTOV was also adding its villages and outposts to the vanilla structure sets, bypassing the pack's structure spacing
 - Players who fall out of a Nomadic Tents tent into the void are put back at the tent entrance (this replaces the ban on entering tents with an Aether parachute)
-- Prickly pears (raw and cooked) can be composted
+- Prickly pears have more uses: they can be composted (raw and cooked), crafted or milled (Create) into magenta dye, and fermented into ethanol (Immersive Engineering)
 - Leaves can be used as copycat material again (Passable Foliage made Create and Copycats+ reject them)
 - Fix oak slabs crafting Every Compat cactus boards, parquet, item shelves and half drawers instead of the oak versions
 - Keep Luki's Grand Capitals on 1.1.2 because 1.1.3 removes its woodland mansion
