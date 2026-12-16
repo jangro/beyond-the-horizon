@@ -3851,6 +3851,10 @@ file = "kubejs/data/seavil/worldgen/structure_set/undersea_village.json"
 hash = "54aafb656cba9a42bbf1b77137a89f2cedc20a0b7d3e9ea9ee6bed31dea8417b"
 
 [[files]]
+file = "kubejs/data/terralith/functions/toast.mcfunction"
+hash = "0b7643c23cfde66fbcbac0eee2ec5d5c4229e2157db29be8d05b35594d663185"
+
+[[files]]
 file = "kubejs/data/terralith/worldgen/biome/amethyst_canyon.json"
 hash = "df5c7188cf38abe632b6d48bc6dafa8365df74e43ec2b09f31baa85017e803eb"
 
