@@ -723,6 +723,10 @@ file = "defaultconfigs/sophisticatedbackpacks-server.toml"
 hash = "b5b9428478b06db039ae7703f7ca55470a4870feccfebd4ee15885f579a7d908"
 
 [[files]]
+file = "defaultconfigs/tetrawear-server.toml"
+hash = "881f55ebce51aa8bfdb75469cafa7857101c8f481cac5413462b6993d5ac6ba1"
+
+[[files]]
 file = "kubejs/assets/bth/lang/en_us.json"
 hash = "06c8752de7a9ae05fc78842c7217f68c382162d7eeef8abe8ff53559fb88f7af"
 
