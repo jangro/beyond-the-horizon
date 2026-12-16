@@ -1,0 +1,13 @@
+name = "Vulcan's Bikes"
+filename = "vb_forge_1.20.1_1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bd4cd0570af3e4bf4e786a28127a66db02097323"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9084642
+project-id = 1725586

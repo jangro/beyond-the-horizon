@@ -15,3 +15,8 @@ StartupEvents.modifyCreativeTab('minecraft:combat', event => {
 StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities', event => {
   event.add('minecraft:bundle');
 });
+
+// Vulcan's Bikes: bikes use the Paraglider mod's glider instead
+StartupEvents.modifyCreativeTab('vb:main', event => {
+  event.remove('vb:paraglider');
+});

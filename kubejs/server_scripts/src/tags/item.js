@@ -341,6 +341,9 @@ ServerEvents.tags('item', event => {
     'rats:tiny_coin',
   ]);
 
+  // Vulcan's Bikes: bikes take the Paraglider mod's glider; the bike glider item is disabled
+  event.remove('vb:paragliders', 'vb:paraglider');
+
   // Supplementaries Tags
   event.add('supplementaries:throwable_bricks', [
     'alexscaves:cinder_brick',

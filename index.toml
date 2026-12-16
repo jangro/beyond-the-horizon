@@ -68,7 +68,7 @@ hash = "81f6cb543a1b262b92ee68b9ae58955c1374bccef9c4b2237e7a709dd2680b47"
 
 [[files]]
 file = "config/auto_third_person-client.toml"
-hash = "a948725901d1817cc91c0fc95d661f737ca25c7e165eb482146032071ff56bd1"
+hash = "c838b961f260f8b13664634ebf91b77de8b5b08dbd46b419d16d2a022f158769"
 
 [[files]]
 file = "config/bcc-common.toml"
@@ -928,7 +928,7 @@ hash = "52e388a6fbaa726f0f7f32c85f6188e7376f665560c26d96da250fb76cd338ac"
 
 [[files]]
 file = "kubejs/client_scripts/src/jei_blacklist.js"
-hash = "03e4075fc0e089e6b52aa975a5946f94a6a1a138310993428d2ecf2ce9637bdc"
+hash = "141a7c2c33772113985a7775d91e7bba9e979e06dc0ab1315a82dbb8b2ba909d"
 
 [[files]]
 file = "kubejs/client_scripts/src/jei_create_fix.js"
@@ -4132,7 +4132,7 @@ hash = "d69bafdbbc78dbdfab27d191a842876e9f3567a5674ee459c3765c6380656b72"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/remove.js"
-hash = "457da16f785dbae6b6e46e5ecc404795d47f35f362c482bda1eec741ae087117"
+hash = "2bfce3292b711aed7e6692146e341740dc9a6c0a188007f0c77849ad948cecc3"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/replace.js"
@@ -4192,7 +4192,7 @@ hash = "cc2cb97ead9bb6f057142a1be59be95d396aa6fede69cc31c4c78a1adf09f859"
 
 [[files]]
 file = "kubejs/server_scripts/src/tags/item.js"
-hash = "1bdffa8a6b6171314413f3edd25791fbbf5f244598295ddb82fc219f0e6a789f"
+hash = "c97636712d848ce316dcf58180a4ff9a79fc426ad28a800692e9be0eb5cab26c"
 
 [[files]]
 file = "kubejs/server_scripts/src/tags/structure.js"
@@ -4204,7 +4204,7 @@ hash = "f2076e5cd8927f57d95716977052bee2e1a8c3374f3a130e50af4497bc834827"
 
 [[files]]
 file = "kubejs/startup_scripts/src/creative_tabs.js"
-hash = "4f89490a362ee6010df0aed3c65a8ad24b64ff90ff87b0f6d5fa6e224df91928"
+hash = "d0acc578ee70d656209cadf195040452c524c6bd2f3de631ba26669c563b504b"
 
 [[files]]
 file = "kubejs/startup_scripts/src/fluid.js"
@@ -5963,6 +5963,11 @@ metafile = true
 [[files]]
 file = "mods/visuality-reforged.pw.toml"
 hash = "92ec52e6b531a10ff6f6726c4fe6b0d4d2876aa266fcfce06c0d9a9b2300d7a0"
+metafile = true
+
+[[files]]
+file = "mods/vulcans-bikes.pw.toml"
+hash = "8bbfd753110daf6eb644f8aff9394599f603065c209f7b8af7fe5d0b11c8cb6a"
 metafile = true
 
 [[files]]
