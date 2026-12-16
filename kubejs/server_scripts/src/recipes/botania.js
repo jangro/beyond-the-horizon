@@ -54,26 +54,10 @@ ServerEvents.recipes(event => {
   event.recipes.botania.elven_trade('1x bth:lembas_bread', Item.of('lightmanscurrency:coin_ancient', '{CoinType:"COPPER"}').weakNBT()).id(`${ID_PREFIX}elven_trade/lembas_bread_from_copper_coin`);
   event.recipes.botania.elven_trade('1x bth:ancient_cookie', Item.of('lightmanscurrency:coin_ancient', '{CoinType:"IRON"}').weakNBT()).id(`${ID_PREFIX}elven_trade/ancient_cookie_from_iron_coin`);
   //event.recipes.botania.elven_trade('4x bth:lembas_bread', Item.of('lightmanscurrency:coin_ancient', '{CoinType:"GOLD"}').weakNBT()).id(`${ID_PREFIX}elven_trade/lembas_bread_from_gold_coin`);
-  //event.recipes.botania.elven_trade('8x bth:lembas_bread', Item.of('lightmanscurrency:coin_ancient', '{CoinType:"DIAMOND"}').weakNBT()).id(`${ID_PREFIX}elven_trade/lembas_bread_from_diamond_coin`);
+  event.recipes.botania.elven_trade('paraglider:heart_container', Item.of('lightmanscurrency:coin_ancient', '{CoinType:"DIAMOND"}').weakNBT()).id(`${ID_PREFIX}elven_trade/heart_container_from_diamond_coin`);
 
-  // Elven trading - return random item for mallorn leaf
-  //const mallorn_leaf_trades = ['bth:lembas_bread', 'minecraft:diamond', 'botania:mana_pearl'];
-  //event.recipes.botania.elven_trade(mallorn_leaf_trades[Math.floor((Math.random()*mallorn_leaf_trades.length))], 'bth:mallorn_leaf').id(`${ID_PREFIX}elven_trade/recycle_leaf`);
-
-  event.custom({
-    "type": "botania:elven_trade",
-    "ingredients": [
-      {
-        "item": "bth:mallorn_leaf"
-      }
-    ],
-    "output": [
-      {
-        "type": "minecraft:loot_table",
-        "name": "bth:mallorn_leaf_elven_trade"
-      }
-    ]
-  });
+  // Mallorn leaves are recycled by right-clicking the Elven Gateway Core (see block_events.js).
+  // Elven trade outputs are fixed item stacks, so they can't give a random reward.
 
 
 });

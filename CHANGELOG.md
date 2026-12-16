@@ -27,6 +27,8 @@ All notable changes to this project will be documented in this file.
 - Leaves can be used as copycat material again (Passable Foliage made Create and Copycats+ reject them)
 - Fix oak slabs crafting Every Compat cactus boards, parquet, item shelves and half drawers instead of the oak versions
 - Fix missing JEI config icon in the Beyond the Horizon quest chapter (JEI moved its textures)
+- Diamond ancient coins can be traded for a Paraglider Heart Container in the Alfheim portal
+- Remove a broken mallorn leaf elven trade recipe that logged an error on every load (leaves are still recycled by right-clicking the Elven Gateway Core)
 - Keep Luki's Grand Capitals on 1.1.2 because 1.1.3 removes its woodland mansion
 - Keep these mods on their 1.12 versions because newer versions remove blocks/items from existing worlds: Farmer's Delight (and its add-ons), Galosphere, Aquamirae, Every Compat, Exposure, The Graveyard, Sully's Mod, AstikorCarts, Tectonic
 

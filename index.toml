@@ -380,7 +380,7 @@ hash = "fdf94cdbdcc3a6b3d60f3b9b0024efc4e114b81e3f55dd5a46a29665beff88e5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/economy.snbt"
-hash = "1b5bfa7843f6c3ebc2f790eeb4add1181e36a809487293d887183211765737db"
+hash = "2011aba5689e345c86fef434b9117a53443910a526872a87509214031f66f3a2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/eidolon.snbt"
@@ -4060,7 +4060,7 @@ hash = "0049bd1c4d3f113d788d0572a464ca966ef33ae3082421bf3cb754113a5f97a1"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/botania.js"
-hash = "d47bea8a60f59aec487a0d33105915989243a35f41823b45c0688cb3abf0369f"
+hash = "b637f10094b53b8e3aa6402b3384d343a6881890469f7da1ca10976c72aac1aa"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/clayworks.js"
