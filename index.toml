@@ -636,7 +636,7 @@ hash = "db4168068578ba4097ce47d5a6f9c6c7d35d886e7f2c8772a8741bbd4e60486f"
 
 [[files]]
 file = "config/sol_valheim/common.json5"
-hash = "cf0ded692286c16dfc578ff7411039f57ff790bf3b29a73e6262c84da623f10d"
+hash = "1225e382f204ba3670a24b29d1a7df1a5a63971d83c3809379ab6582f23f5534"
 
 [[files]]
 file = "config/sound_physics_remastered/allowed_sounds.properties"
@@ -4208,7 +4208,7 @@ hash = "e397aea497799a8afacbac21b0b4e739ff6c120b4ef29a01e64323f927d5a8f3"
 
 [[files]]
 file = "kubejs/startup_scripts/src/item.js"
-hash = "8a29781e991d47b4be704c4b9fa75ca35e93c04305aa76870cf915a2786e2692"
+hash = "dd309a7837f438368523c81acfb9aedadaa85da62ea8c41bab636a318ec41127"
 
 [[files]]
 file = "kubejs/startup_scripts/src/misc.js"

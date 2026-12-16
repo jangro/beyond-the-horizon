@@ -124,7 +124,7 @@ StartupEvents.registry("item", event => {
   // food slot (see item_events.js). Not obtainable.
   event.create('bth:fruit_of_grisaia')
     .food(food => {
-      food.hunger(8).saturation(0.8)
+      food.hunger(16).saturation(0.8)
     })
     .texture('botania:item/infinite_fruit')
     .translationKey('item.bth.fruit_of_grisaia');

@@ -55,9 +55,9 @@
 			"extraEffects": []
 		},
 		"bth:fruit_of_grisaia": {
-			"nutrition": 8,
+			"nutrition": 16,
 			"saturationModifier": 0.800000011920929,
-			"healthRegenModifier": 1.0,
+			"healthRegenModifier": 1.5,
 			"extraEffects": []
 		},
 		"bth:pancake": {

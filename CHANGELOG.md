@@ -29,7 +29,7 @@ All notable changes to this project will be documented in this file.
 - Fix missing JEI config icon in the Beyond the Horizon quest chapter (JEI moved its textures)
 - Gold ancient coins can be traded for Botania's Fruit of Grisaia in the Alfheim portal
 - Diamond ancient coins can be traded for a Paraglider Heart Container in the Alfheim portal
-- The Fruit of Grisaia works with Spice of Life: eating it costs mana and fills a food slot (4 hearts)
+- The Fruit of Grisaia works with Spice of Life: eating it costs mana and fills a food slot (8 hearts, max health regen)
 - Tetrawear's temperature, energy and dodge systems only apply to players wearing its modular armor (they were active for everyone, which added a temperature bar above the hotbar). Applies to worlds that haven't been loaded on 1.13 yet
 - Mute Terralith's chat greeting on first world load
 - Everlasting Beef and Eternal Steak are fully disabled. They could still be found in chests (village butchers, bastions, mimics and other Artifacts loot) and Hostile Neural Networks mimic simulations, and cooked into steak
