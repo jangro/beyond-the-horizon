@@ -4148,7 +4148,7 @@ hash = "7501799916df6d1e0fc2a3caae68668fb53bec4c831175e853c87eb8be130e20"
 
 [[files]]
 file = "kubejs/server_scripts/src/player_events.js"
-hash = "7efccf35c4a6560ea1b6d9c220cbb9c75c18f705b2d8d9648d5e02e31a5f1fdf"
+hash = "c07dbebddbf4fe726015c00dff8ba45d967c6aa40812a35d838e87874a3ec620"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/arsnouveau.js"
@@ -4164,7 +4164,7 @@ hash = "802193397a95e6a9de4f2cc32ab1cf9cddf5c7bf16ef12022d60a976918603ad"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/create.js"
-hash = "134e0e74cf0e7b8683f4b51802114391a23157b2d1f2fb575af8734b1c8a637b"
+hash = "9ce6b451c2a9388066fbad0765c1d7c76cf6abe01a46e23f90aa47c5901f43aa"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/createaddition.js"
@@ -4188,7 +4188,7 @@ hash = "a8b4cfb9e979d7b53577b45480994988f618d6162ca26b3ba149e018172e683f"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/immersiveengineering.js"
-hash = "5af152aee3c8c50403c51f04c4b92838f9a9ec71189368412cdbb56aa3b015d3"
+hash = "4464c7686896079b5b7926b017ef23d2f9b987eb3aeda0c2e7c6e687ebd8d953"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/integrateddynamics.js"
@@ -4212,7 +4212,7 @@ hash = "67f07a38d9c4ed1365841c57e10263b11b1b7d3b5ec4fdfcfe3fb1c066fe742e"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/shapeless.js"
-hash = "b67d99c261e41260019f22a1d8bd869c26f8f6d0a2dd51daeef27834318e599e"
+hash = "3111d645f3ac226ae96b3456ccb7860731bbad573749ac153a78d29c29c70aa1"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/smelting.js"
@@ -4562,7 +4562,7 @@ metafile = true
 
 [[files]]
 file = "mods/bthtweaks-1.1.0.jar"
-hash = "453133566b8cac2b6bf80c29ef0715edfdbb365edcb2a86ba764bbfa365c25ad"
+hash = "354448caf41a20abbc6edbccbbde7e01c6a53d87748493f80a2b061e07e921f5"
 
 [[files]]
 file = "mods/building-but-better.pw.toml"

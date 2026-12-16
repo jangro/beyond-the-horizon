@@ -1,6 +1,7 @@
 package bth.tweaks;
 
 import bth.tweaks.compat.AlexsCavesCompat;
+import bth.tweaks.compat.NomadicTentsCompat;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.fml.ModList;
 import net.minecraftforge.fml.common.Mod;
@@ -11,6 +12,10 @@ public class BthTweaks {
     public BthTweaks() {
         if (ModList.get().isLoaded("alexscaves")) {
             MinecraftForge.EVENT_BUS.addListener(AlexsCavesCompat::onLevelLoad);
+        }
+        if (ModList.get().isLoaded("nomadictents")) {
+            MinecraftForge.EVENT_BUS.addListener(NomadicTentsCompat::onPlayerTick);
+            MinecraftForge.EVENT_BUS.addListener(NomadicTentsCompat::onServerTick);
         }
     }
 }

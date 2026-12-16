@@ -19,6 +19,7 @@ It currently adds no content and has no config, and it needs nothing besides For
 - **Ender IO soul engine stops working.** In single player, a soul engine could stop generating power after you left and rejoined the world, showing it as not soulbound until it was broken and placed again. The engine only looked up its mob's soul data at one moment, and in single player that moment could be missed while the world was loading. BTH Tweaks makes the engine retry the lookup until it succeeds.
 - **Composter startup crash.** Mods register compostable items while the game loads, several of them at the same time on different threads. Two writes at once could corrupt the composter's item list and crash the game at startup. BTH Tweaks makes that list safe to write from several threads.
 - **Alex's Caves biomes in the Nether.** Alex's Caves only learns which dimension a world generator belongs to when a chunk is generated the vanilla way, and its dimension check lets its biomes through while that is unknown. Other generation paths could then place Alex's Caves biomes in the Nether. BTH Tweaks tells Alex's Caves the dimension as soon as each dimension loads.
+- **Falling out of Nomadic Tents.** Players sometimes fall through a tent's floor into the void right after entering it (more often with an Aether parachute or high ping). BTH Tweaks puts anyone who falls below a tent back at its entrance, without fall damage.
 
 ## Compatibility
 
