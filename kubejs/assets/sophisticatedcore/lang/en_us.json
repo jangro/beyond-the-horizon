@@ -1,0 +1,7 @@
+{
+  "gui.sophisticatedcore.upgrades.buttons.feed_immediately_when_hurt": "Feed only when hurt\nEats when below max health and a Spice of Life food slot is free",
+  "gui.sophisticatedcore.upgrades.buttons.do_not_consider_health": "Always feed\nEats as soon as a Spice of Life food slot is free",
+  "gui.sophisticatedcore.upgrades.buttons.hunger_level_any": "Hunger level\nNo effect with Spice of Life",
+  "gui.sophisticatedcore.upgrades.buttons.hunger_level_half": "Hunger level\nNo effect with Spice of Life",
+  "gui.sophisticatedcore.upgrades.buttons.hunger_level_full": "Hunger level\nNo effect with Spice of Life"
+}

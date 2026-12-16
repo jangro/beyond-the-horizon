@@ -919,6 +919,10 @@ file = "kubejs/assets/rats/lang/en_us.json"
 hash = "77791f462048de654ce92405782ee64132ccee34d56b2846f7a0bf25913d7d7d"
 
 [[files]]
+file = "kubejs/assets/sophisticatedcore/lang/en_us.json"
+hash = "8c5be2f9d00bca5bb38d1458cd12be9a457b4da9e85571ace17ed69da8515604"
+
+[[files]]
 file = "kubejs/client_scripts/src/item_tooltip.js"
 hash = "efdb5558b86756a3f777d54a84fa66cccf4d780c9ca09c4a00221934fa7916a2"
 
@@ -4494,7 +4498,7 @@ metafile = true
 
 [[files]]
 file = "mods/bthtweaks-1.1.0.jar"
-hash = "354448caf41a20abbc6edbccbbde7e01c6a53d87748493f80a2b061e07e921f5"
+hash = "0200bd6c1a2c28bdbe456f33aef0d4eb5ba30de81f987208c1a52d4ba029feb7"
 
 [[files]]
 file = "mods/building-but-better.pw.toml"

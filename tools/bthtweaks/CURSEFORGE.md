@@ -21,6 +21,10 @@ It currently adds no content and has no config, and it needs nothing besides For
 - **Alex's Caves biomes in the Nether.** Alex's Caves only learns which dimension a world generator belongs to when a chunk is generated the vanilla way, and its dimension check lets its biomes through while that is unknown. Other generation paths could then place Alex's Caves biomes in the Nether. BTH Tweaks tells Alex's Caves the dimension as soon as each dimension loads.
 - **Falling out of Nomadic Tents.** Players sometimes fall through a tent's floor into the void right after entering it (more often with an Aether parachute or high ping). BTH Tweaks puts anyone who falls below a tent back at its entrance, without fall damage.
 
+## Tweaks
+
+- **Sophisticated Backpacks feeding upgrade with Spice of Life.** The feeding upgrade decides when to feed you from the vanilla hunger bar, which Spice of Life: Valheim Edition doesn't use, so it only fed you when you were hurt. With Spice of Life installed, the upgrade only eats foods that have a free (or expiring) Spice of Life slot, and the Advanced Feeding Upgrade's health button picks the mode: "Feed only when hurt" (the default, and how the basic upgrade works) or "Always feed", which eats as soon as a food slot is free. The hunger level button has no effect.
+
 ## Compatibility
 
 - Minecraft 1.20.1, Forge 47.x

@@ -14,6 +14,7 @@ All notable changes to this project will be documented in this file.
 - New library dependencies: Iron's Lib, MezzConfig, Fzzy Config, Simply Tooltips, FamiliarsLib
 
 ### Changed
+- Sophisticated Backpacks feeding upgrades work with Spice of Life: they eat when a food slot is free. The Advanced Feeding Upgrade's health button switches between feeding only when hurt (default) and always feeding (BTH Tweaks)
 - Update 154 mods, including Iron's Spells 3.16, Create add-ons, Ars Nouveau add-ons, Supplementaries, Moonlight, JEI, Lightman's Currency and End's Phantasm 1.4
 - Update Forge to 47.4.29
 - Update Distant Horizons to 3.3.3 (pinned; 3.4 has bugs) and Complementary shaders to r5.10.1 + Euphoria Patches 1.11.7
