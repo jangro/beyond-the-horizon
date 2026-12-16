@@ -259,6 +259,8 @@
 
   "bth.comment.item_effects": "----- Item Effects -----",
   "item_effect.bth.ancient_cookie_eaten": "Your senses sharpen, letting you within seconds see a rift in space that can take you to a faraway place...",
+  "item.bth.fruit_of_grisaia": "Fruit of Grisaia",
+  "message.bth.fruit_of_grisaia_no_mana": "Not enough mana to eat the Fruit of Grisaia",
   "item_effect.bth.lembas_bread_0": "You feel the essence of the ancients...",
   "item_effect.bth.lembas_bread_1": "Crunchy on the outside, but soft on the inside.",
   "item_effect.bth.lembas_bread_2": "Not tasty, but healthy!",

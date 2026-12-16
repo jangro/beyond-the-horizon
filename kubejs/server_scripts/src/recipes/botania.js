@@ -53,7 +53,7 @@ ServerEvents.recipes(event => {
   // Elven trading
   event.recipes.botania.elven_trade('1x bth:lembas_bread', Item.of('lightmanscurrency:coin_ancient', '{CoinType:"COPPER"}').weakNBT()).id(`${ID_PREFIX}elven_trade/lembas_bread_from_copper_coin`);
   event.recipes.botania.elven_trade('1x bth:ancient_cookie', Item.of('lightmanscurrency:coin_ancient', '{CoinType:"IRON"}').weakNBT()).id(`${ID_PREFIX}elven_trade/ancient_cookie_from_iron_coin`);
-  //event.recipes.botania.elven_trade('4x bth:lembas_bread', Item.of('lightmanscurrency:coin_ancient', '{CoinType:"GOLD"}').weakNBT()).id(`${ID_PREFIX}elven_trade/lembas_bread_from_gold_coin`);
+  event.recipes.botania.elven_trade('botania:infinite_fruit', Item.of('lightmanscurrency:coin_ancient', '{CoinType:"GOLD"}').weakNBT()).id(`${ID_PREFIX}elven_trade/infinite_fruit_from_gold_coin`);
   event.recipes.botania.elven_trade('paraglider:heart_container', Item.of('lightmanscurrency:coin_ancient', '{CoinType:"DIAMOND"}').weakNBT()).id(`${ID_PREFIX}elven_trade/heart_container_from_diamond_coin`);
 
   // Mallorn leaves are recycled by right-clicking the Elven Gateway Core (see block_events.js).

@@ -120,4 +120,11 @@ LootJS.modifiers((event) => {
     .removeLoot('enderio:wood_gear')
     .removeLoot("enderio:stone_gear");
 
+  // Everlasting Beef / Eternal Steak are disabled. The Artifacts loot tables and the HNN mimic model
+  // are overridden in kubejs/data; this catches any other loot table that still rolls them.
+  event
+    .addLootTableModifier(/.*/)
+    .removeLoot('artifacts:everlasting_beef')
+    .removeLoot('artifacts:eternal_steak');
+
 });

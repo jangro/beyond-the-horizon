@@ -75,6 +75,38 @@ ItemEvents.entityInteracted(event => {
 });
 
 //
+// Fix compatibility between SoL: Valheim and Botania's Fruit of Grisaia. The fruit restores vanilla
+// hunger, which SoL ignores (and SoL keeps the hunger bar full, so it can't even be bitten). Instead,
+// eating it costs mana and fills a SoL food slot with the bth:fruit_of_grisaia stand-in.
+//
+const $BotaniaXplat = Java.loadClass('vazkii.botania.xplat.XplatAbstractions');
+const $BotaniaManaItemHandler = Java.loadClass('vazkii.botania.api.mana.ManaItemHandler');
+const GRISAIA_MANA_COST = 16000; // what Botania charges for one bite (500 mana/tick for 32 ticks)
+
+function eatFruitOfGrisaia(player, stack, server, level) {
+  let relic = $BotaniaXplat.INSTANCE.findRelic(stack);
+  if (relic == null || !relic.isRightPlayer(player)) return;
+
+  let fd = player.sol_valheim$getFoodData();
+  if (!fd.canEat('bth:fruit_of_grisaia')) return;
+
+  if (!$BotaniaManaItemHandler.instance().requestManaExact(stack, player, GRISAIA_MANA_COST, true)) {
+    player.setStatusMessage(Text.translate('message.bth.fruit_of_grisaia_no_mana').red());
+    return;
+  }
+  server.runCommandSilent(`execute in ${level.dimension} run playsound minecraft:entity.generic.eat player @a ${player.x} ${player.y} ${player.z}`);
+  fd.eatItem('bth:fruit_of_grisaia');
+}
+
+ItemEvents.rightClicked('botania:infinite_fruit', event => {
+  if (!event.level.isClientSide()) {
+    eatFruitOfGrisaia(event.player, event.item, event.server, event.level);
+  }
+  // Must come last: cancel() ends the handler. Stops Botania's own (hunger based) eating.
+  event.cancel();
+});
+
+//
 // Improve lunch basket functionality. By default you have to close the basket to cycle food with sneak-right click.
 // This code allows you to cycle food with sneak-right click while the basket is open as well.
 //

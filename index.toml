@@ -380,7 +380,7 @@ hash = "fdf94cdbdcc3a6b3d60f3b9b0024efc4e114b81e3f55dd5a46a29665beff88e5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/economy.snbt"
-hash = "2011aba5689e345c86fef434b9117a53443910a526872a87509214031f66f3a2"
+hash = "9e25bab13779877a9b9b349e5cc2b1a676d2520e9e5fd5241219e1ac887d0ea3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/eidolon.snbt"
@@ -636,7 +636,7 @@ hash = "db4168068578ba4097ce47d5a6f9c6c7d35d886e7f2c8772a8741bbd4e60486f"
 
 [[files]]
 file = "config/sol_valheim/common.json5"
-hash = "6662e90c0708143457f270642d7992878a372bde11bfc96ae2cedf091ffeef07"
+hash = "cf0ded692286c16dfc578ff7411039f57ff790bf3b29a73e6262c84da623f10d"
 
 [[files]]
 file = "config/sound_physics_remastered/allowed_sounds.properties"
@@ -724,7 +724,7 @@ hash = "b5b9428478b06db039ae7703f7ca55470a4870feccfebd4ee15885f579a7d908"
 
 [[files]]
 file = "kubejs/assets/bth/lang/en_us.json"
-hash = "2e7460ad38ff96d6fb8f64ed7226f6b55b5e310ed36fb23b025475d7205b706f"
+hash = "06c8752de7a9ae05fc78842c7217f68c382162d7eeef8abe8ff53559fb88f7af"
 
 [[files]]
 file = "kubejs/assets/bth/models/item/adventurers_spell_book.json"
@@ -920,7 +920,7 @@ hash = "52e388a6fbaa726f0f7f32c85f6188e7376f665560c26d96da250fb76cd338ac"
 
 [[files]]
 file = "kubejs/client_scripts/src/jei_blacklist.js"
-hash = "b319fe5b8955bdbc7f20605565d1085ecec6355b7e16611b0b5dc55bb245c21a"
+hash = "03e4075fc0e089e6b52aa975a5946f94a6a1a138310993428d2ecf2ce9637bdc"
 
 [[files]]
 file = "kubejs/client_scripts/src/jei_create_fix.js"
@@ -1069,6 +1069,18 @@ hash = "8cd225d1ec4bac9cafff0c15671a585bc2ecdaa7ab3a175e08130ec4ea50a601"
 [[files]]
 file = "kubejs/data/ars_nouveau/worldgen/structure_set/wilden_den_set.json"
 hash = "9dfb939c63c3750be8425336e4abd1bca36113adc2ee45c5ea71ca0b51acf1a2"
+
+[[files]]
+file = "kubejs/data/artifacts/loot_tables/artifact.json"
+hash = "ce870cd2efbc2f093829472f422ad2297205556f71920a8b65fced1869f5d6e8"
+
+[[files]]
+file = "kubejs/data/artifacts/loot_tables/inject/chests/bastion_hoglin_stable.json"
+hash = "8c43efc717679d611d13db7395993c84b751bf9b1a2f6c44a27c6db113dba4e3"
+
+[[files]]
+file = "kubejs/data/artifacts/loot_tables/inject/chests/village/village_butcher.json"
+hash = "b19aad117e9fd32357c18f7fa8c85571a2430ac5ccf7eddd596b38b1e5a59932"
 
 [[files]]
 file = "kubejs/data/betterdeserttemples/advancements/temple_clear.json"
@@ -3431,6 +3443,10 @@ file = "kubejs/data/hostilenetworks/data_models/aquamirae/tortured_soul.json"
 hash = "3ee96fff2c35046d3dd56402ab0109f8a471c22276e0be58133147b9d820bc4a"
 
 [[files]]
+file = "kubejs/data/hostilenetworks/data_models/artifacts/mimic.json"
+hash = "2ef9048d24407f74c4d2e9dc5e5d55737f4a57f349c8a7200727330f5df21ecf"
+
+[[files]]
 file = "kubejs/data/hostilenetworks/data_models/creeper.json"
 hash = "e02d47e42f091c537e7f577a07d2cc06acb44e11d48a2ab87bb48d99fe5754b1"
 
@@ -4012,7 +4028,7 @@ hash = "82dcc051e46d8583a583cce1fcb33b2a610bcae4e85261d81a45313fbcd9b370"
 
 [[files]]
 file = "kubejs/server_scripts/src/item_events.js"
-hash = "09566d6bad6910cff7e4082576fd3a5d49bdcbefe4d5f354ac1967e4fcc8debe"
+hash = "97575ff2c4a3678ea992375cd955876681516417fae03bd62f904b84d17520dd"
 
 [[files]]
 file = "kubejs/server_scripts/src/loot_tables/blocks.js"
@@ -4032,7 +4048,7 @@ hash = "38bd188a8b119d3e56908be6f30154a9264fa6ae615f25a118da79326a0707c9"
 
 [[files]]
 file = "kubejs/server_scripts/src/loot_tables/generic.js"
-hash = "b20f35222abd5e225d03648fe92a6b762daad783da1f4cde3862195225e8759a"
+hash = "d07db9f2db9dd5b5fba8a3554c5dcf4e875b4c4574137000e49027e29a613b7c"
 
 [[files]]
 file = "kubejs/server_scripts/src/loot_tables/mobs.js"
@@ -4060,7 +4076,7 @@ hash = "0049bd1c4d3f113d788d0572a464ca966ef33ae3082421bf3cb754113a5f97a1"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/botania.js"
-hash = "b637f10094b53b8e3aa6402b3384d343a6881890469f7da1ca10976c72aac1aa"
+hash = "e3a232388e2abceb7725eeaf2c695bf2ec09426c2ccf16e99632d6a924b2b939"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/clayworks.js"
@@ -4104,7 +4120,7 @@ hash = "d69bafdbbc78dbdfab27d191a842876e9f3567a5674ee459c3765c6380656b72"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/remove.js"
-hash = "09c44aff3487b7098270351f0d872a33525ff010103a7faedd6cee3bacbc937f"
+hash = "457da16f785dbae6b6e46e5ecc404795d47f35f362c482bda1eec741ae087117"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/replace.js"
@@ -4184,7 +4200,7 @@ hash = "e397aea497799a8afacbac21b0b4e739ff6c120b4ef29a01e64323f927d5a8f3"
 
 [[files]]
 file = "kubejs/startup_scripts/src/item.js"
-hash = "35278747974b7d9aa8a18fd7fc4de0566a567684fb3f98729f490f4ddd08491a"
+hash = "8a29781e991d47b4be704c4b9fa75ca35e93c04305aa76870cf915a2786e2692"
 
 [[files]]
 file = "kubejs/startup_scripts/src/misc.js"

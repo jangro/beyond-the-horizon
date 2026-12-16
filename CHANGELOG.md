@@ -27,7 +27,10 @@ All notable changes to this project will be documented in this file.
 - Leaves can be used as copycat material again (Passable Foliage made Create and Copycats+ reject them)
 - Fix oak slabs crafting Every Compat cactus boards, parquet, item shelves and half drawers instead of the oak versions
 - Fix missing JEI config icon in the Beyond the Horizon quest chapter (JEI moved its textures)
+- Gold ancient coins can be traded for Botania's Fruit of Grisaia in the Alfheim portal
 - Diamond ancient coins can be traded for a Paraglider Heart Container in the Alfheim portal
+- The Fruit of Grisaia works with Spice of Life: eating it costs mana and fills a food slot (4 hearts)
+- Everlasting Beef and Eternal Steak are fully disabled. They could still be found in chests (village butchers, bastions, mimics and other Artifacts loot) and Hostile Neural Networks mimic simulations, and cooked into steak
 - Remove a broken mallorn leaf elven trade recipe that logged an error on every load (leaves are still recycled by right-clicking the Elven Gateway Core)
 - Hide Distant Horizons' "C2ME missing, slow world gen" chat warning. C2ME is installed, but DH only recognizes it on Fabric
 - Keep Luki's Grand Capitals on 1.1.2 because 1.1.3 removes its woodland mansion

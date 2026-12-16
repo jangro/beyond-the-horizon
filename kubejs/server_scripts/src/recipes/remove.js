@@ -24,6 +24,9 @@ ServerEvents.recipes(event => {
   // Remove all Waystones recipes
   event.remove({mod: `waystones`});
 
+  // Everlasting Beef / Eternal Steak are disabled in BTH
+  event.remove({output: 'artifacts:eternal_steak'});
+
   // Remove recipes by recipe ID:
   [
     'minecraft:bread',

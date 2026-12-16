@@ -120,6 +120,15 @@ StartupEvents.registry("item", event => {
     })
     .texture('supplementaries:item/pancake');
 
+  // Stand-in for Botania's Fruit of Grisaia. Eating the fruit puts this into a Spice of Life
+  // food slot (see item_events.js). Not obtainable.
+  event.create('bth:fruit_of_grisaia')
+    .food(food => {
+      food.hunger(8).saturation(0.8)
+    })
+    .texture('botania:item/infinite_fruit')
+    .translationKey('item.bth.fruit_of_grisaia');
+
   // A slice of Create Addition's honey cake
   event.create('bth:honey_cake_slice')
     .food(food => {
