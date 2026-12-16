@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "alshanex_familiars:origin_island",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 352086352,
+    "spacing": 100,
+    "separation": 50,
+    "type": "minecraft:random_spread"
+  }
+}

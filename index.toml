@@ -1047,6 +1047,10 @@ file = "kubejs/data/alshanex_familiars/worldgen/structure_set/hunter_campsite.js
 hash = "aa048f41406c532fde2e9760e600389ce6f3b4d03da86e66a42c27570a4e1209"
 
 [[files]]
+file = "kubejs/data/alshanex_familiars/worldgen/structure_set/origin_island.json"
+hash = "d4f68c4155a31f84417e6aa23749b0dc3d501f34763895f0e12c57846b2b6c2b"
+
+[[files]]
 file = "kubejs/data/aquamirae/advancements/adventure/obtain_shell_horn.json"
 hash = "7775a70fa84535b91834a48077e892d218143fcc1775e900a26fd31d26da12b4"
 
@@ -5182,11 +5186,6 @@ metafile = true
 [[files]]
 file = "mods/inventory-hud-forge.pw.toml"
 hash = "9928c8f1f67cdc3ccdddef9fe63831a328b44dca1f6be9ebc086fc7d25747826"
-metafile = true
-
-[[files]]
-file = "mods/iris-flywheel-compat.pw.toml"
-hash = "9a4c54491b61110383b5e55036d900ef8457e2a7d6261c821bda60a3b55a8688"
 metafile = true
 
 [[files]]

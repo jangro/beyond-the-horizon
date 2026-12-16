@@ -7,7 +7,7 @@ All notable changes to this project will be documented in this file.
 ### Added
 - C2ME (Forge port) for faster chunk loading and generation, including its async chunk storage (about 15% faster world generation)
 - GLA (better OpenGL on Apple Silicon Macs, client only)
-- Alshanex's Familiars (Iron's Spells add-on with magical pets). Its hunter campsites use the pack's camp spacing
+- Alshanex's Familiars (Iron's Spells add-on with magical pets). Its hunter campsites use the pack's camp spacing, and its origin islands are rarer (spacing 100 instead of 75)
 - Tetrawear (modular Tetra armor)
 - Vulcan's Bikes (rideable bikes). Only the mountain bike is used, with a new recipe (saddle, aluminum, industrial gears, mechanical belts, chain, optional dye for the colour). Bikes glide with a regular Paraglider; the mod's own glider item is disabled. Riding a bike switches to third person like other vehicles
 - BTH Tweaks, the pack's own mod for fixes and tweaks that can't be done with configs or scripts. In this release: resource packs no longer get randomly turned off at startup (a broken model registration crashed The Aether's model loading), pressing Rustic Engineer's vehicle keys while the game is loading no longer crashes it, Immersive Engineering wires no longer crash a newly created world, Ender IO soul engines no longer stop generating power after leaving and rejoining a single player world, mods adding compostables at the same time no longer crash the game at startup (seen with Miner's Delight), Alex's Caves biomes no longer generate in the Nether, and world generation (including Distant Horizons) no longer freezes when a structure places a block entity into an already loaded chunk (seen with Sully's Mod petrified trees)
@@ -45,6 +45,7 @@ All notable changes to this project will be documented in this file.
 - Keep these mods on their 1.12 versions because newer versions remove blocks/items from existing worlds: Farmer's Delight (and its add-ons), Galosphere, Aquamirae, Every Compat, Exposure, The Graveyard, Sully's Mod, AstikorCarts, Tectonic
 
 ### Removed
+- Iris & Oculus Flywheel Compat: Create trains and curved train tracks didn't render with it
 - End's Phantasm 1.4 no longer has obsidian towers, pome or pome slice
 - Pipe Organs stop master block and Small Ships sail item (removed by the mods)
 
