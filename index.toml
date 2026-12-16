@@ -659,6 +659,10 @@ file = "config/sound_physics_remastered/soundphysics.properties"
 hash = "6ba5658b585ce9b7c5b8aa1adc13792baeb6e33831ab983d1981f130ba5e75b2"
 
 [[files]]
+file = "config/streamsreflowing.properties"
+hash = "7aa288f92012d0f557b9236753e9b1019530c88c082b877c3acd4dafea92af91"
+
+[[files]]
 file = "config/structurecredits-config.json"
 hash = "aa9e181a64dc290799bd8e696e60c03265d4ce7eeaca4f73a4057a7aa14c0f69"
 
@@ -5786,6 +5790,11 @@ metafile = true
 [[files]]
 file = "mods/storage-drawers.pw.toml"
 hash = "e256534c5ba14f7b52e0d58b26260105c0be95ab0c113896e455482eeb79a51b"
+metafile = true
+
+[[files]]
+file = "mods/streams-reflowing.pw.toml"
+hash = "e55a2c810db11022efc092ab7f2215e23145ee8d2a0bddc60980f9fd04f80d6c"
 metafile = true
 
 [[files]]
