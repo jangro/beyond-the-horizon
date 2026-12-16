@@ -16,7 +16,7 @@ hash = "bdc53953e8bf37d8b715be9d3d188adaecc95d71b6c605987da91999da41d5f9"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "6d0adab41ec56d4ebbabc54d252e0554332844437d272fb2928a513d6f8bd9f4"
+hash = "394dac57087d8b7aa4ed730a6623c07ccb3f355b2138927220552d8682acf224"
 
 [[files]]
 file = "config/PeacefulSurface_Rules/DefaultRule.json"
