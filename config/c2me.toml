@@ -88,9 +88,9 @@ globalExecutorParallelism = "default"
 	# Incompatible with architectury@9.2.14 (*) (defined in c2me) 
 	gcFreeChunkSerializer = "default"
 	# (Default: true) Whether to use the optimized implementation of IO system
-	replaceImpl = false
+	replaceImpl = "default"
 	# (Default: true) Whether to use async chunk loading & unloading
-	async = false
+	async = "default"
 	# (Default: false) Whether to recover from errors when loading chunks 
 	#  This will cause errored chunk to be regenerated entirely, which may cause data loss 
 	#  Only applies when async chunk loading is enabled

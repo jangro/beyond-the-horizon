@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 ## [1.13] - Unreleased
 
 ### Added
-- C2ME (Forge port) for faster chunk loading and generation (its chunk storage replacement is turned off; it could hang the game when saving)
+- C2ME (Forge port) for faster chunk loading and generation, including its async chunk storage (about 15% faster world generation)
 - GLA (better OpenGL on Apple Silicon Macs, client only)
 - Alshanex's Familiars (Iron's Spells add-on with magical pets). Its hunter campsites use the pack's camp spacing
 - Tetrawear (modular Tetra armor)

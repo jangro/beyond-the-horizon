@@ -120,7 +120,7 @@ hash = "f26331d2a119362cb1d02e25cbbcacd6d9aedd450aa743ffb725e98f8c05101c"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "c579972395ae5ed2389a4d552bea4827118ead78f446865585f4e661bfb23af6"
+hash = "afe6bf58dc2c5ce4a36ecd5547742962de724e3f20895a4aff607c2e32823edc"
 
 [[files]]
 file = "config/carryon-common.toml"
