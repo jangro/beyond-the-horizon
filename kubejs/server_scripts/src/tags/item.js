@@ -315,12 +315,6 @@ ServerEvents.tags('item', event => {
   ]);
   
   // Forbidden and Arcanus Tags
-  event.add('forbidden_arcanus:modifier/eternal_incompatible', [
-    'tiered:armorers_hammer',
-    'tiered:toolsmiths_hammer',
-    'tiered:weaponsmiths_hammer',
-  ]);
-  
   event.add('forbidden_arcanus:clibano/creates_soul_fire', [
     'quark:soul_bead', // Gives another use for an otherwise underutilized item.
   ]);
@@ -358,7 +352,7 @@ ServerEvents.tags('item', event => {
   event.removeAllTagsFrom(/^plushie_buddies:*/);
 
   //
-  // Add missing tags for Reforged (Tiered)
+  // Add missing tool and armor tags
   //
 
   // Fix tags for Alex's Caves items
