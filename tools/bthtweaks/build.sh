@@ -22,6 +22,7 @@ CP="$CP:$LIBS/net/minecraftforge/forge/1.20.1-$FORGE/forge-1.20.1-$FORGE-client.
 CP="$CP:$LIBS/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar"
 CP="$CP:$(ls "$MODS_DIR"/ImmersiveEngineering-1.20.1-*.jar | head -1)"
 CP="$CP:$(ls "$MODS_DIR"/EnderIO-1.20.1-*.jar | head -1)"
+CP="$CP:$(ls "$MODS_DIR"/alexscaves-*.jar | head -1)"
 rm -rf build && mkdir -p build/classes
 "$JAVA_HOME/bin/javac" --release 17 -proc:none -cp "$CP" -d build/classes $(find src/main/java -name '*.java')
 cp -R src/main/resources/. build/classes/

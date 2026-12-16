@@ -4284,7 +4284,7 @@ hash = "35278747974b7d9aa8a18fd7fc4de0566a567684fb3f98729f490f4ddd08491a"
 
 [[files]]
 file = "kubejs/startup_scripts/src/misc.js"
-hash = "85c45e15debb2e3bc19b62da9b23c2df454a36b2438e0f8557f4c9246e4a63f0"
+hash = "7600df36c4c8ee11c94202f2ca83d3bb51e3711ec8bc4bcc5070d02317588081"
 
 [[files]]
 file = "kubejs/startup_scripts/src/remap.js"
@@ -4562,7 +4562,7 @@ metafile = true
 
 [[files]]
 file = "mods/bthtweaks-1.1.0.jar"
-hash = "ae9d9aa7daaed4f815f643d75d320171c181e4764c3e9e018276d38da0d003ca"
+hash = "453133566b8cac2b6bf80c29ef0715edfdbb365edcb2a86ba764bbfa365c25ad"
 
 [[files]]
 file = "mods/building-but-better.pw.toml"
