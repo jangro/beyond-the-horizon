@@ -26,6 +26,7 @@ It currently adds no content and has no config, and it needs nothing besides For
 ## Tweaks
 
 - **Sophisticated Backpacks feeding upgrade with Spice of Life.** The feeding upgrade decides when to feed you from the vanilla hunger bar, which Spice of Life: Valheim Edition doesn't use, so it only fed you when you were hurt. With Spice of Life installed, the upgrade only eats foods that have a free (or expiring) Spice of Life slot, and the Advanced Feeding Upgrade's health button picks the mode: "Feed only when hurt" (the default, and how the basic upgrade works) or "Always feed", which eats as soon as a food slot is free. The hunger level button has no effect.
+- **No outline on the mount you ride.** Iron's Spells outlines your own summons so you can find them in a fight. While you ride a summoned steed, its outline frames your view, so BTH Tweaks hides the outline of the mount you are riding (unless it really has the Glowing effect). Your other summons keep theirs.
 
 ## Compatibility
 
