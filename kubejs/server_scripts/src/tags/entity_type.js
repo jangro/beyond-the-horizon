@@ -48,4 +48,11 @@ ServerEvents.tags('entity_type', event => {
   event.add('immersiveengineering:shaderbag/blacklist', [
     'deep_aether:eots_segment', // Prevents each segment of the Eye of the Storm from dropping a shader bag.
   ]);
+
+  // Powered craft hold their course in flowing water. Little Logistics' tugs and barges count as mobs,
+  // so they are listed under mobsHoldInCurrent in config/streamsreflowing.properties instead.
+  event.add('streamsreflowing:ignores_current', [
+    'alexscaves:submarine',
+    'immersive_machinery:copperfin',
+  ]);
 });
