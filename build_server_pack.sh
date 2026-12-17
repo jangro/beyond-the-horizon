@@ -4,7 +4,15 @@
 set -e
 
 PRISM=prismlauncher
-PRISM_PATH="$HOME/Library/Application Support/PrismLauncher/instances"
+# Prism's instance folder: the InstanceDir setting if set, else Prism's default
+PRISM_CFG="$HOME/Library/Application Support/PrismLauncher/prismlauncher.cfg"
+PRISM_PATH=$(grep -m1 '^InstanceDir=' "$PRISM_CFG" 2>/dev/null | cut -d= -f2-)
+PRISM_PATH="${PRISM_PATH%/}"
+if [ -z "${PRISM_PATH}" ]; then
+	PRISM_PATH="$HOME/Library/Application Support/PrismLauncher/instances"
+elif [ "${PRISM_PATH#/}" = "${PRISM_PATH}" ]; then
+	PRISM_PATH="$HOME/Library/Application Support/PrismLauncher/${PRISM_PATH}"
+fi
 
 # Get version from pack metadata
 pack_version=$(grep -e "^version" pack.toml | cut -f3 -d' ' | tr -d '"')
@@ -22,8 +30,17 @@ if [ -d "${PRISM_PATH}/bth-${pack_version}-server" ]; then
 	if [ "$choice" = "y" ]; then
 		rm -rf "${PRISM_PATH}/bth-${pack_version}-server"
 	fi
-else
+fi
+if [ ! -d "${PRISM_PATH}/bth-${pack_version}-server" ]; then
 	$PRISM --import "bth-${pack_version}-server.zip"
+	# Prism imports in the background; wait until it has finished
+	echo "\n==> Finish the import in PrismLauncher (it downloads the mods), then come back here.\n"
+	read -rp "Press Enter when the import is done " _
+fi
+
+if [ ! -d "${PRISM_PATH}/bth-${pack_version}-server/minecraft/mods" ]; then
+	echo "\n==> Error: no instance at ${PRISM_PATH}/bth-${pack_version}-server\n"
+	exit 1
 fi
 
 # Ask to remove output folder if it exists
