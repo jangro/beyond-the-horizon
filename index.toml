@@ -660,7 +660,7 @@ hash = "6ba5658b585ce9b7c5b8aa1adc13792baeb6e33831ab983d1981f130ba5e75b2"
 
 [[files]]
 file = "config/streamsreflowing.properties"
-hash = "7aa288f92012d0f557b9236753e9b1019530c88c082b877c3acd4dafea92af91"
+hash = "cfd106a27154995d83c5c3fc677b1f5309bba98f17435098d2dc496199128328"
 
 [[files]]
 file = "config/structurecredits-config.json"
@@ -953,6 +953,14 @@ hash = "6a934f22217f6ddd3fdc0b82a0c07beaf26ecae48aede947f7fbb88f46e23ca9"
 [[files]]
 file = "kubejs/client_scripts/src/jei_remove_recipes.js"
 hash = "224fe75155e7fdfa691cd6f6778a2a2a955568d51ff57abedb68ca3dc2d0ed31"
+
+[[files]]
+file = "kubejs/client_scripts/src/ship_currents.js"
+hash = "e4618d035e589edf20b61a3ce543d1ba493e01f0be794c0c778d9f252cd7221d"
+
+[[files]]
+file = "kubejs/client_scripts/src/ship_deck.js"
+hash = "7414e5b780109ef6c764c623ad30a83ccb4e00537abfd1e7ebdd9624530cb945"
 
 [[files]]
 file = "kubejs/config/client.properties"
@@ -4196,7 +4204,7 @@ hash = "b5792316748304fc986f914dd4bd34c991526228b102126f9e3d43341b7420c6"
 
 [[files]]
 file = "kubejs/server_scripts/src/tags/entity_type.js"
-hash = "2116c37d5c6645da1cd3dc76a7494bef32f1f88b1fafd4cb881c2d37ffdb0ce2"
+hash = "776b274038e39ea02d1dda8b670931bbdefe71d2c6e62adce154374b3b6aba89"
 
 [[files]]
 file = "kubejs/server_scripts/src/tags/fluid.js"
