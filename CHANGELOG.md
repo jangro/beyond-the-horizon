@@ -45,6 +45,7 @@ All notable changes to this project will be documented in this file.
 - Hide the "Dungeon Configs" main menu button added by the updated Almanac library
 - No hunger bar while riding a horse. Horseman's mount HUD brought back the vanilla hunger bar, which means nothing with Spice of Life
 - Fix missing Ender IO texts for dark steel tools and upgrades (head drop chance, durability, upgrade names, costs and descriptions showed as raw keys like info.enderio.headchance)
+- Wildberries always use the same texture (Cosmopolitan picks a random one per item stack, which flickered in Spice of Life's food slots)
 - Keep Luki's Grand Capitals on 1.1.2 because 1.1.3 removes its woodland mansion
 - Keep these mods on their 1.12 versions because newer versions remove blocks/items from existing worlds: Farmer's Delight (and its add-ons), Galosphere, Aquamirae, Every Compat, Exposure, The Graveyard, Sully's Mod, AstikorCarts, Tectonic
 

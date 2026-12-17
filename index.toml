@@ -131,6 +131,10 @@ file = "config/chunkloaders-common.toml"
 hash = "a910f761a79f6f592f60b9aaae702b9f8c8244a61cb596dacaab544eb658678c"
 
 [[files]]
+file = "config/cosmopolitan-client.toml"
+hash = "f648be549762899fe83a8c379770d6a7ea8a7f9b6c0c414b46b65c12b85bef0a"
+
+[[files]]
 file = "config/create_connected-common.toml"
 hash = "76954c54425f5bdbe5960308a016248dced71f128972a1788442607420047bc3"
 
