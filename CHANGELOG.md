@@ -43,6 +43,7 @@ All notable changes to this project will be documented in this file.
 - Remove a broken mallorn leaf elven trade recipe that logged an error on every load (leaves are still recycled by right-clicking the Elven Gateway Core)
 - Hide Distant Horizons' "C2ME missing, slow world gen" chat warning. C2ME is installed, but DH only recognizes it on Fabric
 - Hide the "Dungeon Configs" main menu button added by the updated Almanac library
+- No hunger bar while riding a horse. Horseman's mount HUD brought back the vanilla hunger bar, which means nothing with Spice of Life
 - Keep Luki's Grand Capitals on 1.1.2 because 1.1.3 removes its woodland mansion
 - Keep these mods on their 1.12 versions because newer versions remove blocks/items from existing worlds: Farmer's Delight (and its add-ons), Galosphere, Aquamirae, Every Compat, Exposure, The Graveyard, Sully's Mod, AstikorCarts, Tectonic
 
