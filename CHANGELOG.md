@@ -15,6 +15,7 @@ All notable changes to this project will be documented in this file.
 - New library dependencies: Iron's Lib, MezzConfig, Fzzy Config, Simply Tooltips, FamiliarsLib
 
 ### Changed
+- Lootr is enabled in the server pack: every player gets their own loot from chests in structures. Single player is unchanged
 - Distant Horizons generates new terrain about 5 times faster (CPU load "Low Impact" instead of "Minimal Impact"), and C2ME uses half of the CPU threads, leaving room for smooth gameplay. Tested: as smooth as before in a new world while LODs generate
 - Distant Horizons render distance is 96 chunks (was 64); the detailed second generation pass covers the nearest 75% of it. New installs default to vanilla render and simulation distance 8 (was 12)
 - Ender IO's Alloy Smelter can make steel from iron and coal, like IE's blast furnace
