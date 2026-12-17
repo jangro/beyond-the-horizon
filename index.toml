@@ -3887,8 +3887,8 @@ file = "kubejs/data/tectonic/worldgen/density_function/overworld/cliff/parameter
 hash = "09735c19fbe6f5bf7292522453a389f29d9d4fcfaf02bf137ed86fac2e1ad662"
 
 [[files]]
-file = "kubejs/data/tectonic/worldgen/density_function/overworld/spline/offset.json"
-hash = "24b6c93e0c0bfc43e74b88728ddc3c84c0e79f54e226e30364ad86fe696907f4"
+file = "kubejs/data/tectonic/worldgen/density_function/overworld/depth.json"
+hash = "d1d8250995f50f1e197e2e2125ddb615babad3e30e634fc293872283c3f4c595"
 
 [[files]]
 file = "kubejs/data/terralith/functions/toast.mcfunction"

@@ -1,0 +1,61 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "minecraft:y_clamped_gradient",
+    "from_y": -64,
+    "to_y": 640,
+    "from_value": 1.5,
+    "to_value": -4
+  },
+  "argument2": {
+    "type": "minecraft:add",
+    "argument1": "tectonic:overworld/spline/offset",
+    "argument2": {
+      "type": "minecraft:flat_cache",
+      "argument": {
+        "type": "minecraft:cache_2d",
+        "argument": {
+          "type": "minecraft:mul",
+          "argument1": {
+            "type": "minecraft:cache_once",
+            "argument": {
+              "type": "minecraft:blend_alpha"
+            }
+          },
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": "tectonic:constants/terrain_scale",
+            "argument2": {
+              "type": "minecraft:spline",
+              "spline": {
+                "coordinate": "tectonic:overworld/continents",
+                "points": [
+                  {
+                    "location": -0.45,
+                    "derivative": 0,
+                    "value": 0
+                  },
+                  {
+                    "location": -0.35,
+                    "derivative": 0,
+                    "value": -0.1875
+                  },
+                  {
+                    "location": -0.22,
+                    "derivative": 0,
+                    "value": -0.15
+                  },
+                  {
+                    "location": -0.16,
+                    "derivative": 0,
+                    "value": 0
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
