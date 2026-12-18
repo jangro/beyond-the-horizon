@@ -862,6 +862,24 @@
 			x: 9.5d
 			y: -4.5d
 		}
+		{
+			description: [
+				"Hold &6`&r (the key left of 1) to open the radial menu. Point at an entry, then click or let go of the key."
+				""
+				"It holds the menus that don't need a key of their own: quests, Curios, the AE2 wireless terminal, wallet, team, waypoints, claims, chunk loaders, familiars, the Tetra toolbelt, the Create toolbox and Shoulder Surfing's swap shoulder."
+			]
+			icon: "minecraft:clock"
+			id: "430E58A3B3E09D36"
+			subtitle: "Every menu, one key."
+			tasks: [{
+				id: "05FBD6E845323EA0"
+				title: "Radial Menu"
+				type: "checkmark"
+			}]
+			title: "Radial Menu"
+			x: 16.5d
+			y: -5.5d
+		}
 	]
 	title: "Tips and Hints"
 }

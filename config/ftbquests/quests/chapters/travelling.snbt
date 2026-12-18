@@ -1125,6 +1125,24 @@
 			x: 2.5d
 			y: -13.5d
 		}
+		{
+			description: [
+				"A &aMountain Bike&r is quick on roads and trails, and a lot cheaper to keep than a horse."
+				""
+				"Craft it from a &aSaddle&r, aluminum rods and ingots, &aIndustrial Gears&r, Create &aMechanical Belts&r and a &aChain&r. Add any dye to the recipe to paint it."
+				""
+				"Bikes can glide with a &aParaglider&r, and riding one switches to third person like other vehicles."
+			]
+			id: "7D319BB781227B4F"
+			subtitle: "Pedal power."
+			tasks: [{
+				id: "28AE41993A04B486"
+				item: "vb:mountain_bike"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -5.0d
+		}
 	]
 	title: "Travel and Exploration"
 }

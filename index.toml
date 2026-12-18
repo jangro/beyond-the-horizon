@@ -380,7 +380,7 @@ hash = "fad302127cd549db2ec8021073f2fde3d1a707bc700027b460e9f9030143b18b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/beyond_the_horizon.snbt"
-hash = "b9d7a2252ed072d7554da7c12904c7571fd54015847882ecf23557f3fa80ddfd"
+hash = "cde92b00940b23247d6af1b772f6f862726f65df04eaa4ab97cf9ae1a563f4c1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bounty_hunter.snbt"
@@ -416,7 +416,7 @@ hash = "bb2db0f4fae96e10b789751ae800d3052d5f0288f7ef85d6f5ba5966b01d5c6f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/irons_spells.snbt"
-hash = "0d5b6715012558bc39f5172fc155197aaf90cf1cfd07a926da0690deed43af96"
+hash = "5135e02a371a28291a13dab7db54e0c869920ee26708f3eb52dba0ec8d5e8272"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/journey.snbt"
@@ -456,7 +456,7 @@ hash = "c910e66e3d5b797d27f83cd03da32948469746decfc95e5426ac09743c9b9c78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/travelling.snbt"
-hash = "9e89463835bb4a626d90ae757654cad62009b4b48171e688e2c312b97947c946"
+hash = "c7c483f6cb42c6d1354ff58dedd4a8d46cb3e7fe83c57001ad2992804fe726b1"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
