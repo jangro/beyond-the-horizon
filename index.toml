@@ -380,7 +380,7 @@ hash = "fad302127cd549db2ec8021073f2fde3d1a707bc700027b460e9f9030143b18b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/beyond_the_horizon.snbt"
-hash = "1bd3ea73abb9c002e04546eb878d4e585b1231045351987e183a4116d256b4e6"
+hash = "7d486f83322681e1b598491b9317db2b3d94faf2e2adba651d97f09a35aa7c5b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bounty_hunter.snbt"
@@ -400,15 +400,15 @@ hash = "d069cf6b5d9ab2753352d308951c1d087c6a80a66f96531d1578ff6e0e86c89c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/food_and_health.snbt"
-hash = "625fefd08d6c059c30a1dc3c30771ddb51fd064fed28eaaf389652c75d080b33"
+hash = "8eb7b07ca1172ef167a8d39bd13fdfe37d8dac8034ee97639908787b5493dc0f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/forbidden_arcanus.snbt"
-hash = "8953c5a984d770718ff4cef17d117b9b40fb418025aaf5e46b020e9b408522ae"
+hash = "cfd82f9f0de30c79465e193190db1076ec013f5e99267b045d857cb649b468d9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/galosphere.snbt"
-hash = "5d9044243ed39a63b3ffb70083c290f83dc03102540d039df9bac87176c2f5d1"
+hash = "7d4155c861506f439cad57f616b45e6e9df9aacedccdba2ea3883099de5126fb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gotta_snap_em_all.snbt"
@@ -416,7 +416,7 @@ hash = "8ee1c0fde0b6c19e3404bfcc50cb9acad28a4085001f71d2be8ad49002e6c98e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/irons_spells.snbt"
-hash = "99c1c181400dadadcbf03960e431eb72a8442e7db14a73ff55e837759f6c34fb"
+hash = "0d5b6715012558bc39f5172fc155197aaf90cf1cfd07a926da0690deed43af96"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/power_generation.snbt"
@@ -428,19 +428,19 @@ hash = "733cce11f86e471d791c6f3a931cc782ff1f9ca6016918bc19159c3891cba9dc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/rats.snbt"
-hash = "a947f6604c07852357a3050b0348029c6037ad1e3f110fd09e9a8a165d674fbe"
+hash = "a6985590c7c817e3a0360f4f4a1862a4bb9de0d2d9324669436e7592ab87193c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/super_food.snbt"
-hash = "9d4b68a283c1ca6d1a2646440c5613a5aeeccf2d0208c174cd2bf2d1c7b78466"
+hash = "eab3c2c7dd394263e92262bdc5a503179626d5ac8a72496f9b26c9f3429faac5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/supplementaries.snbt"
-hash = "183ff6050c025259405223459d2bb7541c2ae6cd9743c5b6edb3310223c46d0a"
+hash = "dc0b9be9a46c9e890253fcdde796ac7ddaea59fd09ec916c2791b5bb52126043"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_graveyard.snbt"
-hash = "0609fd92dc19b9870dad219d22d4c0b1e6fc510d47e5377db0c7b5fef1d6f59a"
+hash = "8cadda4af21672bb3729edf6e13649041c2caa16be236ad386be8b38521d1658"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_nether.snbt"
@@ -448,7 +448,7 @@ hash = "4dccb0b4bb5e1334f8097470fe6b44007da416e57aab3c3325d90b33f97fc856"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/travelling.snbt"
-hash = "c4a574763b2ff5eac888bc26d8437400937a0e4c0f7679b53f4be52a5d780e52"
+hash = "ecb9d80a88f994c390ca7d606b202b3ce9092e4976f2b3296c65be2b1a371f4e"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"

@@ -50,7 +50,7 @@
 				icon: "rats:cheese"
 				id: "201210997E9795AD"
 				title: "START HERE"
-				type: "custom"
+				type: "checkmark"
 			}]
 			x: 0.0d
 			y: -2.0d
@@ -95,7 +95,7 @@
 				id: "489AC9BDECECFE84"
 				optional_task: true
 				title: "Put milk into a cauldron"
-				type: "custom"
+				type: "checkmark"
 			}]
 			title: "Put milk into a cauldron and wait"
 			x: 1.0d
@@ -116,7 +116,8 @@
 				icon: "rats:block_of_cheese"
 				id: "17F7B0E9FDB20D2C"
 				title: "The milk turns into a Block of Cheese!"
-				type: "custom"
+				item: { Count: 1, id: "rats:block_of_cheese" }
+				type: "item"
 			}]
 			x: 3.0d
 			y: 0.0d
@@ -127,7 +128,8 @@
 				icon: "rats:trash_can"
 				id: "527F40F9EE1B79E7"
 				title: "Craft and place down a Trash Can"
-				type: "custom"
+				item: { Count: 1, id: "rats:trash_can" }
+				type: "item"
 			}]
 			x: -3.0d
 			y: 2.0d
@@ -141,7 +143,8 @@
 				icon: "rats:garbage_pile"
 				id: "560255D6C6281DD8"
 				title: "Fill the Trash Can to get Garbage Pile"
-				type: "custom"
+				item: { Count: 1, id: "rats:garbage_pile" }
+				type: "item"
 			}]
 			x: -1.0d
 			y: 2.0d
@@ -155,7 +158,7 @@
 				icon: "botania:cosmetic_clock_eye"
 				id: "23EF4B169A5B1ABE"
 				title: "Place Garbage Pile in the dark and wait"
-				type: "custom"
+				type: "checkmark"
 			}]
 			title: "Place Garbage Pile blocks in the dark and wait for Wild Rats to spawn"
 			x: 1.0d
@@ -180,14 +183,14 @@
 			y: 2.0d
 		}
 		{
-			description: ["Cheese is made by putting a &b&lBlock of Cheese&r&r in a crafting greed."]
+			description: ["Cheese is made by putting a &b&lBlock of Cheese&r&r in a crafting grid."]
 			id: "3806C3621E97C5FA"
 			subtitle: "This can easily take upwards of 10 cheese."
 			tasks: [{
 				icon: "rats:cheese"
 				id: "1CC5FFADD6AEF63E"
 				title: "Throw cheese at the rat."
-				type: "custom"
+				type: "checkmark"
 			}]
 			title: "Throw cheese at the rat until it is tamed"
 			x: -3.0d
@@ -203,7 +206,7 @@
 				icon: "artifacts:crystal_heart"
 				id: "5BE1B541570208AE"
 				title: "Keep throwing cheese at the rat until it is tamed"
-				type: "custom"
+				type: "checkmark"
 			}]
 			title: "Congratulations! You have tamed your first rat!"
 			x: -1.0d
@@ -225,7 +228,7 @@
 				icon: "rats:rat_sack"
 				id: "29738992CF6B5C02"
 				title: "Right-click the rat to open its inventory"
-				type: "custom"
+				type: "checkmark"
 			}]
 			x: 1.0d
 			y: 4.0d
@@ -236,7 +239,7 @@
 				"Rats have a variety of commands that can be changed in their menu, or through the use of a &l&bRat Flute&r&r. They are as follows:"
 				""
 				"• &6&lWander&r&r - The rat will mill around aimlessly like most vanilla creatures. Note that the rat will still defend its owner while under this command."
-				"• &6&lStay Here&r&r - The rat sit still, not moving and not fulfilling any tasks."
+				"• &6&lStay Here&r&r - The rat sits still, not moving and not fulfilling any tasks."
 				"• &6&lFollow Me&r&r - The rat will follow its owner like a wolf and defend them from attacks."
 				"• &6&lHunt Prey&r&r - The rat will target any animals and monsters in the area and attack them. Rats will not attack baby mobs."
 				"• &6&lGather Items&r&r - The rat will pick up any items on the floor."
@@ -251,7 +254,7 @@
 				icon: "rats:cheese_stick"
 				id: "267B8393E6B96731"
 				title: "Learn what the different commands do"
-				type: "custom"
+				type: "checkmark"
 			}]
 			x: 3.0d
 			y: 4.0d
@@ -274,7 +277,7 @@
 				icon: "rats:rat_breeding_lantern"
 				id: "7E304BCFCB8CE98E"
 				title: "Breeding rats"
-				type: "custom"
+				type: "checkmark"
 			}]
 			x: 1.0d
 			y: 5.0d

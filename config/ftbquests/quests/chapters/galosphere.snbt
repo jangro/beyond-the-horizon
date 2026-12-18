@@ -69,7 +69,7 @@
 			}
 			id: "41FE928801BC0E3F"
 			shape: "diamond"
-			subtitle: "Additionally reduces damage from Illageres"
+			subtitle: "Additionally reduces damage from Illagers"
 			tasks: [
 				{
 					id: "36C37CA8B4711FE7"
@@ -172,7 +172,7 @@
 		}
 		{
 			description: [
-				"Charges with Alurit Blocks."
+				"Charges with Allurite Blocks."
 				"Maximum 4 charges."
 				"Teleportation consumes a charge."
 				"Works within a radius of 16 blocks."
@@ -211,7 +211,7 @@
 			]
 			icon: "galosphere:monstrometer"
 			id: "15A8F10FA0B26E39"
-			subtitle: "Creates an Aluritic aura around Monstromer."
+			subtitle: "Creates an Alluritic aura around the Monstrometer."
 			tasks: [
 				{
 					id: "0EEDC613905213A8"
@@ -422,7 +422,7 @@
 				"- Give it a name, use a name tag on it."
 				"- Catch him in a bottle."
 				""
-				"If you feed &eSpectre&r with &aAlurite Shard&r, you will be able to use his help."
+				"If you feed &eSpectre&r with &aAllurite Shard&r, you will be able to use his help."
 				"To do this, right-click the &eSpectre&r with the &aSpyglass&r, after which you will be able to see through the eyes of the &eSpectre&r when using the &aSpyglass&r."
 				""
 				"First person view is useful in the dark."
@@ -487,7 +487,7 @@
 		}
 		{
 			description: [
-				"The &aSilver Bomb&r can be upgraded at the &aCombution Table&r."
+				"The &aSilver Bomb&r can be upgraded at the &aCombustion Table&r."
 				""
 				"&aGunpowder&r - Increases explosion radius and damage."
 				"&aSlime&r - The bomb additionally bounces off surfaces."

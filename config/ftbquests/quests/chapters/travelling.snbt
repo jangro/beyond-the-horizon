@@ -822,7 +822,7 @@
 		{
 			id: "3032F8EE08F7BDEC"
 			shape: "diamond"
-			subtitle: "Legends say this eye once belonged to one of the great Sandworms. The Pharao, being a great hunter of sandworms, is now likely to have it."
+			subtitle: "Legends say this eye once belonged to one of the great Sandworms. The Pharaoh, being a great hunter of sandworms, is now likely to have it."
 			tasks: [{
 				id: "0494DACB1DA69D28"
 				item: {
@@ -966,7 +966,7 @@
 		{
 			id: "44EDB755EEED4051"
 			shape: "diamond"
-			subtitle: "Remembrance of the past lives of those who live in death. One of the few craftable eyes that is also said to be held by the Dead King in the Catabombs. The Wayward Compass leads the way."
+			subtitle: "Remembrance of the past lives of those who live in death. One of the few craftable eyes that is also said to be held by the Dead King in the Catacombs. The Wayward Compass leads the way."
 			tasks: [{
 				id: "12AF0F878AEB74C2"
 				item: {
@@ -1066,7 +1066,7 @@
 				"&2Trading&r"
 				"The cartographer sells maps to many different structures."
 				""
-				"Not all maps get be obtained from a single method so a combination of all methods is recommended."
+				"Not all maps can be obtained from a single method so a combination of all methods is recommended."
 				""
 				"A map in the form of a cartographer's quill has to be activated in the same dimension as the structure it searches for. For example to locate a nether structure, activate the map while in the nether."
 			]

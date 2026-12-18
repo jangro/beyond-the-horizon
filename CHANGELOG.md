@@ -36,6 +36,7 @@ All notable changes to this project will be documented in this file.
 - Leaves can be used as copycat material again (Passable Foliage made Create and Copycats+ reject them)
 - Fix oak slabs crafting Every Compat cactus boards, parquet, item shelves and half drawers instead of the oak versions
 - Fix missing JEI config icon in the Beyond the Horizon quest chapter (JEI moved its textures)
+- Quest book: Iron's Spells scroll quests accept scrolls of any level (they only accepted level 1), the Rats chapter can be completed again (its tasks could never be ticked off), and many spelling mistakes are fixed
 - Gold ancient coins can be traded for Botania's Fruit of Grisaia in the Alfheim portal
 - Diamond ancient coins can be traded for a Paraglider Heart Container in the Alfheim portal
 - The Fruit of Grisaia works with Spice of Life: eating it costs mana and fills a food slot (8 hearts, max health regen)

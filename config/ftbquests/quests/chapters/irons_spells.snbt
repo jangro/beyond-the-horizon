@@ -195,7 +195,7 @@
 				}
 			}
 			id: "52C7C09BB8289628"
-			subtitle: "BloodThe Blood school is themed around evil; you will find elements of necromancy, wither, and blood magic here, with spells focusing on damage that buffs the caster."
+			subtitle: "The Blood school is themed around evil; you will find elements of necromancy, wither, and blood magic here, with spells focusing on damage that buffs the caster."
 			tasks: [{
 				id: "5A6D4F758FBEE61D"
 				item: "irons_spellbooks:blood_rune"
@@ -243,19 +243,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:planar_sight"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:planar_sight" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Planar Sight"
@@ -283,19 +276,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:abyssal_shroud"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:abyssal_shroud" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Abyssal Shroud"
@@ -322,19 +308,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:eldritch_blast"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:eldritch_blast" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Eldritch Blast"
@@ -361,19 +340,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:sculk_tentacles"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:sculk_tentacles" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Sculk Tentacles"
@@ -400,19 +372,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:sonic_boom"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:sonic_boom" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Sonic Boom"
@@ -439,19 +404,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:telekinesis"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:telekinesis" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Telekinesis"
@@ -486,19 +444,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:blaze_storm"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:blaze_storm" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Blaze Storm"
@@ -524,19 +475,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:burning_dash"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:burning_dash" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Burning Dash"
@@ -562,19 +506,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:fire_breath"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:fire_breath" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Fire Breath"
@@ -600,19 +537,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:fireball"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:fireball" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Fireball"
@@ -638,19 +568,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:firebolt"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:firebolt" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Firebolt"
@@ -676,19 +599,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:flaming_barrage"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:flaming_barrage" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Flaming Barrage"
@@ -714,19 +630,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:flaming_strike"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:flaming_strike" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Flaming Strike"
@@ -752,19 +661,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:heat_surge"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:heat_surge" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Heat Surge"
@@ -790,19 +692,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:magma_bomb"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:magma_bomb" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Magma Bomb"
@@ -828,19 +723,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:scorch"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:scorch" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Scorch"
@@ -866,19 +754,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:wall_of_fire"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:wall_of_fire" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Wall of Fire"
@@ -904,19 +785,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:acupuncture"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:acupuncture" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Acupuncture"
@@ -942,19 +816,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:blood_needles"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:blood_needles" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Blood Needles"
@@ -980,19 +847,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:blood_slash"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:blood_slash" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Blood Slash"
@@ -1018,19 +878,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:blood_step"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:blood_step" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Blood Step"
@@ -1056,19 +909,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:devour"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:devour" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Devour"
@@ -1094,19 +940,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:heartstop"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:heartstop" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Heartstop"
@@ -1132,19 +971,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:raise_dead"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:raise_dead" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Raise Dead"
@@ -1170,19 +1002,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:ray_of_siphoning"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:ray_of_siphoning" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Ray Of Siphoning"
@@ -1208,19 +1033,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:sacrifice"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:sacrifice" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Sacrifice"
@@ -1246,19 +1064,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:wither_skull"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:wither_skull" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Wither Skull"
@@ -1284,19 +1095,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:black_hole"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:black_hole" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Black Hole"
@@ -1329,19 +1133,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:counterspell"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:counterspell" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Counterspell"
@@ -1367,19 +1164,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:dragon_breath"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:dragon_breath" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Dragon Breath"
@@ -1405,19 +1195,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:echoing_strikes"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:echoing_strikes" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Echoing Strikes"
@@ -1443,19 +1226,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:evasion"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:evasion" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Evasion"
@@ -1481,19 +1257,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:magic_arrow"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:magic_arrow" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Magic Arrow"
@@ -1519,19 +1288,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:portal"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:portal" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Portal"
@@ -1557,19 +1319,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:recall"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:recall" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Recall"
@@ -1595,19 +1350,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:starfall"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:starfall" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Starfall"
@@ -1633,19 +1381,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:summon_ender_chest"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:summon_ender_chest" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Summon Ender Chest"
@@ -1671,19 +1412,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:teleport"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:teleport" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Teleport"
@@ -1709,19 +1443,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:magic_missile"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:magic_missile" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Magic Missile"
@@ -1747,19 +1474,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:arrow_volley"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:arrow_volley" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Arrow Volley"
@@ -1785,19 +1505,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:chain_creeper"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:chain_creeper" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Chain Creeper"
@@ -1823,19 +1536,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:fang_strike"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:fang_strike" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Fang Strike"
@@ -1861,19 +1567,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:fang_ward"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:fang_ward" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Fang Ward"
@@ -1899,19 +1598,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:firecracker"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:firecracker" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Firecracker"
@@ -1937,19 +1629,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:gust"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:gust" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Gust"
@@ -1975,19 +1660,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:invisibility"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:invisibility" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Invisibility"
@@ -2013,19 +1691,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:lob_creeper"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:lob_creeper" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Lob Creeper"
@@ -2051,19 +1722,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:shield"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:shield" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Shield"
@@ -2089,19 +1753,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:slow"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:slow" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Slow"
@@ -2127,19 +1784,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:spectral_hammer"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:spectral_hammer" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Spectral Hammer"
@@ -2165,19 +1815,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:summon_horse"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:summon_horse" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Summon Horse"
@@ -2203,19 +1846,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:summon_vex"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:summon_vex" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Summon Vex"
@@ -2241,19 +1877,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:wololo"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:wololo" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Wololo"
@@ -2279,19 +1908,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:angel_wing"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:angel_wing" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Angel Wing"
@@ -2317,19 +1939,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:blessing_of_life"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:blessing_of_life" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Blessing Of Life"
@@ -2355,19 +1970,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:divine_smite"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:divine_smite" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Divine Smite"
@@ -2393,19 +2001,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:fortify"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:fortify" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Fortify"
@@ -2431,19 +2032,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:greater_heal"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:greater_heal" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Greater Heal"
@@ -2469,19 +2063,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:guiding_bolt"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:guiding_bolt" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Guiding Bolt"
@@ -2507,19 +2094,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:haste"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:haste" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Haste"
@@ -2546,19 +2126,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:heal"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:heal" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Heal"
@@ -2584,19 +2157,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:healing_circle"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:healing_circle" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Healing Circle"
@@ -2622,19 +2188,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:wisp"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:wisp" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Wisp"
@@ -2660,19 +2219,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:cone_of_cold"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:cone_of_cold" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Cone Of Cold"
@@ -2698,19 +2250,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:frost_step"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:frost_step" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Frost Step"
@@ -2736,19 +2281,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:frostwave"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:frostwave" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Frostwave"
@@ -2774,19 +2312,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:ice_block"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:ice_block" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Ice Block"
@@ -2812,19 +2343,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:icicle"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:icicle" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Icicle"
@@ -2850,19 +2374,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:ray_of_frost"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:ray_of_frost" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Ray Of Frost"
@@ -2888,19 +2405,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:summon_polar_bear"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:summon_polar_bear" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Summon Polar Bear"
@@ -2926,19 +2436,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:ascension"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:ascension" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Ascension"
@@ -2964,19 +2467,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:ball_lightning"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:ball_lightning" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Ball Lightning"
@@ -3002,19 +2498,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:chain_lightning"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:chain_lightning" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Chain Lightning"
@@ -3040,19 +2529,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:charge"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:charge" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Charge"
@@ -3078,19 +2560,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:electrocute"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:electrocute" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Electrocute"
@@ -3116,19 +2591,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:lightning_bolt"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:lightning_bolt" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Lightning Bolt"
@@ -3154,19 +2622,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:lightning_lance"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:lightning_lance" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Lightning Lance"
@@ -3192,19 +2653,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:shockwave"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:shockwave" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Shockwave"
@@ -3230,19 +2684,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:thunderstorm"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:thunderstorm" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Thunderstorm"
@@ -3268,19 +2715,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:acid_orb"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:acid_orb" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Acid Spit"
@@ -3306,19 +2746,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:blight"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:blight" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Blight"
@@ -3344,19 +2777,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:earthquake"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:earthquake" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Earthquake"
@@ -3382,19 +2808,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:firefly_swarm"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:firefly_swarm" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Firefly Swarm"
@@ -3420,19 +2839,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:gluttony"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:gluttony" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Gluttony"
@@ -3458,19 +2870,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:oakskin"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:oakskin" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Oakskin"
@@ -3496,19 +2901,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:poison_arrow"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:poison_arrow" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Poison Arrow"
@@ -3534,19 +2932,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:poison_breath"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:poison_breath" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Poison Spray"
@@ -3572,19 +2963,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:poison_splash"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:poison_splash" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Poison Splash"
@@ -3610,19 +2994,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:root"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:root" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Root"
@@ -3648,19 +3025,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:spider_aspect"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:spider_aspect" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Aspect of the Spider"
@@ -3686,19 +3056,12 @@
 					id: "irons_spellbooks:scroll"
 					tag: {
 						ISB_Spells: {
-							data: [{
-								id: "irons_spellbooks:stomp"
-								index: 0
-								level: 1
-								locked: 1b
-							}]
-							maxSpells: 1
-							mustEquip: 0b
-							spellWheel: 0b
+							data: [{ id: "irons_spellbooks:stomp" }]
 						}
 					}
 				}
 				match_nbt: true
+				weak_nbt_match: true
 				type: "item"
 			}]
 			title: "Stomp"
@@ -3950,7 +3313,7 @@
 		{
 			description: [
 				"All basic &3Spell Books&r can be crafted from a combination of vanilla and arcane materials."
-				"Each futher tier crafted increases the slot count of the spell book and often comes with extra bonuses, increasing the power and quantity of spells it can contain."
+				"Each further tier crafted increases the slot count of the spell book and often comes with extra bonuses, increasing the power and quantity of spells it can contain."
 			]
 			icon: {
 				Count: 1
@@ -4078,7 +3441,7 @@
 			]
 			id: "658C312ACFA0115A"
 			shape: "diamond"
-			subtitle: "A book full of foundational illager magicl"
+			subtitle: "A book full of foundational illager magic"
 			tasks: [{
 				id: "6A72554F9681766E"
 				item: {
@@ -4274,7 +3637,7 @@
 		}
 		{
 			description: [
-				"Can be found sparsely in abadoned structures."
+				"Can be found sparsely in abandoned structures."
 				"Also drops from enemies who wield magic."
 			]
 			id: "639FF6600F71C061"

@@ -396,7 +396,7 @@
 				"Breaking grass or crops with a &aHoe&r will now break them in a 3x3 area."
 				"A &aDiamond Hoe&r will break a 5x5 area instead."
 				""
-				"You can add a &3Fortune enchantement&r to a &aHoe&r to get extra drops from grass and crops."
+				"You can add a &3Fortune enchantment&r to a &aHoe&r to get extra drops from grass and crops."
 			]
 			icon: {
 				Count: 1
