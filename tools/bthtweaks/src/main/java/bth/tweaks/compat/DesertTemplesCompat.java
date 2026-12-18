@@ -1,10 +1,9 @@
 package bth.tweaks.compat;
 
+import bth.tweaks.util.Pharaoh;
 import com.yungnickyoung.minecraft.betterdeserttemples.module.TagModule;
 import com.yungnickyoung.minecraft.betterdeserttemples.world.state.ITempleStateCacheProvider;
 import net.minecraft.core.BlockPos;
-import net.minecraft.nbt.CompoundTag;
-import net.minecraft.nbt.ListTag;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
@@ -12,8 +11,6 @@ import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.monster.Husk;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.level.levelgen.structure.StructureStart;
 import net.minecraftforge.event.entity.EntityLeaveLevelEvent;
 import org.apache.logging.log4j.LogManager;
@@ -29,8 +26,6 @@ import org.apache.logging.log4j.Logger;
  */
 public final class DesertTemplesCompat {
     private static final Logger LOG = LogManager.getLogger("BTH-Tweaks");
-    /** Skin texture of the pharaoh's head, the same check Better Desert Temples uses. */
-    private static final String PHARAOH_SKIN = "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTM1MGMwNDk5YTY4YmNkOWM3NWIyNWMxOTIzMTQzOWIxMDhkMDI3NTlmNDM1ZTMzZTRhZWU5ZWQxZGQyNDFhMiJ9fX0=";
 
     private DesertTemplesCompat() {}
 
@@ -39,7 +34,7 @@ public final class DesertTemplesCompat {
             return;
         }
         // Unloading and dimension changes keep the pharaoh; a normal death is handled by the mod.
-        if (husk.m_146911_() != Entity.RemovalReason.DISCARDED || husk.m_21224_() || !isPharaoh(husk)) {
+        if (husk.m_146911_() != Entity.RemovalReason.DISCARDED || husk.m_21224_() || !Pharaoh.is(husk)) {
             return;
         }
         BlockPos pos = husk.m_20183_();
@@ -59,26 +54,5 @@ public final class DesertTemplesCompat {
             }
         }
         LOG.info("Pharaoh at {} was removed without dying; cleared temple at {}", pos, templePos);
-    }
-
-    private static boolean isPharaoh(Husk husk) {
-        for (ItemStack stack : husk.m_6168_()) {
-            if (!stack.m_150930_(Items.f_42680_) || !stack.m_41782_()) {
-                continue;
-            }
-            CompoundTag tag = stack.m_41783_();
-            if (!tag.m_128425_("SkullOwner", 10)) {
-                continue;
-            }
-            CompoundTag owner = tag.m_128469_("SkullOwner");
-            if (!owner.m_128425_("Properties", 10)) {
-                continue;
-            }
-            ListTag textures = owner.m_128469_("Properties").m_128437_("textures", 10);
-            if (textures.size() == 1 && PHARAOH_SKIN.equals(textures.m_128728_(0).m_128461_("Value"))) {
-                return true;
-            }
-        }
-        return false;
     }
 }
