@@ -5163,6 +5163,11 @@ hash = "75ab4d10ec90e2eca6dec572cfc8b83ec436762d97c6d154c5ac3d50a3e2531a"
 metafile = true
 
 [[files]]
+file = "mods/icys-better-horses.pw.toml"
+hash = "953f3b80183a9e4e76cdc4b5cfc2e313da730d18cded4ead2a453366e766e174"
+metafile = true
+
+[[files]]
 file = "mods/idas.pw.toml"
 hash = "56e2d042f5d49a155e38b8d6a29cc621044c50fa82a4bd322396272c0deac223"
 metafile = true
@@ -5250,6 +5255,11 @@ metafile = true
 [[files]]
 file = "mods/inventory-hud-forge.pw.toml"
 hash = "9928c8f1f67cdc3ccdddef9fe63831a328b44dca1f6be9ebc086fc7d25747826"
+metafile = true
+
+[[files]]
+file = "mods/irons-artifice.pw.toml"
+hash = "1f2f021b7dde0819a894667fbbc66deb67beced042093878ed6aca969d2ea0ff"
 metafile = true
 
 [[files]]
@@ -5465,6 +5475,11 @@ metafile = true
 [[files]]
 file = "mods/modernfix.pw.toml"
 hash = "9e8fba78a17a6da29b34fd576270a305edf567a0b8de316e27d0157add52ac99"
+metafile = true
+
+[[files]]
+file = "mods/modonomicon.pw.toml"
+hash = "80124bd3e7bc9917e41ee22534baddfd0578f1cad90906e4c5f0c8966ce1367a"
 metafile = true
 
 [[files]]
