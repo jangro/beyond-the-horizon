@@ -350,7 +350,8 @@ def kubejs_errors():
 
 
 def install_options(keep=False, sound=False):
-    """Give the test instance the pack's default options.txt (as a new player gets), muted.
+    """Give the test instance the pack's default options.txt (as a new player gets), muted and
+    without pause on lost focus.
 
     Writing it ourselves (instead of letting the Default Options mod copy it) lets us force
     master volume to 0 so test launches don't make noise.
@@ -369,6 +370,9 @@ def install_options(keep=False, sound=False):
     if not sound:
         lines = [l for l in lines if not l.startswith("soundCategory_master:")]
         lines.append("soundCategory_master:0.0")
+    # Keep running when the window loses focus (switching to the terminal or editor mid-test).
+    lines = [l for l in lines if not l.startswith("pauseOnLostFocus:")]
+    lines.append("pauseOnLostFocus:false")
     with open(dst, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
     if not sound:
