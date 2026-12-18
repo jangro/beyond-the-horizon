@@ -1,6 +1,7 @@
 package bth.tweaks;
 
 import bth.tweaks.compat.AlexsCavesCompat;
+import bth.tweaks.compat.DesertTemplesCompat;
 import bth.tweaks.compat.NomadicTentsCompat;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.fml.ModList;
@@ -12,6 +13,9 @@ public class BthTweaks {
     public BthTweaks() {
         if (ModList.get().isLoaded("alexscaves")) {
             MinecraftForge.EVENT_BUS.addListener(AlexsCavesCompat::onLevelLoad);
+        }
+        if (ModList.get().isLoaded("betterdeserttemples")) {
+            MinecraftForge.EVENT_BUS.addListener(DesertTemplesCompat::onEntityLeave);
         }
         if (ModList.get().isLoaded("nomadictents")) {
             MinecraftForge.EVENT_BUS.addListener(NomadicTentsCompat::onPlayerTick);

@@ -26,6 +26,7 @@ CP="$CP:$(ls "$MODS_DIR"/alexscaves-*.jar | head -1)"
 CP="$CP:$(ls "$MODS_DIR"/sophisticatedcore-1.20.1-*.jar | head -1)"
 CP="$CP:$(ls "$MODS_DIR"/sol_valheim-*.jar | head -1)"
 CP="$CP:$(ls "$MODS_DIR"/barebackhorseriding-*.jar | head -1)"
+CP="$CP:$(ls "$MODS_DIR"/YungsBetterDesertTemples-*.jar | head -1)"
 rm -rf build && mkdir -p build/classes
 "$JAVA_HOME/bin/javac" --release 17 -proc:none -cp "$CP" -d build/classes $(find src/main/java -name '*.java')
 cp -R src/main/resources/. build/classes/
