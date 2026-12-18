@@ -3921,6 +3921,14 @@
 			y: 10.0d
 		}
 		{
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "bth:textures/gui/spell_icons/thunder_step.png"
+				}
+			}
+			icon_scale: 1.4d
 			id: "17FB40DFA15EF951"
 			shape: "square"
 			subtitle: "Teleport a short distance forward, creating a wake of lightning that damages creatures you teleport through."

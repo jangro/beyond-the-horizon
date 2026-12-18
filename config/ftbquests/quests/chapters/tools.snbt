@@ -1,0 +1,542 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tools"
+	group: "2A6C1D9E3B7F4058"
+	icon: "create:schematicannon"
+	id: "127EAC4E07401A36"
+	images: [
+		{ height: 1.0d, hover: ["Digging"], image: "minecraft:item/iron_pickaxe", rotation: 0.0d, width: 1.0d, x: 3.0d, y: 0.5d }
+		{ height: 1.0d, hover: ["Building"], image: "wands:item/diamond_wand", rotation: 0.0d, width: 1.0d, x: 10.5d, y: 0.5d }
+		{ height: 1.0d, hover: ["Farming"], image: "minecraft:item/wheat", rotation: 0.0d, width: 1.0d, x: 18.0d, y: 0.5d }
+		{ height: 1.0d, hover: ["Logistics"], image: "minecraft:item/hopper", rotation: 0.0d, width: 1.0d, x: 2.5d, y: 3.75d }
+		{ height: 1.0d, hover: ["Robots and Machines"], image: "pneumaticcraft:item/gps_tool", rotation: 0.0d, width: 1.0d, x: 9.0d, y: 3.75d }
+		{ height: 1.0d, hover: ["Handy Tools"], image: "create:item/wrench", rotation: 0.0d, width: 1.0d, x: 15.0d, y: 3.75d }
+	]
+	order_index: 2
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"A pickaxe, axe and shovel in one tool. It saves hotbar space when you explore."
+				""
+				"&7Any one of these completes the quest.&r"
+				""
+				"[\"\", {\"text\": \"Gold Gavel: the best early ore tool\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"65341B3DC4D8B7DD\"}}]"
+			]
+			icon: "easypaxellite:iron_paxel"
+			id: "7798D3150BFAAD32"
+			subtitle: "Easy Paxel"
+			tasks: [
+				{ id: "79EE5A6DEE4EA7EA", item: "easypaxellite:stone_paxel", optional_task: true, type: "item" }
+				{ id: "18E9B5356DFDDF16", item: "easypaxellite:iron_paxel", optional_task: true, type: "item" }
+				{ id: "4D25791E6265B11A", item: "easypaxellite:diamond_paxel", optional_task: true, type: "item" }
+			]
+			title: "Paxel"
+			x: 0.5d
+			y: 1.75d
+		}
+		{
+			description: ["Runs on diesel and digs a 3x3 area. Fit upgrades for faster digging, more fuel, and even Fortune. The &6Buzzsaw&r does the same for trees."]
+			icon: "immersiveengineering:drillhead_steel"
+			id: "367EA6EEB0208AA3"
+			subtitle: "Immersive Engineering"
+			tasks: [{ id: "567D8AE54670ED17", item: "immersiveengineering:drill", type: "item" }]
+			title: "Mining Drill"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			description: ["Runs on compressed air. Fit a drill bit and pick a dig mode to clear large areas fast."]
+			icon: "pneumaticcraft:jackhammer"
+			id: "06E1A7BBFC27464E"
+			subtitle: "PneumaticCraft"
+			tasks: [{ id: "29352CCB9311D3BF", item: "pneumaticcraft:jackhammer", type: "item" }]
+			title: "Pneumatic Jackhammer"
+			x: 2.5d
+			y: 1.75d
+		}
+		{
+			description: ["A rideable machine that bores tunnels for you."]
+			icon: "immersive_machinery:tunnel_digger"
+			id: "31C05B3BFC2B6AFB"
+			subtitle: "Immersive Machinery"
+			tasks: [{ id: "69A3C19FF0A2229E", item: "immersive_machinery:tunnel_digger", type: "item" }]
+			title: "Tunnel Digger"
+			x: 3.5d
+			y: 1.75d
+		}
+		{
+			description: [
+				"Feeds on mana and levels up as you use it. Each level mines a wider area. Its partner, the &6Terra Truncator&r, fells whole trees."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "botania:terra_pick"
+			id: "1D8616C6FB699A0C"
+			subtitle: "Botania"
+			tasks: [
+				{ id: "54DFDC3FBE4D0FBA", item: "botania:terra_pick", optional_task: true, type: "item" }
+				{ id: "17219E11B82CDFB9", item: "botania:terra_axe", optional_task: true, type: "item" }
+			]
+			title: "Terra Shatterer"
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			description: [
+				"Not only for building: put a pickaxe in the wand's inventory (open it with &6Y&r) and it mines a whole row, plane or vein at once. Bigger wands reach more blocks."
+				""
+				"&7Any one of these completes the quest.&r"
+				""
+				"[\"\", {\"text\": \"Building Wands in the Beyond the Horizon chapter\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"766D73E73DE21572\"}}]"
+			]
+			icon: "wands:iron_wand"
+			id: "14906F2AB2622821"
+			subtitle: "Building Wands"
+			tasks: [
+				{ id: "37BAFFC69C3599AB", item: "wands:stone_wand", optional_task: true, type: "item" }
+				{ id: "6C878AD77798EC94", item: "wands:iron_wand", optional_task: true, type: "item" }
+				{ id: "35DEDEC75C61C903", item: "wands:diamond_wand", optional_task: true, type: "item" }
+				{ id: "792351B0D77CF921", item: "wands:netherite_wand", optional_task: true, type: "item" }
+			]
+			title: "Building Wands"
+			x: 5.5d
+			y: 1.75d
+		}
+		{
+			description: [
+				"Place a row, a wall or a whole plane of blocks with one click. How many blocks at once depends on the wand: stone 16, iron 32, diamond 64, copper 128, netherite 256, and gold 512, though it wears out fast."
+				""
+				"&7Any one of these completes the quest.&r"
+				""
+				"[\"\", {\"text\": \"Building Wands in the Beyond the Horizon chapter\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"766D73E73DE21572\"}}]"
+			]
+			icon: "wands:diamond_wand"
+			id: "102F51D490FCEF6A"
+			subtitle: "Building Wands"
+			tasks: [
+				{ id: "6A7E1AE6A741ED76", item: "wands:stone_wand", optional_task: true, type: "item" }
+				{ id: "2275CF292A2C2D6D", item: "wands:iron_wand", optional_task: true, type: "item" }
+				{ id: "367EBCB04DF61853", item: "wands:diamond_wand", optional_task: true, type: "item" }
+				{ id: "57AE2054DEB6A815", item: "wands:netherite_wand", optional_task: true, type: "item" }
+			]
+			title: "Building Wands"
+			x: 8.0d
+			y: 1.75d
+		}
+		{
+			description: [
+				"&e• Trowel&r (Quark): places a random block from your hotbar, great for natural-looking walls."
+				"&e• Wand of Symmetry&r (Create): mirrors what you place."
+				"&e• Extendo Grip&r (Create): longer reach."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "quark:trowel"
+			id: "2199EC4F918BDF53"
+			subtitle: "Quark and Create"
+			tasks: [
+				{ id: "1C1B822C8C78A8DA", item: "quark:trowel", optional_task: true, type: "item" }
+				{ id: "153C9C99677A5D80", item: "create:wand_of_symmetry", optional_task: true, type: "item" }
+				{ id: "2676A01F27F3369B", item: "create:extendo_grip", optional_task: true, type: "item" }
+			]
+			title: "Better Building Tools"
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			description: [
+				"Gadgets use power to place, swap, copy and remove blocks in bulk:"
+				""
+				"&e• Building Gadget&r: places rows and walls."
+				"&e• Exchanging Gadget&r: swaps blocks."
+				"&e• Copy-Paste Gadget&r: copies a build and pastes it somewhere else."
+				"&e• Destruction Gadget&r: clears an area."
+				""
+				"In this pack they need a circuit board and a battery, from any tech mod."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "buildinggadgets2:gadget_building"
+			id: "41054F5857AF048B"
+			subtitle: "Building Gadgets 2"
+			tasks: [
+				{ id: "3580E1706460473F", item: "buildinggadgets2:gadget_building", optional_task: true, type: "item" }
+				{ id: "64DC8F46E17CDD60", item: "buildinggadgets2:gadget_exchanging", optional_task: true, type: "item" }
+				{ id: "34B2D6386E77A5E9", item: "buildinggadgets2:gadget_copy_paste", optional_task: true, type: "item" }
+				{ id: "4084EE4EFC12F0D8", item: "buildinggadgets2:gadget_destruction", optional_task: true, type: "item" }
+			]
+			title: "Building Gadgets"
+			x: 10.0d
+			y: 1.75d
+		}
+		{
+			description: [
+				"&e• Rod of the Shifting Crust&r: swaps blocks."
+				"&e• Worldshaper's Astrolabe&r: places a whole area at once."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "botania:astrolabe"
+			id: "32AB30A6EF6763E8"
+			subtitle: "Botania"
+			tasks: [
+				{ id: "4A1FF875A7E3B698", item: "botania:exchange_rod", optional_task: true, type: "item" }
+				{ id: "3EEF68502B5E259B", item: "botania:astrolabe", optional_task: true, type: "item" }
+			]
+			title: "Botania Rods"
+			x: 11.0d
+			y: 1.75d
+		}
+		{
+			description: [
+				"Create's &6Schematicannon&r builds whole structures for you:"
+				""
+				"&e1.&r Use the &6Schematic and Quill&r to mark two corners of a build and save it."
+				"&e2.&r Put an empty schematic in the &6Schematic Table&r and upload the file."
+				"&e3.&r Give the schematic to the cannon, line it up, and put chests with the blocks next to it. It uses &6gunpowder&r as fuel."
+				""
+				"It can also print schematic files you download, which you put in the &6schematics&r folder of your game."
+			]
+			icon: "create:schematicannon"
+			id: "6B3AE4CA7119FB0F"
+			shape: "hexagon"
+			subtitle: "Create"
+			tasks: [
+				{ id: "609A10155F9F725E", item: "create:schematic_and_quill", type: "item" }
+				{ id: "0475738ABD9A5744", item: "create:schematic_table", type: "item" }
+				{ id: "5BA0248BACCE3C1E", item: "create:schematicannon", type: "item" }
+			]
+			title: "Schematicannon"
+			x: 12.0d
+			y: 1.75d
+		}
+		{
+			description: [
+				"Found a colony with a &6Supply Camp&r or &6Supply Ship&r, then place a Town Hall. Citizens build, mine, chop, farm and much more."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "minecolonies:blockhuttownhall"
+			id: "3DDB0E8EC34244D1"
+			subtitle: "MineColonies"
+			tasks: [
+				{ id: "50E0915F37783AFC", item: "minecolonies:supplycampdeployer", optional_task: true, type: "item" }
+				{ id: "1F7C7C6DD9DDE454", item: "minecolonies:supplychestdeployer", optional_task: true, type: "item" }
+			]
+			title: "MineColonies"
+			x: 13.0d
+			y: 1.75d
+		}
+		{
+			description: [
+				"Put a &6Mechanical Harvester&r or &6Plough&r on a moving contraption to harvest and till as it travels. A &6Mechanical Saw&r makes a tree farm."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "create:mechanical_harvester"
+			id: "7D3DD74906B2D501"
+			subtitle: "Create"
+			tasks: [
+				{ id: "145BD7766FF97295", item: "create:mechanical_harvester", optional_task: true, type: "item" }
+				{ id: "03B1D3C600079211", item: "create:mechanical_plough", optional_task: true, type: "item" }
+				{ id: "393A65A550BFF39D", item: "create:mechanical_saw", optional_task: true, type: "item" }
+			]
+			title: "Create Farming"
+			x: 15.5d
+			y: 1.75d
+		}
+		{
+			description: ["Grows crops, flowers and more in a single block. Give it power and water."]
+			icon: "immersiveengineering:cloche"
+			id: "743B20893EA4AC6B"
+			subtitle: "Immersive Engineering"
+			tasks: [{ id: "3F5920261466667D", item: "immersiveengineering:cloche", type: "item" }]
+			title: "Garden Cloche"
+			x: 16.5d
+			y: 1.75d
+		}
+		{
+			description: [
+				"Tame a rat and give it an upgrade to put it to work: farm, chop trees, fish, mine with a &6Quarry&r upgrade, or craft."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "rats:rat_upgrade_basic"
+			id: "1A1D1A56605BFA43"
+			subtitle: "Rats"
+			tasks: [
+				{ id: "2CD8AAD664730C76", item: "rats:rat_upgrade_farmer", optional_task: true, type: "item" }
+				{ id: "244A10030287EB2F", item: "rats:rat_upgrade_lumberjack", optional_task: true, type: "item" }
+				{ id: "1E69C374179BD4A1", item: "rats:rat_upgrade_fisherman", optional_task: true, type: "item" }
+				{ id: "3CD2DA2A4C563418", item: "rats:rat_upgrade_quarry", optional_task: true, type: "item" }
+				{ id: "4DC86D7EBAADCB0A", item: "rats:rat_upgrade_crafting", optional_task: true, type: "item" }
+			]
+			title: "Working Rats"
+			x: 17.5d
+			y: 1.75d
+		}
+		{
+			description: [
+				"&e• Whirlisprig&r: makes nearby plants grow."
+				"&e• Drygmy&r: collects mob drops without killing anything."
+				"&e• Amethyst Golem&r: harvests amethyst for you."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "ars_nouveau:whirlisprig_charm"
+			id: "1E8D5E4085FB4420"
+			subtitle: "Ars Nouveau"
+			tasks: [
+				{ id: "0B87E79BE2B4F6F6", item: "ars_nouveau:whirlisprig_charm", optional_task: true, type: "item" }
+				{ id: "463EB746706F2EC6", item: "ars_nouveau:drygmy_charm", optional_task: true, type: "item" }
+				{ id: "4EC4D161D88A9888", item: "ars_nouveau:amethyst_golem_charm", optional_task: true, type: "item" }
+			]
+			title: "Garden Spirits"
+			x: 18.5d
+			y: 1.75d
+		}
+		{
+			description: ["Feed a &6Data Model&r in a &6Deep Learner&r by killing mobs. Then put it in a &6Simulation Chamber&r to make mob drops without killing anything."]
+			icon: "hostilenetworks:sim_chamber"
+			id: "17E21643E39BAA67"
+			subtitle: "Hostile Neural Networks"
+			tasks: [
+				{ id: "730382E8AE4FCCC5", item: "hostilenetworks:deep_learner", type: "item" }
+				{ id: "4AE4812321C7082A", item: "hostilenetworks:sim_chamber", type: "item" }
+			]
+			title: "Hostile Neural Networks"
+			x: 19.5d
+			y: 1.75d
+		}
+		{
+			description: ["Tow a &6Fishing Barge&r behind a tug and it fishes as it goes."]
+			icon: "littlelogistics:fishing_barge"
+			id: "715B2FA3E15BBCE4"
+			subtitle: "Little Logistics"
+			tasks: [{ id: "3AF4D122E7FA147D", item: "littlelogistics:fishing_barge", type: "item" }]
+			title: "Fishing Barge"
+			x: 20.5d
+			y: 1.75d
+		}
+		{
+			description: [
+				"A &6Starbuncle&r carries items from one chest to another. Wixies craft and brew for you. With Starbunclemania they carry fluids and power too."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "ars_nouveau:starbuncle_charm"
+			id: "45A445726211590C"
+			subtitle: "Ars Nouveau"
+			tasks: [
+				{ id: "7515E0DA17B3838C", item: "ars_nouveau:starbuncle_charm", optional_task: true, type: "item" }
+				{ id: "26E4C9C8364F665F", item: "ars_nouveau:wixie_charm", optional_task: true, type: "item" }
+			]
+			title: "Starbuncles"
+			x: 0.5d
+			y: 5.0d
+		}
+		{
+			description: ["A router takes modules that break, place, pull, push or use items. A compact way to automate one block at a time."]
+			icon: "modularrouters:modular_router"
+			id: "33C0BDB57A76816C"
+			subtitle: "Modular Routers"
+			tasks: [{ id: "6B09FD893CB3B727", item: "modularrouters:modular_router", type: "item" }]
+			title: "Modular Routers"
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			description: [
+				"Set a route for &6tugs&r and &6barges&r or a &6locomotive&r and they carry cargo between docks on their own."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "littlelogistics:tug"
+			id: "6CFFFBBA49DCBDF7"
+			subtitle: "Little Logistics"
+			tasks: [
+				{ id: "58EC3273B7A53C23", item: "littlelogistics:tug", optional_task: true, type: "item" }
+				{ id: "427312DD87707686", item: "littlelogistics:energy_tug", optional_task: true, type: "item" }
+				{ id: "122A9BD400F3E6DD", item: "littlelogistics:steam_locomotive", optional_task: true, type: "item" }
+			]
+			title: "Little Logistics"
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			description: ["Reach your ME storage from anywhere in range."]
+			icon: "ae2:wireless_terminal"
+			id: "242A773109F69743"
+			subtitle: "Applied Energistics 2"
+			tasks: [{ id: "4F74D1F19EA3E625", item: "ae2:wireless_terminal", type: "item" }]
+			title: "Wireless Terminal"
+			x: 3.5d
+			y: 5.0d
+		}
+		{
+			description: [
+				"&e• Electromagnet&r: pulls nearby items to you."
+				"&e• Magnet Upgrade&r: your backpack picks up items for you."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "enderio:electromagnet"
+			id: "7A92C4A964878031"
+			subtitle: "Ender IO and Sophisticated Backpacks"
+			tasks: [
+				{ id: "01EED96C7EF99CB4", item: "enderio:electromagnet", optional_task: true, type: "item" }
+				{ id: "561C18C51ACF22AC", item: "sophisticatedbackpacks:magnet_upgrade", optional_task: true, type: "item" }
+			]
+			title: "Item Magnets"
+			x: 4.5d
+			y: 5.0d
+		}
+		{
+			description: [
+				"Put &6Mechanical Drills&r on a moving contraption and it mines as it travels. A &6Deployer&r uses an item like a player would, for automatic crafting and placing."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "create:mechanical_drill"
+			id: "1BC73712644FA292"
+			subtitle: "Create"
+			tasks: [
+				{ id: "6C6FF36DF7554C14", item: "create:mechanical_drill", optional_task: true, type: "item" }
+				{ id: "74F2B34ACF0C47D0", item: "create:deployer", optional_task: true, type: "item" }
+			]
+			title: "Create Contraptions"
+			x: 7.0d
+			y: 5.0d
+		}
+		{
+			description: [
+				"These drones come pre-programmed, so just place them:"
+				""
+				"&e• Harvesting Drone&r: harvests crops."
+				"&e• Collector Drone&r: picks up items."
+				"&e• Guard Drone&r: attacks mobs."
+				"&e• Logistics Drone&r: moves items."
+				""
+				"Drones run on compressed air. Build a &6Charging Station&r to top them up."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "pneumaticcraft:harvesting_drone"
+			id: "11E00B788B81F6E1"
+			subtitle: "PneumaticCraft"
+			tasks: [
+				{ id: "373BF53DCC3C7D36", item: "pneumaticcraft:harvesting_drone", optional_task: true, type: "item" }
+				{ id: "5FA7341F7A607646", item: "pneumaticcraft:collector_drone", optional_task: true, type: "item" }
+				{ id: "4AFE9063082470E2", item: "pneumaticcraft:guard_drone", optional_task: true, type: "item" }
+				{ id: "47C34A354F4DC332", item: "pneumaticcraft:logistics_drone", optional_task: true, type: "item" }
+			]
+			title: "Preset Drones"
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			description: [
+				"Put a &6Drone&r in the &6Programmer&r and connect puzzle pieces into a program."
+				""
+				"Drones can dig out areas, place blocks, run farms, move items and fluids between inventories, craft, fight, and even carry mobs. Use the &6GPS Tool&r to mark the area they work in."
+				""
+				"[\"\", {\"text\": \"NanoBot Soda needs a drone too\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3CB69970CEC8282E\"}}]"
+			]
+			icon: "pneumaticcraft:drone"
+			id: "2A2693F1C5CD216F"
+			shape: "hexagon"
+			subtitle: "PneumaticCraft"
+			tasks: [
+				{ id: "0D06C16E5DCC2816", item: "pneumaticcraft:programmer", type: "item" }
+				{ id: "54A779B4F900932C", item: "pneumaticcraft:drone", type: "item" }
+				{ id: "24E2189B9D84EA05", item: "pneumaticcraft:gps_tool", type: "item" }
+			]
+			title: "Programmable Drones"
+			x: 9.0d
+			y: 5.0d
+		}
+		{
+			description: ["Runs a drone program from a block, so you don't need a flying drone."]
+			icon: "pneumaticcraft:programmable_controller"
+			id: "5A95195994FC0A4E"
+			subtitle: "PneumaticCraft"
+			tasks: [{ id: "242D32610CAD177E", item: "pneumaticcraft:programmable_controller", type: "item" }]
+			title: "Programmable Controller"
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			description: [
+				"Little robots you program in Lua. Give one a pickaxe and it mines for you, or a hoe and it farms."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "computercraft:turtle_normal"
+			id: "3CCF6AD6F34D7D58"
+			subtitle: "CC: Tweaked"
+			tasks: [
+				{ id: "38B9A19D43610484", item: "computercraft:turtle_normal", optional_task: true, type: "item" }
+				{ id: "1F0E3385B0EE2986", item: "computercraft:turtle_advanced", optional_task: true, type: "item" }
+			]
+			title: "Turtles"
+			x: 11.0d
+			y: 5.0d
+		}
+		{
+			description: [
+				"Rotate and pick up machines. Each mod's own wrench has its own tricks."
+				""
+				"&7Any one of these completes the quest.&r"
+				""
+				"[\"\", {\"text\": \"Packing Tape: move chests and spawners\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"19E1A8F8627204A8\"}}]"
+			]
+			icon: "create:wrench"
+			id: "6B9773E4FEA01608"
+			subtitle: "Many mods"
+			tasks: [
+				{ id: "10CF5CC59A9AD36C", item: "create:wrench", optional_task: true, type: "item" }
+				{ id: "07F479913CB3F7CB", item: "pneumaticcraft:pneumatic_wrench", optional_task: true, type: "item" }
+				{ id: "31B707FFCE6E8F12", item: "enderio:yeta_wrench", optional_task: true, type: "item" }
+				{ id: "0A60077435DDD889", item: "supplementaries:wrench", optional_task: true, type: "item" }
+			]
+			title: "Wrenches"
+			x: 13.5d
+			y: 5.0d
+		}
+		{
+			description: ["See machine stats, like speed and stress, by looking at them."]
+			icon: "create:goggles"
+			id: "784E4A1EB33E3E29"
+			subtitle: "Create"
+			tasks: [{ id: "7EB697B377553526", item: "create:goggles", type: "item" }]
+			title: "Engineer's Goggles"
+			x: 14.5d
+			y: 5.0d
+		}
+		{
+			description: ["Teleport a short distance in the direction you're looking."]
+			icon: "enderio:staff_of_travelling"
+			id: "32673720A4F9F748"
+			subtitle: "Ender IO"
+			tasks: [{ id: "696934C6D12BCC2E", item: "enderio:staff_of_travelling", type: "item" }]
+			title: "Staff of Travelling"
+			x: 15.5d
+			y: 5.0d
+		}
+		{
+			description: ["Holds lots of seeds in a single inventory slot."]
+			icon: "quark:seed_pouch"
+			id: "3D498654D101DF1F"
+			subtitle: "Quark"
+			tasks: [{ id: "24D931ED9C46E05B", item: "quark:seed_pouch", type: "item" }]
+			title: "Seed Pouch"
+			x: 16.5d
+			y: 5.0d
+		}
+	]
+	subtitle: ["Mining, building and automation: let machines do the work."]
+	title: "Tools"
+}

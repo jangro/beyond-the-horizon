@@ -376,7 +376,11 @@ hash = "7100a5d755f5bdd452d3cb2f585080fa575c2c8cc93ea08a7f39f0c29912df42"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "fad302127cd549db2ec8021073f2fde3d1a707bc700027b460e9f9030143b18b"
+hash = "17cc154c7327fda4a47f1aac2b2a31e875e898c3f8bd3ef85a6fbe37dfa81e02"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/armor.snbt"
+hash = "ffda4fab8753cb4ece05f3c0055898b20ba254f64f475b866a25bd8bbed05a86"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/beyond_the_horizon.snbt"
@@ -416,11 +420,11 @@ hash = "bb2db0f4fae96e10b789751ae800d3052d5f0288f7ef85d6f5ba5966b01d5c6f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/irons_spells.snbt"
-hash = "5135e02a371a28291a13dab7db54e0c869920ee26708f3eb52dba0ec8d5e8272"
+hash = "f3ae0016929b8a7f55083ff88ecf3ff090730a5e793058f20d69b7cdba616287"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/journey.snbt"
-hash = "c91b6e7a383893ac28004b7bbe98c1036c351efe1af05685e662692886a7734b"
+hash = "6322cc07b5415c6da12b13635c95b9a702e10814d8cd8435aac5003a2cb48ac7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/power_generation.snbt"
@@ -455,8 +459,16 @@ file = "config/ftbquests/quests/chapters/the_nether.snbt"
 hash = "c910e66e3d5b797d27f83cd03da32948469746decfc95e5426ac09743c9b9c78"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/tools.snbt"
+hash = "9e347742d7a8315e442a407872a412120edef2305caeac60d2104232f5a5b808"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/travelling.snbt"
 hash = "c7c483f6cb42c6d1354ff58dedd4a8d46cb3e7fe83c57001ad2992804fe726b1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/weapons.snbt"
+hash = "9ef1f74d67af721e53ebd0c954cd0ad33395eef6035d641c73a9e9c4d296322b"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -789,6 +801,10 @@ hash = "2e1985168f7f2161a6feeb604510f5f2a25930cb997ff2942dbc0764b31d6b63"
 [[files]]
 file = "kubejs/assets/bth/textures/gui/spell_icons/terminus_space_fold.png"
 hash = "5aa90e70e791c4c64b0d1942814f13b7034269ab0fc1449ff97c767e228e68a6"
+
+[[files]]
+file = "kubejs/assets/bth/textures/gui/spell_icons/thunder_step.png"
+hash = "9b16ce9fc2c88d6476650f999362cbbaa868cdab1147ab6a2f8a8baa6c52dd2c"
 
 [[files]]
 file = "kubejs/assets/bth/textures/item/adventurers_spell_book.png"
