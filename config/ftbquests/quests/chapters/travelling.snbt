@@ -5,7 +5,7 @@
 	group: ""
 	icon: "minecraft:saddle"
 	id: "1DDDAA6ED02DF8AB"
-	order_index: 2
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
@@ -1082,7 +1082,7 @@
 			y: -11.5d
 		}
 		{
-			description: ["See the chapter &6Trails to Riches&r for map trails that will guide you through a series of structures, with increasing reward and risk."]
+			description: ["See the &6Trails to Riches&r chapters: map trails that lead you through a series of structures in the Overworld, the Nether and the Aether, with more risk and better loot at every step."]
 			icon: "minecraft:diamond_block"
 			id: "7A8D1DF8EC63010F"
 			subtitle: "A map trail to guide you."

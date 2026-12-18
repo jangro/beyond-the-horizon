@@ -9,66 +9,111 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["55305547991B1D32"]
-			id: "7B219A567F89839E"
-			subtitle: "Loot the crypt for maps to Ruins. The more the better."
-			tasks: [{
-				icon: "graveyard:leaning_skeleton"
-				id: "456AC44C4E2CE5C9"
-				structure: "graveyard:crypt"
-				title: "Visit a Crypt"
-				type: "structure"
-			}]
-			x: 2.0d
-			y: -1.5d
-		}
-		{
 			description: [
-				"Complete this quest by finding the hidden map in a dead tree."
+				"Dead trees grow in &8dark forests&r, deep dark forests and ice marshes, hung with skeletons."
 				""
-				"Dead trees are usually found in spooky places."
+				"Every urn here holds a map to a &6Crypt&r."
+				""
+				"At night the &5Nameless Hanged&r trades under the tree. He sells the middle piece of the bone staff for 64 &5Corruption&r."
+				""
+				"The map is a &6Cartographer's Quill&r: use it and it searches for the nearest unexplored target in the dimension you're in, then turns into a map."
 			]
 			icon: "minecraft:dead_bush"
 			id: "55305547991B1D32"
-			subtitle: "Find the map that will take you to the next step of your journey."
-			tasks: [{
-				id: "4617E50A326F0CC6"
-				structure: "graveyard:dead_tree"
-				title: "Visit a Dead Tree"
-				type: "structure"
-			}]
+			subtitle: "Where the trail begins"
+			tasks: [{ id: "4617E50A326F0CC6", structure: "graveyard:dead_tree", title: "Visit a Dead Tree", type: "structure" }]
 			title: "Visit a Dead Tree"
 			x: 0.0d
-			y: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55305547991B1D32"]
+			description: [
+				"Crypts lie &6underground&r, around Y -10. &cAcolytes&r and corrupted illagers guard them, with spawners in several rooms."
+				""
+				"Loot the sarcophagi and urns: dark iron, netherite, enchanted golden apples and totems of undying."
+				""
+				"A few chests hold a map to the &6Ruins&r, so search them all. Ruins maps can also be fished up."
+			]
+			icon: "graveyard:dark_iron_ingot"
+			id: "7B219A567F89839E"
+			subtitle: "Into darkness"
+			tasks: [{ icon: "graveyard:leaning_skeleton", id: "456AC44C4E2CE5C9", structure: "graveyard:crypt", title: "Visit a Crypt", type: "structure" }]
+			title: "Visit a Crypt"
+			x: 2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7B219A567F89839E"]
-			description: ["There are 3 types of ruins, each type contain 1 part of a 3-part item required to awaken the Corrupted Champion."]
+			description: [
+				"Ruins stand in dark forests, deep dark forests and shrublands. There are &6three kinds&r, and each holds one piece of the &5Ominous Bone Staff&r: upper, middle or lower."
+				""
+				"Skeleton creepers, revenants and ghouls haunt them. One of the ruins has a journal that tells the Corrupted Champion's story."
+			]
+			icon: "graveyard:upper_bone_staff"
 			id: "5D1DD8AFBFDEEB84"
-			subtitle: "Find 3 unique items in 3 different ruins, and a map to the Lich Prison."
-			tasks: [{
-				icon: "graveyard:lower_bone_staff"
-				id: "1484C928D824E54C"
-				structure: "graveyard:ruins"
-				title: "Visit Ruins"
-				type: "structure"
-			}]
+			subtitle: "Three ruins, three pieces"
+			tasks: [{ icon: "graveyard:lower_bone_staff", id: "1484C928D824E54C", structure: "graveyard:ruins", title: "Visit Ruins", type: "structure" }]
+			title: "Visit Ruins"
 			x: 4.0d
-			y: -1.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5D1DD8AFBFDEEB84"]
+			description: ["The Corrupted Champion is bound to an altar on an island in &bdeep and frozen oceans&r. Find one and get ready."]
+			icon: "graveyard:altar"
 			id: "520D7CBB244ED1A1"
-			subtitle: "Prepare to meet the Corrupted Champion."
-			tasks: [{
-				icon: "graveyard:middle_bone_staff"
-				id: "16C01CF427F20D0B"
-				structure: "graveyard:lich_prison"
-				title: "Visit a Lich Prison"
-				type: "structure"
-			}]
+			subtitle: "The Cursed Island"
+			tasks: [{ icon: "graveyard:middle_bone_staff", id: "16C01CF427F20D0B", structure: "graveyard:lich_prison", title: "Visit a Lich Prison", type: "structure" }]
+			title: "Visit a Lich Prison"
 			x: 6.0d
-			y: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D1DD8AFBFDEEB84"]
+			description: ["Collect all three pieces of the bone staff from the three kinds of ruins."]
+			icon: "graveyard:middle_bone_staff"
+			id: "1404EF4B79822598"
+			subtitle: "The Ominous Bone Staff"
+			tasks: [
+				{ id: "7D94D5718F6F1C7D", item: "graveyard:upper_bone_staff", type: "item" }
+				{ id: "7FACD0669BFBA5A4", item: "graveyard:middle_bone_staff", type: "item" }
+				{ id: "29F79F4B1C3ECD20", item: "graveyard:lower_bone_staff", type: "item" }
+			]
+			title: "Broken Parts"
+			x: 4.0d
+			y: -1.75d
+		}
+		{
+			dependencies: ["5D1DD8AFBFDEEB84"]
+			description: ["Craft a &aBone Dagger&r and collect blood from villagers with an empty glass bottle."]
+			id: "3FE31FF174F08B7E"
+			subtitle: "A Vial of Blood"
+			tasks: [{ id: "416B0426F3353389", item: "graveyard:vial_of_blood", type: "item" }]
+			title: "Blood Donation"
+			x: 4.0d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"520D7CBB244ED1A1"
+				"1404EF4B79822598"
+				"3FE31FF174F08B7E"
+			]
+			description: [
+				"Stack the three pieces on the altar, &6lower, middle, upper&r. Then use the Vial of Blood on it &6at night&r."
+				""
+				"The Corrupted Champion fights in three forms and summons corpses to help it. Defeat it for one of five &5bone staffs&r."
+			]
+			icon: "graveyard:white_bone_staff"
+			id: "3195F46BD73F7ED0"
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "The final destination"
+			tasks: [{ entity: "graveyard:lich", icon: "graveyard:white_bone_staff", id: "65E318722F94A110", title: "Defeat the Corrupted Champion", type: "kill", value: 1L }]
+			title: "The Corrupted Champion"
+			x: 8.0d
+			y: 0.0d
 		}
 	]
 	title: "The Graveyard"

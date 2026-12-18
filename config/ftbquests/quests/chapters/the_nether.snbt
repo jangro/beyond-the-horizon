@@ -9,65 +9,102 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["062B44EFDC2D75B5"]
-			description: ["Complete this quest by finding a map located somewhere in the fortress."]
-			icon: "minecraft:chiseled_nether_bricks"
-			id: "11B185141811BBD6"
-			subtitle: "Find the map that will take you to the next step of your journey."
-			tasks: [{
-				id: "650AF41D05E55935"
-				structure: "betterfortresses:fortress"
-				title: "Visit a Nether Fortress"
-				type: "structure"
-			}]
-			title: "Visit a Nether Fortress"
+			description: [
+				"A ruined battlefield on the &aplains, savannas and birch forests&r of the Overworld, where the Aether and the Nether once fought. Watch the armor piles: &cKeepers&r rise from them."
+				""
+				"The &ccrimson chest&r on the Nether side holds the map to a &6Nether Fortress&r, Nether weapons, wither armor and fire scrolls."
+				""
+				"Battle Ground maps are fished up and found in chests in many structures."
+				""
+				"The map is a &6Cartographer's Quill&r: use it and it searches for the nearest unexplored target in the dimension you're in, then turns into a map."
+			]
+			icon: "minecraft:wither_skeleton_skull"
+			id: "062B44EFDC2D75B5"
+			subtitle: "Where the trail begins"
+			tasks: [{ id: "028ED0BB9046B026", structure: "bth_structures:battle_grounds", title: "Visit a Battle Ground", type: "structure" }]
+			title: "Visit a Battle Ground"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["11B185141811BBD6"]
-			description: ["It is said that the piglin farmer travelled far and wide to sell their crops. Sounds like they might have a map..."]
-			icon: "minecraft:piglin_head"
-			id: "0B6F04E705B70A42"
-			subtitle: "Find the map that will take you to the next step of your journey."
-			tasks: [{
-				id: "131C662A3E52E0DB"
-				structure: "incendium:piglin_village"
-				title: "Visit a Piglin Village"
-				type: "structure"
-			}]
-			title: "Visit a Piglin Village"
+			dependencies: ["062B44EFDC2D75B5"]
+			description: [
+				"Use the map &6in the Nether&r. Quill maps only search the dimension you're in."
+				""
+				"Fortresses are full of blazes, wither skeletons and magma cubes. Their chests can hold a map to a &6Piglin Village&r."
+			]
+			icon: "minecraft:chiseled_nether_bricks"
+			id: "11B185141811BBD6"
+			subtitle: "Blazes and bones"
+			tasks: [{ id: "650AF41D05E55935", structure: "betterfortresses:fortress", title: "Visit a Nether Fortress", type: "structure" }]
+			title: "Visit a Nether Fortress"
 			x: 2.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["0B6F04E705B70A42"]
-			id: "41C9B057A17A202A"
-			subtitle: "The final destination."
-			tasks: [{
-				icon: "minecraft:gold_block"
-				id: "4DB559D0231F6824"
-				structure: "incendium:forbidden_castle"
-				title: "Visit a Forbidden Castle"
-				type: "structure"
-			}]
+			dependencies: ["11B185141811BBD6"]
+			description: [
+				"It is said that the piglin farmer travelled far and wide to sell their crops. Sounds like they might have a map..."
+				""
+				"Piglin villages hide in &ccrimson&r and &3warped&r forests, guarded by piglins and hoglins. Search the &6farmer's houses&r first; other chests can have the &6Forbidden Castle&r map too."
+			]
+			icon: "minecraft:piglin_head"
+			id: "0B6F04E705B70A42"
+			subtitle: "Crimson and warped forests"
+			tasks: [{ id: "131C662A3E52E0DB", structure: "incendium:piglin_village", title: "Visit a Piglin Village", type: "structure" }]
+			title: "Visit a Piglin Village"
 			x: 4.0d
 			y: 0.0d
 		}
 		{
-			description: ["The battle between the Aether and the Nether took place in the overworld."]
-			icon: "minecraft:wither_skeleton_skull"
-			id: "062B44EFDC2D75B5"
-			subtitle: "Find the map that will take you to the next step of your journey."
-			tasks: [{
-				id: "028ED0BB9046B026"
-				structure: "bth_structures:battle_grounds"
-				title: "Visit a Battle Ground"
-				type: "structure"
-			}]
-			title: "Visit a Battle Ground"
-			x: -2.0d
+			dependencies: ["0B6F04E705B70A42"]
+			description: [
+				"The Forbidden Castle rises from the &7Ash Barrens&r. Piglin knights, sentries, scouts, archers, pyros and alchemists defend it, with hoglins and blazes at their side."
+				""
+				"Its many chests hold the best loot of the trail, and with luck the &6Cursed Eye&r, one of the eyes for the End portal."
+			]
+			icon: "minecraft:gilded_blackstone"
+			id: "41C9B057A17A202A"
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "The final destination"
+			tasks: [{ icon: "minecraft:gold_block", id: "4DB559D0231F6824", structure: "incendium:forbidden_castle", title: "Visit a Forbidden Castle", type: "structure" }]
+			title: "Visit a Forbidden Castle"
+			x: 6.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["062B44EFDC2D75B5"]
+			description: ["Legend says a demon lost the &6Nether Eye&r in the battle between the Aether and the Nether. Check the crimson chest."]
+			id: "68DBEA9875088A64"
+			optional: true
+			subtitle: "Lost in battle"
+			tasks: [{ id: "1D8985A74664B45F", item: "endrem:nether_eye", type: "item" }]
+			title: "The Nether Eye"
+			x: 0.0d
+			y: -1.75d
+		}
+		{
+			dependencies: ["0B6F04E705B70A42"]
+			description: ["Open a chest or barrel in a Piglin Village."]
+			id: "733F0A94F4BE4861"
+			optional: true
+			subtitle: "Help yourself"
+			tasks: [{ advancement: "incendium:misc/loot_piglin_village", criterion: "", icon: "minecraft:barrel", id: "277D91B3BEC43D2D", title: "Loot a Piglin Village", type: "advancement" }]
+			title: "Piglin Pillage"
+			x: 4.0d
+			y: -1.75d
+		}
+		{
+			dependencies: ["41C9B057A17A202A"]
+			description: ["Some chests in the Forbidden Castle hold the &6Cursed Eye&r."]
+			id: "1D9903251E535113"
+			optional: true
+			subtitle: "Hidden in the castle"
+			tasks: [{ id: "4B7BB3F95C554A3C", item: "endrem:cursed_eye", type: "item" }]
+			title: "The Cursed Eye"
+			x: 6.0d
+			y: -1.75d
 		}
 	]
 	title: "The Nether"

@@ -9,52 +9,98 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["Complete this quest by finding a map in a Stray Tower. Stray Towers are common on the surface of cold, snowy mountains."]
+			description: [
+				"Stray Towers stand on &bcold, snowy mountains&r. Strays spawn at the top, and skeletons, a witch and a captive villager share the basement."
+				""
+				"A chest in the basement holds a map to a &6Laboratory&r. Igloo basements can hold the same map."
+				""
+				"The map is a &6Cartographer's Quill&r: use it and it searches for the nearest unexplored target in the dimension you're in, then turns into a map."
+			]
 			icon: "minecraft:stone_bricks"
 			id: "52A07FFF5ED748B6"
-			subtitle: "Find the map that will take you to the next step of your journey."
-			tasks: [{
-				icon: "minecraft:map"
-				id: "3E914C30AD2272AD"
-				structure: "eidolon:stray_tower"
-				title: "Visit a Stray Tower"
-				type: "structure"
-			}]
+			subtitle: "Where the trail begins"
+			tasks: [{ icon: "minecraft:map", id: "3E914C30AD2272AD", structure: "eidolon:stray_tower", title: "Visit a Stray Tower", type: "structure" }]
 			title: "Visit a Stray Tower"
-			x: 2.0d
-			y: 1.0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["52A07FFF5ED748B6"]
-			description: ["Complete this quest by finding a map in a laboratory."]
+			description: [
+				"A small laboratory buried &6just under the surface&r in spooky and underground biomes. A zombie spawner and a &cZombie Brute&r guard it."
+				""
+				"The lab's own chest has the map to a &6Catacomb&r, along with Eidolon trinkets: basic rings, amulets and belts, soul shards and pewter."
+			]
 			icon: "eidolon:research_table"
 			id: "665E625FC7E400D1"
-			subtitle: "Find the map that will take you to the next step of your journey."
-			tasks: [{
-				id: "480DBAE9540D6563"
-				structure: "eidolon:lab"
-				title: "Visit a Laboratory"
-				type: "structure"
-			}]
+			subtitle: "A necromancer's workshop"
+			tasks: [{ id: "480DBAE9540D6563", structure: "eidolon:lab", title: "Visit a Laboratory", type: "structure" }]
 			title: "Visit a Laboratory"
-			x: 4.0d
-			y: 1.0d
+			x: 2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["665E625FC7E400D1"]
+			description: [
+				"Deep underground at about &6Y 0&r lies the Catacomb, the end of the trail."
+				""
+				"&cGiant Skeletons&r roam its halls and spawners keep the dead coming. A &cNecromancer&r waits in the lab room."
+				""
+				"The coffins hold the riches: &bdiamonds&r, &5Shadow Gems&r, &6arcane gold&r and death essence."
+			]
 			icon: "eidolon:crucible"
 			id: "3E1C06F05D5A2ACC"
-			subtitle: "The final destination."
-			tasks: [{
-				icon: "minecraft:map"
-				id: "39768926EE5E9BD9"
-				structure: "eidolon:catacomb"
-				title: "Visit a Catacomb"
-				type: "structure"
-			}]
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "The final destination"
+			tasks: [{ icon: "minecraft:map", id: "39768926EE5E9BD9", structure: "eidolon:catacomb", title: "Visit a Catacomb", type: "structure" }]
 			title: "Visit a Catacomb"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["665E625FC7E400D1"]
+			description: ["Soul shards and other Eidolon reagents can be found in the lab chest. They are used for Eidolon's dark magic."]
+			id: "4C029B36DC6A2BC3"
+			optional: true
+			subtitle: "Lab trinkets"
+			tasks: [{ id: "2C294A7A96FC4D0B", item: "eidolon:soul_shard", type: "item" }]
+			title: "Soul Shards"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3E1C06F05D5A2ACC"]
+			description: ["Defeat the Necromancer in the Catacomb's lab room. It drops a &aSummoning Staff&r."]
+			id: "28A61E7A82DAA89B"
+			optional: true
+			subtitle: "Master of the dead"
+			tasks: [{ id: "437FBE9FB5EE0FC7", item: "eidolon:summoning_staff", type: "item" }]
+			title: "The Necromancer"
+			x: 4.5d
+			y: -1.75d
+		}
+		{
+			dependencies: ["3E1C06F05D5A2ACC"]
+			description: ["Search the coffins of the Catacomb for a &5Shadow Gem&r."]
+			id: "4F423657AF91CB58"
+			optional: true
+			subtitle: "From the coffins"
+			tasks: [{ id: "1407D7A48A85DFC4", item: "eidolon:shadow_gem", type: "item" }]
+			title: "Shadow Gem"
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3E1C06F05D5A2ACC"]
+			description: ["Giant Skeletons sometimes drop &aImbued Bones&r."]
+			id: "2FB82290347EA985"
+			optional: true
+			subtitle: "Giant remains"
+			tasks: [{ id: "16A5E002E2C2434F", item: "eidolon:imbued_bones", type: "item" }]
+			title: "Imbued Bones"
 			x: 6.0d
-			y: 1.0d
+			y: 0.0d
 		}
 	]
 	title: "Eidolon"
