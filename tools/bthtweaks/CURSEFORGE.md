@@ -25,6 +25,7 @@ It currently adds no content and has no config, and it needs nothing besides For
 - **Desert temple fatigue that never clears.** YUNG's Better Desert Temples lifts a temple's mining fatigue only when its pharaoh dies. If the pharaoh is removed any other way (for example despawned on Peaceful), the temple keeps its mining fatigue forever. BTH Tweaks clears the temple when its pharaoh leaves the world without dying, the same way a kill does.
 - **Pharaoh turning into a zombie.** A husk that stays underwater turns into a zombie. When the pharaoh did that, the zombie kept his gear but was no longer the pharaoh, so killing it didn't clear the temple or give his drops. BTH Tweaks keeps the pharaoh a husk in water.
 - **Rats takes your helmet.** Rats gives husks and desert skeletons an Archeologist Hat every time they enter the world, including every time their chunk loads, and throws away whatever they had on their head. That also took the head of YUNG's Better Desert Temples' pharaoh, after which killing him no longer cleared his temple. BTH Tweaks only gives the hat to mobs with nothing on their head.
+- **Lumberjack and quarry rats stop working.** A rat that picked a tree or block it couldn't reach kept walking at it forever, until you pushed it or opened its menu. BTH Tweaks makes lumberjack rats only pick trees they can actually reach, makes both give up after 20 seconds without progress, and has them leave that target alone for 5 minutes so they move on to the next one.
 
 ## Tweaks
 

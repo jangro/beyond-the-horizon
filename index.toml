@@ -4522,7 +4522,7 @@ metafile = true
 
 [[files]]
 file = "mods/bthtweaks-1.1.0.jar"
-hash = "422a4965f701d7038488872def0cd4c3a0dae4c9d243e22312531d5f8d3f02f8"
+hash = "e42bcbc11f1de7a9b2ada6775d4cb0d049bdf894f511da6c8e648f58a6084777"
 
 [[files]]
 file = "mods/building-but-better.pw.toml"
