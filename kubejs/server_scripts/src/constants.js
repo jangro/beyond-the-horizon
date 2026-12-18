@@ -4,7 +4,7 @@
  * @file Global Constants for use in other scripts.
  */
 
-const ECCENTRIC_TOME_NBT = '{"eccentrictome:mods":{\
+const ECCENTRIC_TOME_NBT = '{"eccentrictome:version":1,"eccentrictome:mods":{\
   advancedperipherals:{0:{Count:1b,id:"patchouli:guide_book",tag:{"patchouli:book":"advancedperipherals:manual"}}},\
   ae2:{0:{Count:1b,id:"ae2:guide"}},\
   alexsmobs:{0:{Count:1b,id:"alexsmobs:animal_dictionary"}},\

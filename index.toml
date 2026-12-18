@@ -376,7 +376,7 @@ hash = "fad302127cd549db2ec8021073f2fde3d1a707bc700027b460e9f9030143b18b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/beyond_the_horizon.snbt"
-hash = "e511ce29268deba493d0104104849a57abf6e562ec7a744bad485fb91914bc1a"
+hash = "1bd3ea73abb9c002e04546eb878d4e585b1231045351987e183a4116d256b4e6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bounty_hunter.snbt"
@@ -4044,7 +4044,7 @@ hash = "cb62289acacc3ad060cfd2058289d826d72b9530aad25189c9069ef3911dbe0d"
 
 [[files]]
 file = "kubejs/server_scripts/src/constants.js"
-hash = "87de5c80de06db6184ea7ce980507953612eb11e2b5089a4f21bcf3c4593ba92"
+hash = "bf046b66b6af2d89315643bc1bd6dd45e30da581581679ee391db3cca1392406"
 
 [[files]]
 file = "kubejs/server_scripts/src/dev/commands.js"
@@ -4522,7 +4522,7 @@ metafile = true
 
 [[files]]
 file = "mods/bthtweaks-1.1.0.jar"
-hash = "256e5142fed19de913177ec9f2bf90e85a0b1226f1dbb123088f591931cbd2c8"
+hash = "d9e2d8f1bb5532fc818aa8861eed94184509f64653a317ffb741ec28b7d3e882"
 
 [[files]]
 file = "mods/building-but-better.pw.toml"

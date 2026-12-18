@@ -545,6 +545,7 @@
 					Count: 1
 					id: "eccentrictome:tome"
 					tag: {
+						"eccentrictome:version": 1
 						"eccentrictome:mods": {
 							advancedperipherals: {
 								0: {
