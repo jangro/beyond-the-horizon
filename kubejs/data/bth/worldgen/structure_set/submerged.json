@@ -5,10 +5,6 @@
       "weight": 1
     },
     {
-      "structure": "seavil:undersea_village",
-      "weight": 1
-    },
-    {
       "structure": "idas:sunken_ship/sunken_ship",
       "weight": 1
     }

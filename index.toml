@@ -1136,7 +1136,7 @@ hash = "10f53602f2004be724ff851daf9e958cddabb5003b4907800c931f28f709ad43"
 
 [[files]]
 file = "kubejs/data/betterdeserttemples/worldgen/structure_set/desert_temples.json"
-hash = "d1ca4a9ae3e99feab1b8422c9e04ef17c33e92518793422b3c8d7c71a21c7017"
+hash = "60909276953f315996accfbb4d35f1c736adc90f373e57d2e08ae71a2cd3f472"
 
 [[files]]
 file = "kubejs/data/betterfortresses/worldgen/structure_set/fortress.json"
@@ -1452,7 +1452,7 @@ hash = "eb0e80111bf0281e498128af79aff56e4ed877e014dc21f8bdb73c5dea52932d"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/common.json"
-hash = "cd91f182afdfa73c0c4fe665397d1c7bb2691e4e427b5cda16f22540cbafb966"
+hash = "eec51f20ae97f2e912073576cdac458bcc47d76edc4d1b56b36acc8e8ab4579e"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/pillager_outposts.json"
@@ -1460,15 +1460,15 @@ hash = "59210ab0badfa9554048f4fffd90e11d8e56f9b6c0e47b97cfa6df99a5657161"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/rare.json"
-hash = "47fe73fe21c09c2c7d7bd34809089859879c8a2345fb1e076b7b0e2ea63363f1"
+hash = "7dc3400241ebc653f4b615b91ae4429bcc4fbc998e6766f9b6663927b9b0bf2d"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/skylands.json"
-hash = "75c763e852df266e497661167882ea18f594cdd458d9fdc595af1dfc1193be75"
+hash = "0ae954b3c90055d32e1887d32fb26a52e8511d32cbbc0ed84c8c6c0c1a6b29f2"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/submerged.json"
-hash = "2e51dee7615edf58160e7855f1954a577c2b4bf2eac98204e29d245ee9a34a84"
+hash = "78dd02d4ac2cc426f1830d16943b5b63ce505311193291a3ecc998a22cb912dc"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/towers.json"
@@ -3267,8 +3267,24 @@ file = "kubejs/data/graveyard/worldgen/structure_set/medium_graveyard_structure.
 hash = "8db013a968920894c2e8567a80649f97c721545e4a12ed4323f71f8931c09b92"
 
 [[files]]
+file = "kubejs/data/graveyard/worldgen/structure_set/memorial_tree_structure.json"
+hash = "edd94518d06f42a92d758171ccdd2ceba3c8b5bcbda5e423a6c17baf6b1cabb8"
+
+[[files]]
 file = "kubejs/data/graveyard/worldgen/structure_set/mushroom_grave_structure.json"
 hash = "fe68901d2863ff423cbaa755d7ea729c6d3ce18dcb7286f2fe803f112f9a635d"
+
+[[files]]
+file = "kubejs/data/graveyard/worldgen/structure_set/ruins_structure.json"
+hash = "d6ed31ac0555a3ce70bd20e2e5823d1012c6711bef5aa0fed6870f01d383d269"
+
+[[files]]
+file = "kubejs/data/graveyard/worldgen/structure_set/small_graveyard_structure.json"
+hash = "a6aeab050bc45ccf5802e7404535cc9622f840f7b192be7145de55e33ef9b847"
+
+[[files]]
+file = "kubejs/data/hauntedharvest/worldgen/structure_set/abandoned_farm.json"
+hash = "bf730dab232c107e9611376ff31731229c093ad18a30f21270b01a72037fd085"
 
 [[files]]
 file = "kubejs/data/hostilenetworks/data_models/alexsmobs/banana_slug.json"
@@ -3804,7 +3820,7 @@ hash = "649873350f588ab0d5b1ce351af3386a73d5d3cff70a9a330d60e5dfb9b27056"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/structure_set/nether_complexes.json"
-hash = "dc2343186615ccd2b92af266789be7edca2a8a0e966bb037c0dfe97a20b7cecd"
+hash = "bb53a9b68b2bfc3af67215b01fddd78df1316d948877df6e87b1f948c5f0d7bb"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/structure_set/pillager_outposts.json"
@@ -3892,7 +3908,15 @@ hash = "33b6e840ef750f5a416fc3ed65fa31087fb485e5763cb1171ad67987e744b7af"
 
 [[files]]
 file = "kubejs/data/seavil/worldgen/structure_set/undersea_village.json"
-hash = "54aafb656cba9a42bbf1b77137a89f2cedc20a0b7d3e9ea9ee6bed31dea8417b"
+hash = "5f663e05be594ed43d96fd7072aa3e525a05919c8393040d79846d2415cac6b8"
+
+[[files]]
+file = "kubejs/data/seavil/worldgen/structure_set/zzz_top.json"
+hash = "4d0b923afe36a11e4cf68001d10512a3287b535957a400ebfed305508f14f171"
+
+[[files]]
+file = "kubejs/data/supplementaries/worldgen/structure_set/way_signs.json"
+hash = "f9035da0fa7db0302571e20bdc3eddb37fb1e11e6d108bf605b7018175854d15"
 
 [[files]]
 file = "kubejs/data/terralith/functions/toast.mcfunction"
@@ -3975,8 +3999,16 @@ file = "kubejs/data/terralith/worldgen/placed_feature/mountains/scarlet/remove_s
 hash = "37e28d482723aa42bc9256f3f7bbcaeb11bc9941333191e8c02c3a47c9188c40"
 
 [[files]]
+file = "kubejs/data/terralith/worldgen/structure_set/mage.json"
+hash = "28872b56f276bb5363ebe630888a7904635164e88b15082b6b0446cf9085474a"
+
+[[files]]
 file = "kubejs/data/terralith/worldgen/structure_set/rare_village.json"
 hash = "d62ed99d6c9c776a0426aaa06ad951bfba09271b633b4ad2d5069afee80389ac"
+
+[[files]]
+file = "kubejs/data/terralith/worldgen/structure_set/regular.json"
+hash = "1b7749aa94f2d229710c553598ecbb7d697c68da991d05fb10c288bd845e64e3"
 
 [[files]]
 file = "kubejs/data/tetra/worldgen/structure_set/forged_ruins.json"
@@ -3984,7 +4016,7 @@ hash = "9f252fc8ec8505d509ea51a56f9602fbe141feb1f00cba1547ed751ddb60571c"
 
 [[files]]
 file = "kubejs/data/tlc/worldgen/structure_set/structure_lost_castle_set.json"
-hash = "5ddcbcfc9d91b0adc42ecb8970ef5b7592431c9225270cb7cef3cbb73bc5ab4c"
+hash = "99aed70d16f8e773c46bfc0422ad45fbd19828543fa372552c742feebf07f66e"
 
 [[files]]
 file = "kubejs/data/towns_and_towers/worldgen/structure_set/other.json"
@@ -4204,7 +4236,7 @@ hash = "060857de5040a372d8e892423b597093b7d1e79cb9d52b59b29d36cf2d661e14"
 
 [[files]]
 file = "kubejs/server_scripts/src/tags/biome.js"
-hash = "e29b0540da563290f9d8b44059387aa4b163285ab59cb7f7cd6c10147bdd79c0"
+hash = "10a80f794d13d554975c88b28e3a0a475bcb5605eade335d41f18c3f31e25e23"
 
 [[files]]
 file = "kubejs/server_scripts/src/tags/block.js"

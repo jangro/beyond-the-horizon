@@ -11,7 +11,7 @@
     "separation": 40,
     "exclusion_zone": {
       "chunk_count": 6,
-      "other_set": "minecraft:villages"
+      "other_set": "bth:villages"
     },
     "type": "betterdeserttemples:desert_temple"
   }
