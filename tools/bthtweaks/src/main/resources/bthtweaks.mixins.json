@@ -4,6 +4,6 @@
   "package": "bth.tweaks.mixin",
   "compatibilityLevel": "JAVA_17",
   "mixins": ["ComposterBlockMixin", "BlockEntitySetChangedMixin", "PharaohNoConversionMixin"],
-  "client": ["NullModelRegisterMixin", "NullModelHooksMixin", "RiddenMountGlowMixin"],
+  "client": ["NullModelRegisterMixin", "NullModelHooksMixin", "RiddenMountGlowMixin", "BundleKeyModifierMixin"],
   "injectors": { "defaultRequire": 1 }
 }

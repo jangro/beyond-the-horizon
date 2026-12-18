@@ -4,6 +4,6 @@
   "package": "bth.tweaks.mixin.compat",
   "compatibilityLevel": "JAVA_17",
   "mixins": ["EnderIOSoulEngineMixin", "IEWireCollisionsMixin", "SophisticatedFeedingMixin", "BarebackSaddleMixin", "RatsHatMixin", "RatLumberjackMixin", "RatQuarryMixin"],
-  "client": ["RusticEngineerKeyMixin"],
+  "client": ["RusticEngineerKeyMixin", "DefaultOptionsModifierMixin", "BundleReleaseSelectMixin"],
   "injectors": { "defaultRequire": 1 }
 }

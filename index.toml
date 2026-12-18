@@ -147,8 +147,12 @@ file = "config/cumulus_menus-client.toml"
 hash = "8c8b694f865f17baa2b856b538da1c58b50432e300f0ac5d73eff62412eab5d3"
 
 [[files]]
+file = "config/defaultoptions/extra/keybind_bundles.json"
+hash = "3b19f8a05f1d9e0c28f142ac0d9e18958f7b3f4ff0b80b2d620c31a33c572a85"
+
+[[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "9251fcef6b6c0de4efec8f2b60c58b204a90212657522fafddb2a8cdbea2b627"
+hash = "c1dc979d92ce40314c8ee1e566aea2e6d98d3229aa4939720a60dcf02a4bfd68"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -4522,7 +4526,7 @@ metafile = true
 
 [[files]]
 file = "mods/bthtweaks-1.1.0.jar"
-hash = "e42bcbc11f1de7a9b2ada6775d4cb0d049bdf894f511da6c8e648f58a6084777"
+hash = "446f2a1e38a3b6e3747cb356b509f307c4209b320011f231a6e6dd9b28e3f9e0"
 
 [[files]]
 file = "mods/building-but-better.pw.toml"
@@ -5261,6 +5265,11 @@ metafile = true
 [[files]]
 file = "mods/kambrik.pw.toml"
 hash = "b7d3d553250955d3b3a669647e66ef6c4c7a31ee07f04e308432acdebb87adb0"
+metafile = true
+
+[[files]]
+file = "mods/keybind-bundles.pw.toml"
+hash = "7494eef1debc4f3ffa29e65398d067ddccc24d995f61a0fed21fbce66778dae5"
 metafile = true
 
 [[files]]
