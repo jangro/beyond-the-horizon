@@ -4080,7 +4080,7 @@ hash = "9723fe8a237ab87f98511add9df90892b6cf6a7f086292313ed15d258734d755"
 
 [[files]]
 file = "kubejs/server_scripts/src/loot_tables/chests.js"
-hash = "5d6598c4da477d3fc5f09f4a25d4a1dd8bae1030d0c9c93365d93b53dc152198"
+hash = "f67e6fc5a2d07925b27454aec945a3058984e718e6c500731c9736141d8a33d4"
 
 [[files]]
 file = "kubejs/server_scripts/src/loot_tables/coins.js"
@@ -4088,7 +4088,7 @@ hash = "3d80bde43c13dd4bf579ac59ff7144583803162b6a186ced88a8a62c9db75187"
 
 [[files]]
 file = "kubejs/server_scripts/src/loot_tables/constants.js"
-hash = "38bd188a8b119d3e56908be6f30154a9264fa6ae615f25a118da79326a0707c9"
+hash = "703b73f1d8f08e3cf5e887bb390b464102b34bdc6e674de4cb55d5baa91dfc0a"
 
 [[files]]
 file = "kubejs/server_scripts/src/loot_tables/generic.js"
@@ -4104,7 +4104,7 @@ hash = "28b38bbfb0c921271ba93337fd617320ab9f32f08a4274aae99f9748bae2008d"
 
 [[files]]
 file = "kubejs/server_scripts/src/loot_tables/structures.js"
-hash = "c013b0fdbbd4d5b32fdeb6bbe5df162be6923f9b01695d9756e5b601e0aa815d"
+hash = "e3a5e863d6fbc553a710ce974e4674bfeefd0b91070e185303368e1daff27440"
 
 [[files]]
 file = "kubejs/server_scripts/src/loot_tables/trades.js"
