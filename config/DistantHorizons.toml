@@ -844,7 +844,7 @@ _version = 5
 		#
 		# If enabled, the mod will log information about the world generation process.
 		# This can be useful for debugging.
-		logWorldGenEventToFile = "INFO"
+		logWorldGenEventToFile = "ERROR"
 		#
 		# If enabled, the mod will log information about the world generation process.
 		# This can be useful for debugging.

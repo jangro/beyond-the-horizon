@@ -16,7 +16,7 @@ hash = "bdc53953e8bf37d8b715be9d3d188adaecc95d71b6c605987da91999da41d5f9"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "f6000b47344171bba73ac010c70e1b0513bad6fcc6dcd375fb2abc602615f2cd"
+hash = "ffe1925478c72995afe768f28ec6546051a14eac9e016a1c4dc9407ce9a57a1a"
 
 [[files]]
 file = "config/PeacefulSurface_Rules/DefaultRule.json"
@@ -1385,10 +1385,6 @@ hash = "3a88018d384b77b4090eecb3a4c96158dbd49ce5fc4f3d80d831be0bca06ec91"
 [[files]]
 file = "kubejs/data/bth/lithostitched/worldgen_modifier/sandstone_valley/remove_lakes.json"
 hash = "668c1ef41df468d22c98354a8f54bdbd564b21c4682c3f86f977ebf06cbecfea"
-
-[[files]]
-file = "kubejs/data/bth/lithostitched/worldgen_modifier/wagon/not_on_water.json"
-hash = "16d291fb7e2c1853d60ece4d445e392650a6031480ab8b078813b58a963adef2"
 
 [[files]]
 file = "kubejs/data/bth/loot_tables/heart_container.json"
