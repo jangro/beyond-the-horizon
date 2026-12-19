@@ -1,10 +1,18 @@
 {
   "structures": [
+    {
+      "structure": "seavil:undersea_village",
+      "weight": 1
+    }
   ],
   "placement": {
-    "spacing": 128,
-    "separation": 64,
+    "type": "integrated_api:advanced_random_spread",
     "salt": 19930904,
-    "type": "minecraft:random_spread"
+    "spacing": 80,
+    "separation": 40,
+    "super_exclusion_zone": {
+      "chunk_count": 10,
+      "other_set": "bth:submerged"
+    }
   }
 }

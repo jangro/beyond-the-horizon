@@ -1,0 +1,1086 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "armor"
+	group: "2A6C1D9E3B7F4058"
+	icon: "immersive_armors:steampunk_chestplate"
+	id: "1F8D2E334A0D9FCD"
+	images: [
+		{ height: 1.0d, hover: ["Immersive Armors"], image: "immersive_armors:item/steampunk_chestplate", rotation: 0.0d, width: 1.0d, x: 3.0d, y: 0.5d }
+		{ height: 1.0d, hover: ["Iron's Spells 'n Spellbooks"], image: "irons_spellbooks:item/iron_spell_book", rotation: 0.0d, width: 1.0d, x: 10.5d, y: 0.5d }
+		{ height: 1.0d, hover: ["The Aether"], image: "aether:item/materials/ambrosium_shard", rotation: 0.0d, width: 1.0d, x: 17.5d, y: 0.5d }
+		{ height: 1.0d, hover: ["Deep Aether"], image: "deep_aether:item/skyjade", rotation: 0.0d, width: 1.0d, x: 1.5d, y: 4.75d }
+		{ height: 1.0d, hover: ["Botania"], image: "botania:item/lexicon", rotation: 0.0d, width: 1.0d, x: 6.5d, y: 4.75d }
+		{ height: 1.0d, hover: ["Ars Nouveau"], image: "ars_nouveau:item/source_gem", rotation: 0.0d, width: 1.0d, x: 11.5d, y: 4.75d }
+		{ height: 1.0d, hover: ["Ars Elemental"], image: "ars_elemental:item/mark_of_mastery", rotation: 0.0d, width: 1.0d, x: 16.5d, y: 4.75d }
+		{ height: 1.0d, hover: ["Forbidden and Arcanus"], image: "forbidden_arcanus:item/arcane_crystal", rotation: 0.0d, width: 1.0d, x: 21.5d, y: 4.75d }
+		{ height: 1.0d, hover: ["Eidolon"], image: "eidolon:item/codex", rotation: 0.0d, width: 1.0d, x: 1.5d, y: 8.0d }
+		{ height: 1.0d, hover: ["Enlightened End"], image: "enlightened_end:item/adamantite_ingot", rotation: 0.0d, width: 1.0d, x: 5.0d, y: 8.0d }
+		{ height: 1.0d, hover: ["Rats"], image: "rats:item/cheese", rotation: 0.0d, width: 1.0d, x: 7.5d, y: 8.0d }
+		{ height: 1.0d, hover: ["Mutant Monsters"], image: "mutantmonsters:item/hulk_hammer", rotation: 0.0d, width: 1.0d, x: 10.0d, y: 8.0d }
+		{ height: 1.0d, hover: ["Create"], image: "create:item/goggles", rotation: 0.0d, width: 1.0d, x: 13.0d, y: 8.0d }
+		{ height: 1.0d, hover: ["Aquamirae"], image: "aquamirae:item/esca", rotation: 0.0d, width: 1.0d, x: 17.0d, y: 8.0d }
+		{ height: 1.0d, hover: ["Immersive Engineering"], image: "immersiveengineering:item/tool_hammer", rotation: 0.0d, width: 1.0d, x: 21.0d, y: 8.0d }
+		{ height: 1.0d, hover: ["Alex's Caves"], image: "alexscaves:item/cave_tablet", rotation: 0.0d, width: 1.0d, x: 1.0d, y: 11.25d }
+		{ height: 1.0d, hover: ["Galosphere"], image: "galosphere:item/silver_ingot", rotation: 0.0d, width: 1.0d, x: 4.0d, y: 11.25d }
+		{ height: 1.0d, hover: ["Tetrawear"], image: "tetra:item/scroll_dark", rotation: 0.0d, width: 1.0d, x: 6.5d, y: 11.25d }
+		{ height: 1.0d, hover: ["Alex's Mobs"], image: "alexsmobs:item/animal_dictionary", rotation: 0.0d, width: 1.0d, x: 9.0d, y: 11.25d }
+		{ height: 1.0d, hover: ["Artifacts"], image: "artifacts:item/cloud_in_a_bottle", rotation: 0.0d, width: 1.0d, x: 11.5d, y: 11.25d }
+	]
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Immersive Armors' &6Steampunk&r set is the best early-game armor for exploring. Each piece does something different:"
+				""
+				"&e• Helmet&r: a radar that shows creatures within 16 blocks."
+				"&e• Chestplate&r: a clock and compass on your screen."
+				"&e• Leggings&r: &adouble jump&r. Jump again in mid-air and the suit vents steam to push you up."
+				"&e• Boots&r: steam jets slow your fall, so you take &ano fall damage&r, no matter how far you drop."
+				""
+				"Every piece adds 10% explosion protection. It's made from gold and pistons, so you can build it as soon as you find some gold."
+				""
+				"It doesn't last long, so carry the leggings and boots for exploring and swap in something sturdier for big fights."
+			]
+			icon: "immersive_armors:steampunk_chestplate"
+			id: "536AE48FF646FACF"
+			shape: "hexagon"
+			subtitle: "Immersive Armors"
+			tasks: [
+				{ id: "181BF00CD65C74BC", item: "immersive_armors:steampunk_helmet", type: "item" }
+				{ id: "7068C9C9719165F6", item: "immersive_armors:steampunk_chestplate", type: "item" }
+				{ id: "3F215C23F7E66B48", item: "immersive_armors:steampunk_leggings", type: "item" }
+				{ id: "63B01B5BA63D9836", item: "immersive_armors:steampunk_boots", type: "item" }
+			]
+			title: "Steampunk Armor"
+			x: 0.5d
+			y: 1.75d
+		}
+		{
+			description: ["Cheap and early. Blocks some arrows and softens explosions."]
+			icon: "immersive_armors:wooden_chestplate"
+			id: "43A64908DBD0E5CD"
+			subtitle: "Immersive Armors"
+			tasks: [
+				{ id: "39D12A327090D42A", item: "immersive_armors:wooden_helmet", type: "item" }
+				{ id: "659C032B968BE9D0", item: "immersive_armors:wooden_chestplate", type: "item" }
+				{ id: "59B0A6B7851326D1", item: "immersive_armors:wooden_leggings", type: "item" }
+				{ id: "2B694C5380E3FB93", item: "immersive_armors:wooden_boots", type: "item" }
+			]
+			title: "Wooden Armor"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			description: ["An early set made from bones."]
+			icon: "immersive_armors:bone_chestplate"
+			id: "31487441A30F456F"
+			subtitle: "Immersive Armors"
+			tasks: [
+				{ id: "7DECC1C874FD3A0A", item: "immersive_armors:bone_helmet", type: "item" }
+				{ id: "31DB919283A181C1", item: "immersive_armors:bone_chestplate", type: "item" }
+				{ id: "20C18328252D1BAB", item: "immersive_armors:bone_leggings", type: "item" }
+				{ id: "66DF682E51067175", item: "immersive_armors:bone_boots", type: "item" }
+			]
+			title: "Bone Armor"
+			x: 2.5d
+			y: 1.75d
+		}
+		{
+			description: ["Bounces attackers back and softens explosions."]
+			icon: "immersive_armors:slime_chestplate"
+			id: "3F80766CC1047233"
+			subtitle: "Immersive Armors"
+			tasks: [
+				{ id: "52DEDFD660AD898E", item: "immersive_armors:slime_helmet", type: "item" }
+				{ id: "153D05C250CDAA69", item: "immersive_armors:slime_chestplate", type: "item" }
+				{ id: "47E0D2AF9FB89118", item: "immersive_armors:slime_leggings", type: "item" }
+				{ id: "78F9478B7AC25CC0", item: "immersive_armors:slime_boots", type: "item" }
+			]
+			title: "Slime Armor"
+			x: 3.5d
+			y: 1.75d
+		}
+		{
+			description: ["Hits harder the more you're hurt, and boosts axe damage."]
+			icon: "immersive_armors:warrior_chestplate"
+			id: "2149DDB2197799AE"
+			subtitle: "Immersive Armors"
+			tasks: [
+				{ id: "4C2984A3F613A812", item: "immersive_armors:warrior_helmet", type: "item" }
+				{ id: "58611B41C70B7EB3", item: "immersive_armors:warrior_chestplate", type: "item" }
+				{ id: "78D65414C772EFC9", item: "immersive_armors:warrior_leggings", type: "item" }
+				{ id: "07E8C48AE371390F", item: "immersive_armors:warrior_boots", type: "item" }
+			]
+			title: "Warrior Armor"
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			description: ["Very tough, and shrugs off knockback."]
+			icon: "immersive_armors:heavy_chestplate"
+			id: "435B189F628F0A68"
+			subtitle: "Immersive Armors"
+			tasks: [
+				{ id: "2D358A9C96B31BC3", item: "immersive_armors:heavy_helmet", type: "item" }
+				{ id: "630030D64FA554B5", item: "immersive_armors:heavy_chestplate", type: "item" }
+				{ id: "18F9372E347BDF2B", item: "immersive_armors:heavy_leggings", type: "item" }
+				{ id: "132B1D8A16A7F521", item: "immersive_armors:heavy_boots", type: "item" }
+			]
+			title: "Heavy Armor"
+			x: 5.5d
+			y: 1.75d
+		}
+		{
+			description: ["Fire and magic resistance, and sets attackers on fire."]
+			icon: "immersive_armors:robe_chestplate"
+			id: "26B21371AAF6EE27"
+			subtitle: "Immersive Armors"
+			tasks: [
+				{ id: "251E7FDBAB76FADB", item: "immersive_armors:robe_helmet", type: "item" }
+				{ id: "1EF8E9780391D173", item: "immersive_armors:robe_chestplate", type: "item" }
+				{ id: "5A4BC7882C7C7061", item: "immersive_armors:robe_leggings", type: "item" }
+				{ id: "23A88A488EE92EE8", item: "immersive_armors:robe_boots", type: "item" }
+			]
+			title: "Robe"
+			x: 0.5d
+			y: 2.75d
+		}
+		{
+			description: ["Spikes hurt anything that hits you."]
+			icon: "immersive_armors:prismarine_chestplate"
+			id: "176F8304EE3A2AB0"
+			subtitle: "Immersive Armors"
+			tasks: [
+				{ id: "76F403790E4C93B5", item: "immersive_armors:prismarine_helmet", type: "item" }
+				{ id: "1C3BABE969CAB328", item: "immersive_armors:prismarine_chestplate", type: "item" }
+				{ id: "67E5C039DF8233B8", item: "immersive_armors:prismarine_leggings", type: "item" }
+				{ id: "31ADE5FF772E06DF", item: "immersive_armors:prismarine_boots", type: "item" }
+			]
+			title: "Prismarine Armor"
+			x: 1.5d
+			y: 2.75d
+		}
+		{
+			description: ["Blocks a whole hit now and then."]
+			icon: "immersive_armors:divine_chestplate"
+			id: "3B1C499D876F8BF5"
+			subtitle: "Immersive Armors"
+			tasks: [
+				{ id: "622F1B4EEE2CFB8E", item: "immersive_armors:divine_helmet", type: "item" }
+				{ id: "573157544D696FB9", item: "immersive_armors:divine_chestplate", type: "item" }
+				{ id: "14B75DB7AE8E50ED", item: "immersive_armors:divine_leggings", type: "item" }
+				{ id: "4506A2E90723DDFE", item: "immersive_armors:divine_boots", type: "item" }
+			]
+			title: "Divine Armor"
+			x: 2.5d
+			y: 2.75d
+		}
+		{
+			description: ["Withers anything that hits you. Look for it at Battle Grounds."]
+			icon: "immersive_armors:wither_chestplate"
+			id: "018AFE7E89F78084"
+			subtitle: "Immersive Armors"
+			tasks: [
+				{ id: "0371A4BE8FD81B0D", item: "immersive_armors:wither_helmet", type: "item" }
+				{ id: "5F988949B1DA1555", item: "immersive_armors:wither_chestplate", type: "item" }
+				{ id: "2C86C7A825E823AC", item: "immersive_armors:wither_leggings", type: "item" }
+				{ id: "5DD4B0D6218DACB5", item: "immersive_armors:wither_boots", type: "item" }
+			]
+			title: "Wither Armor"
+			x: 3.5d
+			y: 2.75d
+		}
+		{
+			description: ["An early mage set: more mana and spell power, less protection."]
+			icon: "irons_spellbooks:wandering_magician_chestplate"
+			id: "7024E6F830A0AFF7"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [
+				{ id: "633446C13FAF05BA", item: "irons_spellbooks:wandering_magician_helmet", type: "item" }
+				{ id: "4E90722027AEB452", item: "irons_spellbooks:wandering_magician_chestplate", type: "item" }
+				{ id: "19B95A45EAD943F4", item: "irons_spellbooks:wandering_magician_leggings", type: "item" }
+				{ id: "1287139C5A7C82CC", item: "irons_spellbooks:wandering_magician_boots", type: "item" }
+			]
+			title: "Wandering Magician"
+			x: 8.0d
+			y: 1.75d
+		}
+		{
+			description: ["Made from magic cloth. The base for every school set."]
+			icon: "irons_spellbooks:wizard_chestplate"
+			id: "48EB1EA4E31AEA8A"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [
+				{ id: "22E500449CE66A07", item: "irons_spellbooks:wizard_helmet", type: "item" }
+				{ id: "2D17C5990379B366", item: "irons_spellbooks:wizard_chestplate", type: "item" }
+				{ id: "1089387C757B6B6E", item: "irons_spellbooks:wizard_leggings", type: "item" }
+				{ id: "4B882162D3A2EB3A", item: "irons_spellbooks:wizard_boots", type: "item" }
+			]
+			title: "Wizard Robes"
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			description: ["A pumpkin-headed mage set."]
+			icon: "irons_spellbooks:pumpkin_chestplate"
+			id: "3190E8B91F0DCF3F"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [
+				{ id: "69374EED291C161A", item: "irons_spellbooks:pumpkin_helmet", type: "item" }
+				{ id: "4FA18E0089A0A109", item: "irons_spellbooks:pumpkin_chestplate", type: "item" }
+				{ id: "55ECE8DB63D3A78E", item: "irons_spellbooks:pumpkin_leggings", type: "item" }
+				{ id: "4E1E2FA53FF5C168", item: "irons_spellbooks:pumpkin_boots", type: "item" }
+			]
+			title: "Pumpkin Armor"
+			x: 10.0d
+			y: 1.75d
+		}
+		{
+			description: [
+				"Boosts &cfire&r spells."
+				""
+				"Make a school set from wizard pieces, the school's &6rune&r and arcane essence."
+			]
+			icon: "irons_spellbooks:pyromancer_chestplate"
+			id: "4750A1C3041A8457"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [
+				{ id: "7CB3AE298F214ED2", item: "irons_spellbooks:pyromancer_helmet", type: "item" }
+				{ id: "2DDFCB19CDA3CC13", item: "irons_spellbooks:pyromancer_chestplate", type: "item" }
+				{ id: "41B3C46A3FD15BB2", item: "irons_spellbooks:pyromancer_leggings", type: "item" }
+				{ id: "45C82233276B0629", item: "irons_spellbooks:pyromancer_boots", type: "item" }
+			]
+			title: "Pyromancer"
+			x: 11.0d
+			y: 1.75d
+		}
+		{
+			description: [
+				"Boosts &bice&r spells."
+				""
+				"Make a school set from wizard pieces, the school's &6rune&r and arcane essence."
+			]
+			icon: "irons_spellbooks:cryomancer_chestplate"
+			id: "7EC3A048801F218C"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [
+				{ id: "1F38A04E1A4CF6EB", item: "irons_spellbooks:cryomancer_helmet", type: "item" }
+				{ id: "25F4044A5ACBBB0C", item: "irons_spellbooks:cryomancer_chestplate", type: "item" }
+				{ id: "297ABEC34BB0668B", item: "irons_spellbooks:cryomancer_leggings", type: "item" }
+				{ id: "1556A508ECA30CAE", item: "irons_spellbooks:cryomancer_boots", type: "item" }
+			]
+			title: "Cryomancer"
+			x: 12.0d
+			y: 1.75d
+		}
+		{
+			description: [
+				"Boosts &elightning&r spells."
+				""
+				"Make a school set from wizard pieces, the school's &6rune&r and arcane essence."
+			]
+			icon: "irons_spellbooks:electromancer_chestplate"
+			id: "076DA0F4303F97A4"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [
+				{ id: "6B40B8A83B48BADB", item: "irons_spellbooks:electromancer_helmet", type: "item" }
+				{ id: "43525C5E69C3FFEE", item: "irons_spellbooks:electromancer_chestplate", type: "item" }
+				{ id: "641BE4AB0ABB37E8", item: "irons_spellbooks:electromancer_leggings", type: "item" }
+				{ id: "649DFF0F08DE8255", item: "irons_spellbooks:electromancer_boots", type: "item" }
+			]
+			title: "Electromancer"
+			x: 13.0d
+			y: 1.75d
+		}
+		{
+			description: [
+				"Boosts &6evocation&r spells."
+				""
+				"Make a school set from wizard pieces, the school's &6rune&r and arcane essence."
+			]
+			icon: "irons_spellbooks:archevoker_chestplate"
+			id: "5EB7670EAB71C3DA"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [
+				{ id: "1FE5BE79E6E53894", item: "irons_spellbooks:archevoker_helmet", type: "item" }
+				{ id: "3BF1417BC6DB88DD", item: "irons_spellbooks:archevoker_chestplate", type: "item" }
+				{ id: "0218E188DE4A799A", item: "irons_spellbooks:archevoker_leggings", type: "item" }
+				{ id: "6B81F37D97948917", item: "irons_spellbooks:archevoker_boots", type: "item" }
+			]
+			title: "Archevoker"
+			x: 8.0d
+			y: 2.75d
+		}
+		{
+			description: [
+				"Boosts &4blood&r spells."
+				""
+				"Make a school set from wizard pieces, the school's &6rune&r and arcane essence."
+			]
+			icon: "irons_spellbooks:cultist_chestplate"
+			id: "6224076BB7DFE93A"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [
+				{ id: "258A71339AA0DF07", item: "irons_spellbooks:cultist_helmet", type: "item" }
+				{ id: "615CE81172917660", item: "irons_spellbooks:cultist_chestplate", type: "item" }
+				{ id: "3AF49434AD79E3D4", item: "irons_spellbooks:cultist_leggings", type: "item" }
+				{ id: "5666A233FE5A7285", item: "irons_spellbooks:cultist_boots", type: "item" }
+			]
+			title: "Cultist"
+			x: 9.0d
+			y: 2.75d
+		}
+		{
+			description: [
+				"Boosts &fholy&r spells."
+				""
+				"Make a school set from wizard pieces, the school's &6rune&r and arcane essence."
+			]
+			icon: "irons_spellbooks:priest_chestplate"
+			id: "14D58D77090E4B46"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [
+				{ id: "2B2A5C3A719FE33B", item: "irons_spellbooks:priest_helmet", type: "item" }
+				{ id: "7714E993EEBEC828", item: "irons_spellbooks:priest_chestplate", type: "item" }
+				{ id: "18F8416B1478A990", item: "irons_spellbooks:priest_leggings", type: "item" }
+				{ id: "451D76587C82253E", item: "irons_spellbooks:priest_boots", type: "item" }
+			]
+			title: "Priest"
+			x: 10.0d
+			y: 2.75d
+		}
+		{
+			description: [
+				"Boosts &anature&r spells."
+				""
+				"Make a school set from wizard pieces, the school's &6rune&r and arcane essence."
+			]
+			icon: "irons_spellbooks:plagued_chestplate"
+			id: "41649F58A90B45F6"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [
+				{ id: "1D4900A58947F597", item: "irons_spellbooks:plagued_helmet", type: "item" }
+				{ id: "154CA9C914CAC93A", item: "irons_spellbooks:plagued_chestplate", type: "item" }
+				{ id: "038A5F6604993BB4", item: "irons_spellbooks:plagued_leggings", type: "item" }
+				{ id: "1FC7C9F9CE6567EB", item: "irons_spellbooks:plagued_boots", type: "item" }
+			]
+			title: "Plagued"
+			x: 11.0d
+			y: 2.75d
+		}
+		{
+			description: [
+				"Boosts &5ender&r spells."
+				""
+				"Make a school set from wizard pieces, the school's &6rune&r and arcane essence."
+			]
+			icon: "irons_spellbooks:shadowwalker_chestplate"
+			id: "6A0485953AB71B42"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [
+				{ id: "7DC18590AA36A283", item: "irons_spellbooks:shadowwalker_helmet", type: "item" }
+				{ id: "69B0A5EB98C9607B", item: "irons_spellbooks:shadowwalker_chestplate", type: "item" }
+				{ id: "0AEB4333EE8CCED8", item: "irons_spellbooks:shadowwalker_leggings", type: "item" }
+				{ id: "29565DF33D69730E", item: "irons_spellbooks:shadowwalker_boots", type: "item" }
+			]
+			title: "Shadowwalker"
+			x: 12.0d
+			y: 2.75d
+		}
+		{
+			description: ["Mage armor upgraded with netherite."]
+			icon: "irons_spellbooks:netherite_mage_chestplate"
+			id: "23BD99EDA67E6E3C"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [
+				{ id: "4350DCD1E927F6E7", item: "irons_spellbooks:netherite_mage_helmet", type: "item" }
+				{ id: "65FD31E075D3DC17", item: "irons_spellbooks:netherite_mage_chestplate", type: "item" }
+				{ id: "20001A40E2B50A70", item: "irons_spellbooks:netherite_mage_leggings", type: "item" }
+				{ id: "387644FF275335BC", item: "irons_spellbooks:netherite_mage_boots", type: "item" }
+			]
+			title: "Netherite Mage"
+			x: 13.0d
+			y: 2.75d
+		}
+		{
+			description: [
+				"The Aether's first armor, made from zanite gemstones."
+				""
+				"&7Gloves go in an accessory slot.&r"
+			]
+			icon: "aether:zanite_chestplate"
+			id: "743F303F2ED120CB"
+			subtitle: "The Aether"
+			tasks: [
+				{ id: "43DC50B0C33D748B", item: "aether:zanite_helmet", type: "item" }
+				{ id: "70ECADC90C74B0B6", item: "aether:zanite_chestplate", type: "item" }
+				{ id: "60B48A5740B56491", item: "aether:zanite_leggings", type: "item" }
+				{ id: "559ACFA2EFCA7BA2", item: "aether:zanite_boots", type: "item" }
+				{ id: "543328EFE2DE3E1F", item: "aether:zanite_gloves", type: "item" }
+			]
+			title: "Zanite Armor"
+			x: 15.5d
+			y: 1.75d
+		}
+		{
+			description: [
+				"A full set lets you jump much higher."
+				""
+				"&7Gloves go in an accessory slot.&r"
+			]
+			icon: "aether:gravitite_chestplate"
+			id: "2037E03EA963F729"
+			subtitle: "The Aether"
+			tasks: [
+				{ id: "7F3FEB0B4182EE52", item: "aether:gravitite_helmet", type: "item" }
+				{ id: "49FDF057E58D8FE1", item: "aether:gravitite_chestplate", type: "item" }
+				{ id: "6F61A95C790E789E", item: "aether:gravitite_leggings", type: "item" }
+				{ id: "2FA2949DD697D051", item: "aether:gravitite_boots", type: "item" }
+				{ id: "7A33A98B34BA25FC", item: "aether:gravitite_gloves", type: "item" }
+			]
+			title: "Gravitite Armor"
+			x: 16.5d
+			y: 1.75d
+		}
+		{
+			description: [
+				"Bronze Dungeon loot. Swim faster."
+				""
+				"&7Gloves go in an accessory slot.&r"
+			]
+			icon: "aether:neptune_chestplate"
+			id: "4D3E6FB114E426C4"
+			subtitle: "The Aether"
+			tasks: [
+				{ id: "7985F40CBCA38BC5", item: "aether:neptune_helmet", type: "item" }
+				{ id: "6700DEA552960720", item: "aether:neptune_chestplate", type: "item" }
+				{ id: "59986EE163BA8B4B", item: "aether:neptune_leggings", type: "item" }
+				{ id: "1C0CF7E162ECE2DD", item: "aether:neptune_boots", type: "item" }
+				{ id: "01A7D3E1C2FB3C5B", item: "aether:neptune_gloves", type: "item" }
+			]
+			title: "Neptune Armor"
+			x: 17.5d
+			y: 1.75d
+		}
+		{
+			description: [
+				"Silver Dungeon loot, worn by the Valkyrie Queen's guard."
+				""
+				"&7Gloves go in an accessory slot.&r"
+			]
+			icon: "aether:valkyrie_chestplate"
+			id: "3A2275BD97622829"
+			subtitle: "The Aether"
+			tasks: [
+				{ id: "0F5962338808A554", item: "aether:valkyrie_helmet", type: "item" }
+				{ id: "5A37C1561AD5BC00", item: "aether:valkyrie_chestplate", type: "item" }
+				{ id: "5D2CADDE4E0CA3B3", item: "aether:valkyrie_leggings", type: "item" }
+				{ id: "10F3DECE400A3B27", item: "aether:valkyrie_boots", type: "item" }
+				{ id: "54020FC2AB8E112C", item: "aether:valkyrie_gloves", type: "item" }
+			]
+			title: "Valkyrie Armor"
+			x: 18.5d
+			y: 1.75d
+		}
+		{
+			description: [
+				"Gold Dungeon loot. Fire immunity and lava swimming. Step into water and it cools into obsidian armor."
+				""
+				"&7Gloves go in an accessory slot.&r"
+			]
+			icon: "aether:phoenix_chestplate"
+			id: "4E471E29A1E77D11"
+			subtitle: "The Aether"
+			tasks: [
+				{ id: "7DE2F6AC7525B0EF", item: "aether:phoenix_helmet", type: "item" }
+				{ id: "6643336689AA8D5E", item: "aether:phoenix_chestplate", type: "item" }
+				{ id: "12DFB8DBD7B8ED6A", item: "aether:phoenix_leggings", type: "item" }
+				{ id: "7514B1DEC83EBE71", item: "aether:phoenix_boots", type: "item" }
+				{ id: "56916660C500AF5E", item: "aether:phoenix_gloves", type: "item" }
+			]
+			title: "Phoenix Armor"
+			x: 19.5d
+			y: 1.75d
+		}
+		{
+			description: [
+				"Protects very well while new, but weakens as it wears down."
+				""
+				"&7Gloves go in an accessory slot.&r"
+			]
+			icon: "deep_aether:skyjade_chestplate"
+			id: "489156D449DDE935"
+			subtitle: "Deep Aether"
+			tasks: [
+				{ id: "3EDF8EF92B14E52F", item: "deep_aether:skyjade_helmet", type: "item" }
+				{ id: "2C39041F9C4A9674", item: "deep_aether:skyjade_chestplate", type: "item" }
+				{ id: "378E4DC7E2E29F47", item: "deep_aether:skyjade_leggings", type: "item" }
+				{ id: "6608A884C484461C", item: "deep_aether:skyjade_boots", type: "item" }
+				{ id: "4CEBB83CF67624A5", item: "deep_aether:skyjade_gloves", type: "item" }
+			]
+			title: "Skyjade Armor"
+			x: 0.5d
+			y: 6.0d
+		}
+		{
+			description: [
+				"Skyjade upgraded with a Squall Plate. No knockback, and it throws attackers back."
+				""
+				"&7Gloves go in an accessory slot.&r"
+			]
+			icon: "deep_aether:stormforged_chestplate"
+			id: "7CDE1C4B9E46247B"
+			subtitle: "Deep Aether"
+			tasks: [
+				{ id: "2B11CF9C3CDB4C10", item: "deep_aether:stormforged_helmet", type: "item" }
+				{ id: "1E953BC91716A9DF", item: "deep_aether:stormforged_chestplate", type: "item" }
+				{ id: "59DDF39E7F7EF19C", item: "deep_aether:stormforged_leggings", type: "item" }
+				{ id: "38DD836BD00574F9", item: "deep_aether:stormforged_boots", type: "item" }
+				{ id: "3ADAB966ED1A5026", item: "deep_aether:stormforged_gloves", type: "item" }
+			]
+			title: "Stormforged Armor"
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			description: [
+				"Gravitite upgraded with stratus. A high jump and a dash."
+				""
+				"&7Gloves go in an accessory slot.&r"
+			]
+			icon: "deep_aether:stratus_chestplate"
+			id: "7E16D8F52FA5CB21"
+			subtitle: "Deep Aether"
+			tasks: [
+				{ id: "746642CD579FA6CA", item: "deep_aether:stratus_helmet", type: "item" }
+				{ id: "6BB613DD1AD46290", item: "deep_aether:stratus_chestplate", type: "item" }
+				{ id: "1D5091D260F49A68", item: "deep_aether:stratus_leggings", type: "item" }
+				{ id: "3BFC5AD7890F2455", item: "deep_aether:stratus_boots", type: "item" }
+				{ id: "1571C5F618C66058", item: "deep_aether:stratus_gloves", type: "item" }
+			]
+			title: "Stratus Armor"
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			description: ["Repairs itself with mana from your tablet and cuts the mana cost of rods."]
+			icon: "botania:manasteel_chestplate"
+			id: "00E786D88FCD3BE1"
+			subtitle: "Botania"
+			tasks: [
+				{ id: "753B8D9E6FFB2315", item: "botania:manasteel_helmet", type: "item" }
+				{ id: "5157E43BD6D1331A", item: "botania:manasteel_chestplate", type: "item" }
+				{ id: "487083A3254D3327", item: "botania:manasteel_leggings", type: "item" }
+				{ id: "617412BF1B00267D", item: "botania:manasteel_boots", type: "item" }
+			]
+			title: "Manasteel Armor"
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			description: ["Cuts mana costs even further."]
+			icon: "botania:manaweave_chestplate"
+			id: "7A23997614B9C71C"
+			subtitle: "Botania"
+			tasks: [
+				{ id: "494A744C4C2A0D47", item: "botania:manaweave_helmet", type: "item" }
+				{ id: "58FBC337BCF882EA", item: "botania:manaweave_chestplate", type: "item" }
+				{ id: "6E872B5371F2E024", item: "botania:manaweave_leggings", type: "item" }
+				{ id: "6BFC6214E9FE95D9", item: "botania:manaweave_boots", type: "item" }
+			]
+			title: "Manaweave Robes"
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			description: ["Summons pixies to fight for you when you're hit."]
+			icon: "botania:elementium_chestplate"
+			id: "31D1600DBF427243"
+			subtitle: "Botania"
+			tasks: [
+				{ id: "1D22EB7A1D298F7C", item: "botania:elementium_helmet", type: "item" }
+				{ id: "663D863ACD0A9FBE", item: "botania:elementium_chestplate", type: "item" }
+				{ id: "5869775E8E8CE08B", item: "botania:elementium_leggings", type: "item" }
+				{ id: "762E15B24D27ED5F", item: "botania:elementium_boots", type: "item" }
+			]
+			title: "Elementium Armor"
+			x: 7.0d
+			y: 6.0d
+		}
+		{
+			description: ["Botania's best: heals you and makes the most of your mana."]
+			icon: "botania:terrasteel_chestplate"
+			id: "1C2910FC938F655A"
+			subtitle: "Botania"
+			tasks: [
+				{ id: "6FCC5010A0E8F111", item: "botania:terrasteel_helmet", type: "item" }
+				{ id: "3C075864BD0F9DBC", item: "botania:terrasteel_chestplate", type: "item" }
+				{ id: "0241484D031EAA4D", item: "botania:terrasteel_leggings", type: "item" }
+				{ id: "7411DC4D8A330361", item: "botania:terrasteel_boots", type: "item" }
+			]
+			title: "Terrasteel Armor"
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			description: ["Ars Nouveau's mage armor. Add perk threads at the Alteration Table."]
+			icon: "ars_nouveau:sorcerer_robes"
+			id: "20DF97500B406397"
+			subtitle: "Ars Nouveau"
+			tasks: [
+				{ id: "24718B427CF147CF", item: "ars_nouveau:sorcerer_hood", type: "item" }
+				{ id: "5A152B2B0DBEBB16", item: "ars_nouveau:sorcerer_robes", type: "item" }
+				{ id: "49FF0219E15D76A0", item: "ars_nouveau:sorcerer_leggings", type: "item" }
+				{ id: "1D381FEADB69C635", item: "ars_nouveau:sorcerer_boots", type: "item" }
+			]
+			title: "Sorcerer Robes"
+			x: 10.5d
+			y: 6.0d
+		}
+		{
+			description: ["Ars Nouveau's mage armor. Add perk threads at the Alteration Table."]
+			icon: "ars_nouveau:arcanist_robes"
+			id: "1E198E5056D7DAAB"
+			subtitle: "Ars Nouveau"
+			tasks: [
+				{ id: "0923DEAFA9DAE487", item: "ars_nouveau:arcanist_hood", type: "item" }
+				{ id: "10852BBA7B812636", item: "ars_nouveau:arcanist_robes", type: "item" }
+				{ id: "18A10F77638DB411", item: "ars_nouveau:arcanist_leggings", type: "item" }
+				{ id: "40255C2BC490AD26", item: "ars_nouveau:arcanist_boots", type: "item" }
+			]
+			title: "Arcanist Robes"
+			x: 11.5d
+			y: 6.0d
+		}
+		{
+			description: ["Ars Nouveau's mage armor. Add perk threads at the Alteration Table."]
+			icon: "ars_nouveau:battlemage_robes"
+			id: "093C567A516234AB"
+			subtitle: "Ars Nouveau"
+			tasks: [
+				{ id: "2802F29D4D263914", item: "ars_nouveau:battlemage_hood", type: "item" }
+				{ id: "753A978302D75EE8", item: "ars_nouveau:battlemage_robes", type: "item" }
+				{ id: "4899623CCFD90303", item: "ars_nouveau:battlemage_leggings", type: "item" }
+				{ id: "32FD4A1697CC590A", item: "ars_nouveau:battlemage_boots", type: "item" }
+			]
+			title: "Battlemage Robes"
+			x: 12.5d
+			y: 6.0d
+		}
+		{
+			description: ["Turns fire damage into mana."]
+			icon: "ars_elemental:fire_robes"
+			id: "5F56B14D5B86AE9C"
+			subtitle: "Ars Elemental"
+			tasks: [
+				{ id: "4A3C649525B90063", item: "ars_elemental:fire_hat", type: "item" }
+				{ id: "60BFE454F86CE1D8", item: "ars_elemental:fire_robes", type: "item" }
+				{ id: "24BDD9223387B4CC", item: "ars_elemental:fire_leggings", type: "item" }
+				{ id: "2E421E8141353C59", item: "ars_elemental:fire_boots", type: "item" }
+			]
+			title: "Fire Robes"
+			x: 15.0d
+			y: 6.0d
+		}
+		{
+			description: ["Turns water damage into mana. It also refills your air underwater."]
+			icon: "ars_elemental:aqua_robes"
+			id: "597F83AF1490F167"
+			subtitle: "Ars Elemental"
+			tasks: [
+				{ id: "23E11B9963E4036B", item: "ars_elemental:aqua_hat", type: "item" }
+				{ id: "428698EF7B5AEE57", item: "ars_elemental:aqua_robes", type: "item" }
+				{ id: "5AFDA0E635D8D435", item: "ars_elemental:aqua_leggings", type: "item" }
+				{ id: "0039A001C38BC20B", item: "ars_elemental:aqua_boots", type: "item" }
+			]
+			title: "Water Robes"
+			x: 16.0d
+			y: 6.0d
+		}
+		{
+			description: ["Turns earth damage into mana."]
+			icon: "ars_elemental:earth_robes"
+			id: "4A6F3CB01B2840A4"
+			subtitle: "Ars Elemental"
+			tasks: [
+				{ id: "6F91F43BBD99E9D1", item: "ars_elemental:earth_hat", type: "item" }
+				{ id: "63429F1A327912F6", item: "ars_elemental:earth_robes", type: "item" }
+				{ id: "4B5B3B8A7589F8E4", item: "ars_elemental:earth_leggings", type: "item" }
+				{ id: "0D79186E8D4B4D61", item: "ars_elemental:earth_boots", type: "item" }
+			]
+			title: "Earth Robes"
+			x: 17.0d
+			y: 6.0d
+		}
+		{
+			description: ["Turns air damage into mana. It also cuts fall damage."]
+			icon: "ars_elemental:air_robes"
+			id: "78014B44C9D27945"
+			subtitle: "Ars Elemental"
+			tasks: [
+				{ id: "378469E692833AA4", item: "ars_elemental:air_hat", type: "item" }
+				{ id: "40D77E849DF9A9E6", item: "ars_elemental:air_robes", type: "item" }
+				{ id: "61EA9BDA6B47FDA7", item: "ars_elemental:air_leggings", type: "item" }
+				{ id: "38983E2410DC3101", item: "ars_elemental:air_boots", type: "item" }
+			]
+			title: "Air Robes"
+			x: 18.0d
+			y: 6.0d
+		}
+		{
+			description: ["An early set made from cloth, bones and a skeleton skull."]
+			icon: "forbidden_arcanus:mortem_chestplate"
+			id: "161858DE56C55EBE"
+			subtitle: "Forbidden and Arcanus"
+			tasks: [
+				{ id: "7D432463858AA52C", item: "forbidden_arcanus:mortem_helmet", type: "item" }
+				{ id: "72369EBBE61EA651", item: "forbidden_arcanus:mortem_chestplate", type: "item" }
+				{ id: "6B301870AF26BE0E", item: "forbidden_arcanus:mortem_leggings", type: "item" }
+				{ id: "22384B7F2A0FF9C9", item: "forbidden_arcanus:mortem_boots", type: "item" }
+			]
+			title: "Mortem Armor"
+			x: 20.5d
+			y: 6.0d
+		}
+		{
+			description: ["Made from aquatic and golden dragon scales."]
+			icon: "forbidden_arcanus:tyr_chestplate"
+			id: "38487FEA7C32CE83"
+			subtitle: "Forbidden and Arcanus"
+			tasks: [
+				{ id: "33DDB173C6C6AC2A", item: "forbidden_arcanus:tyr_helmet", type: "item" }
+				{ id: "51904392215CEE10", item: "forbidden_arcanus:tyr_chestplate", type: "item" }
+				{ id: "5A47B4514B3E765C", item: "forbidden_arcanus:tyr_leggings", type: "item" }
+				{ id: "245243A4A43BE5A5", item: "forbidden_arcanus:tyr_boots", type: "item" }
+			]
+			title: "Tyr Armor"
+			x: 21.5d
+			y: 6.0d
+		}
+		{
+			description: ["Endgame armor forged from dragon scales."]
+			icon: "forbidden_arcanus:draco_arcanus_chestplate"
+			id: "77FF3BE18A1404D6"
+			subtitle: "Forbidden and Arcanus"
+			tasks: [
+				{ id: "506E49984FD22EE1", item: "forbidden_arcanus:draco_arcanus_helmet", type: "item" }
+				{ id: "1D9962D13F94F707", item: "forbidden_arcanus:draco_arcanus_chestplate", type: "item" }
+				{ id: "62040DE95C5F456B", item: "forbidden_arcanus:draco_arcanus_leggings", type: "item" }
+				{ id: "7DDC165FFD2C6203", item: "forbidden_arcanus:draco_arcanus_boots", type: "item" }
+			]
+			title: "Draco Arcanus Armor"
+			x: 22.5d
+			y: 6.0d
+		}
+		{
+			description: ["Armor made from silver."]
+			icon: "eidolon:silver_chestplate"
+			id: "715345A002C4B3DF"
+			subtitle: "Eidolon"
+			tasks: [
+				{ id: "4E2DA2AF590C665F", item: "eidolon:silver_helmet", type: "item" }
+				{ id: "1F23BD1E9613AC47", item: "eidolon:silver_chestplate", type: "item" }
+				{ id: "3CEA6985CBE48C82", item: "eidolon:silver_leggings", type: "item" }
+				{ id: "78D731027A7F64D4", item: "eidolon:silver_boots", type: "item" }
+			]
+			title: "Silver Armor"
+			x: 0.5d
+			y: 9.25d
+		}
+		{
+			description: ["A dark magician's hat and boots."]
+			icon: "eidolon:warlock_hat"
+			id: "35A966A802114930"
+			subtitle: "Eidolon"
+			tasks: [
+				{ id: "4A184BA91A107956", item: "eidolon:warlock_hat", type: "item" }
+				{ id: "7B15BCBB474FFC72", item: "eidolon:warlock_boots", type: "item" }
+			]
+			title: "Warlock's Garb"
+			x: 1.5d
+			y: 9.25d
+		}
+		{
+			description: ["Worked from imbued bones and a wraith heart."]
+			icon: "eidolon:bonelord_chestplate"
+			id: "48028DE834B542E0"
+			subtitle: "Eidolon"
+			tasks: [
+				{ id: "3CDEC99099FC206F", item: "eidolon:bonelord_helm", type: "item" }
+				{ id: "7FB1B48A429B268C", item: "eidolon:bonelord_chestplate", type: "item" }
+			]
+			title: "Bonelord Armor"
+			x: 2.5d
+			y: 9.25d
+		}
+		{
+			description: ["Iron armor upgraded with adamantite."]
+			icon: "enlightened_end:adamantite_armor_chestplate"
+			id: "553DB61619227E7B"
+			subtitle: "Enlightened End"
+			tasks: [
+				{ id: "5CEAAA958616DD33", item: "enlightened_end:adamantite_armor_helmet", type: "item" }
+				{ id: "199FBD86B3F4DF21", item: "enlightened_end:adamantite_armor_chestplate", type: "item" }
+				{ id: "5A1B61487EFD853D", item: "enlightened_end:adamantite_armor_leggings", type: "item" }
+				{ id: "38D5DF4FF8DD653F", item: "enlightened_end:adamantite_armor_boots", type: "item" }
+			]
+			title: "Adamantite Armor"
+			x: 5.0d
+			y: 9.25d
+		}
+		{
+			description: ["Made from what you find in the rats' own dimension."]
+			icon: "rats:ratlantis_chestplate"
+			id: "28EB210192266CA2"
+			subtitle: "Rats"
+			tasks: [
+				{ id: "46C0B8671E1E3A5E", item: "rats:ratlantis_helmet", type: "item" }
+				{ id: "57B67022A9EEB308", item: "rats:ratlantis_chestplate", type: "item" }
+				{ id: "0B810A42BCF75B6B", item: "rats:ratlantis_leggings", type: "item" }
+				{ id: "6E81F495B89F2205", item: "rats:ratlantis_boots", type: "item" }
+			]
+			title: "Ratlantis Armor"
+			x: 7.5d
+			y: 9.25d
+		}
+		{
+			description: ["Made from the parts a Mutant Skeleton drops."]
+			icon: "mutantmonsters:mutant_skeleton_chestplate"
+			id: "3560E4414D0CEA73"
+			subtitle: "Mutant Monsters"
+			tasks: [
+				{ id: "75AC792376FCE3A0", item: "mutantmonsters:mutant_skeleton_chestplate", type: "item" }
+				{ id: "26B1900164106045", item: "mutantmonsters:mutant_skeleton_leggings", type: "item" }
+				{ id: "67D9182D8ED47F29", item: "mutantmonsters:mutant_skeleton_boots", type: "item" }
+			]
+			title: "Mutant Skeleton Armor"
+			x: 10.0d
+			y: 9.25d
+		}
+		{
+			description: ["The backtank stores air. With the diving helmet you breathe from it underwater, and diving boots let you walk on the sea floor. The backtank also powers the Potato Cannon and Extendo Grip."]
+			icon: "create:copper_diving_helmet"
+			id: "131CBB2D07EA04A5"
+			subtitle: "Create"
+			tasks: [
+				{ id: "534C22443C000826", item: "create:copper_diving_helmet", type: "item" }
+				{ id: "46774D3DA610DF56", item: "create:copper_backtank", type: "item" }
+				{ id: "4EA4E919A7450872", item: "create:copper_diving_boots", type: "item" }
+			]
+			title: "Copper Diving Gear"
+			x: 12.5d
+			y: 9.25d
+		}
+		{
+			description: ["Like the copper set, but it also protects you in lava."]
+			icon: "create:netherite_diving_helmet"
+			id: "29A646232F1DD072"
+			subtitle: "Create"
+			tasks: [
+				{ id: "2BD867D1B1927E10", item: "create:netherite_diving_helmet", type: "item" }
+				{ id: "69EF4A9AC56DFA83", item: "create:netherite_backtank", type: "item" }
+				{ id: "1D9BE892AF6BCB5F", item: "create:netherite_diving_boots", type: "item" }
+			]
+			title: "Netherite Diving Gear"
+			x: 13.5d
+			y: 9.25d
+		}
+		{
+			description: ["Gives you air underwater and keeps you from freezing in the Ice Maze."]
+			icon: "aquamirae:three_bolt_helmet"
+			id: "27392DD8EEBE6A76"
+			subtitle: "Aquamirae"
+			tasks: [
+				{ id: "7AFEA3EB22758EA9", item: "aquamirae:three_bolt_helmet", type: "item" }
+				{ id: "25230E748E08BA60", item: "aquamirae:three_bolt_suit", type: "item" }
+				{ id: "3CDBB31C3FD624A7", item: "aquamirae:three_bolt_leggings", type: "item" }
+				{ id: "11F6434F6763EDAB", item: "aquamirae:three_bolt_boots", type: "item" }
+			]
+			title: "Three-Bolt Suit"
+			x: 16.0d
+			y: 9.25d
+		}
+		{
+			description: ["Made from fangs and fins. Poisons attackers, and you swim faster when you're hurt in water."]
+			icon: "aquamirae:terrible_chestplate"
+			id: "7AFFDBDDAB9123D1"
+			subtitle: "Aquamirae"
+			tasks: [
+				{ id: "18F6C3CB1988029F", item: "aquamirae:terrible_helmet", type: "item" }
+				{ id: "78799C20576E0174", item: "aquamirae:terrible_chestplate", type: "item" }
+				{ id: "770D3963A714CDA5", item: "aquamirae:terrible_leggings", type: "item" }
+				{ id: "3C2BD0F29F980260", item: "aquamirae:terrible_boots", type: "item" }
+			]
+			title: "Terrible Armor"
+			x: 17.0d
+			y: 9.25d
+		}
+		{
+			description: [
+				"Netherite and abyssal amethyst. Half a set adds armor and toughness, and a full set can cheat death."
+				""
+				"&7The Abyssal Tiara works as the helmet too.&r"
+			]
+			icon: "aquamirae:abyssal_heaume"
+			id: "6869C4F991E4617F"
+			subtitle: "Aquamirae"
+			tasks: [
+				{ id: "23BEEF167179F0B6", item: "aquamirae:abyssal_heaume", type: "item" }
+				{ id: "7CBDC3FBA0C91D0C", item: "aquamirae:abyssal_brigantine", type: "item" }
+				{ id: "2B91A69A359042D2", item: "aquamirae:abyssal_leggings", type: "item" }
+				{ id: "79D53B8833227053", item: "aquamirae:abyssal_boots", type: "item" }
+			]
+			title: "Abyssal Armor"
+			x: 18.0d
+			y: 9.25d
+		}
+		{
+			description: ["Sturdy armor made from steel plates."]
+			icon: "immersiveengineering:armor_steel_chestplate"
+			id: "0C7AAD0BABE38EA4"
+			subtitle: "Immersive Engineering"
+			tasks: [
+				{ id: "0E6CC962855C99F5", item: "immersiveengineering:armor_steel_helmet", type: "item" }
+				{ id: "01B57826995E7CF2", item: "immersiveengineering:armor_steel_chestplate", type: "item" }
+				{ id: "5D89BA05C5929769", item: "immersiveengineering:armor_steel_leggings", type: "item" }
+				{ id: "73A90DF4D6A479A3", item: "immersiveengineering:armor_steel_boots", type: "item" }
+			]
+			title: "Steel Armor"
+			x: 20.5d
+			y: 9.25d
+		}
+		{
+			description: ["Protects you from electric shocks when you work on wires."]
+			icon: "immersiveengineering:armor_faraday_chestplate"
+			id: "789079615F33A4B2"
+			subtitle: "Immersive Engineering"
+			tasks: [
+				{ id: "18C23B8A5FB0945D", item: "immersiveengineering:armor_faraday_helmet", type: "item" }
+				{ id: "4D9B06624EE4F182", item: "immersiveengineering:armor_faraday_chestplate", type: "item" }
+				{ id: "28AF9AA6633091E1", item: "immersiveengineering:armor_faraday_leggings", type: "item" }
+				{ id: "4A056DCEA3C0E7CE", item: "immersiveengineering:armor_faraday_boots", type: "item" }
+			]
+			title: "Faraday Suit"
+			x: 21.5d
+			y: 9.25d
+		}
+		{
+			description: ["A caveman's outfit from the Primordial Caves."]
+			icon: "alexscaves:primordial_tunic"
+			id: "4AE7A903D36F0478"
+			subtitle: "Alex's Caves"
+			tasks: [
+				{ id: "163847416D6658BE", item: "alexscaves:primordial_helmet", type: "item" }
+				{ id: "091F55441B202199", item: "alexscaves:primordial_tunic", type: "item" }
+				{ id: "2B54DCC8556DC1E2", item: "alexscaves:primordial_pants", type: "item" }
+			]
+			title: "Primordial Armor"
+			x: 0.5d
+			y: 12.5d
+		}
+		{
+			description: ["Keeps out the radiation of the Toxic Caves."]
+			icon: "alexscaves:hazmat_mask"
+			id: "0D37309E6E2FC058"
+			subtitle: "Alex's Caves"
+			tasks: [
+				{ id: "6CFA0C318E274FAD", item: "alexscaves:hazmat_mask", type: "item" }
+				{ id: "4592BB3D1E25CCFF", item: "alexscaves:hazmat_chestplate", type: "item" }
+				{ id: "267878DED66A471D", item: "alexscaves:hazmat_leggings", type: "item" }
+				{ id: "42F445ED16DC8A8C", item: "alexscaves:hazmat_boots", type: "item" }
+			]
+			title: "Hazmat Suit"
+			x: 1.5d
+			y: 12.5d
+		}
+		{
+			description: ["Leather armor reinforced with silver."]
+			icon: "galosphere:sterling_chestplate"
+			id: "0385761E1678E004"
+			subtitle: "Galosphere"
+			tasks: [
+				{ id: "1402E2EB4C5DCF8B", item: "galosphere:sterling_helmet", type: "item" }
+				{ id: "09E4033096D11DEE", item: "galosphere:sterling_chestplate", type: "item" }
+				{ id: "28D111DE6AE121C3", item: "galosphere:sterling_leggings", type: "item" }
+				{ id: "49E8CCBA846E53A1", item: "galosphere:sterling_boots", type: "item" }
+			]
+			title: "Sterling Armor"
+			x: 4.0d
+			y: 12.5d
+		}
+		{
+			description: ["Tetra's modular crafting for armor. Build each piece from parts at the workbench and upgrade it as you go."]
+			icon: {"Count": 1, "id": "tetrawear:modular_chest", "tag": {"chest/inner": "armor/chest/harness", "armor/chest/harness_material": "harness/makeshift", "chest/outer": "armor/chest/cuirass", "armor/chest/cuirass_material": "cuirass/iron", "chest/arms": "armor/chest/shoulderguards", "armor/chest/shoulderguards_material": "shoulderguards/iron", "Damage": 0, "id": "fade0351-8f92-5510-b6d1-bb856de0bd25"}}
+			id: "0BB22C0AA810012A"
+			subtitle: "Tetrawear"
+			tasks: [
+				{ id: "63682C3B56F7CDB3", item: {"Count": 1, "id": "tetrawear:modular_helmet", "tag": {"helmet/lining": "armor/helmet/standard_lining", "armor/helmet/standard_lining_material": "helmet/standard_lining/makeshift", "helmet/cover": "armor/helmet/sallet", "armor/helmet/sallet_material": "sallet/iron", "Damage": 0, "id": "84707c33-77c3-56cb-978e-0a3f954acf9b"}}, type: "item" }
+				{ id: "64D0B034DBCC5226", item: {"Count": 1, "id": "tetrawear:modular_chest", "tag": {"chest/inner": "armor/chest/harness", "armor/chest/harness_material": "harness/makeshift", "chest/outer": "armor/chest/cuirass", "armor/chest/cuirass_material": "cuirass/iron", "chest/arms": "armor/chest/shoulderguards", "armor/chest/shoulderguards_material": "shoulderguards/iron", "Damage": 0, "id": "fade0351-8f92-5510-b6d1-bb856de0bd25"}}, type: "item" }
+				{ id: "50B57842B7FA34D3", item: {"Count": 1, "id": "tetrawear:modular_leggings", "tag": {"leggings/lining": "armor/leggings/underpants", "armor/leggings/underpants_material": "underpants/makeshift", "leggings/cover": "armor/leggings/legplates", "armor/leggings/legplates_material": "legplates/iron", "Damage": 0, "id": "da4395ff-8883-5ec5-a1d7-e732215ce0a0"}}, type: "item" }
+				{ id: "23494EDD0FC9114D", item: {"Count": 1, "id": "tetrawear:modular_boots", "tag": {"boots/lining": "armor/boots/standard_lining", "armor/boots/standard_lining_material": "standard_lining/makeshift", "boots/body": "armor/boots/plate_body", "armor/boots/plate_body_material": "plate_body/iron", "boots/sole": "armor/boots/makeshift_sole", "armor/boots/makeshift_sole_material": "makeshift_sole/iron", "Damage": 0, "id": "08da2565-414f-582a-8662-4ddabd6f9ba1"}}, type: "item" }
+			]
+			title: "Tetrawear"
+			x: 6.5d
+			y: 12.5d
+		}
+		{
+			description: [
+				"Single pieces made from mob drops, each with its own power:"
+				""
+				"&e• Centipede Leggings&r: climb walls."
+				"&e• Roadrunner Boots&r: run fast on sand."
+				"&e• Emu Leggings&r: dodge some arrows."
+				"&e• Rocky Chestplate&r: sprint to roll into enemies."
+				"&e• Flying Fish Boots&r: leap out of water and glide."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "alexsmobs:centipede_leggings"
+			id: "62531560408BE2FE"
+			subtitle: "Alex's Mobs"
+			tasks: [
+				{ id: "19DA2A1F30382C36", item: "alexsmobs:centipede_leggings", optional_task: true, type: "item" }
+				{ id: "56B7C1565CB67C68", item: "alexsmobs:roadrunner_boots", optional_task: true, type: "item" }
+				{ id: "275A32FCA34B54E6", item: "alexsmobs:emu_leggings", optional_task: true, type: "item" }
+				{ id: "30A3CC61A44682AC", item: "alexsmobs:rocky_chestplate", optional_task: true, type: "item" }
+				{ id: "50F8FE4A9557F898", item: "alexsmobs:flying_fish_boots", optional_task: true, type: "item" }
+			]
+			title: "Trophy Armor"
+			x: 9.0d
+			y: 12.5d
+		}
+		{
+			description: [
+				"Accessories found in chests and from &6mimics&r. They go in accessory slots, so you can wear them with any armor:"
+				""
+				"&e• Cloud in a Bottle&r: double jump."
+				"&e• Aqua Dashers&r: run on water."
+				"&e• Crystal Heart&r: more health."
+				"&e• Feral Claws&r: attack faster."
+				"&e• Power Glove&r: hit harder."
+				"&e• Fire Gauntlet&r: set enemies on fire."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "artifacts:cloud_in_a_bottle"
+			id: "6AB3239D0D3509F6"
+			subtitle: "Artifacts"
+			tasks: [
+				{ id: "0CF2A814CC482643", item: "artifacts:cloud_in_a_bottle", optional_task: true, type: "item" }
+				{ id: "442BBA62EDBC202A", item: "artifacts:aqua_dashers", optional_task: true, type: "item" }
+				{ id: "1CCB8DA1A00A9C7B", item: "artifacts:crystal_heart", optional_task: true, type: "item" }
+				{ id: "5DE347ADDA2117A2", item: "artifacts:feral_claws", optional_task: true, type: "item" }
+				{ id: "304671AB1356EBAE", item: "artifacts:power_glove", optional_task: true, type: "item" }
+				{ id: "230EB1BDCCEDE62C", item: "artifacts:fire_gauntlet", optional_task: true, type: "item" }
+			]
+			title: "Artifacts"
+			x: 11.5d
+			y: 12.5d
+		}
+	]
+	subtitle: ["What each mod's armor is good at, from early exploring to the endgame."]
+	title: "Armor"
+}

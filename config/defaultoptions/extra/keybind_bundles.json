@@ -1,0 +1,127 @@
+[
+  {
+    "id": "5f1c2a7e-8b3d-4c6a-9e21-b7d4f0a3c915",
+    "name": "Menus",
+    "bookmark": -1,
+    "entries": [
+      {
+        "key": "key.ftbquests.quests",
+        "title": "Quests",
+        "icon": {
+          "id": "ftbquests:book",
+          "Count": 1
+        }
+      },
+      {
+        "key": "key.curios.open.desc",
+        "title": "Curios",
+        "icon": {
+          "id": "minecraft:totem_of_undying",
+          "Count": 1
+        }
+      },
+      {
+        "key": "key.ae2.wireless_terminal",
+        "title": "AE2 Terminal",
+        "icon": {
+          "id": "ae2:wireless_terminal",
+          "Count": 1
+        }
+      },
+      {
+        "key": "key.lightmanscurrency.open_wallet",
+        "title": "Wallet",
+        "icon": {
+          "id": "lightmanscurrency:wallet_leather",
+          "Count": 1
+        }
+      },
+      {
+        "key": "key.ftbteams.open_gui",
+        "title": "Team",
+        "icon": {
+          "id": "minecraft:white_banner",
+          "Count": 1
+        }
+      },
+      {
+        "key": "key.ftbchunks.waypoint_manager",
+        "title": "Waypoints",
+        "icon": {
+          "id": "minecraft:compass",
+          "Count": 1
+        }
+      },
+      {
+        "key": "key.ftbchunks.claim_manager",
+        "title": "Claims",
+        "icon": {
+          "id": "minecraft:map",
+          "Count": 1
+        }
+      },
+      {
+        "key": "chunkloaders.keys.open_screen",
+        "title": "Chunk Loaders",
+        "icon": {
+          "id": "chunkloaders:single_chunk_loader",
+          "Count": 1
+        }
+      },
+      {
+        "key": "key.familiarslib.screen_key",
+        "title": "Alshanex's Familiars",
+        "icon": {
+          "id": "minecraft:lead",
+          "Count": 1
+        }
+      },
+      {
+        "key": "tetra.toolbelt.binding.open",
+        "title": "Toolbelt",
+        "icon": {
+          "id": "tetra:modular_toolbelt",
+          "Count": 1,
+          "tag": {
+            "toolbelt/slot1": "toolbelt/strap_slot1",
+            "toolbelt/strap_slot1_material": "strap1/leather",
+            "toolbelt/belt": "toolbelt/belt",
+            "toolbelt/belt_material": "belt/rope"
+          }
+        }
+      },
+      {
+        "key": "create.keyinfo.toolbelt",
+        "title": "Toolbox",
+        "icon": {
+          "id": "create:brown_toolbox",
+          "Count": 1
+        }
+      },
+      {
+        "key": "key.shouldersurfing.swap_shoulder",
+        "title": "Swap Shoulder",
+        "icon": {
+          "id": "minecraft:spyglass",
+          "Count": 1
+        }
+      },
+      {
+        "key": "key.icys-better-horses.manage",
+        "title": "Manage Horses",
+        "icon": {
+          "id": "minecraft:saddle",
+          "Count": 1
+        }
+      },
+      {
+        "key": "key.icys-better-horses.cart_menu",
+        "title": "Horse Cart",
+        "icon": {
+          "id": "minecraft:minecart",
+          "Count": 1
+        }
+      }
+    ]
+  }
+]

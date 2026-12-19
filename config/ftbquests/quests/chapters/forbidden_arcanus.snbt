@@ -699,7 +699,7 @@
 		}
 		{
 			id: "391D4314C45B83D0"
-			subtitle: "Speeds up the climb twice as fast"
+			subtitle: "Lets you climb twice as fast"
 			tasks: [{
 				id: "3AD87BCE26EA62E0"
 				item: "forbidden_arcanus:edelwood_ladder"
@@ -709,7 +709,7 @@
 			y: -2.0d
 		}
 		{
-			description: ["Use by right clicking to get 91 experience points, or use them to make Eternal Stella."]
+			description: ["Use by right-clicking to get 91 experience points, or use them to make Eternal Stella."]
 			id: "1F197935B7B0C1CA"
 			subtitle: "Gives experience"
 			tasks: [{
@@ -770,7 +770,7 @@
 		}
 		{
 			description: [
-				"You can create a Block Hole by throwing Dark Matter together with Corrupti Dust on the ground."
+				"You can create a Black Hole by throwing Dark Matter together with Corrupti Dust on the ground."
 				""
 				"It will attract items and small entities like Arrows or Experience Orbs and delete them."
 				""
@@ -1031,7 +1031,7 @@
 		}
 		{
 			description: [
-				"To get an Pixie Utrem Jar you have to right-click on an Utrem Jar with a Pixie in your hand, it's the same with Corrupted Pixie to get Corrupted Pixie Utrem Jar."
+				"To get a Pixie Utrem Jar you have to right-click on an Utrem Jar with a Pixie in your hand, it's the same with Corrupted Pixie to get Corrupted Pixie Utrem Jar."
 				""
 				"You can also put water or lava in Utrem Jars with a bucket in your hand, allowing you to store lava without taking up space in chests."
 			]
@@ -1048,7 +1048,7 @@
 		{
 			description: [
 				"It can be used to charge a Creeper or to create an Arcane Crystal Obelisk."
-				"It it also needed to activate the Hephaestus Forge."
+				"It is also needed to activate the Hephaestus Forge."
 			]
 			id: "627BE1B991A54ED5"
 			subtitle: "Transform various different things"
@@ -1359,8 +1359,8 @@
 		}
 		{
 			description: [
-				"Nipa can be found in plains and forests, surround by oak trees."
-				"Arcane Crystal Dusk Spek periodically grows on it."
+				"Nipa can be found in plains and forests, surrounded by oak trees."
+				"Arcane Crystal Dust Speck periodically grows on it."
 			]
 			icon: "forbidden_arcanus:nipa"
 			id: "64823564097D7203"
@@ -1431,7 +1431,7 @@
 				""
 				"3. In the &ecenter, on any side&r, replace the block with &aClibano Core&r."
 				""
-				"4. Click &aMundabidur Dust&r on &aClibano Core&r."
+				"4. Click &aMundabitur Dust&r on &aClibano Core&r."
 			]
 			icon: "forbidden_arcanus:clibano_core"
 			id: "71B6216F69B2F403"

@@ -119,7 +119,7 @@ ServerEvents.tags('worldgen/biome', event => {
     'terralith:has_structure/mage_tower',
     'terralith:has_structure/rubble_desert',
     'terralith:has_structure/rubble_forest',
-    'terralith:has_structure/rubble_forest',
+    'terralith:has_structure/rubble_taiga',
     'terralith:has_structure/rubble_jungle',
     'terralith:has_structure/rubble_mesa',
     'terralith:has_structure/rubble_mountain',

@@ -147,8 +147,12 @@ file = "config/cumulus_menus-client.toml"
 hash = "8c8b694f865f17baa2b856b538da1c58b50432e300f0ac5d73eff62412eab5d3"
 
 [[files]]
+file = "config/defaultoptions/extra/keybind_bundles.json"
+hash = "a186893288fb2c4c7ef4baf7c512dea2588d7e5e77a3d8d370defc23e818b858"
+
+[[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "9251fcef6b6c0de4efec8f2b60c58b204a90212657522fafddb2a8cdbea2b627"
+hash = "32dfaea3de934b835bc077a2768d972c9a95daaaa4f471f2abb97babd1ef5f49"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -372,51 +376,59 @@ hash = "7100a5d755f5bdd452d3cb2f585080fa575c2c8cc93ea08a7f39f0c29912df42"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "fad302127cd549db2ec8021073f2fde3d1a707bc700027b460e9f9030143b18b"
+hash = "17cc154c7327fda4a47f1aac2b2a31e875e898c3f8bd3ef85a6fbe37dfa81e02"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/armor.snbt"
+hash = "ffda4fab8753cb4ece05f3c0055898b20ba254f64f475b866a25bd8bbed05a86"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/beyond_the_horizon.snbt"
-hash = "e511ce29268deba493d0104104849a57abf6e562ec7a744bad485fb91914bc1a"
+hash = "c1b43dc913f01a3e02ea58c717836d102616a3a41a72fcc8fb3f8d33bd08126a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bounty_hunter.snbt"
-hash = "7e7876017949f8ad32a80e68a4683b52588ba4be0bf394b3730b9486cd8ba52a"
+hash = "c4c72a360640bf77a572783f46a4ddcc8069435caa5b2c1c947d3179a0b01663"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dimensional_master.snbt"
-hash = "fdf94cdbdcc3a6b3d60f3b9b0024efc4e114b81e3f55dd5a46a29665beff88e5"
+hash = "a5ec1aedc2a0c9484d73760e85154da83f79443adbc5fd0db98b9970ae9264cf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/economy.snbt"
-hash = "9e25bab13779877a9b9b349e5cc2b1a676d2520e9e5fd5241219e1ac887d0ea3"
+hash = "167ad9f55721636cc6ba90703d7a488cb4cee65a27fc3e0dc948605c4fa9834d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/eidolon.snbt"
-hash = "d069cf6b5d9ab2753352d308951c1d087c6a80a66f96531d1578ff6e0e86c89c"
+hash = "ff92c0b9673d55ac89af3fe61798474121a6ac960a17069a28e49819869c539b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/food_and_health.snbt"
-hash = "625fefd08d6c059c30a1dc3c30771ddb51fd064fed28eaaf389652c75d080b33"
+hash = "f77e9ae0557224272bd357ca9e9cca2f63755ac7b40d6e25c070cfb6982155aa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/forbidden_arcanus.snbt"
-hash = "8953c5a984d770718ff4cef17d117b9b40fb418025aaf5e46b020e9b408522ae"
+hash = "cfd82f9f0de30c79465e193190db1076ec013f5e99267b045d857cb649b468d9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/galosphere.snbt"
-hash = "5d9044243ed39a63b3ffb70083c290f83dc03102540d039df9bac87176c2f5d1"
+hash = "7d4155c861506f439cad57f616b45e6e9df9aacedccdba2ea3883099de5126fb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gotta_snap_em_all.snbt"
-hash = "8ee1c0fde0b6c19e3404bfcc50cb9acad28a4085001f71d2be8ad49002e6c98e"
+hash = "bb2db0f4fae96e10b789751ae800d3052d5f0288f7ef85d6f5ba5966b01d5c6f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/irons_spells.snbt"
-hash = "99c1c181400dadadcbf03960e431eb72a8442e7db14a73ff55e837759f6c34fb"
+hash = "f3ae0016929b8a7f55083ff88ecf3ff090730a5e793058f20d69b7cdba616287"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/journey.snbt"
+hash = "6322cc07b5415c6da12b13635c95b9a702e10814d8cd8435aac5003a2cb48ac7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/power_generation.snbt"
-hash = "af07bc281e1a5473ad7f3690b080f3ba0f83b5b6d825a2fd77eda378f6000d7c"
+hash = "2ffa0188098f3cff5515ad7a2afbc00ecad3708da518df8f61f0b447735ebddd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/quark.snbt"
@@ -424,27 +436,39 @@ hash = "733cce11f86e471d791c6f3a931cc782ff1f9ca6016918bc19159c3891cba9dc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/rats.snbt"
-hash = "a947f6604c07852357a3050b0348029c6037ad1e3f110fd09e9a8a165d674fbe"
+hash = "968527c4a3f9a2116ca1c486acca7df607ecbe680c18d5c36ecc92331151bfe0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/super_food.snbt"
-hash = "9d4b68a283c1ca6d1a2646440c5613a5aeeccf2d0208c174cd2bf2d1c7b78466"
+hash = "2dda7aff315ceb1ab34ecfcd6a9d40ca27e6dc8ac131e0e33a4808bc023010be"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/supplementaries.snbt"
-hash = "183ff6050c025259405223459d2bb7541c2ae6cd9743c5b6edb3310223c46d0a"
+hash = "dc0b9be9a46c9e890253fcdde796ac7ddaea59fd09ec916c2791b5bb52126043"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/the_aether.snbt"
+hash = "9f01fba1bab76ee1c0caca6f5b815403ea042ef92a9ee7c13da6c490646472a1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_graveyard.snbt"
-hash = "0609fd92dc19b9870dad219d22d4c0b1e6fc510d47e5377db0c7b5fef1d6f59a"
+hash = "ff7687c0b63aa2a617761507342cb1bbc31207159352691f46b4561625cd0a88"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_nether.snbt"
-hash = "4dccb0b4bb5e1334f8097470fe6b44007da416e57aab3c3325d90b33f97fc856"
+hash = "c910e66e3d5b797d27f83cd03da32948469746decfc95e5426ac09743c9b9c78"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/tools.snbt"
+hash = "9e347742d7a8315e442a407872a412120edef2305caeac60d2104232f5a5b808"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/travelling.snbt"
-hash = "c4a574763b2ff5eac888bc26d8437400937a0e4c0f7679b53f4be52a5d780e52"
+hash = "b11833fecc5adbab48477a994cb202c50d3f6fbf5fa846f6d8c3c503b82a59fc"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/weapons.snbt"
+hash = "40eb57ed59448ef7fb1882068c8995bee3259086af493a723b001734b6075f4e"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -777,6 +801,10 @@ hash = "2e1985168f7f2161a6feeb604510f5f2a25930cb997ff2942dbc0764b31d6b63"
 [[files]]
 file = "kubejs/assets/bth/textures/gui/spell_icons/terminus_space_fold.png"
 hash = "5aa90e70e791c4c64b0d1942814f13b7034269ab0fc1449ff97c767e228e68a6"
+
+[[files]]
+file = "kubejs/assets/bth/textures/gui/spell_icons/thunder_step.png"
+hash = "9b16ce9fc2c88d6476650f999362cbbaa868cdab1147ab6a2f8a8baa6c52dd2c"
 
 [[files]]
 file = "kubejs/assets/bth/textures/item/adventurers_spell_book.png"
@@ -1124,7 +1152,7 @@ hash = "10f53602f2004be724ff851daf9e958cddabb5003b4907800c931f28f709ad43"
 
 [[files]]
 file = "kubejs/data/betterdeserttemples/worldgen/structure_set/desert_temples.json"
-hash = "d1ca4a9ae3e99feab1b8422c9e04ef17c33e92518793422b3c8d7c71a21c7017"
+hash = "60909276953f315996accfbb4d35f1c736adc90f373e57d2e08ae71a2cd3f472"
 
 [[files]]
 file = "kubejs/data/betterfortresses/worldgen/structure_set/fortress.json"
@@ -1440,7 +1468,7 @@ hash = "eb0e80111bf0281e498128af79aff56e4ed877e014dc21f8bdb73c5dea52932d"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/common.json"
-hash = "cd91f182afdfa73c0c4fe665397d1c7bb2691e4e427b5cda16f22540cbafb966"
+hash = "eec51f20ae97f2e912073576cdac458bcc47d76edc4d1b56b36acc8e8ab4579e"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/pillager_outposts.json"
@@ -1448,15 +1476,15 @@ hash = "59210ab0badfa9554048f4fffd90e11d8e56f9b6c0e47b97cfa6df99a5657161"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/rare.json"
-hash = "47fe73fe21c09c2c7d7bd34809089859879c8a2345fb1e076b7b0e2ea63363f1"
+hash = "7dc3400241ebc653f4b615b91ae4429bcc4fbc998e6766f9b6663927b9b0bf2d"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/skylands.json"
-hash = "75c763e852df266e497661167882ea18f594cdd458d9fdc595af1dfc1193be75"
+hash = "0ae954b3c90055d32e1887d32fb26a52e8511d32cbbc0ed84c8c6c0c1a6b29f2"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/submerged.json"
-hash = "2e51dee7615edf58160e7855f1954a577c2b4bf2eac98204e29d245ee9a34a84"
+hash = "78dd02d4ac2cc426f1830d16943b5b63ce505311193291a3ecc998a22cb912dc"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/towers.json"
@@ -3255,8 +3283,24 @@ file = "kubejs/data/graveyard/worldgen/structure_set/medium_graveyard_structure.
 hash = "8db013a968920894c2e8567a80649f97c721545e4a12ed4323f71f8931c09b92"
 
 [[files]]
+file = "kubejs/data/graveyard/worldgen/structure_set/memorial_tree_structure.json"
+hash = "edd94518d06f42a92d758171ccdd2ceba3c8b5bcbda5e423a6c17baf6b1cabb8"
+
+[[files]]
 file = "kubejs/data/graveyard/worldgen/structure_set/mushroom_grave_structure.json"
 hash = "fe68901d2863ff423cbaa755d7ea729c6d3ce18dcb7286f2fe803f112f9a635d"
+
+[[files]]
+file = "kubejs/data/graveyard/worldgen/structure_set/ruins_structure.json"
+hash = "d6ed31ac0555a3ce70bd20e2e5823d1012c6711bef5aa0fed6870f01d383d269"
+
+[[files]]
+file = "kubejs/data/graveyard/worldgen/structure_set/small_graveyard_structure.json"
+hash = "a6aeab050bc45ccf5802e7404535cc9622f840f7b192be7145de55e33ef9b847"
+
+[[files]]
+file = "kubejs/data/hauntedharvest/worldgen/structure_set/abandoned_farm.json"
+hash = "bf730dab232c107e9611376ff31731229c093ad18a30f21270b01a72037fd085"
 
 [[files]]
 file = "kubejs/data/hostilenetworks/data_models/alexsmobs/banana_slug.json"
@@ -3792,7 +3836,7 @@ hash = "649873350f588ab0d5b1ce351af3386a73d5d3cff70a9a330d60e5dfb9b27056"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/structure_set/nether_complexes.json"
-hash = "dc2343186615ccd2b92af266789be7edca2a8a0e966bb037c0dfe97a20b7cecd"
+hash = "bb53a9b68b2bfc3af67215b01fddd78df1316d948877df6e87b1f948c5f0d7bb"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/structure_set/pillager_outposts.json"
@@ -3880,7 +3924,15 @@ hash = "33b6e840ef750f5a416fc3ed65fa31087fb485e5763cb1171ad67987e744b7af"
 
 [[files]]
 file = "kubejs/data/seavil/worldgen/structure_set/undersea_village.json"
-hash = "54aafb656cba9a42bbf1b77137a89f2cedc20a0b7d3e9ea9ee6bed31dea8417b"
+hash = "5f663e05be594ed43d96fd7072aa3e525a05919c8393040d79846d2415cac6b8"
+
+[[files]]
+file = "kubejs/data/seavil/worldgen/structure_set/zzz_top.json"
+hash = "4d0b923afe36a11e4cf68001d10512a3287b535957a400ebfed305508f14f171"
+
+[[files]]
+file = "kubejs/data/supplementaries/worldgen/structure_set/way_signs.json"
+hash = "f9035da0fa7db0302571e20bdc3eddb37fb1e11e6d108bf605b7018175854d15"
 
 [[files]]
 file = "kubejs/data/tectonic/worldgen/density_function/overworld/cliff/parameters.json"
@@ -3971,8 +4023,16 @@ file = "kubejs/data/terralith/worldgen/placed_feature/mountains/scarlet/remove_s
 hash = "37e28d482723aa42bc9256f3f7bbcaeb11bc9941333191e8c02c3a47c9188c40"
 
 [[files]]
+file = "kubejs/data/terralith/worldgen/structure_set/mage.json"
+hash = "28872b56f276bb5363ebe630888a7904635164e88b15082b6b0446cf9085474a"
+
+[[files]]
 file = "kubejs/data/terralith/worldgen/structure_set/rare_village.json"
 hash = "d62ed99d6c9c776a0426aaa06ad951bfba09271b633b4ad2d5069afee80389ac"
+
+[[files]]
+file = "kubejs/data/terralith/worldgen/structure_set/regular.json"
+hash = "1b7749aa94f2d229710c553598ecbb7d697c68da991d05fb10c288bd845e64e3"
 
 [[files]]
 file = "kubejs/data/tetra/worldgen/structure_set/forged_ruins.json"
@@ -3980,7 +4040,7 @@ hash = "9f252fc8ec8505d509ea51a56f9602fbe141feb1f00cba1547ed751ddb60571c"
 
 [[files]]
 file = "kubejs/data/tlc/worldgen/structure_set/structure_lost_castle_set.json"
-hash = "5ddcbcfc9d91b0adc42ecb8970ef5b7592431c9225270cb7cef3cbb73bc5ab4c"
+hash = "99aed70d16f8e773c46bfc0422ad45fbd19828543fa372552c742feebf07f66e"
 
 [[files]]
 file = "kubejs/data/towns_and_towers/worldgen/structure_set/other.json"
@@ -4052,7 +4112,7 @@ hash = "cb62289acacc3ad060cfd2058289d826d72b9530aad25189c9069ef3911dbe0d"
 
 [[files]]
 file = "kubejs/server_scripts/src/constants.js"
-hash = "87de5c80de06db6184ea7ce980507953612eb11e2b5089a4f21bcf3c4593ba92"
+hash = "bf046b66b6af2d89315643bc1bd6dd45e30da581581679ee391db3cca1392406"
 
 [[files]]
 file = "kubejs/server_scripts/src/dev/commands.js"
@@ -4084,7 +4144,7 @@ hash = "9723fe8a237ab87f98511add9df90892b6cf6a7f086292313ed15d258734d755"
 
 [[files]]
 file = "kubejs/server_scripts/src/loot_tables/chests.js"
-hash = "5d6598c4da477d3fc5f09f4a25d4a1dd8bae1030d0c9c93365d93b53dc152198"
+hash = "f67e6fc5a2d07925b27454aec945a3058984e718e6c500731c9736141d8a33d4"
 
 [[files]]
 file = "kubejs/server_scripts/src/loot_tables/coins.js"
@@ -4092,7 +4152,7 @@ hash = "3d80bde43c13dd4bf579ac59ff7144583803162b6a186ced88a8a62c9db75187"
 
 [[files]]
 file = "kubejs/server_scripts/src/loot_tables/constants.js"
-hash = "38bd188a8b119d3e56908be6f30154a9264fa6ae615f25a118da79326a0707c9"
+hash = "703b73f1d8f08e3cf5e887bb390b464102b34bdc6e674de4cb55d5baa91dfc0a"
 
 [[files]]
 file = "kubejs/server_scripts/src/loot_tables/generic.js"
@@ -4108,7 +4168,7 @@ hash = "28b38bbfb0c921271ba93337fd617320ab9f32f08a4274aae99f9748bae2008d"
 
 [[files]]
 file = "kubejs/server_scripts/src/loot_tables/structures.js"
-hash = "c013b0fdbbd4d5b32fdeb6bbe5df162be6923f9b01695d9756e5b601e0aa815d"
+hash = "e3a5e863d6fbc553a710ce974e4674bfeefd0b91070e185303368e1daff27440"
 
 [[files]]
 file = "kubejs/server_scripts/src/loot_tables/trades.js"
@@ -4200,7 +4260,7 @@ hash = "060857de5040a372d8e892423b597093b7d1e79cb9d52b59b29d36cf2d661e14"
 
 [[files]]
 file = "kubejs/server_scripts/src/tags/biome.js"
-hash = "e29b0540da563290f9d8b44059387aa4b163285ab59cb7f7cd6c10147bdd79c0"
+hash = "10a80f794d13d554975c88b28e3a0a475bcb5605eade335d41f18c3f31e25e23"
 
 [[files]]
 file = "kubejs/server_scripts/src/tags/block.js"
@@ -4530,7 +4590,7 @@ metafile = true
 
 [[files]]
 file = "mods/bthtweaks-1.1.0.jar"
-hash = "256e5142fed19de913177ec9f2bf90e85a0b1226f1dbb123088f591931cbd2c8"
+hash = "446f2a1e38a3b6e3747cb356b509f307c4209b320011f231a6e6dd9b28e3f9e0"
 
 [[files]]
 file = "mods/building-but-better.pw.toml"
@@ -5127,6 +5187,11 @@ hash = "75ab4d10ec90e2eca6dec572cfc8b83ec436762d97c6d154c5ac3d50a3e2531a"
 metafile = true
 
 [[files]]
+file = "mods/icys-better-horses.pw.toml"
+hash = "953f3b80183a9e4e76cdc4b5cfc2e313da730d18cded4ead2a453366e766e174"
+metafile = true
+
+[[files]]
 file = "mods/idas.pw.toml"
 hash = "56e2d042f5d49a155e38b8d6a29cc621044c50fa82a4bd322396272c0deac223"
 metafile = true
@@ -5217,6 +5282,11 @@ hash = "9928c8f1f67cdc3ccdddef9fe63831a328b44dca1f6be9ebc086fc7d25747826"
 metafile = true
 
 [[files]]
+file = "mods/irons-artifice.pw.toml"
+hash = "1f2f021b7dde0819a894667fbbc66deb67beced042093878ed6aca969d2ea0ff"
+metafile = true
+
+[[files]]
 file = "mods/irons-lib.pw.toml"
 hash = "409086d6a166d0b9a04f96b72fae99d234182705144ead31cd591e827270fd6e"
 metafile = true
@@ -5269,6 +5339,11 @@ metafile = true
 [[files]]
 file = "mods/kambrik.pw.toml"
 hash = "b7d3d553250955d3b3a669647e66ef6c4c7a31ee07f04e308432acdebb87adb0"
+metafile = true
+
+[[files]]
+file = "mods/keybind-bundles.pw.toml"
+hash = "7494eef1debc4f3ffa29e65398d067ddccc24d995f61a0fed21fbce66778dae5"
 metafile = true
 
 [[files]]
@@ -5424,6 +5499,11 @@ metafile = true
 [[files]]
 file = "mods/modernfix.pw.toml"
 hash = "9e8fba78a17a6da29b34fd576270a305edf567a0b8de316e27d0157add52ac99"
+metafile = true
+
+[[files]]
+file = "mods/modonomicon.pw.toml"
+hash = "80124bd3e7bc9917e41ee22534baddfd0578f1cad90906e4c5f0c8966ce1367a"
 metafile = true
 
 [[files]]

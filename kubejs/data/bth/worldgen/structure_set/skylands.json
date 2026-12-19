@@ -31,6 +31,22 @@
     {
       "structure": "bth_structures:tower_frozen_skylands_winter",
       "weight": 1
+    },
+    {
+      "structure": "terralith:mage_tower_spring",
+      "weight": 1
+    },
+    {
+      "structure": "terralith:mage_tower_summer",
+      "weight": 1
+    },
+    {
+      "structure": "terralith:mage_tower_autumn",
+      "weight": 1
+    },
+    {
+      "structure": "terralith:mage_tower_winter",
+      "weight": 1
     }
   ],
   "placement": {

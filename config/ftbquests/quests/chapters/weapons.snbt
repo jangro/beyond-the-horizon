@@ -1,0 +1,1004 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "weapons"
+	group: "2A6C1D9E3B7F4058"
+	icon: "irons_artifice:flintlock"
+	id: "190FDCE27176B7BB"
+	images: [
+		{ height: 1.0d, hover: ["Iron's Arms 'n Artifice"], image: "irons_artifice:item/flintlock", rotation: 0.0d, width: 1.0d, x: 3.0d, y: 0.5d }
+		{ height: 1.0d, hover: ["Simply Swords"], image: "simplyswords:item/runic_tablet", rotation: 0.0d, width: 1.0d, x: 10.5d, y: 0.5d }
+		{ height: 1.0d, hover: ["Iron's Spells 'n Spellbooks"], image: "irons_spellbooks:item/iron_spell_book", rotation: 0.0d, width: 1.0d, x: 18.0d, y: 0.5d }
+		{ height: 1.0d, hover: ["The Aether"], image: "aether:item/weapons/valkyrie_lance", rotation: 0.0d, width: 1.0d, x: 3.0d, y: 4.75d }
+		{ height: 1.0d, hover: ["Deep and Lost Aether"], image: "deep_aether:item/skyjade", rotation: 0.0d, width: 1.0d, x: 9.5d, y: 4.75d }
+		{ height: 1.0d, hover: ["Forbidden and Arcanus"], image: "forbidden_arcanus:item/arcane_crystal", rotation: 0.0d, width: 1.0d, x: 15.0d, y: 4.75d }
+		{ height: 1.0d, hover: ["Tetra"], image: "tetra:item/scroll_dark", rotation: 0.0d, width: 1.0d, x: 20.0d, y: 4.75d }
+		{ height: 1.0d, hover: ["Alex's Mobs and Alex's Caves"], image: "alexscaves:item/cave_tablet", rotation: 0.0d, width: 1.0d, x: 3.0d, y: 9.0d }
+		{ height: 1.0d, hover: ["Eidolon and The Graveyard"], image: "graveyard:item/bone_dagger", rotation: 0.0d, width: 1.0d, x: 10.0d, y: 9.0d }
+		{ height: 1.0d, hover: ["Botania and Ars Nouveau"], image: "botania:item/terra_sword", rotation: 0.0d, width: 1.0d, x: 17.0d, y: 9.0d }
+		{ height: 1.0d, hover: ["Aquamirae"], image: "aquamirae:item/fin_cutter", rotation: 0.0d, width: 1.0d, x: 2.5d, y: 13.25d }
+		{ height: 1.0d, hover: ["Engineering"], image: "immersiveengineering:item/revolvers/revolver", rotation: 0.0d, width: 1.0d, x: 8.5d, y: 13.25d }
+		{ height: 1.0d, hover: ["Other Mods"], image: "bth:item/terminus", rotation: 0.0d, width: 1.0d, x: 14.5d, y: 13.25d }
+	]
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Guns need &6Blackpowder&r and &6bullets&r. Make blackpowder from charcoal and redstone, or more of it with gunpowder. Cast an ingot over blackpowder for bullets: 16 from iron, 4 from copper."
+				""
+				"Guns are built from &6Simple Mechanical&r, &6Mechanical&r and &6Clockwork Components&r."
+			]
+			icon: "irons_artifice:bullet"
+			id: "4E0DF6E2DD380B89"
+			subtitle: "Iron's Arms 'n Artifice"
+			tasks: [
+				{ id: "31D1CFEDE79D0A10", item: "irons_artifice:blackpowder", type: "item" }
+				{ id: "7FF1FDD5A3082F7C", item: "irons_artifice:bullet", type: "item" }
+			]
+			title: "Ammunition"
+			x: 0.5d
+			y: 1.75d
+		}
+		{
+			description: ["A single-shot pistol. Slow to reload, but it hits hard. Press &6Shift+R&r to reload."]
+			icon: "irons_artifice:flintlock"
+			id: "27F8E30E6270C2CC"
+			shape: "hexagon"
+			subtitle: "Iron's Arms 'n Artifice"
+			tasks: [{ id: "2A00E594204AC7D7", item: "irons_artifice:flintlock", type: "item" }]
+			title: "Flintlock"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			description: ["Long range and heavy damage."]
+			icon: "irons_artifice:musket"
+			id: "451F0DBD6E35427D"
+			subtitle: "Iron's Arms 'n Artifice"
+			tasks: [{ id: "51D4DC48B8C48EE4", item: "irons_artifice:musket", type: "item" }]
+			title: "Musket"
+			x: 2.5d
+			y: 1.75d
+		}
+		{
+			description: ["Sprays shot at close range."]
+			icon: "irons_artifice:blunderbuss"
+			id: "036A823463B436FF"
+			subtitle: "Iron's Arms 'n Artifice"
+			tasks: [{ id: "58FB5C4D49F57333", item: "irons_artifice:blunderbuss", type: "item" }]
+			title: "Blunderbuss"
+			x: 3.5d
+			y: 1.75d
+		}
+		{
+			description: ["A revolver: several shots before you reload."]
+			icon: "irons_artifice:six_shooter"
+			id: "471C02FD3A0B9BAA"
+			subtitle: "Iron's Arms 'n Artifice"
+			tasks: [{ id: "0E8B299F3118A181", item: "irons_artifice:six_shooter", type: "item" }]
+			title: "Six Shooter"
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			description: ["A heavier revolver."]
+			icon: "irons_artifice:blackpowder_revolver"
+			id: "7F8C4FF237F65E62"
+			subtitle: "Iron's Arms 'n Artifice"
+			tasks: [{ id: "50B299B1EC5E21B0", item: "irons_artifice:blackpowder_revolver", type: "item" }]
+			title: "Blackpowder Revolver"
+			x: 5.5d
+			y: 1.75d
+		}
+		{
+			description: ["The first gun built from Clockwork Components."]
+			icon: "irons_artifice:arquebus"
+			id: "499ACDD32240915D"
+			subtitle: "Iron's Arms 'n Artifice"
+			tasks: [{ id: "4A0BDCA0A50F6FC7", item: "irons_artifice:arquebus", type: "item" }]
+			title: "Arquebus"
+			x: 0.5d
+			y: 2.75d
+		}
+		{
+			description: ["The best gun in the mod. Needs netherite and clockwork components."]
+			icon: "irons_artifice:clockwork_rifle"
+			id: "374893E8439D2A2F"
+			shape: "hexagon"
+			subtitle: "Iron's Arms 'n Artifice"
+			tasks: [{ id: "1C592EC26B085EDB", item: "irons_artifice:clockwork_rifle", type: "item" }]
+			title: "Clockwork Rifle"
+			x: 1.5d
+			y: 2.75d
+		}
+		{
+			description: [
+				"Press &6Alt+G&r with a gun in hand to open its modifier slots:"
+				""
+				"&e• Scattershot&r: fire a spread."
+				"&e• Incendiary Tip&r: set targets on fire."
+				"&e• Scope / Bayonet / Suppressor&r attachments."
+				"&e• Mechanical Repeater&r: automatic fire."
+				"&e• Hook Shot&r: pull yourself to where you shoot."
+				"&e• Seeking Powder&r: bullets home in."
+				"&e• Voltaic Core&r / &eFrozen Jacket&r: shock or freeze."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "irons_artifice:scope_attachment_modifier"
+			id: "51E37E645B427B3F"
+			subtitle: "Iron's Arms 'n Artifice"
+			tasks: [
+				{ id: "0CF0B6D1D6B1A693", item: "irons_artifice:scattershot_modifier", optional_task: true, type: "item" }
+				{ id: "29EEF03E6FE97575", item: "irons_artifice:incendiary_tip_modifier", optional_task: true, type: "item" }
+				{ id: "3271D96FCDCDF0F3", item: "irons_artifice:scope_attachment_modifier", optional_task: true, type: "item" }
+				{ id: "03CA5AD1CDA9002C", item: "irons_artifice:bayonet_attachment_modifier", optional_task: true, type: "item" }
+				{ id: "36ABCFCD0E227890", item: "irons_artifice:mechanical_repeater_modifier", optional_task: true, type: "item" }
+				{ id: "53258726D8538FF1", item: "irons_artifice:hook_shot_modifier", optional_task: true, type: "item" }
+				{ id: "09516114D1E40087", item: "irons_artifice:seeking_powder_modifier", optional_task: true, type: "item" }
+				{ id: "3FC2E69C1519B4FC", item: "irons_artifice:voltaic_core_modifier", optional_task: true, type: "item" }
+				{ id: "581350CB465CF946", item: "irons_artifice:frozen_jacket_modifier", optional_task: true, type: "item" }
+			]
+			title: "Gun Modifiers"
+			x: 2.5d
+			y: 2.75d
+		}
+		{
+			description: [
+				"&e• Cowboy Hat&r: a kill reloads your gun instantly (with a cooldown)."
+				"&e• Tricorne&r: the first shot from a full gun hits harder."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "irons_artifice:tricorne"
+			id: "1BFFFF0763033D1A"
+			subtitle: "Iron's Arms 'n Artifice"
+			tasks: [
+				{ id: "40962856588B9D86", item: "irons_artifice:cowboy_hat", optional_task: true, type: "item" }
+				{ id: "1463312E8D22F6D1", item: "irons_artifice:tricorne", optional_task: true, type: "item" }
+			]
+			title: "Gunslinger Hats"
+			x: 3.5d
+			y: 2.75d
+		}
+		{
+			description: [
+				"An illager with a gun. It joins raids and can lead patrols, and drops blackpowder, emeralds and the odd modifier."
+				""
+				"&cDrowned pirates&r with flintlocks can ambush you near ocean chests too."
+			]
+			icon: "minecraft:crossbow"
+			id: "6DA9780F45CCB226"
+			subtitle: "Iron's Arms 'n Artifice"
+			tasks: [{ entity: "irons_artifice:illificer", icon: "irons_artifice:blunderbuss", id: "4D5C550050FF9EDA", title: "Defeat an Illificer", type: "kill", value: 1L }]
+			title: "The Illificer"
+			x: 4.5d
+			y: 2.75d
+		}
+		{
+			description: [
+				"Fast weapons: katana, rapier, sai, cutlass, twinblade and longsword."
+				""
+				"Comes in iron, gold, diamond and netherite."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "simplyswords:iron_katana"
+			id: "06AB2FBAE168615A"
+			subtitle: "Simply Swords"
+			tasks: [
+				{ id: "44672D7A27A62AC9", item: "simplyswords:iron_katana", optional_task: true, type: "item" }
+				{ id: "1BA30054438E7D5B", item: "simplyswords:iron_rapier", optional_task: true, type: "item" }
+				{ id: "0498E855553C489D", item: "simplyswords:iron_sai", optional_task: true, type: "item" }
+				{ id: "704A46B4B48712BD", item: "simplyswords:iron_cutlass", optional_task: true, type: "item" }
+				{ id: "4C02F766F001D7B1", item: "simplyswords:iron_twinblade", optional_task: true, type: "item" }
+				{ id: "7F224D2365CDC343", item: "simplyswords:iron_longsword", optional_task: true, type: "item" }
+			]
+			title: "Light Blades"
+			x: 8.0d
+			y: 1.75d
+		}
+		{
+			description: [
+				"Slow, heavy hits: claymore, greathammer and greataxe."
+				""
+				"Comes in iron, gold, diamond and netherite."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "simplyswords:iron_greathammer"
+			id: "3E125A09B7EE42AD"
+			subtitle: "Simply Swords"
+			tasks: [
+				{ id: "27B2FCE7EFFF7862", item: "simplyswords:iron_claymore", optional_task: true, type: "item" }
+				{ id: "0A9310B297FF7420", item: "simplyswords:iron_greathammer", optional_task: true, type: "item" }
+				{ id: "18880C5A7A685522", item: "simplyswords:iron_greataxe", optional_task: true, type: "item" }
+			]
+			title: "Heavy Weapons"
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			description: [
+				"Spear, glaive, warglaive, halberd and scythe."
+				""
+				"Comes in iron, gold, diamond and netherite."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "simplyswords:iron_glaive"
+			id: "49D62469522AB1C0"
+			subtitle: "Simply Swords"
+			tasks: [
+				{ id: "2AA876C4068D951E", item: "simplyswords:iron_spear", optional_task: true, type: "item" }
+				{ id: "1039C00256409819", item: "simplyswords:iron_glaive", optional_task: true, type: "item" }
+				{ id: "448E5B2AABAD34BE", item: "simplyswords:iron_warglaive", optional_task: true, type: "item" }
+				{ id: "7032076DD8A2CC38", item: "simplyswords:iron_halberd", optional_task: true, type: "item" }
+				{ id: "510CEACC40876DAB", item: "simplyswords:iron_scythe", optional_task: true, type: "item" }
+			]
+			title: "Polearms"
+			x: 10.0d
+			y: 1.75d
+		}
+		{
+			description: [
+				"A throwing weapon."
+				""
+				"Comes in iron, gold, diamond and netherite."
+			]
+			icon: "simplyswords:iron_chakram"
+			id: "17F9A40710671F85"
+			subtitle: "Simply Swords"
+			tasks: [{ id: "275C28509306C89A", item: "simplyswords:iron_chakram", optional_task: true, type: "item" }]
+			title: "Chakram"
+			x: 11.0d
+			y: 1.75d
+		}
+		{
+			description: ["Combine a netherite Simply Swords weapon with a diamond and a &6Runic Tablet&r to give it a random rune power. Don't like it? Reroll."]
+			icon: "simplyswords:runic_tablet"
+			id: "16A8DC559EAF7B6D"
+			subtitle: "Simply Swords"
+			tasks: [{ id: "3AC6AA3F79E00F4F", item: "simplyswords:runic_tablet", type: "item" }]
+			title: "Runic Weapons"
+			x: 12.0d
+			y: 1.75d
+		}
+		{
+			description: [
+				"About fifty &6unique weapons&r hide in loot chests, each with its own power, like &bFrostfall&r, &eStormbringer&r and &5Soulkeeper&r."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "simplyswords:stormbringer"
+			id: "4F6C8207B2322AB5"
+			subtitle: "Simply Swords"
+			tasks: [
+				{ id: "58797BEB563D00DA", item: "simplyswords:stormbringer", optional_task: true, type: "item" }
+				{ id: "79052B0720AAD363", item: "simplyswords:soulkeeper", optional_task: true, type: "item" }
+				{ id: "06838CCFDBF285FD", item: "simplyswords:frostfall", optional_task: true, type: "item" }
+				{ id: "791DFAEB401746D5", item: "simplyswords:livyatan", optional_task: true, type: "item" }
+				{ id: "11F512FB19258677", item: "simplyswords:emberblade", optional_task: true, type: "item" }
+			]
+			title: "Unique Weapons"
+			x: 13.0d
+			y: 1.75d
+		}
+		{
+			description: ["A fast, light blade for battle mages."]
+			icon: "irons_spellbooks:amethyst_rapier"
+			id: "4419544341A1C13B"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [{ id: "23A8C30385963B4D", item: "irons_spellbooks:amethyst_rapier", type: "item" }]
+			title: "Amethyst Rapier"
+			x: 15.5d
+			y: 1.75d
+		}
+		{
+			description: ["Forged from mithril."]
+			icon: "irons_spellbooks:spellbreaker"
+			id: "72AB9B0E8F685AA2"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [{ id: "13E1FBA7760281C6", item: "irons_spellbooks:spellbreaker", type: "item" }]
+			title: "Spellbreaker"
+			x: 16.5d
+			y: 1.75d
+		}
+		{
+			description: ["An ice blade made with mithril and ice venom."]
+			icon: "irons_spellbooks:boreal_blade"
+			id: "465A814687517FFD"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [{ id: "49A6504CA1F3AB11", item: "irons_spellbooks:boreal_blade", type: "item" }]
+			title: "Boreal Blade"
+			x: 17.5d
+			y: 1.75d
+		}
+		{
+			description: ["Carried by the Keepers that rise from the armor piles at Battle Grounds."]
+			icon: "irons_spellbooks:keeper_flamberge"
+			id: "7BB1D5383386BF06"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [{ id: "1C165215D2138DC7", item: "irons_spellbooks:keeper_flamberge", type: "item" }]
+			title: "Keeper Flamberge"
+			x: 18.5d
+			y: 1.75d
+		}
+		{
+			description: ["A Keeper Flamberge upgraded with pyrium."]
+			icon: "irons_spellbooks:legionnaire_flamberge"
+			id: "40877E051B0735AE"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [{ id: "15D8C8268FFB1A91", item: "irons_spellbooks:legionnaire_flamberge", type: "item" }]
+			title: "Legionnaire Flamberge"
+			x: 19.5d
+			y: 1.75d
+		}
+		{
+			description: ["A scythe found as loot."]
+			icon: "irons_spellbooks:decrepit_scythe"
+			id: "1F16238C3AB0F053"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [{ id: "0CC46E9366E80844", item: "irons_spellbooks:decrepit_scythe", type: "item" }]
+			title: "Decrepit Scythe"
+			x: 20.5d
+			y: 1.75d
+		}
+		{
+			description: [
+				"Staves give more spell power and mana than a sword."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "irons_spellbooks:graybeard_staff"
+			id: "6137012059E8C42D"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [
+				{ id: "16FA325FA079DA06", item: "irons_spellbooks:graybeard_staff", optional_task: true, type: "item" }
+				{ id: "3B396276A205D0E0", item: "irons_spellbooks:ice_staff", optional_task: true, type: "item" }
+				{ id: "71558F21DBFF830A", item: "irons_spellbooks:pyrium_staff", optional_task: true, type: "item" }
+			]
+			title: "Magic Staves"
+			x: 15.5d
+			y: 2.75d
+		}
+		{
+			description: [
+				"Each Aether sword has its own trick: &eSkyroot&r gets more drops from Aether mobs, &eHolystone&r sometimes drops ambrosium, &eZanite&r gets stronger as it wears down, and &eGravitite&r launches enemies into the air."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "aether:gravitite_sword"
+			id: "7704E6B3D978E774"
+			subtitle: "The Aether"
+			tasks: [
+				{ id: "594F9679616A93C3", item: "aether:skyroot_sword", optional_task: true, type: "item" }
+				{ id: "0778DEFE83136ACC", item: "aether:holystone_sword", optional_task: true, type: "item" }
+				{ id: "5B767A4E0ED40A92", item: "aether:zanite_sword", optional_task: true, type: "item" }
+				{ id: "60DC8DA3E4AA1656", item: "aether:gravitite_sword", optional_task: true, type: "item" }
+			]
+			title: "Aether Swords"
+			x: 0.5d
+			y: 6.0d
+		}
+		{
+			description: ["Bronze Dungeon treasure."]
+			icon: "aether:hammer_of_kingbdogz"
+			id: "1610A04AFFCF9E12"
+			subtitle: "The Aether"
+			tasks: [{ id: "765AD2CD9832C082", item: "aether:hammer_of_kingbdogz", type: "item" }]
+			title: "Hammer of Kingbdogz"
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			description: ["Reaches further than a sword."]
+			icon: "aether:valkyrie_lance"
+			id: "0F8321AEAE4092A9"
+			subtitle: "The Aether"
+			tasks: [{ id: "16980ABC5E7C3AE2", item: "aether:valkyrie_lance", type: "item" }]
+			title: "Valkyrie Lance"
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			description: ["Extra damage against the undead."]
+			icon: "aether:holy_sword"
+			id: "7403A0401241914E"
+			subtitle: "The Aether"
+			tasks: [{ id: "0D742601E60DF5EE", item: "aether:holy_sword", type: "item" }]
+			title: "Holy Sword"
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			description: ["Calls lightning down on what you hit."]
+			icon: "aether:lightning_sword"
+			id: "42FB3EC99E533F4B"
+			subtitle: "The Aether"
+			tasks: [{ id: "0BEED672E2E5EBE6", item: "aether:lightning_sword", type: "item" }]
+			title: "Lightning Sword"
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			description: ["Throw it to call down lightning."]
+			icon: "aether:lightning_knife"
+			id: "279EB84A9FA72089"
+			subtitle: "The Aether"
+			tasks: [{ id: "7855DA7BA1167999", item: "aether:lightning_knife", type: "item" }]
+			title: "Lightning Knife"
+			x: 5.5d
+			y: 6.0d
+		}
+		{
+			description: ["Sets enemies on fire."]
+			icon: "aether:flaming_sword"
+			id: "3C27961D7BFCB9AE"
+			subtitle: "The Aether"
+			tasks: [{ id: "3B17BFFBFCFD7438", item: "aether:flaming_sword", type: "item" }]
+			title: "Flaming Sword"
+			x: 0.5d
+			y: 7.0d
+		}
+		{
+			description: ["Heals you as you hit."]
+			icon: "aether:vampire_blade"
+			id: "5DC5FD95A1D12D31"
+			subtitle: "The Aether"
+			tasks: [{ id: "0A59EB61970B87A7", item: "aether:vampire_blade", type: "item" }]
+			title: "Vampire Blade"
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			description: ["Fires flaming arrows."]
+			icon: "aether:phoenix_bow"
+			id: "71472C7465994E43"
+			subtitle: "The Aether"
+			tasks: [{ id: "3447968D5BB2618B", item: "aether:phoenix_bow", type: "item" }]
+			title: "Phoenix Bow"
+			x: 2.5d
+			y: 7.0d
+		}
+		{
+			description: ["Made with the stormforged smithing template."]
+			icon: "deep_aether:storm_sword"
+			id: "05CE8501A52D8DD0"
+			subtitle: "Deep and Lost Aether"
+			tasks: [{ id: "6762541CF6B82364", item: "deep_aether:storm_sword", type: "item" }]
+			title: "Storm Sword"
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			description: ["Made with the stormforged smithing template."]
+			icon: "deep_aether:storm_bow"
+			id: "3C08D6AD822021B2"
+			subtitle: "Deep and Lost Aether"
+			tasks: [{ id: "52940183BE70FF6F", item: "deep_aether:storm_bow", type: "item" }]
+			title: "Storm Bow"
+			x: 9.0d
+			y: 6.0d
+		}
+		{
+			description: ["One of the four swords forged into the Terminus."]
+			icon: "deep_aether:stratus_sword"
+			id: "4FCEE54B8B9C6835"
+			subtitle: "Deep and Lost Aether"
+			tasks: [{ id: "28A7DC22D3542C46", item: "deep_aether:stratus_sword", type: "item" }]
+			title: "Stratus Sword"
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			description: [
+				"The Lost Aether adds shields, including the &6Shield of Emile&r from the Platinum Dungeon."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "lost_aether_content:gravitite_shield"
+			id: "04D37B2C5CA856B0"
+			subtitle: "Deep and Lost Aether"
+			tasks: [
+				{ id: "5D89F654028F67BE", item: "lost_aether_content:zanite_shield", optional_task: true, type: "item" }
+				{ id: "0D608F17F790FBF2", item: "lost_aether_content:gravitite_shield", optional_task: true, type: "item" }
+				{ id: "00D90CFE8B5516C9", item: "lost_aether_content:sentry_shield", optional_task: true, type: "item" }
+				{ id: "4A31CAE9DBB3DFFF", item: "lost_aether_content:shield_of_emile", optional_task: true, type: "item" }
+			]
+			title: "Aether Shields"
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			description: ["A ritual dagger."]
+			icon: "forbidden_arcanus:mystical_dagger"
+			id: "1CD14393EA970057"
+			subtitle: "Forbidden and Arcanus"
+			tasks: [{ id: "0C319B04C8F00BE0", item: "forbidden_arcanus:mystical_dagger", type: "item" }]
+			title: "Mystical Dagger"
+			x: 13.5d
+			y: 6.0d
+		}
+		{
+			description: ["A sword of reinforced deorum."]
+			icon: "forbidden_arcanus:reinforced_deorum_sword"
+			id: "212BE8B3BF633AF6"
+			subtitle: "Forbidden and Arcanus"
+			tasks: [{ id: "2DC4C88CC33A10D9", item: "forbidden_arcanus:reinforced_deorum_sword", type: "item" }]
+			title: "Reinforced Deorum Sword"
+			x: 14.5d
+			y: 6.0d
+		}
+		{
+			description: ["Made from dragon scales. One of the four swords forged into the Terminus."]
+			icon: "forbidden_arcanus:draco_arcanus_sword"
+			id: "7CB6372984FC8107"
+			subtitle: "Forbidden and Arcanus"
+			tasks: [{ id: "386BF7865F52CFC1", item: "forbidden_arcanus:draco_arcanus_sword", type: "item" }]
+			title: "Draco Arcanus Sword"
+			x: 15.5d
+			y: 6.0d
+		}
+		{
+			description: ["The Draco Arcanus staff can become a sword or this scepter."]
+			icon: "forbidden_arcanus:draco_arcanus_scepter"
+			id: "31402C572ECCCF0E"
+			subtitle: "Forbidden and Arcanus"
+			tasks: [{ id: "161F0C0845211197", item: "forbidden_arcanus:draco_arcanus_scepter", type: "item" }]
+			title: "Draco Arcanus Scepter"
+			x: 16.5d
+			y: 6.0d
+		}
+		{
+			description: ["Pick the blade, guard and hilt at the workbench, and upgrade it as you get better materials."]
+			icon: {"Count": 1, "id": "tetra:modular_sword", "tag": {"sword/blade": "sword/basic_blade", "sword/basic_blade_material": "basic_blade/iron", "sword/hilt": "sword/basic_hilt", "sword/basic_hilt_material": "basic_hilt/stick", "sword/pommel": "sword/decorative_pommel", "sword/decorative_pommel_material": "decorative_pommel/iron", "sword/guard": "sword/makeshift_guard", "sword/makeshift_guard_material": "makeshift_guard/iron", "Damage": 0, "id": "982c7c46-1f38-5152-8c57-5176e65aff35"}}
+			id: "5F54547690CDE555"
+			subtitle: "Tetra"
+			tasks: [{ id: "287471E56ABAFA06", item: {"Count": 1, "id": "tetra:modular_sword", "tag": {"sword/blade": "sword/basic_blade", "sword/basic_blade_material": "basic_blade/iron", "sword/hilt": "sword/basic_hilt", "sword/basic_hilt_material": "basic_hilt/stick", "sword/pommel": "sword/decorative_pommel", "sword/decorative_pommel_material": "decorative_pommel/iron", "sword/guard": "sword/makeshift_guard", "sword/makeshift_guard_material": "makeshift_guard/iron", "Damage": 0, "id": "982c7c46-1f38-5152-8c57-5176e65aff35"}}, type: "item" }]
+			title: "Modular Sword"
+			x: 19.0d
+			y: 6.0d
+		}
+		{
+			description: [
+				"Build your own bow or crossbow."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: {"Count": 1, "id": "tetra:modular_bow", "tag": {"bow/stave": "bow/straight_stave", "bow/straight_stave_material": "straight_stave/stick", "bow/string": "bow/basic_string", "bow/basic_string_material": "basic_string/string", "Damage": 0, "id": "173e90f2-7398-573a-b063-55e3afe9afc9"}}
+			id: "0175E33CA33BEC1F"
+			subtitle: "Tetra"
+			tasks: [
+				{ id: "509279456B533318", item: {"Count": 1, "id": "tetra:modular_bow", "tag": {"bow/stave": "bow/straight_stave", "bow/straight_stave_material": "straight_stave/stick", "bow/string": "bow/basic_string", "bow/basic_string_material": "basic_string/string", "Damage": 0, "id": "173e90f2-7398-573a-b063-55e3afe9afc9"}}, optional_task: true, type: "item" }
+				{ id: "65E0FB4B979F3C09", item: {"Count": 1, "id": "tetra:modular_crossbow", "tag": {"crossbow/stave": "crossbow/basic_stave", "crossbow/basic_stave_material": "basic_stave/stick", "crossbow/stock": "crossbow/basic_stock", "crossbow/basic_stock_material": "basic_stock/stick", "crossbow/string": "crossbow/basic_string", "crossbow/basic_string_material": "basic_string/string", "crossbow/attachment_1": "crossbow/stirrup", "crossbow/stirrup_material": "stirrup/iron", "Damage": 0, "id": "7f15acf2-212a-55c0-a77f-f3624e8557f5"}}, optional_task: true, type: "item" }
+			]
+			title: "Modular Bow"
+			x: 20.0d
+			y: 6.0d
+		}
+		{
+			description: ["Build your own shield."]
+			icon: {"Count": 1, "id": "tetra:modular_shield", "tag": {"shield/plate": "shield/tower", "shield/tower_material": "tower/oak", "shield/grip": "shield/basic_grip", "shield/basic_grip_material": "basic_grip/iron", "Damage": 0, "id": "cc4e7755-0235-5b98-b049-28ccab91ad38"}}
+			id: "25EE956777505D84"
+			subtitle: "Tetra"
+			tasks: [{ id: "0C9EFF7B722592B5", item: {"Count": 1, "id": "tetra:modular_shield", "tag": {"shield/plate": "shield/tower", "shield/tower_material": "tower/oak", "shield/grip": "shield/basic_grip", "shield/basic_grip_material": "basic_grip/iron", "Damage": 0, "id": "cc4e7755-0235-5b98-b049-28ccab91ad38"}}, type: "item" }]
+			title: "Modular Shield"
+			x: 21.0d
+			y: 6.0d
+		}
+		{
+			description: ["A whip made from mob drops."]
+			icon: "alexsmobs:tendon_whip"
+			id: "6A14FA1DA9EEE41B"
+			subtitle: "Alex's Mobs and Alex's Caves"
+			tasks: [{ id: "3B3AB02064542DEC", item: "alexsmobs:tendon_whip", type: "item" }]
+			title: "Tendon Whip"
+			x: 0.5d
+			y: 10.25d
+		}
+		{
+			description: ["Dropped by skelewags, the pirate fish."]
+			icon: "alexsmobs:skelewag_sword"
+			id: "34A2E850EE807660"
+			subtitle: "Alex's Mobs and Alex's Caves"
+			tasks: [{ id: "72E42F83FC5CCB37", item: "alexsmobs:skelewag_sword", type: "item" }]
+			title: "Skelewag Sword"
+			x: 1.5d
+			y: 10.25d
+		}
+		{
+			description: ["A shield from the ocean depths."]
+			icon: "alexsmobs:shield_of_the_deep"
+			id: "1344979E6A5DC527"
+			subtitle: "Alex's Mobs and Alex's Caves"
+			tasks: [{ id: "03880EFC6ABC1406", item: "alexsmobs:shield_of_the_deep", type: "item" }]
+			title: "Shield of the Deep"
+			x: 2.5d
+			y: 10.25d
+		}
+		{
+			description: ["From the Primordial Caves."]
+			icon: "alexscaves:primitive_club"
+			id: "14A13EEDF2401C8E"
+			subtitle: "Alex's Mobs and Alex's Caves"
+			tasks: [{ id: "1D76C2B81EDF3908", item: "alexscaves:primitive_club", type: "item" }]
+			title: "Primitive Club"
+			x: 3.5d
+			y: 10.25d
+		}
+		{
+			description: ["A legendary spear from the Primordial Caves."]
+			icon: "alexscaves:extinction_spear"
+			id: "7BC8E65619B2ACEC"
+			subtitle: "Alex's Mobs and Alex's Caves"
+			tasks: [{ id: "61EF169FFFE08BE1", item: "alexscaves:extinction_spear", type: "item" }]
+			title: "Extinction Spear"
+			x: 4.5d
+			y: 10.25d
+		}
+		{
+			description: ["Powered by uranium from the Toxic Caves."]
+			icon: "alexscaves:raygun"
+			id: "5DB08975C23AEA90"
+			subtitle: "Alex's Mobs and Alex's Caves"
+			tasks: [{ id: "279CFBD992531692", item: "alexscaves:raygun", type: "item" }]
+			title: "Raygun"
+			x: 5.5d
+			y: 10.25d
+		}
+		{
+			description: ["From the Forlorn Hollows."]
+			icon: "alexscaves:dreadbow"
+			id: "193C3706EE234DDE"
+			subtitle: "Alex's Mobs and Alex's Caves"
+			tasks: [{ id: "443CC6BE9361E199", item: "alexscaves:dreadbow", type: "item" }]
+			title: "Dreadbow"
+			x: 0.5d
+			y: 11.25d
+		}
+		{
+			description: ["From the Forlorn Hollows."]
+			icon: "alexscaves:desolate_dagger"
+			id: "0CD27BA7A9BB5CE9"
+			subtitle: "Alex's Mobs and Alex's Caves"
+			tasks: [{ id: "399E55D31FED7001", item: "alexscaves:desolate_dagger", type: "item" }]
+			title: "Desolate Dagger"
+			x: 1.5d
+			y: 11.25d
+		}
+		{
+			description: ["From the Abyssal Chasm."]
+			icon: "alexscaves:sea_staff"
+			id: "4DB0BB364725A0A7"
+			subtitle: "Alex's Mobs and Alex's Caves"
+			tasks: [{ id: "036022204F68BE4C", item: "alexscaves:sea_staff", type: "item" }]
+			title: "Sea Staff"
+			x: 2.5d
+			y: 11.25d
+		}
+		{
+			description: ["From the Abyssal Chasm."]
+			icon: "alexscaves:ortholance"
+			id: "65743AC51D177FCE"
+			subtitle: "Alex's Mobs and Alex's Caves"
+			tasks: [{ id: "31388A7E27CEC19B", item: "alexscaves:ortholance", type: "item" }]
+			title: "Ortholance"
+			x: 3.5d
+			y: 11.25d
+		}
+		{
+			description: ["Three bones. It also collects blood from villagers for the Corrupted Champion's altar."]
+			icon: "graveyard:bone_dagger"
+			id: "16BF9CA1DB946448"
+			subtitle: "Eidolon and The Graveyard"
+			tasks: [{ id: "5EDD21C0E65A359A", item: "graveyard:bone_dagger", type: "item" }]
+			title: "Bone Dagger"
+			x: 8.0d
+			y: 10.25d
+		}
+		{
+			description: ["Steals life from what you hit."]
+			icon: "eidolon:sapping_sword"
+			id: "2E23A8D739A8D79D"
+			subtitle: "Eidolon and The Graveyard"
+			tasks: [{ id: "120FE9934A4041EE", item: "eidolon:sapping_sword", type: "item" }]
+			title: "Sapping Sword"
+			x: 9.0d
+			y: 10.25d
+		}
+		{
+			description: ["A reaper's scythe."]
+			icon: "eidolon:reaper_scythe"
+			id: "5D3D8393C3E00CF0"
+			subtitle: "Eidolon and The Graveyard"
+			tasks: [{ id: "62F2A3C9A92DB010", item: "eidolon:reaper_scythe", type: "item" }]
+			title: "Reaper Scythe"
+			x: 10.0d
+			y: 10.25d
+		}
+		{
+			description: ["The Reaper Scythe, improved at the worktable."]
+			icon: "eidolon:deathbringer_scythe"
+			id: "5F7167BE4E4EE6F7"
+			subtitle: "Eidolon and The Graveyard"
+			tasks: [{ id: "38E2D2B3FC7A1A3F", item: "eidolon:deathbringer_scythe", type: "item" }]
+			title: "Deathbringer Scythe"
+			x: 11.0d
+			y: 10.25d
+		}
+		{
+			description: [
+				"Wands that fire magic bolts."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "eidolon:soulfire_wand"
+			id: "23F77C5817D5A104"
+			subtitle: "Eidolon and The Graveyard"
+			tasks: [
+				{ id: "00406F9E8D4EAB7D", item: "eidolon:soulfire_wand", optional_task: true, type: "item" }
+				{ id: "683FF4D518485CB4", item: "eidolon:bonechill_wand", optional_task: true, type: "item" }
+			]
+			title: "Dark Wands"
+			x: 12.0d
+			y: 10.25d
+		}
+		{
+			description: ["Fires beams of energy when you swing at full strength."]
+			icon: "botania:terra_sword"
+			id: "3562A60B168C38F8"
+			subtitle: "Botania and Ars Nouveau"
+			tasks: [{ id: "28AB62D89EAF2892", item: "botania:terra_sword", type: "item" }]
+			title: "Terra Blade"
+			x: 14.5d
+			y: 10.25d
+		}
+		{
+			description: [
+				"Upgrades of the Terra Blade."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "botania:star_sword"
+			id: "1507F693934D0D86"
+			subtitle: "Botania and Ars Nouveau"
+			tasks: [
+				{ id: "0EB02B34B8554106", item: "botania:star_sword", optional_task: true, type: "item" }
+				{ id: "63BCA9E05AC603FD", item: "botania:thunder_sword", optional_task: true, type: "item" }
+			]
+			title: "Star and Thunder Swords"
+			x: 15.5d
+			y: 10.25d
+		}
+		{
+			description: [
+				"Thrown weapons that come back."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "botania:thorn_chakram"
+			id: "784E95690BFA3407"
+			subtitle: "Botania and Ars Nouveau"
+			tasks: [
+				{ id: "648B6385D5CA21D1", item: "botania:thorn_chakram", optional_task: true, type: "item" }
+				{ id: "57E366992E2A67FA", item: "botania:flare_chakram", optional_task: true, type: "item" }
+			]
+			title: "Chakrams"
+			x: 16.5d
+			y: 10.25d
+		}
+		{
+			description: [
+				"Bows made with mana."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "botania:crystal_bow"
+			id: "4C73765C25C27E87"
+			subtitle: "Botania and Ars Nouveau"
+			tasks: [
+				{ id: "70AE5A440C69CC39", item: "botania:livingwood_bow", optional_task: true, type: "item" }
+				{ id: "69FEFBB3E0CAE046", item: "botania:crystal_bow", optional_task: true, type: "item" }
+			]
+			title: "Botania Bows"
+			x: 17.5d
+			y: 10.25d
+		}
+		{
+			description: ["Ars Nouveau's spell sword."]
+			icon: "ars_nouveau:enchanters_sword"
+			id: "4079049F5A50386C"
+			subtitle: "Botania and Ars Nouveau"
+			tasks: [{ id: "19D56CB1FC7666CC", item: "ars_nouveau:enchanters_sword", type: "item" }]
+			title: "Enchanter's Sword"
+			x: 18.5d
+			y: 10.25d
+		}
+		{
+			description: [
+				"Fire spells with your arrows."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "ars_nouveau:spell_bow"
+			id: "0E4DEA2D53CED120"
+			subtitle: "Botania and Ars Nouveau"
+			tasks: [
+				{ id: "7042F26126534B7E", item: "ars_nouveau:spell_bow", optional_task: true, type: "item" }
+				{ id: "22D63D4DA8A0C143", item: "ars_nouveau:spell_crossbow", optional_task: true, type: "item" }
+			]
+			title: "Spell Bow"
+			x: 19.5d
+			y: 10.25d
+		}
+		{
+			description: ["Huge damage, but it hurts you if the hit doesn't kill."]
+			icon: "aquamirae:terrible_sword"
+			id: "4EAFC9CB3D75E763"
+			subtitle: "Aquamirae"
+			tasks: [{ id: "1563736D259D5B56", item: "aquamirae:terrible_sword", type: "item" }]
+			title: "Terrible Sword"
+			x: 0.5d
+			y: 14.5d
+		}
+		{
+			description: ["Poisons what you hit."]
+			icon: "aquamirae:poisoned_blade"
+			id: "5494CCC47039B290"
+			subtitle: "Aquamirae"
+			tasks: [{ id: "5CA4A9A98DCA669B", item: "aquamirae:poisoned_blade", type: "item" }]
+			title: "Poisoned Blade"
+			x: 1.5d
+			y: 14.5d
+		}
+		{
+			description: ["Stronger the fewer hearts you have left."]
+			icon: "aquamirae:fin_cutter"
+			id: "16DB867197668B8C"
+			subtitle: "Aquamirae"
+			tasks: [{ id: "131C9912A61BFC0F", item: "aquamirae:fin_cutter", type: "item" }]
+			title: "Fin Cutter"
+			x: 2.5d
+			y: 14.5d
+		}
+		{
+			description: ["Gets emeralds out of villagers."]
+			icon: "aquamirae:dagger_of_greed"
+			id: "29C06C5549A65C34"
+			subtitle: "Aquamirae"
+			tasks: [{ id: "7736314680C276A4", item: "aquamirae:dagger_of_greed", type: "item" }]
+			title: "Dagger of Greed"
+			x: 3.5d
+			y: 14.5d
+		}
+		{
+			description: [
+				"Coral and sweet lances."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "aquamirae:coral_lance"
+			id: "63A0B3F8CDB07E6D"
+			subtitle: "Aquamirae"
+			tasks: [
+				{ id: "0D03846D3885912E", item: "aquamirae:coral_lance", optional_task: true, type: "item" }
+				{ id: "6665D4266616B036", item: "aquamirae:sweet_lance", optional_task: true, type: "item" }
+			]
+			title: "Lances"
+			x: 4.5d
+			y: 14.5d
+		}
+		{
+			description: ["Built from gun parts at the Engineer's Workbench."]
+			icon: "immersiveengineering:revolver"
+			id: "45BBF272A55EA745"
+			subtitle: "Immersive Engineering"
+			tasks: [{ id: "05CF8254B668C128", item: "immersiveengineering:revolver", type: "item" }]
+			title: "Revolver"
+			x: 7.0d
+			y: 14.5d
+		}
+		{
+			description: ["Fires metal rods with electricity."]
+			icon: "immersiveengineering:railgun"
+			id: "08D5A34A7990F8F0"
+			subtitle: "Immersive Engineering"
+			tasks: [{ id: "59753D8386C0FC3D", item: "immersiveengineering:railgun", type: "item" }]
+			title: "Railgun"
+			x: 8.0d
+			y: 14.5d
+		}
+		{
+			description: ["Sprays fluids, burning ones included."]
+			icon: "immersiveengineering:chemthrower"
+			id: "358A15C603D01730"
+			subtitle: "Immersive Engineering"
+			tasks: [{ id: "1FE9A85267BA8794", item: "immersiveengineering:chemthrower", type: "item" }]
+			title: "Chemical Thrower"
+			x: 9.0d
+			y: 14.5d
+		}
+		{
+			description: ["Fires almost anything you load it with. Needs a backtank for air."]
+			icon: "create:potato_cannon"
+			id: "20B89648E1579B72"
+			subtitle: "Create"
+			tasks: [{ id: "5CD53D5589FEB49E", item: "create:potato_cannon", type: "item" }]
+			title: "Potato Cannon"
+			x: 10.0d
+			y: 14.5d
+		}
+		{
+			description: ["Dropped by the Mutant Zombie."]
+			icon: "mutantmonsters:hulk_hammer"
+			id: "1480832163EAFA65"
+			subtitle: "Mutant Monsters"
+			tasks: [{ id: "132A0A9CCF308348", item: "mutantmonsters:hulk_hammer", type: "item" }]
+			title: "Hulk Hammer"
+			x: 12.5d
+			y: 14.5d
+		}
+		{
+			description: ["Made from adamantite."]
+			icon: "enlightened_end:adamantite_sword"
+			id: "2A7BB08595822A3E"
+			subtitle: "Enlightened End"
+			tasks: [{ id: "7C943CFEBD994133", item: "enlightened_end:adamantite_sword", type: "item" }]
+			title: "Adamantite Sword"
+			x: 13.5d
+			y: 14.5d
+		}
+		{
+			description: ["A blade from End's Phantasm."]
+			icon: "phantasm:crystalline_sword"
+			id: "3B7DC021D434D599"
+			subtitle: "End's Phantasm"
+			tasks: [{ id: "7482EEB7A05646FA", item: "phantasm:crystalline_sword", type: "item" }]
+			title: "Crystalline Sword"
+			x: 14.5d
+			y: 14.5d
+		}
+		{
+			description: [
+				"&e• Ratlantis Sword&r: one of the four swords forged into the Terminus."
+				"&e• Pirat Cutlass&r"
+				"&e• Plague Scythe&r"
+				"&e• Rattling Gun&r"
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "rats:ratlantis_sword"
+			id: "3E99330760F7027D"
+			subtitle: "Rats"
+			tasks: [
+				{ id: "183997D7F0475146", item: "rats:ratlantis_sword", optional_task: true, type: "item" }
+				{ id: "47EA4300362F821C", item: "rats:pirat_cutlass", optional_task: true, type: "item" }
+				{ id: "5B303C9CF9B20371", item: "rats:plague_scythe", optional_task: true, type: "item" }
+				{ id: "042D5239CC8AAD00", item: "rats:rattling_gun", optional_task: true, type: "item" }
+			]
+			title: "Rat Weapons"
+			x: 15.5d
+			y: 14.5d
+		}
+		{
+			description: [
+				"The best weapon in Beyond the Horizon, forged from four legendary swords, one from each dimension's trials."
+				""
+				"[\"\", {\"text\": \"Open the Dimensional Master chapter\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2E4BD964F00AFB51\"}}]"
+			]
+			icon: "bth:terminus"
+			id: "4963CF30E2F13F48"
+			shape: "hexagon"
+			subtitle: "Beyond the Horizon"
+			tasks: [{ id: "4182597EA80AEB3D", item: "bth:terminus", type: "item" }]
+			title: "Terminus"
+			x: 16.5d
+			y: 14.5d
+		}
+	]
+	subtitle: ["Guns, blades and magic weapons from across the pack."]
+	title: "Weapons"
+}

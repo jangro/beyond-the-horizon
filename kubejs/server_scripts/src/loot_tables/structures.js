@@ -271,6 +271,24 @@ LootJS.modifiers((event) => {
     .anyStructure(['graveyard:dead_tree'], false)
     .addLoot(GRAVEYARD_CRYPT_MAP);
 
+  //
+  // Nether map trail: back up the single loot tables that carry the next map
+  //
+  // Only a few fortress pieces use minecraft:chests/nether_bridge (see generic.js), so
+  // give every chest in a fortress a chance of the Piglin Village map as well.
+  event
+    .addLootTypeModifier('chest')
+    .anyStructure(['betterfortresses:fortress'], false)
+    .randomChance(0.1)
+    .addLoot(PIGLIN_VILLAGE_MAP);
+  // incendium:cvill/farmer is only used by two house pieces, so many villages had no
+  // Forbidden Castle map. Give every chest in a Piglin Village a chance of it too.
+  event
+    .addLootTypeModifier('chest')
+    .anyStructure(['incendium:piglin_village'], false)
+    .randomChance(0.15)
+    .addLoot(FORBIDDEN_CASTLE_MAP);
+
   // Add cursed eye to the Forbidden Castle
   // XXX: would be better if we could target a specific chest at 100% instead of the whole structure
   // 5% chance might be too much or too little, and no guarantee of getting an eye.

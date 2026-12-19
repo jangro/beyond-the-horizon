@@ -1,0 +1,120 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_aether"
+	group: "1712A669301FE875"
+	icon: "aether:gold_dungeon_key"
+	id: "22D6E166151E9C32"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"A ruined battlefield on the &aplains, savannas and birch forests&r of the Overworld, where the Aether and the Nether once fought."
+				""
+				"The &fskyroot chest&r on the Aether side holds a map to an &6Olympic Citadel&r, along with Aether gear and darts."
+				""
+				"Battle Ground maps are fished up and found in chests in many structures."
+				""
+				"The map is a &6Cartographer's Quill&r: use it and it searches for the nearest unexplored target in the dimension you're in, then turns into a map."
+			]
+			icon: "aether:skyroot_planks"
+			id: "1CADD3867C78AAA7"
+			subtitle: "Where the trail begins"
+			tasks: [{ id: "7F19F194DA29B8DE", structure: "bth_structures:battle_grounds", title: "Visit a Battle Ground", type: "structure" }]
+			title: "Visit a Battle Ground"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1CADD3867C78AAA7"]
+			description: [
+				"Use the map &6in the Aether&r. Quill maps only search the dimension you're in."
+				""
+				"The Olympic Citadel is a peaceful city on floating skyroot islands. Its many chests can hold maps to all four &6Aether dungeons&r: bronze, silver, gold and platinum."
+			]
+			icon: "aether:holystone_bricks"
+			id: "5E2C6A11C6F2FD42"
+			subtitle: "A city in the clouds"
+			tasks: [{ id: "00B132CDD5205558", structure: "aether_villages:olympic_citadel", title: "Visit an Olympic Citadel", type: "structure" }]
+			title: "Visit an Olympic Citadel"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5E2C6A11C6F2FD42"]
+			description: [
+				"A maze of carved stone with the &cSlider&r at its heart: a living block that crushes anything in its path."
+				""
+				"Its treasure chest holds the &aHammer of Kingbdogz&r, the &aValkyrie Lance&r or &aSentry Boots&r."
+			]
+			icon: "aether:carved_stone"
+			id: "7E012A30E01BB9C6"
+			subtitle: "Defeat the Slider"
+			tasks: [{ advancement: "aether:bronze_dungeon", criterion: "", icon: "aether:bronze_dungeon_key", id: "7D58DB686C9CA1FC", title: "Defeat the Slider", type: "advancement" }]
+			title: "Bronze Dungeon"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E012A30E01BB9C6"]
+			description: [
+				"A temple of angelic stone on the clouds, guarded by &cValkyries&r. Their Queen waits at the top."
+				""
+				"Its treasure chest holds the &aHoly Sword&r, the &aLightning Sword&r, the &aInvisibility Cloak&r or the &aRegeneration Stone&r."
+			]
+			icon: "aether:angelic_stone"
+			id: "0C1935AB78BFBE77"
+			subtitle: "Defeat the Valkyrie Queen"
+			tasks: [{ advancement: "aether:silver_dungeon", criterion: "", icon: "aether:silver_dungeon_key", id: "484D856AF1319397", title: "Defeat the Valkyrie Queen", type: "advancement" }]
+			title: "Silver Dungeon"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C1935AB78BFBE77"]
+			description: [
+				"Deep inside a floating island of hellfire stone burns the &cSun Spirit&r."
+				""
+				"Its treasure chest holds &6Phoenix armor&r or a &cLife Shard&r, and the reward chests are full of gravitite gear, vampire blades and more."
+			]
+			icon: "aether:hellfire_stone"
+			id: "02B269F4B24213B5"
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "The final destination"
+			tasks: [{ advancement: "aether:gold_dungeon", criterion: "", icon: "aether:gold_dungeon_key", id: "0DC4D995B3377CBF", title: "Defeat the Sun Spirit", type: "advancement" }]
+			title: "Gold Dungeon"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["02B269F4B24213B5"]
+			description: [
+				"The Lost Aether's &5Platinum Dungeon&r is the hardest of them all. Citadel chests rarely hold its map."
+				""
+				"Its treasure includes the &6Phoenix Cape&r, &aPower Gloves&r, the &aShield of Emile&r and the &aInvincibility Gem&r."
+			]
+			icon: "lost_aether_content:platinum_key"
+			id: "38E4B947664A956E"
+			optional: true
+			subtitle: "Beyond the Sun Spirit"
+			tasks: [{ advancement: "lost_aether_content:platinum_dungeon", criterion: "", icon: "lost_aether_content:platinum_key", id: "7B9F3090319712AE", title: "Conquer the Platinum Dungeon", type: "advancement" }]
+			title: "Platinum Dungeon"
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["02B269F4B24213B5"]
+			description: ["Find a piece of the Sun Spirit's &6Phoenix armor&r. It protects you from fire and lets you walk through lava."]
+			id: "3B6A0736145C62FB"
+			optional: true
+			subtitle: "Forged in the sun"
+			tasks: [{ id: "470C282551A5F9C1", item: "aether:phoenix_chestplate", type: "item" }]
+			title: "Phoenix Armor"
+			x: 8.0d
+			y: 2.0d
+		}
+	]
+	title: "The Aether"
+}

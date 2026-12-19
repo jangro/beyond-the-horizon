@@ -131,7 +131,7 @@
 			description: [
 				"Can be used directly on all those in world."
 				"Can be used on &aCopper like blocks&r to clean away any waxing and oxidation in one use."
-				"Can be used on &epets&r and &eSheeps&r to un wash them."
+				"Can be used on &epets&r and &eSheeps&r to unwash them."
 				"Can also wash away &aBlackboards&r, &aAntique Globes&r and &aMaps&r, &aSticky Pistons&r and &aTipped Spikes&r."
 			]
 			id: "4E79F6590377F266"
@@ -230,7 +230,7 @@
 			description: [
 				"Can be used on any &aSign&r to change its font to a fancy Antiquable font."
 				"Can be crafted with a &aMap&r to turn it into a &aAntique Map&r, giving it a treasure map like look."
-				"Can be crafted with an &aOriginal Written Book&r to turn it into a &aTattered book&r. &aTattered books&r cant be copied and will use the Antiquable font."
+				"Can be crafted with an &aOriginal Written Book&r to turn it into a &aTattered book&r. &aTattered books&r can't be copied and will use the Antiquable font."
 			]
 			id: "5ED9CA7C6BFDA5FE"
 			subtitle: "Changes the font of objects it interacts with."
@@ -406,7 +406,7 @@
 		}
 		{
 			description: [
-				"Twice powerfull as the vanilla &aPiston-Slime Block setup&r."
+				"Twice as powerful as the vanilla &aPiston-Slime Block setup&r."
 				"It can also push you up if you were to fall on it from a certain height when it's already extended."
 				"Cannot push blocks like a normal &aPiston&r, only &eentities&r."
 				"Allows &eentities&r that stand on an extended one to jump slightly higher."
@@ -443,7 +443,7 @@
 				"Once powered it will initiate a rotation action which will take time depending on the signal strength it is receiving."
 				"The rotation action will continue regardless if the block is powered or not and it's indicated by a red light on the block itself."
 				"Rotation frequency (or speed for entities) depends on the redstone power the block has."
-				"Rotation period starts at 4 ticks for 15 power and increases linerily until it reaches 60 ticks at 1 power."
+				"Rotation period starts at 4 ticks for 15 power and increases linearly until it reaches 60 ticks at 1 power."
 				""
 				"Toggling the block by right clicking will reverse the rotation direction."
 				"Can shuffle inventory content when rotating any inventory block over the horizonta axis."
@@ -533,7 +533,7 @@
 			y: -0.5d
 		}
 		{
-			description: ["Basically a an analog lever."]
+			description: ["Basically an analog lever."]
 			icon: "supplementaries:crank"
 			id: "4047BA82FAC2DFE2"
 			subtitle: "Provides a variable redstone signal that depends on its turn ratio."
@@ -625,12 +625,12 @@
 			description: [
 				"Just like scaffolding they can only go that far out horizontally from their closest support until they are no longer supported."
 				"Vertical ropes have no hitbox and can be climbed."
-				"Horizontal ropes do have a hitbox and can be walked on, albeit at a slower paste."
+				"Horizontal ropes do have a hitbox and can be walked on, albeit at a slower pace."
 				""
 				"Placing a rope against an existing vertical one will result in the rope getting extended downwards."
 				"Ropes can be placed and will dynamically wrap themselves against many fence like blocks such as walls, beams and posts."
 				""
-				"Falling down ropes will not slow you down but still prevent fall damange."
+				"Falling down ropes will not slow you down but still prevent fall damage."
 				"Can be broken by a projectile."
 			]
 			id: "72C008AA321DD359"
@@ -836,9 +836,9 @@
 		}
 		{
 			description: [
-				"When pushed by a piston it can scrape agains any full face iron-like block to produce sparks."
+				"When pushed by a piston it can scrape against any full face iron-like block to produce sparks."
 				"If a flammable block is nearby it will catch fire! This allows to have a on demand durationless flint and steel."
-				"Opposite also works which means you can move an iron block agains a flint block instead."
+				"Opposite also works which means you can move an iron block against a flint block instead."
 				"These interactions also work with Quark magnets."
 			]
 			id: "45E6458B285449BD"

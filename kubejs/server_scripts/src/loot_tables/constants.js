@@ -6,172 +6,172 @@
 
 const AQUAMIRAE_SHELTER_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.aquamirae_shelter",\
-           display:{Name:\'{"translate":"filled_map.aquamirae_shelter"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.aquamirae_shelter"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"aquamirae:shelter",zoomLevel:2}');
 
 const AETHER_CITADEL_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.aether_citadel",\
-           display:{Name:\'{"translate":"filled_map.aether_citadel"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.aether_citadel"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"aether_villages:olympic_citadel",zoomLevel:2}');
 
 const AETHER_BRONZE_DUNGEON_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.aether_bronze_dungeon",\
-           display:{Name:\'{"translate":"filled_map.aether_bronze_dungeon"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.aether_bronze_dungeon"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"aether:bronze_dungeon",zoomLevel:2}');
 
 const AETHER_GOLD_DUNGEON_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.aether_gold_dungeon",\
-           display:{Name:\'{"translate":"filled_map.aether_gold_dungeon"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.aether_gold_dungeon"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"aether:gold_dungeon",zoomLevel:2}');
 
 const AETHER_SILVER_DUNGEON_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.aether_silver_dungeon",\
-           display:{Name:\'{"translate":"filled_map.aether_silver_dungeon"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.aether_silver_dungeon"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"aether:silver_dungeon",zoomLevel:2}');
 
 const AETHER_PLATINUM_DUNGEON_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.aether_platinum_dungeon",\
-           display:{Name:\'{"translate":"filled_map.aether_platinum_dungeon"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.aether_platinum_dungeon"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"lost_aether_content:platinum_dungeon",zoomLevel:2}');
 
 const EIDOLON_LAB_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.eidolon_lab",\
-           display:{Name:\'{"translate":"filled_map.eidolon_lab"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.eidolon_lab"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"eidolon:lab",zoomLevel:2}');
 
 const EIDOLON_CATACOMB_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.eidolon_catacomb",\
-           display:{Name:\'{"translate":"filled_map.eidolon_catacomb"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.eidolon_catacomb"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"eidolon:catacomb",zoomLevel:2}');
 
 const NETHER_FORTRESS_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.nether_fortress",\
-           display:{Name:\'{"translate":"filled_map.nether_fortress"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.nether_fortress"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"betterfortresses:fortress",zoomLevel:2}');
 
 const PIGLIN_VILLAGE_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.piglin_village",\
-           display:{Name:\'{"translate":"filled_map.piglin_village"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.piglin_village"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"incendium:piglin_village",zoomLevel:2}');
 
 const FORBIDDEN_CASTLE_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.forbidden_castle",\
-           display:{Name:\'{"translate":"filled_map.forbidden_castle"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.forbidden_castle"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"incendium:forbidden_castle",zoomLevel:2}');
 
 const DESERT_TEMPLE_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.better_desert_temple",\
-           display:{Name:\'{"translate":"filled_map.better_desert_temple"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.better_desert_temple"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"betterdeserttemples:desert_temple",zoomLevel:2}');
 
 const JUNGLE_TEMPLE_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.better_jungle_temple",\
-           display:{Name:\'{"translate":"filled_map.better_jungle_temple"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.better_jungle_temple"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"betterjungletemples:jungle_temple",zoomLevel:2}');
 
 const ANCIENT_CITY_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.ancient_city",\
-           display:{Name:\'{"translate":"filled_map.ancient_city"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.ancient_city"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"minecraft:ancient_city",zoomLevel:2}');
 
 const MANSION_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.mansion",\
-           display:{Name:\'{"translate":"filled_map.mansion"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.mansion"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"minecraft:mansion",zoomLevel:2}');
 
 const EVOKER_FORT_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.evoker_fort",\
-           display:{Name:\'{"translate":"filled_map.evoker_fort"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.evoker_fort"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"irons_spellbooks:evoker_fort",zoomLevel:2}');
 
 const IMPALED_ICEBREAKER_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.impaled_icebreaker",\
-           display:{Name:\'{"translate":"filled_map.impaled_icebreaker"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.impaled_icebreaker"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"irons_spellbooks:impaled_icebreaker",zoomLevel:2}');
 
 const TINKERS_CITADEL_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.tinkers_citadel",\
-           display:{Name:\'{"translate":"filled_map.tinkers_citadel"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.tinkers_citadel"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"idas:tinkers_citadel",zoomLevel:2}');
 
 const TINKERS_WORKSHOP_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.tinkers_workshop",\
-           display:{Name:\'{"translate":"filled_map.tinkers_workshop"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.tinkers_workshop"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"idas:tinkers_workshop",zoomLevel:2}');
 
 const ANCIENT_MINES_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.ancient_mines",\
-           display:{Name:\'{"translate":"filled_map.ancient_mines"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.ancient_mines"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"idas:ancient_mines",zoomLevel:2}');
 
 const TREE_OF_WISDOM_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.tree_of_wisdom",\
-           display:{Name:\'{"translate":"filled_map.tree_of_wisdom"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.tree_of_wisdom"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"idas:tree_of_wisdom",zoomLevel:2}');
 
 const ARCHMAGES_TOWER_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.archmages_tower",\
-           display:{Name:\'{"translate":"filled_map.archmages_tower"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.archmages_tower"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"idas:archmages_tower",zoomLevel:2}');
 
 const HAUNTED_MANOR_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.haunted_manor",\
-           display:{Name:\'{"translate":"filled_map.haunted_manor"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.haunted_manor"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"idas:haunted_manor",zoomLevel:2}');
 
 const TRAIN_RUINS_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.train_ruins",\
-           display:{Name:\'{"translate":"filled_map.train_ruins"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.train_ruins"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"idas:train_ruins",zoomLevel:2}');
 
 const UNDERSEA_VILLAGE_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.undersea_village",\
-           display:{Name:\'{"translate":"filled_map.undersea_village"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.undersea_village"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"seavil:undersea_village",zoomLevel:2}');
 
 const GRAVEYARD_CRYPT_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.graveyard_crypt",\
-           display:{Name:\'{"translate":"filled_map.graveyard_crypt"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.graveyard_crypt"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"graveyard:crypt",zoomLevel:2}');
 
 const GRAVEYARD_RUINS_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.graveyard_ruins",\
-           display:{Name:\'{"translate":"filled_map.graveyard_ruins"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.graveyard_ruins"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"graveyard:ruins",zoomLevel:2}');
 
 const BTH_RUINED_HANGAR_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.bth_structures_ruined_hangar",\
-           display:{Name:\'{"translate":"filled_map.bth_structures_ruined_hangar"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.bth_structures_ruined_hangar"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"bth_structures:ruined_hangar",zoomLevel:2}');
 
 const BTH_MAGICIAN_HOUSE_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.bth_structures_magician_house",\
-           display:{Name:\'{"translate":"filled_map.bth_structures_magician_house"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.bth_structures_magician_house"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"bth_structures:magician_house",zoomLevel:2}');
 
 const BTH_TINKERER_HOUSE_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.bth_structures_tinkerer_house",\
-           display:{Name:\'{"translate":"filled_map.bth_structures_tinkerer_house"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.bth_structures_tinkerer_house"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"bth_structures:tinkerer_house",zoomLevel:2}');
 
 const BTH_BATTLE_GROUNDS_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.bth_structures_battle_grounds",\
-           display:{Name:\'{"translate":"filled_map.bth_structures_battle_grounds"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.bth_structures_battle_grounds"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"bth_structures:battle_grounds",zoomLevel:2}');
 
 const BTH_DW20_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.bth_structures_dw20",\
-           display:{Name:\'{"translate":"filled_map.bth_structures_dw20"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.bth_structures_dw20"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"bth_structures:dw20",zoomLevel:2}');
 
 const BTH_WAGON_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.bth_structures_wagon",\
-           display:{Name:\'{"translate":"filled_map.bth_structures_wagon"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.bth_structures_wagon"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"bth_structures:wagon",zoomLevel:2}');
 
 const BTH_ELVEN_GATEWAY_MAP =
   Item.of('supplementaries:cartographers_quill', '{decoration:"filled_map.bth_structures_elven_gateway",\
-           display:{Name:\'{"translate":"filled_map.bth_structures_elven_gateway"}\'},maxSearchRadius:100,skinKnown:1b,\
+           display:{Name:\'{"translate":"filled_map.bth_structures_elven_gateway"}\'},maxSearchRadius:100,skipKnown:1b,\
            targetStructure:"bth_structures:elven_gateway",zoomLevel:2}');
 
 const DESERT_MAP = Item.of('quark:pathfinders_quill', '{targetBiome:"minecraft:desert",targetBiomeColor:8381695,targetBiomeUnderground:0b}');

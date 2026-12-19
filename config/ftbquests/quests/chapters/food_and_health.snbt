@@ -13,14 +13,14 @@
 		x: 6.0d
 		y: -1.0d
 	}]
-	order_index: 1
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
 				"You start out with 3 hearts. This is your base health. The hunger bar is gone. It's replaced with cooldown indicators for each food that you eat and are actively providing benefits. "
 				""
-				"Eating food will give you additional hearts, regeneration and speed boost for the cooldown period. The better the food, the better the benefits. For maximum benefit, eat 3 different high quality foods. When a cooldown turns red, or disappers, you can eat more of that food. "
+				"Eating food will give you additional hearts, regeneration and speed boost for the cooldown period. The better the food, the better the benefits. For maximum benefit, eat 3 different high quality foods. When a cooldown turns red, or disappears, you can eat more of that food. "
 				""
 				"Examples:"
 				""

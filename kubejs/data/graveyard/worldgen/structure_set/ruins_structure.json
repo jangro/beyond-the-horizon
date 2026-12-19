@@ -1,0 +1,9 @@
+{
+  "structures": [],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 598017286,
+    "spacing": 16,
+    "separation": 12
+  }
+}
