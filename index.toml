@@ -464,7 +464,7 @@ hash = "e8fc223e5480aed5a90dcc905ca0de3327c8f3d4d51a34c850fdadfbfd03bd88"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/travelling.snbt"
-hash = "6760ffd13048079e5ffeb3c5f8cc7e9e262e94143ed2fcc85b733540a1308c3a"
+hash = "daedeeaa06dc145fc596465e7f39c3eef7536e8371707821b8527c192f26eb0d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/weapons.snbt"
@@ -628,7 +628,7 @@ hash = "f1be372b7c3f2eed2faaba39e8e7ef1384fdc010ccceb99751c66702ef6bdebf"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "7af072b208e97f1afa2dc89dd36ba2ddef46c4847b2a3c0ab4ade6af68c1400d"
+hash = "ea9d9a1d7f48e8c573f36c15ed9989c10c9e73bdf17ec429c6cd8d2ed0e02af6"
 
 [[files]]
 file = "config/rats-common.toml"
@@ -759,6 +759,10 @@ file = "defaultconfigs/moremobgriefingoptions-server.toml"
 hash = "355b208e79fa05da1eb5ba3a1e89fbfa644d8ed23bcdfbf1f883767ded639b92"
 
 [[files]]
+file = "defaultconfigs/smallships-server.toml"
+hash = "31b4fbefe9c1223d35e38aa49fc5138cb0e58b9d33c6b457f57b9cb10ce4ee46"
+
+[[files]]
 file = "defaultconfigs/sophisticatedbackpacks-server.toml"
 hash = "b5b9428478b06db039ae7703f7ca55470a4870feccfebd4ee15885f579a7d908"
 
@@ -768,7 +772,7 @@ hash = "881f55ebce51aa8bfdb75469cafa7857101c8f481cac5413462b6993d5ac6ba1"
 
 [[files]]
 file = "kubejs/assets/bth/lang/en_us.json"
-hash = "06c8752de7a9ae05fc78842c7217f68c382162d7eeef8abe8ff53559fb88f7af"
+hash = "c359fd0a663165fec0f3ebde1faa4fba71635340170ef925f5f3e651ad3cecdf"
 
 [[files]]
 file = "kubejs/assets/bth/models/item/adventurers_spell_book.json"
@@ -1185,6 +1189,10 @@ hash = "941c5d7cb84787876e8d239b206268291c592aeb1cdf25331094f18e2530e6af"
 [[files]]
 file = "kubejs/data/bth/advancements/exploration/root.json"
 hash = "bdf249ba1903aed69465ab6beab1d6a2e38041dc8fac6ad54d12de051206d44d"
+
+[[files]]
+file = "kubejs/data/bth/advancements/exploration/slow_boat.json"
+hash = "433440fa1ee88d1d52d61e5c82528ce8b702d5cf20fc75ef07901ffb19a0efa7"
 
 [[files]]
 file = "kubejs/data/bth/advancements/exploration/tiny_coin.json"

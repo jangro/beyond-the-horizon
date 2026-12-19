@@ -334,248 +334,162 @@
 		}
 		{
 			description: [
-				"          &6Works for all ship types&r"
+				"Small Ships are built at a &aDockyard&r. Place it near open water, pick a ship and a wood type in the &6Build&r tab and put the materials in. After a while the ship appears in the water nearby; bigger ships need deeper water."
 				""
-				"Press &6R&r to open/close the ship's sail."
-				"Or Press &6W&r to increase and &6S&r to decrease the Sail."
+				"The &6Modify&r tab works on the nearest ship within 16 blocks: install upgrades (&aIron Scantlings&r, &aCopper Plating&r, &aCotton Sails&r), mount &acannons&r, hang &ashields&r, dye the sails or apply a banner, and &arepair&r the ship."
 				""
-				"To dismount a entity from the ship, &6Right-Click&r the entity."
-				"To open the Inventory outside of the ship, use &6Shift&r + &6Right-Click&r on the ship."
-				""
-				"You can customize sails by coloring them with dye items."
-				"You can name your ship with a name-tag."
+				"The Dockyard also shows each ship's speed, cargo and crew, so compare before you build."
 				"{@pagebreak}"
-				"You can repair your ship with &aIron Nuggets&r and &aPlanks&r. Simply &6Right-Click&r the ship with the &aIron Nuggets&r in your hand, you need to have a good supply of &aPlanks&r in your inventory."
+				"          &6Sailing&r"
 				""
-				"Leashing allows players to tether ships. Leashed ships cannot be directly controlled, and only ships without a player on the controller seat can be leashed."
+				"Press &6R&r to open or close the sails, or &6W&r and &6S&r to raise and lower them. Wind matters: sailing with the wind is fastest and against it slowest."
+				""
+				"To dismount an entity from the ship, &6Right-Click&r it. To open the ship's inventory from outside, &6Shift&r + &6Right-Click&r the ship."
+				""
+				"Name your ship with a name tag. Leashed ships can be towed; only ships without a player at the helm can be leashed."
 			]
-			icon: "smallships:oak_cog"
+			icon: "smallships:dockyard"
 			id: "50DDB3487B02E281"
-			subtitle: "An excellent maneuverable boat for travel."
+			subtitle: "Ships are built, not crafted"
 			tasks: [
-				{
-					id: "3C69F2B8B700FCD3"
-					item: "smallships:oak_cog"
-					type: "item"
-				}
-				{
-					id: "67FC98BF5D91A5DA"
-					item: "smallships:spruce_cog"
-					type: "item"
-				}
-				{
-					id: "326AA4850C2EC0FD"
-					item: "smallships:birch_cog"
-					type: "item"
-				}
-				{
-					id: "28FD42E8061B377B"
-					item: "smallships:jungle_cog"
-					type: "item"
-				}
-				{
-					id: "698408EBEEAA7D06"
-					item: "smallships:acacia_cog"
-					type: "item"
-				}
-				{
-					id: "3B005F8B8F2E080C"
-					item: "smallships:cherry_cog"
-					type: "item"
-				}
-				{
-					id: "09EECD3C9FEC4CD2"
-					item: "smallships:dark_oak_cog"
-					type: "item"
-				}
-				{
-					id: "0FF7B283B23E1A12"
-					item: "smallships:mangrove_cog"
-					type: "item"
-				}
-				{
-					id: "62FF20803196074F"
-					item: "smallships:bamboo_cog"
-					type: "item"
-				}
+				{ id: "33C30E0B3DB0D246", item: "smallships:dockyard", type: "item" }
 			]
-			title: "Cog"
+			title: "Dockyard"
 			x: -1.5d
 			y: -6.5d
 		}
 		{
 			dependencies: ["50DDB3487B02E281"]
-			icon: "smallships:oak_brigg"
-			id: "324603BC9B286351"
-			subtitle: "Large, strong and roomy. The best choice for transporting large quantities of goods."
-			tasks: [
-				{
-					id: "4F441602537CAFDD"
-					item: "smallships:oak_brigg"
-					type: "item"
-				}
-				{
-					id: "6D22583A58EB6066"
-					item: "smallships:spruce_brigg"
-					type: "item"
-				}
-				{
-					id: "782028C8DA734598"
-					item: "smallships:birch_brigg"
-					type: "item"
-				}
-				{
-					id: "3D8C5EB737BBF966"
-					item: "smallships:jungle_brigg"
-					type: "item"
-				}
-				{
-					id: "6B1B76C7B6952981"
-					item: "smallships:acacia_brigg"
-					type: "item"
-				}
-				{
-					id: "1A1AB5CAC6EC9FE3"
-					item: "smallships:cherry_brigg"
-					type: "item"
-				}
-				{
-					id: "1F061700C7ECB57D"
-					item: "smallships:dark_oak_brigg"
-					type: "item"
-				}
-				{
-					id: "329533E26E067661"
-					item: "smallships:mangrove_brigg"
-					type: "item"
-				}
-				{
-					id: "64C036CA042654BC"
-					item: "smallships:bamboo_brigg"
-					type: "item"
-				}
+			description: [
+				"Top speed 52 and room for 54 stacks. It will take you to any end of the world in the blink of an eye."
+				""
+				"Build cost: 96 planks, 24 white wool, 12 string, 18 iron nuggets."
+				""
+				"Look at one of your ships to complete this quest."
 			]
-			title: "Brigg"
-			x: -3.0d
-			y: -5.0d
-		}
-		{
-			dependencies: ["50DDB3487B02E281"]
 			icon: "smallships:oak_galley"
 			id: "38C1F6F879582507"
-			subtitle: "Incredibly fast boat, will take you to any end of the world in the blink of an eye."
+			subtitle: "The fastest ship"
 			tasks: [
-				{
-					id: "17A7601011B69AD4"
-					item: "smallships:oak_galley"
-					type: "item"
-				}
-				{
-					id: "51B03D9ED92C1C7B"
-					item: "smallships:spruce_galley"
-					type: "item"
-				}
-				{
-					id: "614B52526B101664"
-					item: "smallships:birch_galley"
-					type: "item"
-				}
-				{
-					id: "2BE043FE9F335D4E"
-					item: "smallships:jungle_galley"
-					type: "item"
-				}
-				{
-					id: "2C940F838AE33003"
-					item: "smallships:acacia_galley"
-					type: "item"
-				}
-				{
-					id: "19095B6F047A3C8F"
-					item: "smallships:cherry_galley"
-					type: "item"
-				}
-				{
-					id: "4D3FE7F93F7453E3"
-					item: "smallships:dark_oak_galley"
-					type: "item"
-				}
-				{
-					id: "3AC17ED8F668EB19"
-					item: "smallships:mangrove_galley"
-					type: "item"
-				}
-				{
-					id: "0703A3C08E7778AE"
-					item: "smallships:bamboo_galley"
-					type: "item"
-				}
+				{ id: "0FF91D0FF560B956", observe_type: 5, timer: 0L, title: "Look at a Galley", to_observe: "smallships:galley", type: "observation" }
 			]
 			title: "Galley"
-			x: -1.5d
+			x: -3.75d
 			y: -5.0d
 		}
 		{
 			dependencies: ["50DDB3487B02E281"]
 			description: [
-				"It is also capable of transporting a sufficient amount of cargo."
+				"Top speed 42 and room for 54 stacks. Its icebreaker makes it the ship for cold oceans, and &ashields&r with banner patterns add defense."
 				""
-				"&aShields&r, also with banner patterns, can be attached to grant additional defense."
+				"Build cost: 96 planks, 24 white wool, 12 string, 36 iron nuggets."
 				""
-				"With its icebreaker ability, it proves to be a promising vessel in cold and icy oceans."
+				"Look at one of your ships to complete this quest."
 			]
 			icon: "smallships:oak_drakkar"
 			id: "2B36B82E8FE1C7BB"
-			subtitle: "The Drakkar is specifically designed for cold water environments, capable of breaking ice in its path."
+			subtitle: "Breaks through ice"
 			tasks: [
-				{
-					id: "4403C7063095B9A0"
-					item: "smallships:oak_drakkar"
-					type: "item"
-				}
-				{
-					id: "3D9955C9745C4CCC"
-					item: "smallships:spruce_drakkar"
-					type: "item"
-				}
-				{
-					id: "506403F6DD5CCCDC"
-					item: "smallships:birch_drakkar"
-					type: "item"
-				}
-				{
-					id: "0D7B53B31F182048"
-					item: "smallships:jungle_drakkar"
-					type: "item"
-				}
-				{
-					id: "55C699CE44A3C43B"
-					item: "smallships:acacia_drakkar"
-					type: "item"
-				}
-				{
-					id: "6B8A410250A212B3"
-					item: "smallships:cherry_drakkar"
-					type: "item"
-				}
-				{
-					id: "780E29F9AB6936DB"
-					item: "smallships:dark_oak_drakkar"
-					type: "item"
-				}
-				{
-					id: "7B3FED61E910470A"
-					item: "smallships:mangrove_drakkar"
-					type: "item"
-				}
-				{
-					id: "4485B13CD2C0AEB1"
-					item: "smallships:bamboo_drakkar"
-					type: "item"
-				}
+				{ id: "10F4B6C66F457030", observe_type: 5, timer: 0L, title: "Look at a Drakkar", to_observe: "smallships:drakkar", type: "observation" }
 			]
-			x: 0.0d
+			title: "Drakkar"
+			x: -2.25d
 			y: -5.0d
+		}
+		{
+			dependencies: ["50DDB3487B02E281"]
+			description: [
+				"Top speed 48 and room for 135 stacks, and it needs no iron to build."
+				""
+				"Build cost: 96 planks, 48 white wool, 48 string."
+				""
+				"Look at one of your ships to complete this quest."
+			]
+			icon: "smallships:oak_dhow"
+			id: "27BBD3AF96A37AA2"
+			subtitle: "Cheap and roomy"
+			tasks: [
+				{ id: "2979FEEDF04C69F3", observe_type: 5, timer: 0L, title: "Look at a Dhow", to_observe: "smallships:dhow", type: "observation" }
+			]
+			title: "Dhow"
+			x: -0.75d
+			y: -5.0d
+		}
+		{
+			dependencies: ["50DDB3487B02E281"]
+			description: [
+				"Top speed 40 and room for 108 stacks. Easy to handle."
+				""
+				"Build cost: 192 planks, 24 white wool, 12 string, 48 iron nuggets."
+				""
+				"Look at one of your ships to complete this quest."
+			]
+			icon: "smallships:oak_cog"
+			id: "594B17730CDD70A4"
+			subtitle: "A good all-rounder"
+			tasks: [
+				{ id: "542F37CC8708104A", observe_type: 5, timer: 0L, title: "Look at a Cog", to_observe: "smallships:cog", type: "observation" }
+			]
+			title: "Cog"
+			x: 0.75d
+			y: -5.0d
+		}
+		{
+			dependencies: ["50DDB3487B02E281"]
+			description: [
+				"Top speed 48 and room for 81 stacks."
+				""
+				"Build cost: 120 planks, 48 white wool, 24 string, 30 iron nuggets."
+				""
+				"Look at one of your ships to complete this quest."
+			]
+			icon: "smallships:oak_caravel"
+			id: "207F2C62451D4466"
+			subtitle: "Fast, with fair cargo room"
+			tasks: [
+				{ id: "1D928A8197F31C30", observe_type: 5, timer: 0L, title: "Look at a Caravel", to_observe: "smallships:caravel", type: "observation" }
+			]
+			title: "Caravel"
+			x: -3.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["50DDB3487B02E281"]
+			description: [
+				"Top speed 45 and room for 162 stacks. Large, strong and roomy."
+				""
+				"Build cost: 240 planks, 48 white wool, 24 string, 8 iron ingots."
+				""
+				"Look at one of your ships to complete this quest."
+			]
+			icon: "smallships:oak_brigg"
+			id: "324603BC9B286351"
+			subtitle: "Built for cargo"
+			tasks: [
+				{ id: "280EA3089F99D628", observe_type: 5, timer: 0L, title: "Look at a Brigg", to_observe: "smallships:brigg", type: "observation" }
+			]
+			title: "Brigg"
+			x: -1.5d
+			y: -3.75d
+		}
+		{
+			dependencies: ["50DDB3487B02E281"]
+			description: [
+				"Top speed 37 and room for 216 stacks: the slowest ship, but it carries the most."
+				""
+				"Build cost: 336 planks, 72 white wool, 36 string, 12 iron ingots."
+				""
+				"Look at one of your ships to complete this quest."
+			]
+			icon: "smallships:oak_galleon"
+			id: "714BB24A4FBFDC3D"
+			subtitle: "The biggest ship"
+			tasks: [
+				{ id: "5D04EDA1B8522CD9", observe_type: 5, timer: 0L, title: "Look at a Galleon", to_observe: "smallships:galleon", type: "observation" }
+			]
+			title: "Galleon"
+			x: 0.0d
+			y: -3.75d
 		}
 		{
 			description: [

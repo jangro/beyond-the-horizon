@@ -1,0 +1,38 @@
+{
+  "parent": "bth:exploration/root",
+  "criteria": {
+    "boat": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": { "vehicle": { "type": "minecraft:boat" } }
+      }
+    },
+    "chest_boat": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": { "vehicle": { "type": "minecraft:chest_boat" } }
+      }
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "bth.advancements.exploration.slow_boat.title"
+    },
+    "description": {
+      "translate": "bth.advancements.exploration.slow_boat.description"
+    },
+    "announce_to_chat": true,
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "smallships:oak_cog"
+    },
+    "show_toast": true
+  },
+  "requirements": [
+    [
+      "boat",
+      "chest_boat"
+    ]
+  ]
+}
