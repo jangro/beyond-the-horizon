@@ -10,11 +10,17 @@
 ServerEvents.chestLootTables(event => {
   // Minecraft vanilla loot tables
   event.modify('minecraft:ancient_city', table => {
-    table.addPool(pool => {
-      pool.addItem(Item.of('lightmanscurrency:coin_ancient', '{CoinType:"COPPER"}'), 40, [1, 1]).randomChance(0.5);
-      pool.addItem(Item.of('lightmanscurrency:coin_ancient', '{CoinType:"IRON"}'), 30, [1, 1]).randomChance(0.5);
-      pool.addItem(Item.of('lightmanscurrency:coin_ancient', '{CoinType:"GOLD"}'), 20, [1, 1]).randomChance(0.5);
-      pool.addItem(Item.of('lightmanscurrency:coin_ancient', '{CoinType:"DIAMOND"}'), 10, [1, 1]).randomChance(0.5);
+    // Ancient coins, one roll per type. Per city (roughly 12 chests) that averages about
+    // 3 copper, 2 iron, 1 gold (Fruit of Grisaia) and 0.5 diamond (heart container).
+    [
+      ['COPPER', 0.25],
+      ['IRON', 0.167],
+      ['GOLD', 0.083],
+      ['DIAMOND', 0.042],
+    ].forEach(entry => {
+      table.addPool(pool => {
+        pool.addItem(Item.of('lightmanscurrency:coin_ancient', `{CoinType:"${entry[0]}"}`), 1, [1, 1]).randomChance(entry[1]);
+      });
     });
   });
 

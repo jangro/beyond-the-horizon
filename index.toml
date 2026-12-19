@@ -1508,7 +1508,7 @@ hash = "a0c67797e80b76b47e7d56851c2afb4a3203716d838d74c325d8f51883290387"
 
 [[files]]
 file = "kubejs/data/bth_structures/loot_tables/archeology/tower.json"
-hash = "d8991b3d16de2603d25280d4081ffd1cd2192646c384834b3d722c3975cca9fa"
+hash = "4fbdd1019cd78c5452dc8fadafb7f9389fd887b83247cf809b79a231eceed506"
 
 [[files]]
 file = "kubejs/data/bth_structures/structures/aether_portal_floating.nbt"
@@ -4144,7 +4144,7 @@ hash = "9723fe8a237ab87f98511add9df90892b6cf6a7f086292313ed15d258734d755"
 
 [[files]]
 file = "kubejs/server_scripts/src/loot_tables/chests.js"
-hash = "f67e6fc5a2d07925b27454aec945a3058984e718e6c500731c9736141d8a33d4"
+hash = "484a968747076a6c7ecb79bf07b4ce84e550ccf3252f6e9e8512fa9cccd3837b"
 
 [[files]]
 file = "kubejs/server_scripts/src/loot_tables/coins.js"

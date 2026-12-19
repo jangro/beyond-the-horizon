@@ -48,7 +48,7 @@ All notable changes to this project will be documented in this file.
 - Gold ancient coins can be traded for Botania's Fruit of Grisaia in the Alfheim portal
 - Nether map trail is more reliable: every Nether Fortress chest has a chance of the Piglin Village map, and every Piglin Village chest a chance of the Forbidden Castle map (they were only in a few chest types, so many fortresses and villages had none)
 - Fix structure maps re-finding structures you already know (the skip-known setting was misspelled), and loot entries that gave nothing: Keeper Flamberge in Iron's Spells structures, enchanted darts and dart shooters in the Aether battle grounds chest, golden dart shooter in Aether portal ruins
-- Diamond ancient coins can be traded for a Paraglider Heart Container in the Alfheim portal
+- Diamond ancient coins can be traded for a Paraglider Heart Container in the Alfheim portal. Gold and diamond coins are rarer: about 1 in 4 towers has a gold coin and 1 in 7 a diamond coin, and an Ancient City holds about one gold coin and a diamond coin every other city
 - The Fruit of Grisaia works with Spice of Life: eating it costs mana and fills a food slot (8 hearts, max health regen)
 - Tetrawear's temperature, energy and dodge systems only apply to players wearing its modular armor (they were active for everyone, which added a temperature bar above the hotbar). Applies to worlds that haven't been loaded on 1.13 yet
 - Mute Terralith's chat greeting on first world load
