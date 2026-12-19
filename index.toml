@@ -1383,6 +1383,14 @@ file = "kubejs/data/bth/forbidden_arcanus/hephaestus_forge/input/greater_experie
 hash = "3a88018d384b77b4090eecb3a4c96158dbd49ce5fc4f3d80d831be0bca06ec91"
 
 [[files]]
+file = "kubejs/data/bth/lithostitched/worldgen_modifier/sandstone_valley/remove_lakes.json"
+hash = "668c1ef41df468d22c98354a8f54bdbd564b21c4682c3f86f977ebf06cbecfea"
+
+[[files]]
+file = "kubejs/data/bth/lithostitched/worldgen_modifier/wagon/not_on_water.json"
+hash = "16d291fb7e2c1853d60ece4d445e392650a6031480ab8b078813b58a963adef2"
+
+[[files]]
 file = "kubejs/data/bth/loot_tables/heart_container.json"
 hash = "eaee815db31b77766ae0c3893e4b7b420c38d72c7e1ace56d9aa82e2d56193c4"
 
@@ -1749,6 +1757,90 @@ hash = "7ed5c6df286901936c2ecb3e3d6edecfe15d2f94cc16f334ab935df99231ddc2"
 [[files]]
 file = "kubejs/data/bth_structures/worldgen/template_pool/wagon.json"
 hash = "c1691b8f3cfe20193d4d2b6bc2dafd93d710bd6bf86a5b617769b79132c22421"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_badlands.json"
+hash = "1eead9288e94b73d88b0d2de851af9b167422bd265883a05eea3b8256f2f3b7c"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_beach.json"
+hash = "7c3a4004957814705799ef7f3174f78aeeb8b2abccfaed926c4a99749653fefd"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_desert.json"
+hash = "ad17d883242f125c907211ef7f4ba6c1f7d53aaeea4f8227638a1362e5a18390"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_dry.json"
+hash = "ab4253d3f58e3f62020256c0ca2bcf8bd73fc96c546c1a0d1ea3c9926a97eebb"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_hill.json"
+hash = "d2a74905641d5de5e0fbfc8eac2fa7c1adb039f2d14f0fb3a260f59138860eba"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_jungle.json"
+hash = "cacb7eb317d64decc8b8ac6571e2e4047db90c0b1363061c24275774b9036d61"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_lush.json"
+hash = "4d66da71f0ba0a95e6e17e36d9f7db6dd44224c03e38be2d1d4b25d3632350e5"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_mangrove.json"
+hash = "ba10653e4cd8340c7e1a0d640ac22c6348c922c17a05bfb1055328c3e18700f2"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_mountain.json"
+hash = "0f5f4b873bf3450198eb8dafe4de967ccff68a4a613d7c98dcd36440007ccf61"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_ocean.json"
+hash = "46688971912670221057420b569543868567f3e12a62b974a73e0b1d918b7755"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_plains.json"
+hash = "8e0860e3d791158e925454673831ea1eba507eea7baf7581bc89327960c1a077"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_river.json"
+hash = "cbdc16f944d5796832e364fff88a678df889215779278860d6754224533379b8"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_sandy.json"
+hash = "1d660f380c1056a4176b5b61fdc1429065647640ec3a11e9b1ff8d1cfe398a94"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_savanna.json"
+hash = "c79ffccc708722870258282d1d6636847086ff2b47c9f9f44f431cfd975b6b84"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_snowy.json"
+hash = "9e967b34d4c1fef40b5bb9366cf6707771d3dcff46ec7e4e3af74c20afe61477"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_stony_shores.json"
+hash = "9d1b7638409983af455799d17313ce576c5a9cd831dbd900a0b784dc6c1fe08a"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_swamp.json"
+hash = "6b195f0f61dcffe53eaa20e2fa44f42e60adf4427f5bb0de918949c689f41d65"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_taiga.json"
+hash = "97f4c011eb081047c2a6b0762755c2e37bf86e8fe35ce58bc66b279aaeba58fc"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_tree/deciduous.json"
+hash = "7034af8891edfa3f6daa1c3586694ef24f37a2bffe64d82d10e6e58290af8235"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_wet.json"
+hash = "a125d29ca29a450153f2581b81f37bfc696de7118aa9b2330152c1c010eb5bd4"
+
+[[files]]
+file = "kubejs/data/c/tags/worldgen/biome/is_windswept.json"
+hash = "7bed33e465f8de4fe13418a6e5833812b7846321a9c1368614ed3c8fd8846753"
 
 [[files]]
 file = "kubejs/data/ctov/lithostitched/worldgen_modifier/all_bark_all_bite/badlands.json"
@@ -3948,7 +4040,7 @@ hash = "09735c19fbe6f5bf7292522453a389f29d9d4fcfaf02bf137ed86fac2e1ad662"
 
 [[files]]
 file = "kubejs/data/tectonic/worldgen/density_function/overworld/depth.json"
-hash = "d1d8250995f50f1e197e2e2125ddb615babad3e30e634fc293872283c3f4c595"
+hash = "96e45534293fc776432d707314a95cdfd999ad6455188a5d8a558dd7bcc35eb5"
 
 [[files]]
 file = "kubejs/data/terralith/functions/toast.mcfunction"
