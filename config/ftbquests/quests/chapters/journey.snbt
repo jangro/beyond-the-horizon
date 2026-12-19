@@ -15,7 +15,7 @@
 				""
 				"The Journey only points the way. The other chapters explain how things work, and each quest here links to the one that tells you more. The &aEccentric Tome&r has the full guide books for the big mods."
 				""
-				"Completing an Act gives &aexperience&r: enough to take you from level 0 to 30 for the first, and more for each one after. Have fun!"
+				"Every quest along the way pays some &6Tiny Coins&r, and completing an Act gives &aexperience&r: enough to take you from level 0 to 30 for the first, and more for each one after. Have fun!"
 			]
 			icon: "minecraft:spyglass"
 			id: "01D8185562A29288"
@@ -49,6 +49,7 @@
 			]
 			icon: "farmersdelight:cooking_pot"
 			id: "23B3C3A9448BE04E"
+			rewards: [{ count: 10, id: "20A1AB14A5C7064C", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "Three different foods keep you strong"
 			tasks: [{ id: "544B21D3111B16CD", criterion: "", advancement: "farmersdelight:main/place_cooking_pot", type: "advancement" }]
 			title: "Eat Well"
@@ -64,6 +65,7 @@
 			]
 			icon: "sophisticatedbackpacks:backpack"
 			id: "64B27D8308BAE0B6"
+			rewards: [{ count: 10, id: "2C32D47FE9CBF1F1", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "Room for the road"
 			tasks: [
 				{ id: "71984CE7F2D2F471", item: "sophisticatedbackpacks:backpack", optional_task: true, type: "item" }
@@ -85,6 +87,7 @@
 				"[\"\", {\"text\": \"More about gavels\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"65341B3DC4D8B7DD\"}}]"
 			]
 			id: "74CFE93049A89E37"
+			rewards: [{ count: 10, id: "15F5962C6F829C5F", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "Fortune from the start"
 			tasks: [{ id: "2A722F41B655A155", item: "forbidden_arcanus:golden_blacksmith_gavel", type: "item" }]
 			title: "Better Than a Pickaxe"
@@ -94,30 +97,13 @@
 		{
 			dependencies: ["575CC7395FD67C44"]
 			description: [
-				"&6Tiny Coins&r are found in chests in structures, more the further you travel from spawn. They buy maps, waystone trips and rare goods."
-				""
-				"Collect at least &e100 Tiny Coins&r and exchange them for an &6Iron Coin&r at an &aATM&r (or in an Iron or better wallet)."
-				""
-				"&cTo complete this quest, take the Iron Coin out and put it in your inventory.&r Coins inside your wallet don't count."
-				""
-				"[\"\", {\"text\": \"How the economy works\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"196F7C9C2353CA33\"}}]"
-			]
-			id: "5444EBD37257D17D"
-			subtitle: "Money is found, not made"
-			tasks: [{ id: "2455305EBF10BC5C", item: "createdeco:iron_coin", type: "item" }]
-			title: "Tiny Fortune"
-			x: 8.0d
-			y: 1.45d
-		}
-		{
-			dependencies: ["5444EBD37257D17D"]
-			description: [
 				"A &aNomadic Tent&r is a portable base. Start with any tiny tent and upgrade it later."
 				""
 				"[\"\", {\"text\": \"How tents work\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"35C6350F9C9F8875\"}}]"
 			]
 			icon: "nomadictents:tiny_tepee"
 			id: "7E39FDF577B49860"
+			rewards: [{ count: 10, id: "3B21DCC21813E315", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "A base you can carry"
 			tasks: [
 				{ id: "396F890EB347CE86", item: "nomadictents:tiny_tepee", optional_task: true, type: "item" }
@@ -127,7 +113,7 @@
 				{ id: "1D179D37379C467A", item: "nomadictents:tiny_yurt", optional_task: true, type: "item" }
 			]
 			title: "Home Away From Home"
-			x: 9.6d
+			x: 8.0d
 			y: 1.45d
 		}
 		{
@@ -139,10 +125,11 @@
 				"[\"\", {\"text\": \"Map trails: Trails to Riches\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7A8D1DF8EC63010F\"}}]"
 			]
 			id: "13437ABEB0100019"
+			rewards: [{ count: 10, id: "4CBFF2B4D16CE53C", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "Maps lead the way"
 			tasks: [{ id: "744498C057E74E86", item: "minecraft:filled_map", type: "item" }]
 			title: "Read the Map"
-			x: 11.2d
+			x: 9.6d
 			y: 1.45d
 		}
 		{
@@ -154,6 +141,7 @@
 			]
 			icon: "wands:iron_wand"
 			id: "575CC7395FD67C44"
+			rewards: [{ count: 10, id: "664585FAC7EF97AD", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "Build and mine in bulk"
 			tasks: [
 				{ id: "3FA3E5DB70A17235", item: "wands:wooden_wand", optional_task: true, type: "item" }
@@ -178,13 +166,14 @@
 			]
 			icon: "vb:mountain_bike"
 			id: "73B0EB9A414F9615"
+			rewards: [{ count: 10, id: "5EE96752995DC631", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "A horse or a bike"
 			tasks: [
 				{ id: "5029C2523F4EFB0B", stat: "minecraft:horse_one_cm", value: 10000, title: "Ride 100 blocks on horseback", icon: "minecraft:saddle", optional_task: true, type: "stat" }
 				{ id: "005935C776D46A53", item: "vb:mountain_bike", optional_task: true, type: "item" }
 			]
 			title: "On the Move"
-			x: 12.8d
+			x: 11.2d
 			y: 1.45d
 		}
 		{
@@ -197,7 +186,7 @@
 			subtitle: "Act complete"
 			tasks: [{ id: "633ED595F516B9BF", title: "Complete the Act", type: "checkmark" }]
 			title: "Settled In"
-			x: 14.4d
+			x: 12.8d
 			y: 1.45d
 		}
 		{
@@ -217,38 +206,42 @@
 			description: ["Build a portal and step through. A compass in the Nether points back to the portal you came through."]
 			icon: "minecraft:obsidian"
 			id: "199C324DC37832BF"
+			rewards: [{ count: 50, id: "4E70FD9408ABD216", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "Mind the heat"
 			tasks: [{ id: "2C69A97B849D9F22", dimension: "minecraft:the_nether", type: "dimension" }]
 			title: "Through the Portal"
-			x: 2.88d
+			x: 2.56d
 			y: 4.75d
 		}
 		{
 			dependencies: ["199C324DC37832BF"]
 			description: [
-				"Nether Fortresses hold blaze spawners, and a map to the next stop on the Nether trail."
+				"Find a &6Nether Fortress&r. Fortresses hold blaze spawners, and a map to the next stop on the Nether trail."
 				""
 				"[\"\", {\"text\": \"The Nether map trail\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"11B185141811BBD6\"}}]"
 			]
+			icon: "minecraft:nether_bricks"
 			id: "4469962DD10C07FC"
+			rewards: [{ count: 50, id: "142141549A84340F", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "Blazes guard the fortress"
-			tasks: [{ id: "050670EE70ABF9F3", item: "minecraft:blaze_rod", type: "item" }]
+			tasks: [{ id: "23FB9080B94BB1DB", criterion: "", advancement: "minecraft:nether/find_fortress", type: "advancement" }]
 			title: "Fortress Hunting"
-			x: 5.76d
+			x: 5.12d
+			y: 4.75d
+		}
+		{
+			dependencies: ["26337B72490FFE65"]
+			description: ["Dig for &6Ancient Debris&r low in the Nether and turn it into netherite."]
+			id: "10460AB00455AF58"
+			rewards: [{ count: 50, id: "2D65180E9B9BE50B", item: "rats:tiny_coin", type: "item" }]
+			subtitle: "The toughest metal"
+			tasks: [{ id: "4A15F5F6EF617E4E", item: "minecraft:netherite_ingot", type: "item" }]
+			title: "Ancient Debris"
+			x: 10.24d
 			y: 4.75d
 		}
 		{
 			dependencies: ["4469962DD10C07FC"]
-			description: ["Dig for &6Ancient Debris&r low in the Nether and turn it into netherite."]
-			id: "10460AB00455AF58"
-			subtitle: "The toughest metal"
-			tasks: [{ id: "4A15F5F6EF617E4E", item: "minecraft:netherite_ingot", type: "item" }]
-			title: "Ancient Debris"
-			x: 8.64d
-			y: 4.75d
-		}
-		{
-			dependencies: ["10460AB00455AF58"]
 			description: [
 				"The End portal needs &612 different eyes&r. Most are found in the Overworld, but some are hidden in the Nether, like the &aNether Eye&r. Keep every eye you find."
 				""
@@ -256,14 +249,15 @@
 				"[\"\", {\"text\": \"All the eyes\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"43F459A83C683494\"}}]"
 			]
 			id: "26337B72490FFE65"
+			rewards: [{ count: 50, id: "755F0F9EB29047C0", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "Not every eye is in the Overworld"
 			tasks: [{ id: "600C11DC82144BED", item: "endrem:nether_eye", type: "item" }]
 			title: "An Eye in the Nether"
-			x: 11.52d
+			x: 7.68d
 			y: 4.75d
 		}
 		{
-			dependencies: ["26337B72490FFE65"]
+			dependencies: ["10460AB00455AF58"]
 			icon: "minecraft:experience_bottle"
 			id: "7C5CB6632CFEC6D7"
 			rewards: [{ id: "42318E5D3EC0FDD7", type: "xp", xp: 5300 }]
@@ -272,7 +266,7 @@
 			subtitle: "Act complete"
 			tasks: [{ id: "0712D0DD1C9B8954", title: "Complete the Act", type: "checkmark" }]
 			title: "Nether Survivor"
-			x: 14.4d
+			x: 12.8d
 			y: 4.75d
 		}
 		{
@@ -287,64 +281,74 @@
 			size: 1.25d
 			tasks: [{ id: "0B9A92D966DD621A", title: "Begin this Act", type: "checkmark" }]
 			title: "Act II: Find Your Craft"
-			x: 14.4d
+			x: 12.8d
 			y: 3.0999999999999996d
 		}
 		{
 			dependencies: ["7021C9F1F782BD8D"]
 			description: [
-				"Learn spells from scrolls and put them in a spell book at the &aInscription Table&r."
+				"Learn spells from scrolls and put them in a spell book at the &aInscription Table&r. Craft a &aScroll Forge&r, where you write your own scrolls with ink, to complete this quest."
 				""
 				"[\"\", {\"text\": \"Spell books\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"5626E43438CCA6BF\"}}]"
 			]
+			icon: "irons_spellbooks:scroll_forge"
 			id: "33CBC4D14CDF5A2A"
+			rewards: [{ count: 20, id: "47012A811BCAE942", item: "rats:tiny_coin", type: "item" }]
 			size: 0.8d
 			subtitle: "Iron's Spells 'n Spellbooks"
-			tasks: [{ id: "6D35F9C4123CA07C", item: "irons_spellbooks:inscription_table", type: "item" }]
+			tasks: [{ id: "3076CB69A7A7DC06", criterion: "", advancement: "irons_spellbooks:irons_spellbooks/make_scroll_forge", type: "advancement" }]
 			title: "Spellcaster"
 			x: 8.8d
 			y: 2.6499999999999995d
 		}
 		{
 			dependencies: ["7021C9F1F782BD8D"]
-			description: ["Design your own spells. Start with the &aWorn Notebook&r guide and a &aNovice Spell Book&r."]
+			description: ["Design your own spells. Start with the &aWorn Notebook&r guide and a &aNovice Spell Book&r, then build an &aEnchanting Apparatus&r to complete this quest."]
+			icon: "ars_nouveau:enchanting_apparatus"
 			id: "3B564B1B4300B579"
+			rewards: [{ count: 20, id: "7775AE97924946EE", item: "rats:tiny_coin", type: "item" }]
 			size: 0.8d
 			subtitle: "Ars Nouveau"
-			tasks: [{ id: "4CFAF48001DCF732", item: "ars_nouveau:novice_spell_book", type: "item" }]
+			tasks: [{ id: "05203A60466ABFF5", criterion: "", advancement: "ars_nouveau:enchanting_apparatus", type: "advancement" }]
 			title: "Arcanist"
 			x: 8.8d
 			y: 3.55d
 		}
 		{
 			dependencies: ["7021C9F1F782BD8D"]
-			description: ["Grow magical flowers and fill a &aMana Pool&r. The &aLexica Botania&r explains everything."]
+			description: ["Grow magical flowers and fill a &aMana Pool&r. The &aLexica Botania&r explains everything. Make your first &aRune&r on a &aRunic Altar&r to complete this quest."]
+			icon: "botania:rune_mana"
 			id: "67AEE02BC433F68C"
+			rewards: [{ count: 20, id: "38764AF5F0AABE1F", item: "rats:tiny_coin", type: "item" }]
 			size: 0.8d
 			subtitle: "Botania"
-			tasks: [{ id: "77CB0DD10BF506BB", item: "botania:mana_pool", type: "item" }]
+			tasks: [{ id: "255DAE0AE50D637E", criterion: "", advancement: "botania:main/rune_pickup", type: "advancement" }]
 			title: "Botanist"
 			x: 7.2d
 			y: 2.6499999999999995d
 		}
 		{
 			dependencies: ["7021C9F1F782BD8D"]
-			description: ["Build machines powered by rotation. A &aMechanical Press&r is a good first goal."]
+			description: ["Build machines powered by rotation. Mix something in a &aMechanical Mixer&r over a Basin to complete this quest."]
+			icon: "create:mechanical_mixer"
 			id: "28A5384596710E38"
+			rewards: [{ count: 20, id: "7322B03E8DC7910E", item: "rats:tiny_coin", type: "item" }]
 			size: 0.8d
 			subtitle: "Create"
-			tasks: [{ id: "6784408E4DFCBE8E", item: "create:mechanical_press", type: "item" }]
+			tasks: [{ id: "08EC8B829741CAC5", criterion: "", advancement: "create:mechanical_mixer", type: "advancement" }]
 			title: "Engineer"
 			x: 7.2d
 			y: 3.55d
 		}
 		{
 			dependencies: ["7021C9F1F782BD8D"]
-			description: ["Big multiblock machines. Start with a &aCoke Oven&r and read the Engineer's Manual."]
+			description: ["Big multiblock machines. Read the Engineer's Manual, build a &aCoke Oven&r and a &aBlast Furnace&r, and make &aSteel&r to complete this quest."]
+			icon: "immersiveengineering:ingot_steel"
 			id: "11D035A9357D63E1"
+			rewards: [{ count: 20, id: "33CDDE4CADBE5C17", item: "rats:tiny_coin", type: "item" }]
 			size: 0.8d
 			subtitle: "Immersive Engineering"
-			tasks: [{ id: "09C870471A2A713C", item: "immersiveengineering:coke_oven", type: "item" }]
+			tasks: [{ id: "037C4422C8D6EB30", criterion: "", advancement: "immersiveengineering:main/make_steel", type: "advancement" }]
 			title: "Industrialist"
 			x: 5.6d
 			y: 2.6499999999999995d
@@ -352,17 +356,32 @@
 		{
 			dependencies: ["7021C9F1F782BD8D"]
 			description: [
-				"Alloys, conduits and powerful machines. Smelt your first alloys in a &aPrimitive Alloy Smelter&r, then grow into powered machines connected by conduits that move items, fluids and energy."
+				"Alloys, conduits and powerful machines. Smelt your first alloys, then grow into powered machines connected by conduits that move items, fluids and energy. Build a &aCapacitor Bank&r to complete this quest."
 				""
 				"[\"\", {\"text\": \"Generating power\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"1B8A39FE4D56B6E9\"}}]"
 			]
+			icon: "enderio:basic_capacitor_bank"
 			id: "4C908D5A875CA35F"
+			rewards: [{ count: 20, id: "7F104A5D87D26D60", item: "rats:tiny_coin", type: "item" }]
 			size: 0.8d
 			subtitle: "Ender IO"
-			tasks: [{ id: "177C5BB0793FB242", item: "enderio:primitive_alloy_smelter", type: "item" }]
+			tasks: [{ id: "7516CE3251D20F17", criterion: "", advancement: "enderio:place_capacitor_bank", type: "advancement" }]
 			title: "Machinist"
 			x: 5.6d
 			y: 3.55d
+		}
+		{
+			dependencies: ["7021C9F1F782BD8D"]
+			description: ["Machines that run on compressed air. Make an &aAir Compressor&r and pressure tubes, then assemble a &aPressure Chamber&r to complete this quest."]
+			icon: "pneumaticcraft:pressure_chamber_valve"
+			id: "5C18848F5EF51A8B"
+			rewards: [{ count: 20, id: "7BFDB603EAE6CD16", item: "rats:tiny_coin", type: "item" }]
+			size: 0.8d
+			subtitle: "PneumaticCraft: Repressurized"
+			tasks: [{ id: "101FCDEE7B2A55CC", criterion: "", advancement: "pneumaticcraft:pressure_chamber", type: "advancement" }]
+			title: "Pressure Engineer"
+			x: 4.0d
+			y: 3.0999999999999996d
 		}
 		{
 			dependency_requirement: "one_completed"
@@ -373,6 +392,7 @@
 				"28A5384596710E38"
 				"11D035A9357D63E1"
 				"4C908D5A875CA35F"
+				"5C18848F5EF51A8B"
 			]
 			icon: "minecraft:experience_bottle"
 			id: "76E96728250C727B"
@@ -394,7 +414,7 @@
 			size: 1.25d
 			tasks: [{ id: "51EB568B53AAFFC1", title: "Begin this Act", type: "checkmark" }]
 			title: "Act IV: The Sky Above"
-			x: 14.4d
+			x: 12.8d
 			y: 6.2d
 		}
 		{
@@ -402,49 +422,53 @@
 			description: ["Build a portal frame of glowstone and light it with water."]
 			icon: "minecraft:glowstone"
 			id: "489233AD99C66096"
+			rewards: [{ count: 50, id: "30823635F6E15EF1", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "Enter the Aether"
 			tasks: [{ id: "6AE401D7DA462CD3", dimension: "aether:the_aether", type: "dimension" }]
 			title: "Paradise"
-			x: 11.52d
+			x: 10.24d
+			y: 6.2d
+		}
+		{
+			dependencies: ["5C533E36BBDEDE0B"]
+			description: ["Defeat the Slider in a Bronze Dungeon."]
+			icon: "aether:bronze_dungeon_key"
+			id: "33D93483F113FC5C"
+			rewards: [{ count: 50, id: "1799E307FAD17092", item: "rats:tiny_coin", type: "item" }]
+			subtitle: "The first trial"
+			tasks: [{ id: "77ED0E9CB6B7F659", criterion: "", advancement: "aether:bronze_dungeon", type: "advancement" }]
+			title: "Bronze Dungeon"
+			x: 2.56d
 			y: 6.2d
 		}
 		{
 			dependencies: ["6705E8460431FDDA"]
-			description: ["Defeat the Slider in a Bronze Dungeon."]
-			icon: "aether:bronze_dungeon_key"
-			id: "33D93483F113FC5C"
-			subtitle: "The first trial"
-			tasks: [{ id: "77ED0E9CB6B7F659", criterion: "", advancement: "aether:bronze_dungeon", type: "advancement" }]
-			title: "Bronze Dungeon"
-			x: 5.76d
-			y: 6.2d
-		}
-		{
-			dependencies: ["33D93483F113FC5C"]
 			description: [
 				"Gravitite lifts anything it touches. Enchant it to work with it."
 				""
 				"[\"\", {\"text\": \"The source of flight\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2397C81EE3B470C0\"}}]"
 			]
 			id: "5C533E36BBDEDE0B"
+			rewards: [{ count: 50, id: "561A08A7712F7B75", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "Enchanted Gravitite"
 			tasks: [{ id: "766D24EB3486313A", item: "aether:enchanted_gravitite", type: "item" }]
 			title: "Defy Gravity"
-			x: 2.88d
+			x: 5.12d
 			y: 6.2d
 		}
 		{
 			dependencies: ["489233AD99C66096"]
 			description: ["&aZanite&r is the Aether's first good tool material. It is found in the islands' holystone, and zanite tools get faster as they wear down."]
 			id: "6705E8460431FDDA"
+			rewards: [{ count: 50, id: "124E091D8E353D1E", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "Zanite"
 			tasks: [{ id: "481505DA65A750A8", item: "aether:zanite_gemstone", type: "item" }]
 			title: "Sky Gems"
-			x: 8.64d
+			x: 7.68d
 			y: 6.2d
 		}
 		{
-			dependencies: ["5C533E36BBDEDE0B"]
+			dependencies: ["33D93483F113FC5C"]
 			icon: "minecraft:experience_bottle"
 			id: "7D8520D050482B92"
 			rewards: [{ id: "33A5E1A5EC0B8DF9", type: "xp", xp: 8700 }]
@@ -465,18 +489,19 @@
 			size: 1.25d
 			tasks: [{ id: "0233F983BACCA54B", title: "Begin this Act", type: "checkmark" }]
 			title: "Act VI: Heroic Deeds"
-			x: 14.4d
+			x: 12.8d
 			y: 9.299999999999999d
 		}
 		{
 			dependencies: ["19BC836E98069718"]
 			icon: "minecraft:bell"
 			id: "654D0EF0FC7C8EDF"
+			rewards: [{ count: 50, id: "2FD456F6D33E4C17", item: "rats:tiny_coin", type: "item" }]
 			size: 0.8d
 			subtitle: "Stop a raid"
 			tasks: [{ id: "0AA52A96CC72C525", criterion: "", advancement: "minecraft:adventure/hero_of_the_village", type: "advancement" }]
 			title: "Hero of the Village"
-			x: 8.8d
+			x: 8.0d
 			y: 8.85d
 		}
 		{
@@ -484,55 +509,60 @@
 			description: ["Defeat the pharaoh to lift the temple's curse."]
 			icon: "minecraft:sandstone"
 			id: "0762E574603AB88F"
+			rewards: [{ count: 50, id: "2298B34E416202C5", item: "rats:tiny_coin", type: "item" }]
 			size: 0.8d
 			subtitle: "Clear a desert temple"
 			tasks: [{ id: "5D5CFD003578173A", criterion: "", advancement: "betterdeserttemples:temple_clear", type: "advancement" }]
 			title: "The Pharaoh's Curse"
-			x: 8.8d
+			x: 8.0d
 			y: 9.749999999999998d
 		}
 		{
 			dependencies: ["19BC836E98069718"]
 			icon: "minecraft:wither_skeleton_skull"
 			id: "11CE79DC5A2E4843"
+			rewards: [{ count: 50, id: "56AD0C9D7D8C5851", item: "rats:tiny_coin", type: "item" }]
 			size: 0.8d
 			subtitle: "Summon and defeat it"
 			tasks: [{ id: "75A7949069C7053B", criterion: "", advancement: "minecraft:nether/summon_wither", type: "advancement" }]
 			title: "The Wither"
-			x: 7.2d
+			x: 6.4d
 			y: 8.85d
 		}
 		{
 			dependencies: ["19BC836E98069718"]
 			icon: "minecraft:gold_block"
 			id: "43BB84E1C0A7F8FB"
+			rewards: [{ count: 50, id: "6DC3E878DF52CA40", item: "rats:tiny_coin", type: "item" }]
 			size: 0.8d
 			subtitle: "The deepest Aether dungeon"
 			tasks: [{ id: "092155FF6199400B", criterion: "", advancement: "lost_aether_content:platinum_dungeon", type: "advancement" }]
 			title: "Platinum Dungeon"
-			x: 7.2d
+			x: 6.4d
 			y: 9.749999999999998d
 		}
 		{
 			dependencies: ["19BC836E98069718"]
 			icon: "minecraft:blue_ice"
 			id: "48D4A1C11E21E4C2"
+			rewards: [{ count: 50, id: "2B73632802CDF3E3", item: "rats:tiny_coin", type: "item" }]
 			size: 0.8d
 			subtitle: "Ice Maze treasure"
 			tasks: [{ id: "796CE9760EDF03D6", criterion: "", advancement: "aquamirae:adventure/obtain_frozen_key", type: "advancement" }]
 			title: "The Frozen Key"
-			x: 5.6d
+			x: 4.8d
 			y: 8.85d
 		}
 		{
 			dependencies: ["19BC836E98069718"]
 			icon: "minecraft:netherrack"
 			id: "5839B84105FBF7C4"
+			rewards: [{ count: 50, id: "2A9504367807C6F2", item: "rats:tiny_coin", type: "item" }]
 			size: 0.8d
 			subtitle: "A demonic rat upgrade"
 			tasks: [{ id: "58A8990B2387A79F", criterion: "", advancement: "rats:rat_upgrade_demon", type: "advancement" }]
 			title: "Rat Demon"
-			x: 5.6d
+			x: 4.8d
 			y: 9.749999999999998d
 		}
 		{
@@ -559,7 +589,7 @@
 		}
 		{
 			dependencies: ["7D8520D050482B92"]
-			description: ["Twelve eyes open the way to the End. Free it from the dragon, then explore the outer islands."]
+			description: ["Twelve eyes open the way to the End. You arrive on the outer islands: explore the End Cities, find wings, then head for the main island and free the End from the dragon."]
 			icon: "minecraft:ender_eye"
 			id: "5C9BBDC7719E58C0"
 			shape: "gear"
@@ -578,46 +608,50 @@
 			]
 			icon: "minecraft:end_portal_frame"
 			id: "4A7FE0A6B32C9C94"
+			rewards: [{ count: 50, id: "6770B2DCD4A9D5A6", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "Twelve eyes, one portal"
 			tasks: [{ id: "209F07919E37DDF0", dimension: "minecraft:the_end", type: "dimension" }]
 			title: "The End"
-			x: 2.88d
+			x: 2.56d
+			y: 7.65d
+		}
+		{
+			dependencies: ["4ECD19439800CB91"]
+			description: ["The dragon waits on the main island at the centre of the End. It drops more &aDragon Scales&r, and you'll want those later."]
+			icon: "minecraft:dragon_head"
+			id: "5B164E7404B1B13C"
+			rewards: [{ count: 50, id: "16130D8765928F57", item: "rats:tiny_coin", type: "item" }]
+			subtitle: "Defeat the Ender Dragon"
+			tasks: [{ id: "0A3F0FDEB33B5843", criterion: "", advancement: "minecraft:end/kill_dragon", type: "advancement" }]
+			title: "Free the End"
+			x: 10.24d
 			y: 7.65d
 		}
 		{
 			dependencies: ["4A7FE0A6B32C9C94"]
-			description: ["The dragon drops &aDragon Scales&r, and you'll want those later."]
-			icon: "minecraft:dragon_head"
-			id: "5B164E7404B1B13C"
-			subtitle: "Defeat the Ender Dragon"
-			tasks: [{ id: "0A3F0FDEB33B5843", criterion: "", advancement: "minecraft:end/kill_dragon", type: "advancement" }]
-			title: "Free the End"
-			x: 5.76d
-			y: 7.65d
-		}
-		{
-			dependencies: ["5B164E7404B1B13C"]
-			description: ["Take the gateway to the outer islands. End Cities hold elytra, shulkers and more &aDragon Scales&r."]
+			description: ["The End portal brings you to the outer islands. End Cities hold elytra, shulkers and &aDragon Scales&r."]
 			icon: "minecraft:purpur_block"
 			id: "4138A50047DD2F41"
+			rewards: [{ count: 50, id: "28D368B4329F4E00", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "Find an End City"
 			tasks: [{ id: "757D6068C16AEDD2", criterion: "", advancement: "minecraft:end/find_end_city", type: "advancement" }]
 			title: "The Outer Islands"
-			x: 8.64d
+			x: 5.12d
 			y: 7.65d
 		}
 		{
 			dependencies: ["4138A50047DD2F41"]
 			icon: "minecraft:elytra"
 			id: "4ECD19439800CB91"
+			rewards: [{ count: 50, id: "417BC0667EB2916D", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "Find an elytra"
 			tasks: [{ id: "34501E716EEC85F6", criterion: "", advancement: "minecraft:end/elytra", type: "advancement" }]
 			title: "Wings"
-			x: 11.52d
+			x: 7.68d
 			y: 7.65d
 		}
 		{
-			dependencies: ["4ECD19439800CB91"]
+			dependencies: ["5B164E7404B1B13C"]
 			icon: "minecraft:experience_bottle"
 			id: "0D42E1DCE6D504D7"
 			rewards: [{ id: "26C2E13F3A06FDBC", type: "xp", xp: 12900 }]
@@ -626,7 +660,7 @@
 			subtitle: "Act complete"
 			tasks: [{ id: "6724B0EFC67E4EE2", title: "Complete the Act", type: "checkmark" }]
 			title: "World's End"
-			x: 14.4d
+			x: 12.8d
 			y: 7.65d
 		}
 		{
@@ -646,10 +680,11 @@
 			description: ["High above the outer End islands lies the &eUpper End&r, where &7bismuth&r is found."]
 			icon: "enlightened_end:bismuth_block"
 			id: "755B6DDFB1785201"
+			rewards: [{ count: 50, id: "3E348830C6C18EBC", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "Enter the Upper End"
 			tasks: [{ id: "0CAB748334C1A04B", criterion: "", advancement: "enlightened_end:upper_end_advancement", type: "advancement" }]
 			title: "Don't Look Down"
-			x: 10.8d
+			x: 9.6d
 			y: 10.949999999999998d
 		}
 		{
@@ -661,11 +696,11 @@
 				"[\"\", {\"text\": \"NanoBot Soda\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"76577007D1E3111C\"}}]"
 			]
 			id: "5089DA412BAD419C"
-			rewards: [{ id: "1142FE7E9BFEAD68", type: "xp", xp: 31000 }]
+			rewards: [{ count: 50, id: "6A99F924DC27F5FA", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "The ultimate food"
 			tasks: [{ id: "2B89904F1F5891E1", item: "bth:nanobot_soda_bottle", type: "item" }]
 			title: "NanoBot Soda"
-			x: 12.6d
+			x: 11.2d
 			y: 10.949999999999998d
 		}
 		{
@@ -677,10 +712,11 @@
 				"[\"\", {\"text\": \"Draco Arcanus sword\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2A8B702A83DDF1C5\"}}]"
 			]
 			id: "4B9E7F5AF0214936"
+			rewards: [{ count: 50, id: "08C3C926073D3A12", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "Forbidden rituals"
 			tasks: [{ id: "3BDAA5664BBD1F44", item: "forbidden_arcanus:hephaestus_forge", type: "item" }]
 			title: "The Hephaestus Forge"
-			x: 1.8d
+			x: 1.6d
 			y: 10.949999999999998d
 		}
 		{
@@ -691,10 +727,11 @@
 				"[\"\", {\"text\": \"Weapon Parts\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"76A556399F80D429\"}}]"
 			]
 			id: "214EABD4BBFFF645"
+			rewards: [{ count: 50, id: "253FCAA9AD10A2CE", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "The rarest metal"
 			tasks: [{ id: "75584E77DA89AB3D", item: "irons_spellbooks:mithril_ingot", type: "item" }]
 			title: "Mithril"
-			x: 3.6d
+			x: 3.2d
 			y: 10.949999999999998d
 		}
 		{
@@ -706,10 +743,11 @@
 			]
 			icon: "botania:gaia_ingot"
 			id: "5C52165BA5CA8FC3"
+			rewards: [{ count: 50, id: "26153F1DC83E137F", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "Botania's final test"
 			tasks: [{ id: "5E86794BA98C092E", criterion: "", advancement: "botania:main/gaia_guardian_kill", type: "advancement" }]
 			title: "Guardian of Gaia"
-			x: 5.4d
+			x: 4.8d
 			y: 10.949999999999998d
 		}
 		{
@@ -721,10 +759,11 @@
 			]
 			icon: "rats:chunky_cheese_token"
 			id: "094619217A467978"
+			rewards: [{ count: 50, id: "632553316613FC34", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "The rats' own dimension"
 			tasks: [{ id: "3B1DBEA8D309AFE4", dimension: "rats:ratlantis", type: "dimension" }]
 			title: "Ratlantis"
-			x: 7.2d
+			x: 6.4d
 			y: 10.949999999999998d
 		}
 		{
@@ -735,10 +774,11 @@
 				"[\"\", {\"text\": \"The Terminus\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2E4BD964F00AFB51\"}}]"
 			]
 			id: "6418FE2CD857FB49"
+			rewards: [{ count: 50, id: "748AEC4007233A71", item: "rats:tiny_coin", type: "item" }]
 			subtitle: "Blade of the Dimensional Master"
 			tasks: [{ id: "277201A91E79ACE5", item: "bth:terminus", type: "item" }]
 			title: "Terminus"
-			x: 9.0d
+			x: 8.0d
 			y: 10.949999999999998d
 		}
 		{
@@ -746,12 +786,13 @@
 			description: ["You've walked the whole Journey. The world is still out there, so keep exploring."]
 			icon: "minecraft:nether_star"
 			id: "11B74861F3D44303"
+			rewards: [{ id: "679916CBF94DF4F7", type: "xp", xp: 31000 }]
 			shape: "octagon"
 			size: 1.25d
 			subtitle: "Act complete"
 			tasks: [{ id: "06EA7A2C2704A8AE", title: "Complete the Act", type: "checkmark" }]
 			title: "Beyond the Horizon"
-			x: 14.4d
+			x: 12.8d
 			y: 10.949999999999998d
 		}
 	]
