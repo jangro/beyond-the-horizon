@@ -183,9 +183,15 @@
 			y: 0.0d
 		}
 		{
+			description: [
+				"Put a feeding upgrade in your backpack and it eats for you, picking foods that fit a free Spice of Life slot."
+				""
+				"&e• Feeding Upgrade&r: eats only when you take damage, so no food is wasted while you're AFK."
+				"&e• Advanced Feeding Upgrade&r: the health button switches between &afeed only when hurt&r (the default) and &aalways feed&r, which eats as soon as a food slot is free. You can also filter which foods it uses."
+			]
 			icon: "sophisticatedbackpacks:feeding_upgrade"
 			id: "52F8EEEB29735943"
-			subtitle: "A backpack feeding upgrade will feed you 3 types of foods, but only when you take damage so no waste while you're AFK."
+			subtitle: "Your backpack can feed you"
 			tasks: [{
 				id: "79539C0FB4E43961"
 				type: "checkmark"

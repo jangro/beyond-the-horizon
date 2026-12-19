@@ -209,7 +209,7 @@
 				type: "checkmark"
 			}]
 			title: "Sack drops"
-			x: 8.5d
+			x: 8.0d
 			y: -4.5d
 		}
 		{
@@ -859,7 +859,7 @@
 				type: "checkmark"
 			}]
 			title: "Packing Tape"
-			x: 9.5d
+			x: 9.0d
 			y: -4.5d
 		}
 		{
@@ -879,6 +879,28 @@
 			title: "Radial Menu"
 			x: 16.5d
 			y: -5.5d
+		}
+		{
+			description: [
+				"Some &6Beyond the Horizon&r structures hide &6Suspicious Gravel&r. Use a &aBrush&r on it to dig out what's buried inside."
+				""
+				"&e• Ancient Towers&r: ancient coins, including rare gold and diamond ones."
+				"&e• Elven Gateway&r: Botania runes, a Thorn Chakram or an ancient coin."
+				"&e• Ruined Hangar&r: aircraft upgrades."
+				"&e• Ruins of the Dire&r: Building Gadgets."
+				""
+				"Suspicious Gravel looks almost like normal gravel, so look closely. Mining it destroys the loot."
+			]
+			icon: "minecraft:brush"
+			id: "0539F20EFA791B07"
+			subtitle: "Brush the gravel in BTH structures."
+			tasks: [{
+				id: "37E595021C22BCD8"
+				type: "checkmark"
+			}]
+			title: "Archaeology"
+			x: 10.0d
+			y: -4.5d
 		}
 	]
 	title: "Tips and Hints"

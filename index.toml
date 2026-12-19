@@ -384,7 +384,7 @@ hash = "ffda4fab8753cb4ece05f3c0055898b20ba254f64f475b866a25bd8bbed05a86"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/beyond_the_horizon.snbt"
-hash = "f559c214a836c7df39195093c0075a295c041923f96c2118e481ecf6e34659d7"
+hash = "4fe6193abf170fb39abfa7b1d6c483e6870a56d6248ea1664782d75318c83602"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bounty_hunter.snbt"
@@ -404,7 +404,7 @@ hash = "ff92c0b9673d55ac89af3fe61798474121a6ac960a17069a28e49819869c539b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/food_and_health.snbt"
-hash = "f77e9ae0557224272bd357ca9e9cca2f63755ac7b40d6e25c070cfb6982155aa"
+hash = "a6927500bfa688356490170ad6cea04c234fe7c014d3e45c50c4bd9ec9a120f3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/forbidden_arcanus.snbt"
@@ -464,7 +464,7 @@ hash = "e8fc223e5480aed5a90dcc905ca0de3327c8f3d4d51a34c850fdadfbfd03bd88"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/travelling.snbt"
-hash = "b11833fecc5adbab48477a994cb202c50d3f6fbf5fa846f6d8c3c503b82a59fc"
+hash = "6760ffd13048079e5ffeb3c5f8cc7e9e262e94143ed2fcc85b733540a1308c3a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/weapons.snbt"
