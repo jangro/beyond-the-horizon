@@ -9,9 +9,9 @@
 		{ height: 1.0d, hover: ["Digging"], image: "minecraft:item/iron_pickaxe", rotation: 0.0d, width: 1.0d, x: 3.0d, y: 0.5d }
 		{ height: 1.0d, hover: ["Building"], image: "wands:item/diamond_wand", rotation: 0.0d, width: 1.0d, x: 10.5d, y: 0.5d }
 		{ height: 1.0d, hover: ["Farming"], image: "minecraft:item/wheat", rotation: 0.0d, width: 1.0d, x: 18.0d, y: 0.5d }
-		{ height: 1.0d, hover: ["Logistics"], image: "minecraft:item/hopper", rotation: 0.0d, width: 1.0d, x: 2.5d, y: 3.75d }
-		{ height: 1.0d, hover: ["Robots and Machines"], image: "pneumaticcraft:item/gps_tool", rotation: 0.0d, width: 1.0d, x: 9.0d, y: 3.75d }
-		{ height: 1.0d, hover: ["Handy Tools"], image: "create:item/wrench", rotation: 0.0d, width: 1.0d, x: 15.0d, y: 3.75d }
+		{ height: 1.0d, hover: ["Logistics"], image: "minecraft:item/hopper", rotation: 0.0d, width: 1.0d, x: 3.0d, y: 3.75d }
+		{ height: 1.0d, hover: ["Robots and Machines"], image: "pneumaticcraft:item/gps_tool", rotation: 0.0d, width: 1.0d, x: 10.0d, y: 3.75d }
+		{ height: 1.0d, hover: ["Handy Tools"], image: "minecraft:item/shears", rotation: 0.0d, width: 1.0d, x: 16.0d, y: 3.75d }
 	]
 	order_index: 2
 	progression_mode: "flexible"
@@ -96,8 +96,11 @@
 			id: "14906F2AB2622821"
 			subtitle: "Building Wands"
 			tasks: [
+				{ id: "5B7AF4F1DCAB2030", item: "wands:wooden_wand", optional_task: true, type: "item" }
 				{ id: "37BAFFC69C3599AB", item: "wands:stone_wand", optional_task: true, type: "item" }
+				{ id: "6D1F63B44EBC9B5E", item: "wands:copper_wand", optional_task: true, type: "item" }
 				{ id: "6C878AD77798EC94", item: "wands:iron_wand", optional_task: true, type: "item" }
+				{ id: "444F8545A146C680", item: "wands:gold_wand", optional_task: true, type: "item" }
 				{ id: "35DEDEC75C61C903", item: "wands:diamond_wand", optional_task: true, type: "item" }
 				{ id: "792351B0D77CF921", item: "wands:netherite_wand", optional_task: true, type: "item" }
 			]
@@ -107,7 +110,7 @@
 		}
 		{
 			description: [
-				"Place a row, a wall or a whole plane of blocks with one click. How many blocks at once depends on the wand: stone 16, iron 32, diamond 64, copper 128, netherite 256, and gold 512, though it wears out fast."
+				"Place a row, a wall or a whole plane of blocks with one click. How many blocks at once depends on the wand: stone 16, wooden and iron 32, diamond 64, copper 128, netherite 256, and gold 512, though it wears out fast."
 				""
 				"&7Any one of these completes the quest.&r"
 				""
@@ -117,8 +120,11 @@
 			id: "102F51D490FCEF6A"
 			subtitle: "Building Wands"
 			tasks: [
+				{ id: "12456DE60535EC2E", item: "wands:wooden_wand", optional_task: true, type: "item" }
 				{ id: "6A7E1AE6A741ED76", item: "wands:stone_wand", optional_task: true, type: "item" }
+				{ id: "05A99C92E251A243", item: "wands:copper_wand", optional_task: true, type: "item" }
 				{ id: "2275CF292A2C2D6D", item: "wands:iron_wand", optional_task: true, type: "item" }
+				{ id: "6C05220BD007B016", item: "wands:gold_wand", optional_task: true, type: "item" }
 				{ id: "367EBCB04DF61853", item: "wands:diamond_wand", optional_task: true, type: "item" }
 				{ id: "57AE2054DEB6A815", item: "wands:netherite_wand", optional_task: true, type: "item" }
 			]
@@ -367,31 +373,51 @@
 			y: 5.0d
 		}
 		{
-			description: ["Reach your ME storage from anywhere in range."]
-			icon: "ae2:wireless_terminal"
-			id: "242A773109F69743"
-			subtitle: "Applied Energistics 2"
-			tasks: [{ id: "4F74D1F19EA3E625", item: "ae2:wireless_terminal", type: "item" }]
-			title: "Wireless Terminal"
+			description: [
+				"&e\u2022 Mechanical Belt&r (Create): connect two shafts with a belt and items ride along it."
+				"&e\u2022 Conveyor Belt&r (Immersive Engineering): lay them in a line. Variants split, drop, extract or go up walls."
+				""
+				"&7Any one of these completes the quest.&r"
+			]
+			icon: "create:belt_connector"
+			id: "5052CB71A8FEC4CD"
+			subtitle: "Create and Immersive Engineering"
+			tasks: [
+				{ id: "4147D8FD7EDE036A", item: "create:belt_connector", optional_task: true, type: "item" }
+				{ id: "430CA6FFB4ACA43E", item: "immersiveengineering:conveyor_basic", optional_task: true, type: "item" }
+			]
+			title: "Conveyor Belts"
 			x: 3.5d
 			y: 5.0d
 		}
 		{
 			description: [
-				"&e• Electromagnet&r: pulls nearby items to you."
-				"&e• Magnet Upgrade&r: your backpack picks up items for you."
+				"&6Red Ants&r turn up now and then when you mine Redstone Ore. In a &6Red Ant Hive&r they craft, smelt or compost for you."
+				"Take some out and place them on the ground as an &6Ant Trail&r: items travel along it into chests, and item frames sort them."
 				""
 				"&7Any one of these completes the quest.&r"
 			]
-			icon: "enderio:electromagnet"
-			id: "7A92C4A964878031"
-			subtitle: "Ender IO and Sophisticated Backpacks"
+			icon: "anthillinside:hive"
+			id: "1436A5E8911F52E1"
+			subtitle: "Anthill Inside"
 			tasks: [
-				{ id: "01EED96C7EF99CB4", item: "enderio:electromagnet", optional_task: true, type: "item" }
-				{ id: "561C18C51ACF22AC", item: "sophisticatedbackpacks:magnet_upgrade", optional_task: true, type: "item" }
+				{ id: "1C7C62AD018FACE7", item: "anthillinside:hive", optional_task: true, type: "item" }
+				{ id: "09851323954C238A", item: "anthillinside:ants", optional_task: true, type: "item" }
 			]
-			title: "Item Magnets"
+			title: "Ant Trails"
 			x: 4.5d
+			y: 5.0d
+		}
+		{
+			description: [
+				"Put a &6Logistics Module&r on a pressure tube and the tube network moves items between inventories you mark with &6Logistics Frames&r: providers, storage and requesters."
+			]
+			icon: "pneumaticcraft:logistics_module"
+			id: "0D04E427CFB20DD4"
+			subtitle: "PneumaticCraft"
+			tasks: [{ id: "551C6210AF228D28", item: "pneumaticcraft:logistics_module", type: "item" }]
+			title: "Tube Logistics"
+			x: 5.5d
 			y: 5.0d
 		}
 		{
@@ -408,7 +434,7 @@
 				{ id: "74F2B34ACF0C47D0", item: "create:deployer", optional_task: true, type: "item" }
 			]
 			title: "Create Contraptions"
-			x: 7.0d
+			x: 8.0d
 			y: 5.0d
 		}
 		{
@@ -434,7 +460,7 @@
 				{ id: "47C34A354F4DC332", item: "pneumaticcraft:logistics_drone", optional_task: true, type: "item" }
 			]
 			title: "Preset Drones"
-			x: 8.0d
+			x: 9.0d
 			y: 5.0d
 		}
 		{
@@ -455,7 +481,7 @@
 				{ id: "24E2189B9D84EA05", item: "pneumaticcraft:gps_tool", type: "item" }
 			]
 			title: "Programmable Drones"
-			x: 9.0d
+			x: 10.0d
 			y: 5.0d
 		}
 		{
@@ -465,7 +491,7 @@
 			subtitle: "PneumaticCraft"
 			tasks: [{ id: "242D32610CAD177E", item: "pneumaticcraft:programmable_controller", type: "item" }]
 			title: "Programmable Controller"
-			x: 10.0d
+			x: 11.0d
 			y: 5.0d
 		}
 		{
@@ -482,7 +508,7 @@
 				{ id: "1F0E3385B0EE2986", item: "computercraft:turtle_advanced", optional_task: true, type: "item" }
 			]
 			title: "Turtles"
-			x: 11.0d
+			x: 12.0d
 			y: 5.0d
 		}
 		{
@@ -503,7 +529,7 @@
 				{ id: "0A60077435DDD889", item: "supplementaries:wrench", optional_task: true, type: "item" }
 			]
 			title: "Wrenches"
-			x: 13.5d
+			x: 14.5d
 			y: 5.0d
 		}
 		{
@@ -513,7 +539,7 @@
 			subtitle: "Create"
 			tasks: [{ id: "7EB697B377553526", item: "create:goggles", type: "item" }]
 			title: "Engineer's Goggles"
-			x: 14.5d
+			x: 15.5d
 			y: 5.0d
 		}
 		{
@@ -523,7 +549,7 @@
 			subtitle: "Ender IO"
 			tasks: [{ id: "696934C6D12BCC2E", item: "enderio:staff_of_travelling", type: "item" }]
 			title: "Staff of Travelling"
-			x: 15.5d
+			x: 16.5d
 			y: 5.0d
 		}
 		{
@@ -533,7 +559,7 @@
 			subtitle: "Quark"
 			tasks: [{ id: "24D931ED9C46E05B", item: "quark:seed_pouch", type: "item" }]
 			title: "Seed Pouch"
-			x: 16.5d
+			x: 17.5d
 			y: 5.0d
 		}
 	]

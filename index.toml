@@ -424,7 +424,7 @@ hash = "f3ae0016929b8a7f55083ff88ecf3ff090730a5e793058f20d69b7cdba616287"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/journey.snbt"
-hash = "fa2b1b74dde73f61741240bfdc7484c90780c1f0459423a05732785a80617475"
+hash = "fddd13b47ae013224d0c41b62db498459eb81d795777ecf4eac6e52874812960"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/power_generation.snbt"
@@ -460,7 +460,7 @@ hash = "c910e66e3d5b797d27f83cd03da32948469746decfc95e5426ac09743c9b9c78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tools.snbt"
-hash = "9e347742d7a8315e442a407872a412120edef2305caeac60d2104232f5a5b808"
+hash = "e8fc223e5480aed5a90dcc905ca0de3327c8f3d4d51a34c850fdadfbfd03bd88"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/travelling.snbt"
