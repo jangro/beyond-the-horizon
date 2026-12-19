@@ -19,11 +19,13 @@ import argparse
 import configparser
 import difflib
 import fcntl
+import gzip
 import hashlib
 import json
 import os
 import re
 import shutil
+import struct
 import signal
 import subprocess
 import sys
@@ -309,6 +311,83 @@ def restore_world(fresh, tmpl=None):
         shutil.copytree(tmpl, dst, ignore=lambda d, names: [n for n in names if d == tmpl and n in drop])
     else:
         shutil.copytree(tmpl, dst, ignore=shutil.ignore_patterns("session.lock"))
+    freeze_world_clock(dst)
+
+
+# --- minimal NBT codec (enough to edit level.dat) ---------------------------------------
+_NUM = {1: ">b", 2: ">h", 3: ">i", 4: ">q", 5: ">f", 6: ">d"}
+
+
+def _nbt_read(b, i, t):
+    if t in _NUM:
+        n = struct.calcsize(_NUM[t])
+        return struct.unpack_from(_NUM[t], b, i)[0], i + n
+    if t in (7, 11, 12):
+        n = struct.unpack_from(">i", b, i)[0]; i += 4
+        fmt, w = {7: (">%db", 1), 11: (">%di", 4), 12: (">%dq", 8)}[t]
+        return list(struct.unpack_from(fmt % n, b, i)), i + n * w
+    if t == 8:
+        n = struct.unpack_from(">H", b, i)[0]; i += 2
+        return b[i:i + n].decode("utf-8"), i + n
+    if t == 9:
+        et, n = struct.unpack_from(">bi", b, i); i += 5
+        out = []
+        for _ in range(n):
+            v, i = _nbt_read(b, i, et); out.append(v)
+        return (et, out), i
+    if t == 10:
+        out = {}
+        while True:
+            ct = b[i]; i += 1
+            if ct == 0:
+                return out, i
+            name, i = _nbt_read(b, i, 8)
+            v, i = _nbt_read(b, i, ct)
+            out[name] = (ct, v)
+    raise ValueError(f"bad NBT tag {t}")
+
+
+def _nbt_write(t, v):
+    if t in _NUM:
+        return struct.pack(_NUM[t], v)
+    if t in (7, 11, 12):
+        fmt = {7: ">%db", 11: ">%di", 12: ">%dq"}[t]
+        return struct.pack(">i", len(v)) + struct.pack(fmt % len(v), *v)
+    if t == 8:
+        e = v.encode("utf-8")
+        return struct.pack(">H", len(e)) + e
+    if t == 9:
+        et, items = v
+        return struct.pack(">bi", et, len(items)) + b"".join(_nbt_write(et, x) for x in items)
+    if t == 10:
+        return b"".join(bytes([ct]) + _nbt_write(8, k) + _nbt_write(ct, x) for k, (ct, x) in v.items()) + b"\0"
+    raise ValueError(f"bad NBT tag {t}")
+
+
+def freeze_world_clock(world):
+    """Noon, clear weather, and no day/night or weather cycle in the test world."""
+    path = os.path.join(world, "level.dat")
+    b = gzip.decompress(open(path, "rb").read())
+    root_name, i = _nbt_read(b, 1, 8)
+    root, _ = _nbt_read(b, i, 10)
+    data = root["Data"][1]
+    rules = data.setdefault("GameRules", (10, {}))[1]
+    rules["doDaylightCycle"] = (8, "false")
+    rules["doWeatherCycle"] = (8, "false")
+    data["DayTime"] = (4, 6000)
+    for k in ("raining", "thundering"):
+        data[k] = (1, 0)
+    for k in ("rainTime", "thunderTime"):
+        data[k] = (3, 0)
+    data["clearWeatherTime"] = (3, 1000000)
+    out = bytes([10]) + _nbt_write(8, root_name) + _nbt_write(10, root)
+    with open(path, "wb") as f:
+        f.write(gzip.compress(out))
+    for k in ("level.dat_old",):
+        try:
+            os.remove(os.path.join(world, k))
+        except FileNotFoundError:
+            pass
 
 
 BASELINE = os.path.join(CACHE, "baseline.json")
@@ -370,6 +449,9 @@ def install_options(keep=False, sound=False):
     if not sound:
         lines = [l for l in lines if not l.startswith("soundCategory_master:")]
         lines.append("soundCategory_master:0.0")
+    # Left Control sneaks and Left Shift sprints (the pack default is the other way round).
+    lines = [l for l in lines if not l.startswith(("key_key.sneak:", "key_key.sprint:"))]
+    lines += ["key_key.sneak:key.keyboard.left.control:NONE", "key_key.sprint:key.keyboard.left.shift:NONE"]
     # Keep running when the window loses focus (switching to the terminal or editor mid-test).
     lines = [l for l in lines if not l.startswith("pauseOnLostFocus:")]
     lines.append("pauseOnLostFocus:false")
