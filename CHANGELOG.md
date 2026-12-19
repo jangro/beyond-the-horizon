@@ -55,6 +55,7 @@ All notable changes to this project will be documented in this file.
 - Diamond ancient coins can be traded for a Paraglider Heart Container in the Alfheim portal. Gold and diamond coins are rarer: about 1 in 4 towers has a gold coin and 1 in 7 a diamond coin, and an Ancient City holds about one gold coin and a diamond coin every other city
 - The Fruit of Grisaia works with Spice of Life: eating it costs mana and fills a food slot (8 hearts, max health regen)
 - Tetrawear's temperature, energy and dodge systems only apply to players wearing its modular armor (they were active for everyone, which added a temperature bar above the hotbar). Applies to worlds that haven't been loaded on 1.13 yet
+- Fix dry holes and shallow islands in Tectonic oceans (thanks rwallac)
 - Mute Terralith's chat greeting on first world load
 - Everlasting Beef and Eternal Steak are fully disabled. They could still be found in chests (village butchers, bastions, mimics and other Artifacts loot) and Hostile Neural Networks mimic simulations, and cooked into steak
 - Remove a broken mallorn leaf elven trade recipe that logged an error on every load (leaves are still recycled by right-clicking the Elven Gateway Core)
@@ -76,6 +77,7 @@ All notable changes to this project will be documented in this file.
 - Iron's Spells 3.16 moved per-spell settings to `config/irons_spellbooks_spell_config/` (included in the pack).
 - The intended 100% scroll recycle chance never applied before (a config typo reset it to 50%). New worlds get 100%; for an existing world, set `scrollRecycleChance = 1.0` in `<world>/serverconfig/irons_spellbooks-server.toml`.
 - The server pack's Distant Horizons config is updated to the DH 3 format (it was left over from DH 2): 4 threads at full speed for LOD generation and the faster LZ4 compression. Each server now gets its own DH server ID instead of a shared one.
+- Small Ships settings (faster ships, 75% vanilla boats, gentler wind, no collision damage) only apply to new worlds. For an existing world, copy `defaultconfigs/smallships-server.toml` to `<world>/serverconfig/smallships-server.toml`.
 
 ## [1.12.2] - 2025-11-15
 
