@@ -3935,6 +3935,14 @@ file = "kubejs/data/supplementaries/worldgen/structure_set/way_signs.json"
 hash = "f9035da0fa7db0302571e20bdc3eddb37fb1e11e6d108bf605b7018175854d15"
 
 [[files]]
+file = "kubejs/data/tectonic/worldgen/density_function/overworld/cliff/parameters.json"
+hash = "09735c19fbe6f5bf7292522453a389f29d9d4fcfaf02bf137ed86fac2e1ad662"
+
+[[files]]
+file = "kubejs/data/tectonic/worldgen/density_function/overworld/depth.json"
+hash = "d1d8250995f50f1e197e2e2125ddb615babad3e30e634fc293872283c3f4c595"
+
+[[files]]
 file = "kubejs/data/terralith/functions/toast.mcfunction"
 hash = "0b7643c23cfde66fbcbac0eee2ec5d5c4229e2157db29be8d05b35594d663185"
 
