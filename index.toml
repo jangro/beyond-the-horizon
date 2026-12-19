@@ -148,11 +148,11 @@ hash = "8c8b694f865f17baa2b856b538da1c58b50432e300f0ac5d73eff62412eab5d3"
 
 [[files]]
 file = "config/defaultoptions/extra/keybind_bundles.json"
-hash = "3b19f8a05f1d9e0c28f142ac0d9e18958f7b3f4ff0b80b2d620c31a33c572a85"
+hash = "a186893288fb2c4c7ef4baf7c512dea2588d7e5e77a3d8d370defc23e818b858"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "c1dc979d92ce40314c8ee1e566aea2e6d98d3229aa4939720a60dcf02a4bfd68"
+hash = "32dfaea3de934b835bc077a2768d972c9a95daaaa4f471f2abb97babd1ef5f49"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -384,7 +384,7 @@ hash = "ffda4fab8753cb4ece05f3c0055898b20ba254f64f475b866a25bd8bbed05a86"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/beyond_the_horizon.snbt"
-hash = "cde92b00940b23247d6af1b772f6f862726f65df04eaa4ab97cf9ae1a563f4c1"
+hash = "c1b43dc913f01a3e02ea58c717836d102616a3a41a72fcc8fb3f8d33bd08126a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bounty_hunter.snbt"
@@ -436,7 +436,7 @@ hash = "733cce11f86e471d791c6f3a931cc782ff1f9ca6016918bc19159c3891cba9dc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/rats.snbt"
-hash = "a6985590c7c817e3a0360f4f4a1862a4bb9de0d2d9324669436e7592ab87193c"
+hash = "968527c4a3f9a2116ca1c486acca7df607ecbe680c18d5c36ecc92331151bfe0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/super_food.snbt"
@@ -464,11 +464,11 @@ hash = "9e347742d7a8315e442a407872a412120edef2305caeac60d2104232f5a5b808"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/travelling.snbt"
-hash = "c7c483f6cb42c6d1354ff58dedd4a8d46cb3e7fe83c57001ad2992804fe726b1"
+hash = "b11833fecc5adbab48477a994cb202c50d3f6fbf5fa846f6d8c3c503b82a59fc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/weapons.snbt"
-hash = "9ef1f74d67af721e53ebd0c954cd0ad33395eef6035d641c73a9e9c4d296322b"
+hash = "40eb57ed59448ef7fb1882068c8995bee3259086af493a723b001734b6075f4e"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"

@@ -616,10 +616,24 @@
 			y: -5.0d
 		}
 		{
+			description: [
+				"Horses swim instead of sinking, and you can ride them bareback."
+				""
+				"With &6Icy's Better Horses&r, a tamed horse becomes yours for good:"
+				""
+				"&e• Bond&r: stay near your horse, brush it, give it a name tag or golden apples. Every 20 bond points adds speed and jump."
+				"&e• Commands&r: look at your horse and open the &6Horse Command Wheel&r to make it follow you, wander, stay, or go home. The &6Horse Whistle&r calls it to you."
+				"&e• Gaits&r: shift up and down between walk, trot, canter and gallop, and the horse holds its pace while you steer. Double-tap forward to cruise."
+				"&e• Breeds&r: fifteen breeds in five classes, each with its own special ability."
+				"&e• Upgraded Saddle&r (a saddle, copper and diamonds): adds slots for a chest or ender chest, horseshoes that cross powder snow, a medkit that saves your horse, a Glidewing Harness for big drops, and a carpet."
+				"&e• Horse Cart&r: hitch it to carry passengers and a chest, or fit a hoe to plough fields as you drive."
+				""
+				"Craft any Better Horses item with a book for the &6Stable Handbook&r, which explains everything. Press &6Alt+H&r while riding for the command wheel and &6Alt+C&r to call your horse. The rest of its keys are under &6Icy's Better Horses&r in Controls."
+			]
 			icon: "galosphere:sterling_horse_armor"
 			id: "41883D7A4D016FE6"
 			shape: "rsquare"
-			subtitle: "Horses can swim, and be ridden bareback."
+			subtitle: "Your horse, your companion."
 			tasks: [{
 				id: "3633DC1B27D66348"
 				type: "checkmark"

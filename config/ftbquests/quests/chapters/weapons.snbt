@@ -42,7 +42,7 @@
 			y: 1.75d
 		}
 		{
-			description: ["A single-shot pistol. Slow to reload, but it hits hard. Press &6R&r to reload."]
+			description: ["A single-shot pistol. Slow to reload, but it hits hard. Press &6Shift+R&r to reload."]
 			icon: "irons_artifice:flintlock"
 			id: "27F8E30E6270C2CC"
 			shape: "hexagon"
@@ -115,7 +115,7 @@
 		}
 		{
 			description: [
-				"Press &6G&r with a gun in hand to open its modifier slots:"
+				"Press &6Alt+G&r with a gun in hand to open its modifier slots:"
 				""
 				"&e• Scattershot&r: fire a spread."
 				"&e• Incendiary Tip&r: set targets on fire."

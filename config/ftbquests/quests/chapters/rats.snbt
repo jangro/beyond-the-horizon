@@ -176,7 +176,7 @@
 				observe_type: 5
 				timer: 0L
 				title: "A Wild Rat, ready to be tamed"
-				to_observe: "rats:wild_rat"
+				to_observe: "rats:rat"
 				type: "observation"
 			}]
 			x: 3.0d
@@ -243,7 +243,7 @@
 				"• &6&lFollow Me&r&r - The rat will follow its owner like a wolf and defend them from attacks."
 				"• &6&lHunt Prey&r&r - The rat will target any animals and monsters in the area and attack them. Rats will not attack baby mobs."
 				"• &6&lGather Items&r&r - The rat will pick up any items on the floor."
-				"• &6&lHarvest&r&r - The rat will break grass blocks and crops and pick up the drops. &7Some upgrades, like the Rat Upgrade: Miner, Rat Upgrade: Planter, and Rat Upgrade: Fisherman, override this command.&r"
+				"• &6&lHarvest&r&r - The rat will break grass blocks and crops and pick up the drops. &7Some upgrades, like the Rat Upgrade: Quarry, Rat Upgrade: Planter, and Rat Upgrade: Fisherman, override this command.&r"
 				"• &6&lTransport Items&r&r - The rat will carry items from a pickup container (like a chest) and move them to a deposit container."
 				""
 				"&lNote:&r For the &6Hunt Prey&r, &6Gather Items&r, &6Harvest&r and &6Transport Items&r commands, players can use a &l&bCheese Staff&r&r on containers to designate them as pick up and drop off locations. "

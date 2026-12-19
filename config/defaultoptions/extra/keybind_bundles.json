@@ -105,6 +105,22 @@
           "id": "minecraft:spyglass",
           "Count": 1
         }
+      },
+      {
+        "key": "key.icys-better-horses.manage",
+        "title": "Manage Horses",
+        "icon": {
+          "id": "minecraft:saddle",
+          "Count": 1
+        }
+      },
+      {
+        "key": "key.icys-better-horses.cart_menu",
+        "title": "Horse Cart",
+        "icon": {
+          "id": "minecraft:minecart",
+          "Count": 1
+        }
       }
     ]
   }
