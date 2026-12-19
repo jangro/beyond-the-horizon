@@ -165,4 +165,17 @@ JEIEvents.hideItems(event => {
   ['cobalt', 'copper', 'gold', 'iron', 'obsidian', 'tin'].forEach((material) =>
     event.hide(`enderio:powdered_${material}`)
   );
+
+  // Enchanted books for the enchantments banned in config/enchant_filter-common.toml.
+  [
+    'ars_elemental:soulbound',
+    'enderio:shimmer',
+    'enderio:soulbound',
+    'lightmanscurrency:coin_magnet',
+    'lightmanscurrency:money_mending',
+  ].forEach((enchantment) => {
+    for (let level = 1; level <= 10; level++) {
+      event.hide(Item.of('minecraft:enchanted_book').enchant(enchantment, level).strongNBT());
+    }
+  });
 });

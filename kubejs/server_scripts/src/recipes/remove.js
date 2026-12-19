@@ -40,6 +40,7 @@ ServerEvents.recipes(event => {
     'aether:aether_saddle',
     'aether:swet_lead',
     'alexscaves:gunpowder_from_sulfur',
+    'ars_elemental:soulbound_1', // soulbound is banned (config/enchant_filter-common.toml)
     'ars_nouveau:drygmy_charm',
     'ars_nouveau:whirlisprig_charm',
     'botania:pure_daisy/sand',
@@ -99,6 +100,7 @@ ServerEvents.recipes(event => {
     'eidolon:smelt_lead_dust_create',
     'eidolon:smelt_silver_dust',
     'enderio:alloy_smelting/cake_base',
+    'enderio:enchanting/soulbound', // soulbound is banned (config/enchant_filter-common.toml)
     'enderio:energy_conduit',
     'enderio:redstone_conduit',
     'enderio:sag_milling/copper_ore',

@@ -1,0 +1,10 @@
+
+[general]
+	#List of banned enchantments as resource locations, e.g. minecraft:mending
+	bannedEnchantments = ["ars_elemental:soulbound", "enderio:shimmer", "enderio:soulbound", "lightmanscurrency:coin_magnet", "lightmanscurrency:money_mending"]
+	#Enable verbose colored logging for debugging
+	debugLogging = false
+	#Use mixin-level filtering of enchanting table options
+	useMixinFilter = true
+	#If all options are banned, try lower enchant levels as a fallback
+	fallbackLowerLevels = true

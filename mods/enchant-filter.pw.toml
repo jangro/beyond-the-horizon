@@ -1,0 +1,13 @@
+name = "Enchant Filter"
+filename = "enchant_filter-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f7f565bac139b5dbb1588c771210d3f882cc3821"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6983643
+project-id = 1344720

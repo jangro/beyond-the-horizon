@@ -171,6 +171,10 @@ file = "config/eidolon-common.toml"
 hash = "218b8ab34e3e5734550d689462f0ade99a315d5031206a56212e5a9f5680c6b4"
 
 [[files]]
+file = "config/enchant_filter-common.toml"
+hash = "39eda51ba4200cbda6d17c21abc980bd6951ceac3f200cae9547095086935aff"
+
+[[files]]
 file = "config/enderio/machines-common.toml"
 hash = "73a42c125a126ebfbe8ca20d2072696a48c7453054e3f5aa19b1cff1b4a4a52d"
 
@@ -976,7 +980,7 @@ hash = "52e388a6fbaa726f0f7f32c85f6188e7376f665560c26d96da250fb76cd338ac"
 
 [[files]]
 file = "kubejs/client_scripts/src/jei_blacklist.js"
-hash = "1bb8c9db20e0f40614826bffa0febd9093023627ebcb853b1c6721bc68095c90"
+hash = "b4dd16ba54b81ba3dee8af14671db9338f143ef9f0f338abf0f80a767a993991"
 
 [[files]]
 file = "kubejs/client_scripts/src/jei_create_fix.js"
@@ -3227,10 +3231,6 @@ file = "kubejs/data/eidolon/worldgen/structure_set/stray_tower.json"
 hash = "37999de265e0e57240567413f5e0a00766f8ef508ff723e745be2566f8d52bdd"
 
 [[files]]
-file = "kubejs/data/enchantmentdisabletag/tags/enchantment/disabled.json"
-hash = "1ecfae4bb8959677baacab896c1ef404b64f906682c7be37845c8960838581b3"
-
-[[files]]
 file = "kubejs/data/enderio/eio_soul/engine/alexsmobs_bone_serpent.json"
 hash = "04e88ca84b751548c24718f1de4afffdde89db277d1b2f72bf557c1236a321aa"
 
@@ -4324,7 +4324,7 @@ hash = "d69bafdbbc78dbdfab27d191a842876e9f3567a5674ee459c3765c6380656b72"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/remove.js"
-hash = "e7f6566c39ad0f26f67c9247eec9c3677ae75bac0a37b5237b4eec330d73237a"
+hash = "bc26a9d000dd0a6756289bb38d95596ec12b9ca83fd58ca9022f114ed55a7234"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/replace.js"
@@ -5044,13 +5044,13 @@ hash = "a74b2d65c286896335b454f61f18be630d0f13767626ebb118584907d1d37112"
 metafile = true
 
 [[files]]
-file = "mods/enchantment-descriptions.pw.toml"
-hash = "56c544cdc2b83db53cf6f582de307283896cbf2fef148abcd06a22732c91273c"
+file = "mods/enchant-filter.pw.toml"
+hash = "5ff0eee616db5c4c156c6d33da9ffce103389baf3a1042a46f88684ef79b7074"
 metafile = true
 
 [[files]]
-file = "mods/enchantment-disable-tag.pw.toml"
-hash = "25842d84e680479ffe4388315afe7260b8aea0dae2ad467bd11e444a8400219b"
+file = "mods/enchantment-descriptions.pw.toml"
+hash = "56c544cdc2b83db53cf6f582de307283896cbf2fef148abcd06a22732c91273c"
 metafile = true
 
 [[files]]
