@@ -4685,8 +4685,9 @@ hash = "2798fc9c61947e92e1e43c8b031429b811e45aa79a421b7fba9fe81754e319a2"
 metafile = true
 
 [[files]]
-file = "mods/bthtweaks-1.1.0.jar"
-hash = "facf203f8262d3456fe69196cab51b5d6d2b8b52deeac998061d9cd4bf74d01a"
+file = "mods/bth-tweaks.pw.toml"
+hash = "6d20816b224e897a470f6e59cde851167faa6bde7bba3631d7635aadbb66d609"
+metafile = true
 
 [[files]]
 file = "mods/building-but-better.pw.toml"

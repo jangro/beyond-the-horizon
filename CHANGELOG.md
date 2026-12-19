@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [1.13] - Unreleased
+## [1.13] - 2026-12-19
 
 ### Added
 - C2ME (Forge port) for faster chunk loading and generation, including its async chunk storage (about 15% faster world generation)
@@ -43,6 +43,7 @@ All notable changes to this project will be documented in this file.
 - Vanilla boats are at 75% speed (Small Ships slowed them to a quarter). Small Ships sail 50% faster and wind changes their speed by at most 10%. Ships no longer hurt mobs they bump into. The first time you get in a vanilla boat, an advancement points you to Small Ships' faster sailing ships
 - Quest book: the Small Ships quests cover the Dockyard (building, upgrades, cannons, repairs) and all seven ships, including the new Dhow, Caravel and Galleon
 - The vanilla recipe book button is hidden (Quark option); use JEI instead
+- Quest book: Tips and Hints is the first chapter, so the book opens on it
 - Quest book: new Archaeology tip in Tips and Hints: which BTH structures hide suspicious gravel and what brushing it gives
 - Quest book: new The Journey chapter, an optional path through the pack in seven Acts with experience rewards (enough for 30 levels from scratch for Act I, rising to 100 levels for the Endgame). The Trails to Riches chapters describe every stop (where to find it, what guards it, what to loot), add side quests and a Corrupted Champion finale, and there is a new Aether trail (Battle Ground, Olympic Citadel, Bronze, Silver and Gold dungeons)
 - Quest book: new Gear chapters (Armor, Weapons and Tools) showing what each mod offers, grouped by mod: every armor set with its strengths (including the early-game Steampunk set with double jump and no fall damage), the new guns and the other mods' weapons, and tools for digging, building, farming, logistics and automation (Create Schematicannon, PneumaticCraft drones and more)
@@ -56,10 +57,11 @@ All notable changes to this project will be documented in this file.
 - The Fruit of Grisaia works with Spice of Life: eating it costs mana and fills a food slot (8 hearts, max health regen)
 - Tetrawear's temperature, energy and dodge systems only apply to players wearing its modular armor (they were active for everyone, which added a temperature bar above the hotbar). Applies to worlds that haven't been loaded on 1.13 yet
 - Fix dry holes and shallow islands in Tectonic oceans (thanks rwallac)
+- Streams Reflowing gives beaches sand shores and other biomes their proper river banks instead of mud (on Forge, most biomes were missing the biome tags it looks for), and Terralith's Sandstone Valley no longer has lakes (thanks rwallac)
 - Mute Terralith's chat greeting on first world load
 - Everlasting Beef and Eternal Steak are fully disabled. They could still be found in chests (village butchers, bastions, mimics and other Artifacts loot) and Hostile Neural Networks mimic simulations, and cooked into steak
 - Remove a broken mallorn leaf elven trade recipe that logged an error on every load (leaves are still recycled by right-clicking the Elven Gateway Core)
-- Hide Distant Horizons' "C2ME missing, slow world gen" chat warning. C2ME is installed, but DH only recognizes it on Fabric
+- Hide Distant Horizons' "C2ME missing, slow world gen" warning in chat and the log. C2ME is installed, but DH only recognizes it on Fabric
 - Hide the "Dungeon Configs" main menu button added by the updated Almanac library
 - No hunger bar while riding a horse. Horseman's mount HUD brought back the vanilla hunger bar, which means nothing with Spice of Life
 - Fix missing Ender IO texts for dark steel tools and upgrades (head drop chance, durability, upgrade names, costs and descriptions showed as raw keys like info.enderio.headchance)
