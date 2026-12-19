@@ -312,6 +312,12 @@ def restore_world(fresh, tmpl=None):
     else:
         shutil.copytree(tmpl, dst, ignore=shutil.ignore_patterns("session.lock"))
     freeze_world_clock(dst)
+    # The pack's server config defaults win over whatever the template world has saved.
+    sc = os.path.join(dst, "serverconfig")
+    os.makedirs(sc, exist_ok=True)
+    for name in os.listdir(os.path.join(REPO, "defaultconfigs")):
+        if name.endswith("-server.toml"):
+            shutil.copy2(os.path.join(REPO, "defaultconfigs", name), os.path.join(sc, name))
 
 
 # --- minimal NBT codec (enough to edit level.dat) ---------------------------------------
