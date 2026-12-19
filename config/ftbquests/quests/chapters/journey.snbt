@@ -6,7 +6,7 @@
 	progression_mode: "flexible"
 	icon: "minecraft:compass"
 	id: "0134C9EA40581907"
-	order_index: 0
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{

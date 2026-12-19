@@ -148,7 +148,7 @@ hash = "8c8b694f865f17baa2b856b538da1c58b50432e300f0ac5d73eff62412eab5d3"
 
 [[files]]
 file = "config/defaultoptions/extra/keybind_bundles.json"
-hash = "a186893288fb2c4c7ef4baf7c512dea2588d7e5e77a3d8d370defc23e818b858"
+hash = "cc210591d68939a8c40dc61730751f10ee9f953c0729b318d95f66fcefe2b7ee"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
@@ -384,7 +384,7 @@ hash = "ffda4fab8753cb4ece05f3c0055898b20ba254f64f475b866a25bd8bbed05a86"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/beyond_the_horizon.snbt"
-hash = "c1b43dc913f01a3e02ea58c717836d102616a3a41a72fcc8fb3f8d33bd08126a"
+hash = "f559c214a836c7df39195093c0075a295c041923f96c2118e481ecf6e34659d7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bounty_hunter.snbt"
@@ -424,7 +424,7 @@ hash = "f3ae0016929b8a7f55083ff88ecf3ff090730a5e793058f20d69b7cdba616287"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/journey.snbt"
-hash = "6322cc07b5415c6da12b13635c95b9a702e10814d8cd8435aac5003a2cb48ac7"
+hash = "fa2b1b74dde73f61741240bfdc7484c90780c1f0459423a05732785a80617475"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/power_generation.snbt"

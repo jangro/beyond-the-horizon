@@ -99,14 +99,6 @@
         }
       },
       {
-        "key": "key.shouldersurfing.swap_shoulder",
-        "title": "Swap Shoulder",
-        "icon": {
-          "id": "minecraft:spyglass",
-          "Count": 1
-        }
-      },
-      {
         "key": "key.icys-better-horses.manage",
         "title": "Manage Horses",
         "icon": {
