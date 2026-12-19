@@ -65,5 +65,7 @@ unzip -d "bth-${pack_version}-server-output" "bth-${pack_version}-server.zip" ma
 cp -r "${PRISM_PATH}/bth-${pack_version}-server/minecraft/" "bth-${pack_version}-server-output/"
 
 cd "bth-${pack_version}-server-output/"
+# zip adds to an existing archive, so start fresh or removed files linger
+rm -f "../bth-${pack_version}-server-full.zip"
 zip -r "../bth-${pack_version}-server-full.zip" * -x "mods/.index/*"
 cd ..
