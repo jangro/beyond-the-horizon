@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#forge:is_wet",
+      "required": false
+    },
+    {
+      "id": "#c:climate_wet",
+      "required": false
+    }
+  ]
+}

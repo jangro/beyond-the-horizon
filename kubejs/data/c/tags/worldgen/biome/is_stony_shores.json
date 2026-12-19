@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:stony_shore",
+      "required": false
+    },
+    {
+      "id": "#c:stony_shores",
+      "required": false
+    }
+  ]
+}

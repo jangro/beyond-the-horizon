@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#forge:is_dry",
+      "required": false
+    },
+    {
+      "id": "#c:climate_dry",
+      "required": false
+    }
+  ]
+}

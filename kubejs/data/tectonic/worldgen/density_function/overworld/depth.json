@@ -31,19 +31,83 @@
                 "coordinate": "tectonic:overworld/continents",
                 "points": [
                   {
+                    "location": -1.075,
+                    "derivative": 0,
+                    "value": {
+                      "coordinate": "tectonic:overworld/biome_noise/erosion",
+                      "points": [
+                        {
+                          "location": -0.8,
+                          "derivative": 0,
+                          "value": -0.26
+                        },
+                        {
+                          "location": -0.75,
+                          "derivative": 0,
+                          "value": 0
+                        },
+                        {
+                          "location": -0.25,
+                          "derivative": 0,
+                          "value": 0
+                        },
+                        {
+                          "location": -0.2,
+                          "derivative": 0,
+                          "value": -0.26
+                        },
+                        {
+                          "location": 0.025,
+                          "derivative": 0,
+                          "value": -0.26
+                        },
+                        {
+                          "location": 0.075,
+                          "derivative": 0,
+                          "value": 0
+                        },
+                        {
+                          "location": 0.375,
+                          "derivative": 0,
+                          "value": 0
+                        },
+                        {
+                          "location": 0.425,
+                          "derivative": 0,
+                          "value": -0.26
+                        },
+                        {
+                          "location": 0.44,
+                          "derivative": 0,
+                          "value": -0.26
+                        },
+                        {
+                          "location": 0.59,
+                          "derivative": 0,
+                          "value": 0
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "location": -1.025,
+                    "derivative": 0,
+                    "value": -0.26
+                  },
+                  {
                     "location": -0.45,
                     "derivative": 0,
-                    "value": 0
+                    "value": -0.26
                   },
                   {
                     "location": -0.35,
-                    "derivative": 0,
-                    "value": -0.1875
+                    "derivative": 1.6,
+                    "value": -0.185
                   },
                   {
                     "location": -0.22,
-                    "derivative": 0,
-                    "value": -0.15
+                    "derivative": 1.4,
+                    "value": -0.1
                   },
                   {
                     "location": -0.16,

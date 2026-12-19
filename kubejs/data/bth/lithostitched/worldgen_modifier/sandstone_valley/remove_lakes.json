@@ -1,0 +1,6 @@
+{
+  "type": "lithostitched:remove_features",
+  "biomes": "terralith:sandstone_valley",
+  "features": "terralith:canyon/sandstone/lakes",
+  "step": "lakes"
+}
