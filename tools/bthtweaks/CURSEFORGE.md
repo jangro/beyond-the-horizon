@@ -39,6 +39,7 @@ It currently adds no content and has no config, and it needs nothing besides For
 - **No outline on the mount you ride.** Iron's Spells outlines your own summons so you can find them in a fight. While you ride a summoned steed, its outline frames your view, so BTH Tweaks hides the outline of the mount you are riding (unless it really has the Glowing effect). Your other summons keep theirs.
 - **Select by releasing the Keybind Bundles key.** Keybind Bundles' radial menu only fires an entry on a mouse click. BTH Tweaks also fires the entry under the mouse when you let go of the bundle key, unless you already clicked one. Letting go in the middle of the menu still cancels.
 - **Building Wands into your inventory instead of your backpack.** Building Wands puts the blocks it mines straight into any Sophisticated Backpack you carry, with no setting to turn that off. BTH Tweaks adds a "Mined items to backpack" toggle to the wand menu's Backpack section (under Tools). Turned off, mined items go to your inventory and backpacks only take what doesn't fit. It is saved on each wand, like the wand's own settings, and is on by default.
+- **Herbal cookies take wheat flour.** In BTH, food recipes use wheat flour instead of wheat. Cosmopolitan's herbal cookie recipe is built into the mod, so the pack's scripts can't change it. BTH Tweaks makes it take wheat flour (`#forge:flour/wheat`) in place of wheat, in crafting and in JEI.
 
 ## Compatibility
 

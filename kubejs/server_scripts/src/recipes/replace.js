@@ -121,6 +121,88 @@ ServerEvents.recipes(event => {
   replaceInput('create:wheat_flour', '#forge:flour/wheat');
   replaceInput('pneumaticcraft:wheat_flour', '#forge:flour/wheat');
 
+  // Food made from wheat takes wheat flour instead (wheat must be processed into flour first).
+  // Cosmopolitan's herbal cookie is a coded recipe; BTH Tweaks handles it.
+  const wheatFoods = [
+    // cakes
+    'minecraft:cake',
+    'farmersrespite:coffee_cake',
+    'neapolitan:adzuki_cake',
+    'neapolitan:banana_cake',
+    'neapolitan:chocolate_cake',
+    'neapolitan:mint_cake',
+    'neapolitan:strawberry_cake',
+    'neapolitan:vanilla_cake',
+    'cosmopolitan:chorus_fruit_cubecake',
+    'cosmopolitan:glow_berry_cubecake',
+    'cosmopolitan:warped_velvet_cubecake',
+    'cosmopolitan:recovery_lava_cake',
+    // cookies
+    'minecraft:cookie',
+    'abnormals_delight:mulberry_cookie',
+    'cosmopolitan:arbutus_berry_cookie',
+    'cosmopolitan:birch_cookie',
+    'cosmopolitan:molasses_cookie',
+    'ends_delight:chorus_cookie',
+    'farmersdelight:honey_cookie',
+    'farmersdelight:sweet_berry_cookie',
+    'farmersrespite:green_tea_cookie',
+    'miners_delight:bat_cookie',
+    // breads and buns
+    'ars_nouveau:source_berry_roll',
+    'cosmopolitan:bush_bread',
+    'cosmopolitan:meadow_bread',
+    'cosmopolitan:shielding_butter_bun',
+    'neapolitan:adzuki_bun',
+    'neapolitan:banana_bread',
+    'neapolitan:strawberry_scones',
+    // pies and tarts
+    'farmersdelight:apple_pie',
+    'farmersdelight:pie_crust',
+    'ends_delight:chorus_fruit_pie',
+    'cosmopolitan:magebloom_tart',
+    'cosmopolitan:mendosteen_tart',
+    'cosmopolitan:shoofly_pie',
+    'cosmopolitan:water_pie',
+    // other
+    'aquamirae:sea_casserole',
+    'cosmopolitan:wafer',
+    'enderio:enderios',
+  ];
+  ['minecraft:wheat', '#forge:crops/wheat'].forEach((wheat) => {
+    event.replaceInput(wheatFoods.map((food) => ({output: food})), wheat, '#forge:flour/wheat');
+  });
+
+  // replaceInput doesn't reach Farmer's Delight cooking pot recipes, so these are re-added with flour.
+  const flour = { tag: 'forge:flour/wheat' };
+  const cookingPot = (id, ingredients, result, container, extra) => {
+    event.remove({id: id});
+    event.custom(Object.assign({
+      type: 'farmersdelight:cooking',
+      cookingtime: 200,
+      experience: 1.0,
+      recipe_book_tab: 'meals',
+      ingredients: ingredients,
+      result: { item: result },
+      container: { item: container },
+    }, extra || {})).id(`bth:${id.replace(':', '/')}`);
+  };
+  cookingPot('aetherdelight:cooking/swet_pudding',
+    [{ item: 'aether:swet_ball' }, { tag: 'forge:berries' }, { tag: 'forge:milk' }, flour],
+    'aetherdelight:swet_pudding', 'minecraft:bowl');
+  cookingPot('cosmopolitan:farmersdelight/cooking/autumn_tea',
+    [flour, flour, { item: 'minecraft:cornflower' }, { item: 'minecraft:honey_bottle' }],
+    'cosmopolitan:autumn_tea', 'minecraft:glass_bottle', { experience: 0.5, recipe_book_tab: 'drinks' });
+  cookingPot('cosmopolitan:farmersdelight/cooking/couscous_with_mutton',
+    [flour, flour, { tag: 'forge:nuts' }, { tag: 'forge:salad_ingredients' }, { tag: 'forge:crops/onion' }, { tag: 'forge:raw_mutton' }],
+    'cosmopolitan:couscous_with_mutton', 'minecraft:bowl');
+  cookingPot('cosmopolitan:farmersdelight/cooking/couscous_with_vegetables',
+    [flour, flour, { tag: 'forge:nuts' }, { item: 'minecraft:carrot' }, { tag: 'forge:salad_ingredients' }, { tag: 'forge:vegetables' }],
+    'cosmopolitan:couscous_with_vegetables', 'minecraft:bowl');
+  cookingPot('cosmopolitan:farmersdelight/cooking/farina',
+    [flour, flour, { tag: 'forge:nuts' }],
+    'cosmopolitan:farina', 'minecraft:bowl');
+
   // Glass Compatibility
   replaceInputID([
     'minecraft:beacon',

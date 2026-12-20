@@ -4336,7 +4336,7 @@ hash = "9ef16acb231b574c9b447faea3fd6c756cd62720eab0f1ce53791f1ecc9884c8"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/replace.js"
-hash = "a6dea361f98609ad8d67359172ef8dcb56789ac3dbac73548402fba0cf0cf620"
+hash = "48d7d237c36b1cf0ddacae048ca07f38ccae8ed2077b60369a0c2d7161edae50"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/shaped.js"

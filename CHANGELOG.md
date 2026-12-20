@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Changed
+- Food recipes that used wheat (cakes, cookies, breads, pies) now take wheat flour
+
 ### Fixed
 - Server lag and crashes near Incendium pipeline sentries
 
