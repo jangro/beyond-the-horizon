@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 - Update BTH Tweaks to 1.2.0: on servers, loot chests that Lootr missed (chunks loaded at the edge of view distance or for Distant Horizons) now turn into Lootr chests when you come near, instead of staying vanilla chests that the first player could empty
+- Server pack: Distant Horizons' false "C2ME missing" warning is hidden in the server log too
 
 ## [1.13] - 2026-12-19
 
