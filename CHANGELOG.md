@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Fixed
+- Update BTH Tweaks to 1.2.1: Icy's Better Horses wearing armor but no banner no longer crash the game (it expected a newer Galosphere) (thanks rwallac)
+
 ## [1.13.1] - 2026-12-19
 
 ### Changed
