@@ -32,6 +32,7 @@ CP="$CP:$(ls "$MODS_DIR"/citadel-*.jar | head -1)"
 CP="$CP:$(ls "$MODS_DIR"/BuildingWands_*.jar | head -1)"
 CP="$CP:$(ls "$MODS_DIR"/lootr-forge-*.jar | head -1)"
 CP="$CP:$(ls "$MODS_DIR"/icys-better-horses-*.jar | head -1)"
+CP="$CP:$LIBS/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar"
 CP="$CP:$LIBS/com/mojang/brigadier/1.1.8/brigadier-1.1.8.jar"  # Component extends brigadier Message
 rm -rf build && mkdir -p build/classes
 "$JAVA_HOME/bin/javac" --release 17 -proc:none -cp "$CP" -d build/classes $(find src/main/java -name '*.java')

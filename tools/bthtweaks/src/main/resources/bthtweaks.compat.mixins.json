@@ -3,7 +3,7 @@
   "minVersion": "0.8",
   "package": "bth.tweaks.mixin.compat",
   "compatibilityLevel": "JAVA_17",
-  "mixins": ["EnderIOSoulEngineMixin", "IEWireCollisionsMixin", "SophisticatedFeedingMixin", "BarebackSaddleMixin", "RatsHatMixin", "RatLumberjackMixin", "RatQuarryMixin", "WandsBackpackMixin", "WandsCopyPropsMixin", "LootrTickerMixin"],
+  "mixins": ["EnderIOSoulEngineMixin", "IEWireCollisionsMixin", "SophisticatedFeedingMixin", "BarebackSaddleMixin", "RatsHatMixin", "RatLumberjackMixin", "RatQuarryMixin", "WandsBackpackMixin", "WandsCopyPropsMixin", "LootrTickerMixin", "EnchantFilterLogMixin"],
   "client": ["RusticEngineerKeyMixin", "DefaultOptionsModifierMixin", "BundleReleaseSelectMixin", "WandScreenBackpackMixin", "HorseBannerLayerMixin"],
   "injectors": { "defaultRequire": 1 }
 }
