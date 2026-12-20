@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [Unreleased]
+## [1.13.2] - 2026-12-20
 
 ### Changed
 - Wheat must be ground into flour for dough; crush it on a cutting board with a hammer
