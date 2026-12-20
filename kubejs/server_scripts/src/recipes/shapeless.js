@@ -21,11 +21,17 @@ ServerEvents.recipes(event => {
   event.shapeless('minecraft:white_dye', 'ribbits:swamp_daisy').id(`${ID_PREFIX}white_dye_from_swamp_daisy`);
 
   // Create
-  event.shapeless('create:brass_sheet', ['#forge:ingots/brass', 'immersiveengineering:hammer']).id(`${ID_PREFIX}hammer/brass_sheet`);
-  event.shapeless('createaddition:zinc_sheet', ['#forge:ingots/zinc', 'immersiveengineering:hammer']).id(`${ID_PREFIX}hammer/zinc_sheet`);
-  event.shapeless('createdeco:andesite_sheet', ['create:andesite_alloy', 'immersiveengineering:hammer']).id(`${ID_PREFIX}hammer/andesite_sheet`);
-  event.shapeless('createdeco:industrial_iron_sheet', ['createdeco:industrial_iron_ingot', 'immersiveengineering:hammer']).id(`${ID_PREFIX}hammer/industrial_iron_sheet`);
-  event.shapeless('createdeco:netherite_sheet', ['#forge:ingots/netherite', 'immersiveengineering:hammer']).id(`${ID_PREFIX}hammer/netherite_sheet`);
+  // Sheets: ingot + any hammer in bth:tools/hammers, which loses 1 durability.
+  const hammerCrafting = (output, input, id) => {
+    event.shapeless(output, [input, '#bth:tools/hammers'])
+      .damageIngredient('#bth:tools/hammers')
+      .id(`${ID_PREFIX}hammer/${id}`);
+  };
+  hammerCrafting('create:brass_sheet', '#forge:ingots/brass', 'brass_sheet');
+  hammerCrafting('createaddition:zinc_sheet', '#forge:ingots/zinc', 'zinc_sheet');
+  hammerCrafting('createdeco:andesite_sheet', 'create:andesite_alloy', 'andesite_sheet');
+  hammerCrafting('createdeco:industrial_iron_sheet', 'createdeco:industrial_iron_ingot', 'industrial_iron_sheet');
+  hammerCrafting('createdeco:netherite_sheet', '#forge:ingots/netherite', 'netherite_sheet');
 
   // Create Crafts & Additions
   event.shapeless('createaddition:gold_wire', ['#forge:plates/gold', 'immersiveengineering:wirecutter']).id(`${ID_PREFIX}cutter/gold_wire`);

@@ -187,25 +187,62 @@ ServerEvents.recipes(event => {
   } 
 
   // Hammer Crushing Recipes
+  // IE's hammer_crushing recipe type only accepts the Engineer's Hammer, so these are plain crafting
+  // recipes that take any hammer in bth:tools/hammers and cost it 1 durability. IE's own are removed.
+  event.remove({type: 'immersiveengineering:hammer_crushing'});
+  const hammerCrushing = (output, input, id) => {
+    event.shapeless(output, [input, '#bth:tools/hammers'])
+      .damageIngredient('#bth:tools/hammers')
+      .id(`${ID_PREFIX}hammer_crushing/${id}`);
+  };
+
+  // Ores and raw ores to Create crushed ores (they replace IE dusts in this pack).
+  ['aluminum', 'copper', 'gold', 'iron', 'lead', 'nickel', 'silver'].forEach((material) => {
+    hammerCrushing(`create:crushed_raw_${material}`, `#forge:ores/${material}`, material);
+    hammerCrushing(`create:crushed_raw_${material}`, `#forge:raw_materials/${material}`, `raw_${material}`);
+  });
+
+  // Plates: IE's ingot + Engineer's Hammer recipes, redone to take any hammer. Copper, electrum,
+  // gold and iron give the sheets that replace IE's plates in this pack (see replace.js, which runs
+  // before this file and so doesn't see these recipes).
+  [
+    ['aluminum', 'immersiveengineering:plate_aluminum', '#forge:ingots/aluminum'],
+    ['constantan', 'immersiveengineering:plate_constantan', '#forge:ingots/constantan'],
+    ['copper', 'create:copper_sheet', '#forge:ingots/copper'],
+    ['electrum', 'createaddition:electrum_sheet', '#forge:ingots/electrum'],
+    ['gold', 'create:golden_sheet', '#forge:ingots/gold'],
+    ['iron', 'create:iron_sheet', '#forge:ingots/iron'],
+    ['lead', 'immersiveengineering:plate_lead', '#forge:ingots/lead'],
+    ['nickel', 'immersiveengineering:plate_nickel', '#forge:ingots/nickel'],
+    ['silver', 'immersiveengineering:plate_silver', '#forge:ingots/silver'],
+    ['steel', 'immersiveengineering:plate_steel', '#bth:ingots/steel'],
+    ['uranium', 'immersiveengineering:plate_uranium', '#forge:ingots/uranium'],
+  ].forEach(([material, output, input]) => {
+    event.remove({id: `immersiveengineering:crafting/plate_${material}_hammering`});
+    event.shapeless(output, [input, '#bth:tools/hammers'])
+      .damageIngredient('#bth:tools/hammers')
+      .id(`${ID_PREFIX}hammering/plate_${material}`);
+  });
+
   // Applied Energistics
   if (Platform.isLoaded('ae2')) {
-    event.recipes.immersiveengineering.hammer_crushing('ae2:certus_quartz_dust', '#ae2:all_certus_quartz').id(`${ID_PREFIX}hammer_crushing/certus_quartz_dust`);
-    event.recipes.immersiveengineering.hammer_crushing('ae2:ender_dust', 'minecraft:ender_pearl').id(`${ID_PREFIX}hammer_crushing/ender_dust`);
-    event.recipes.immersiveengineering.hammer_crushing('ae2:fluix_dust', 'ae2:fluix_crystal').id(`${ID_PREFIX}hammer_crushing/fluix_dust`);
-    event.recipes.immersiveengineering.hammer_crushing('ae2:sky_dust', 'ae2:sky_stone_block').id(`${ID_PREFIX}hammer_crushing/sky_stone_dust`);
+    hammerCrushing('ae2:certus_quartz_dust', '#ae2:all_certus_quartz', 'certus_quartz_dust');
+    hammerCrushing('ae2:ender_dust', 'minecraft:ender_pearl', 'ender_dust');
+    hammerCrushing('ae2:fluix_dust', 'ae2:fluix_crystal', 'fluix_dust');
+    hammerCrushing('ae2:sky_dust', 'ae2:sky_stone_block', 'sky_stone_dust');
   }
 
   // Create Crafts & Additions
   if (Platform.isLoaded('createaddition')) {
-    event.recipes.immersiveengineering.hammer_crushing('createaddition:diamond_grit', '#forge:gems/diamond').id(`${ID_PREFIX}hammer_crushing/diamond`);
+    hammerCrushing('createaddition:diamond_grit', '#forge:gems/diamond', 'diamond');
   }
 
   if (Platform.isLoaded('enderio')) {
-    event.recipes.immersiveengineering.hammer_crushing('enderio:powdered_quartz', 'minecraft:quartz').id(`${ID_PREFIX}hammer_crushing/powdered_quartz_from_quartz`);
-  } 
+    hammerCrushing('enderio:powdered_quartz', 'minecraft:quartz', 'powdered_quartz_from_quartz');
+  }
 
   if (Platform.isLoaded('create')) {
-    event.recipes.immersiveengineering.hammer_crushing('create:crushed_raw_zinc', '#forge:ores/zinc').id(`${ID_PREFIX}hammer_crushing/zinc`);
+    hammerCrushing('create:crushed_raw_zinc', '#forge:ores/zinc', 'zinc');
   }
 
   // Fermenter Recipes

@@ -21,7 +21,7 @@ ServerEvents.tags('item', event => {
     'aether:hammer_of_kingbdogz',
     'bbb:hammer',
     'createaddition:overcharged_hammer',
-    'framedblocks:framed_hammer',
+    // 'framedblocks:framed_hammer', // is consumed on use
     'immersiveengineering:hammer',
     'minecolonies:assistanthammer_diamond',
     'minecolonies:assistanthammer_gold',
@@ -254,7 +254,7 @@ ServerEvents.tags('item', event => {
   event.add('forge:storage_blocks/dark_iron', [
     'graveyard:dark_iron_block',
   ]);
-  
+
   event.add('forge:stripped_logs', [
     'aether:stripped_skyroot_log',
     'deep_aether:stripped_conberry_log',
@@ -316,7 +316,7 @@ ServerEvents.tags('item', event => {
     'quark:white_corundum_cluster',
     'quark:black_corundum_cluster',
   ]);
-  
+
   // Prevent Nylium + Aether Grass from allowing non-plant-based drops to be farmed.
   event.add('ars_nouveau:whirlisprig/denied_drop', [
     'minecraft:netherrack',
@@ -332,12 +332,12 @@ ServerEvents.tags('item', event => {
   event.add('farmersdelight:serving_containers', [
     'ecologics:coconut_husk',
   ]);
-  
+
   // Forbidden and Arcanus Tags
   event.add('forbidden_arcanus:clibano/creates_soul_fire', [
     'quark:soul_bead', // Gives another use for an otherwise underutilized item.
   ]);
-  
+
   // Immersive Engineering
   // Valid Tools for the Toolbox
   event.add('immersiveengineering:toolbox/tools', [

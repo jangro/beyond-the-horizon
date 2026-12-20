@@ -4312,7 +4312,7 @@ hash = "a8b4cfb9e979d7b53577b45480994988f618d6162ca26b3ba149e018172e683f"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/immersiveengineering.js"
-hash = "4464c7686896079b5b7926b017ef23d2f9b987eb3aeda0c2e7c6e687ebd8d953"
+hash = "096707fcf335b8b665fc3595a6a8f339f1d952752136f7d4ab299fdc8a56831b"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/integrateddynamics.js"
@@ -4324,11 +4324,11 @@ hash = "8adbe71202b6d13b780759e110627870bfbd6d492cfa3a0a6ac2d7cb2347c603"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/remove.js"
-hash = "6ecbae1ecb4e51ddb238b05d70e0507f5af9463e1778562561c02142e3df8691"
+hash = "9ef16acb231b574c9b447faea3fd6c756cd62720eab0f1ce53791f1ecc9884c8"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/replace.js"
-hash = "88afabe3c79651c11c0fd0a308de147a1b36e3cac90230e4fbe93687eb46cf88"
+hash = "a6dea361f98609ad8d67359172ef8dcb56789ac3dbac73548402fba0cf0cf620"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/shaped.js"
@@ -4336,7 +4336,7 @@ hash = "0e53843b07eab402e257f19e3eb89e23158cabe34079867b9868df5e028c82b1"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/shapeless.js"
-hash = "3111d645f3ac226ae96b3456ccb7860731bbad573749ac153a78d29c29c70aa1"
+hash = "4d08c2a6293884cedbdba2039adc8ea6dae03d64a3cd5d2ea7420086efff5e22"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/smelting.js"
@@ -4384,7 +4384,7 @@ hash = "cc2cb97ead9bb6f057142a1be59be95d396aa6fede69cc31c4c78a1adf09f859"
 
 [[files]]
 file = "kubejs/server_scripts/src/tags/item.js"
-hash = "cdecb89e82a4bdfbf2d914525894e7ae3c118e68596c8e97ad5370298bd69a44"
+hash = "3394ffcd89cca216fba928c8b9d0563c0a959492bd6fda05f438b339255e8c1d"
 
 [[files]]
 file = "kubejs/server_scripts/src/tags/structure.js"
