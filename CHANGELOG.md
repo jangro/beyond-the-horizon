@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Changed
+- Wheat has to be ground into flour before it becomes dough: Farmer's Delight's dough-from-wheat recipes are removed, and wheat can be crushed into flour on a cutting board with any hammer. PneumaticCraft's flour recipes make Create flour
+- Hammer recipes (ore crushing, sheets and plates) work with any hammer, not just the Engineer's Hammer. Crushing ores with a hammer gives Create crushed ores
+
 ### Fixed
 - Update BTH Tweaks to 1.2.1: Icy's Better Horses wearing armor but no banner no longer crash the game (it expected a newer Galosphere) (thanks rwallac)
 
