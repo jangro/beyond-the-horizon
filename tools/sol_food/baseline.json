@@ -1,0 +1,9282 @@
+{
+"abnormals_delight:adzuki_cake_slice": {
+"n": 6,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 36.0
+},
+"abnormals_delight:banana_cake_slice": {
+"n": 6,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 36.0
+},
+"abnormals_delight:cherry_cookie": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"abnormals_delight:cherry_cream_soda": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"abnormals_delight:chocolate_cake_slice": {
+"n": 6,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 36.0
+},
+"abnormals_delight:cooked_duck_fillet": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"abnormals_delight:cooked_perch_slice": {
+"n": 2,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 8.4
+},
+"abnormals_delight:cooked_pike_slice": {
+"n": 4,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 19.2
+},
+"abnormals_delight:cooked_venison_shanks": {
+"n": 3,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 14.4
+},
+"abnormals_delight:duck_fillet": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"abnormals_delight:duck_noodles": {
+"n": 12,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 57.6
+},
+"abnormals_delight:dune_platter": {
+"n": 10,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 48.0
+},
+"abnormals_delight:escargot": {
+"n": 8,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 24.0
+},
+"abnormals_delight:maple_cookie": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"abnormals_delight:maple_glazed_bacon": {
+"n": 6,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 28.8
+},
+"abnormals_delight:mint_cake_slice": {
+"n": 6,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 36.0
+},
+"abnormals_delight:mulberry_cookie": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"abnormals_delight:passion_aloe_nectar": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"abnormals_delight:passion_fruit_glazed_duck": {
+"n": 14,
+"sat": 0.9,
+"rm": 1.0,
+"hp": 14,
+"regen": 1.4,
+"mins": 75.6
+},
+"abnormals_delight:perch_slice": {
+"n": 1,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"abnormals_delight:perch_with_mushrooms": {
+"n": 14,
+"sat": 0.9,
+"rm": 1.0,
+"hp": 14,
+"regen": 1.4,
+"mins": 75.6
+},
+"abnormals_delight:pickerelweed_juice": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"abnormals_delight:pike_slice": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"abnormals_delight:pike_with_beetroot": {
+"n": 9,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 9,
+"regen": 0.9,
+"mins": 37.8
+},
+"abnormals_delight:seared_venison": {
+"n": 12,
+"sat": 0.9,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 64.8
+},
+"abnormals_delight:slabdish": {
+"n": 4,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"abnormals_delight:strawberry_cake_slice": {
+"n": 6,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 36.0
+},
+"abnormals_delight:vanilla_cake_slice": {
+"n": 6,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 36.0
+},
+"abnormals_delight:venison_shanks": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"abnormals_delight:venison_with_bamboo_shoots": {
+"n": 11,
+"sat": 0.9,
+"rm": 1.0,
+"hp": 11,
+"regen": 1.1,
+"mins": 59.4
+},
+"abnormals_delight:yucca_gateau_slice": {
+"n": 1,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"aether:blue_berry": {
+"n": 2,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"aether:blue_gummy_swet": {
+"n": 20,
+"sat": 0.9,
+"rm": 1.0,
+"hp": 20,
+"regen": 2.0,
+"mins": 108.0
+},
+"aether:candy_cane": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"aether:enchanted_berry": {
+"n": 6,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 28.8
+},
+"aether:gingerbread_man": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"aether:golden_gummy_swet": {
+"n": 20,
+"sat": 0.9,
+"rm": 1.0,
+"hp": 20,
+"regen": 2.0,
+"mins": 108.0
+},
+"aether:healing_stone": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"aether:skyroot_milk_bucket": {
+"n": 6,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 36.0
+},
+"aether:skyroot_poison_bucket": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"aether:skyroot_remedy_bucket": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"aether:white_apple": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"aetherdelight:aetherflower_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"aetherdelight:ambrosia_dew": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"aetherdelight:ambrosia_glazed_apple": {
+"n": 5,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 6.0
+},
+"aetherdelight:blueberry_pie_slice": {
+"n": 2,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"aetherdelight:bowl_of_blue_berries": {
+"n": 7,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 21.0
+},
+"aetherdelight:bowl_of_enchanted_berries": {
+"n": 16,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 16,
+"regen": 1.6,
+"mins": 67.2
+},
+"aetherdelight:bowl_of_ginger_cookies": {
+"n": 8,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 28.8
+},
+"aetherdelight:cooked_aerfillet": {
+"n": 3,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 9.0
+},
+"aetherdelight:enchanted_pie_slice": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"aetherdelight:festive_sweets": {
+"n": 10,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 36.0
+},
+"aetherdelight:goldenleaf_salad": {
+"n": 7,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 29.4
+},
+"aetherdelight:luxbuds_salad": {
+"n": 9,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 9,
+"regen": 0.9,
+"mins": 27.0
+},
+"aetherdelight:oat_cookie": {
+"n": 3,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 7.2
+},
+"aetherdelight:quail_stew": {
+"n": 9,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 9,
+"regen": 0.9,
+"mins": 27.0
+},
+"aetherdelight:raw_aerfillet": {
+"n": 1,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"aetherdelight:strange_root_salad": {
+"n": 7,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 21.0
+},
+"aetherdelight:sweet_and_sour_soup": {
+"n": 8,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 28.8
+},
+"aetherdelight:swet_pudding": {
+"n": 10,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 42.0
+},
+"aetherdelight:swet_syrup": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:alex_meal": {
+"n": 40,
+"sat": 5.0,
+"rm": 1.0,
+"hp": 40,
+"regen": 2,
+"mins": 1200.0
+},
+"alexscaves:biome_treat": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"alexscaves:block_of_chiseled_chocolate": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:block_of_chocolate": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:block_of_chocolate_frosting": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:block_of_frosted_chocolate": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:block_of_frosting": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:block_of_polished_chocolate": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:block_of_vanilla_frosting": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:cake_layer": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:candy_cane": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:candy_cane_block": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:candy_cane_pole": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:caramel": {
+"n": 2,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:caramel_apple": {
+"n": 6,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 7.2
+},
+"alexscaves:chiseled_candy_cane_block": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:chocolate_ice_cream": {
+"n": 4,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"alexscaves:cooked_lanternfish": {
+"n": 2,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:cooked_mussel": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"alexscaves:cooked_radgill": {
+"n": 5,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 9.0
+},
+"alexscaves:cooked_trilocaris_tail": {
+"n": 5,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 15.0
+},
+"alexscaves:cooked_tripodfish": {
+"n": 5,
+"sat": 0.34,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 10.2
+},
+"alexscaves:cookie_block": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:darkened_apple": {
+"n": 4,
+"sat": 0.35,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 8.4
+},
+"alexscaves:deep_sea_sushi_roll": {
+"n": 7,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 16.8
+},
+"alexscaves:dinosaur_nugget": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"alexscaves:dough_block": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:frosted_gingerbread_block": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"alexscaves:frosted_gingerbread_brick_slab": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:frosted_gingerbread_brick_stairs": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:frosted_gingerbread_brick_wall": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:frosted_gingerbread_bricks": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"alexscaves:frosted_gingerbread_door": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:frosted_gingerbread_slab": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:frosted_gingerbread_stairs": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:frosted_gingerbread_wall": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:frostmint": {
+"n": 3,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"alexscaves:gelatin_blue": {
+"n": 3,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"alexscaves:gelatin_green": {
+"n": 3,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"alexscaves:gelatin_pink": {
+"n": 3,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"alexscaves:gelatin_red": {
+"n": 3,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"alexscaves:gelatin_yellow": {
+"n": 3,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"alexscaves:giant_sweetberry": {
+"n": 5,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 6.0
+},
+"alexscaves:gingerbarrel": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:gingerbread_block": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"alexscaves:gingerbread_brick_slab": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:gingerbread_brick_stairs": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:gingerbread_brick_wall": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:gingerbread_bricks": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"alexscaves:gingerbread_crumbs": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:gingerbread_door": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:gingerbread_slab": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:gingerbread_stairs": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:gingerbread_wall": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:green_soylent": {
+"n": 3,
+"sat": 0.35,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 6.3
+},
+"alexscaves:gumball_pile": {
+"n": 3,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"alexscaves:gummy_ring_blue": {
+"n": 3,
+"sat": 0.15,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"alexscaves:gummy_ring_green": {
+"n": 3,
+"sat": 0.15,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"alexscaves:gummy_ring_pink": {
+"n": 3,
+"sat": 0.15,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"alexscaves:gummy_ring_red": {
+"n": 3,
+"sat": 0.15,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"alexscaves:gummy_ring_yellow": {
+"n": 3,
+"sat": 0.15,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"alexscaves:hot_chocolate_bottle": {
+"n": 4,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 6.0
+},
+"alexscaves:jelly_bean": {
+"n": 1,
+"sat": 0.05,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:lanternfish": {
+"n": 1,
+"sat": 0.175,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:large_peppermint": {
+"n": 5,
+"sat": 0.15,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 5.0
+},
+"alexscaves:licoroot": {
+"n": 3,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"alexscaves:licoroot_sprout": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:licoroot_vine": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:lollipop_bunch": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:peppermint_powder": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:pine_nuts": {
+"n": 2,
+"sat": 0.175,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:primordial_soup": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"alexscaves:purple_soda_bottle": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:radgill": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:rock_candy_black": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:rock_candy_blue": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:rock_candy_brown": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:rock_candy_cyan": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:rock_candy_gray": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:rock_candy_green": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:rock_candy_light_blue": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:rock_candy_light_gray": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:rock_candy_lime": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:rock_candy_magenta": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:rock_candy_orange": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:rock_candy_pink": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:rock_candy_purple": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:rock_candy_red": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:rock_candy_white": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:rock_candy_yellow": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:sea_pig": {
+"n": 1,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:seething_stew": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"alexscaves:serene_salad": {
+"n": 5,
+"sat": 0.35,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 10.5
+},
+"alexscaves:sharpened_candy_cane": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:slam": {
+"n": 4,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 12.0
+},
+"alexscaves:small_peppermint": {
+"n": 3,
+"sat": 0.15,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"alexscaves:spelunkie": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:sprinkles": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:stinky_fish": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:stripped_candy_cane_block": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:stripped_candy_cane_pole": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:sugar_glass": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:sundae": {
+"n": 12,
+"sat": 0.35,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 25.2
+},
+"alexscaves:sundrop": {
+"n": 5,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 6.0
+},
+"alexscaves:sweet_puff": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:sweetberry_ice_cream": {
+"n": 4,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"alexscaves:sweetish_fish_blue": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:sweetish_fish_green": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:sweetish_fish_pink": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:sweetish_fish_red": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:sweetish_fish_yellow": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:trilocaris_tail": {
+"n": 2,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:tripodfish": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:vanilla_ice_cream": {
+"n": 4,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"alexscaves:vesper_stew": {
+"n": 5,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 9.0
+},
+"alexscaves:vesper_wing": {
+"n": 3,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"alexscaves:wafer_cookie_block": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:wafer_cookie_slab": {
+"n": 1,
+"sat": 0.05,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:wafer_cookie_stairs": {
+"n": 1,
+"sat": 0.05,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexscaves:wafer_cookie_wall": {
+"n": 1,
+"sat": 0.05,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexsdelight:acacia_blossom_soup": {
+"n": 12,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 57.6
+},
+"alexsdelight:bison_burger": {
+"n": 12,
+"sat": 1.1,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 79.2
+},
+"alexsdelight:bison_mince": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexsdelight:bison_patty": {
+"n": 5,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 21.0
+},
+"alexsdelight:bunfungus_sandwich": {
+"n": 10,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 60.0
+},
+"alexsdelight:cooked_bison": {
+"n": 10,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 60.0
+},
+"alexsdelight:cooked_bunfungus": {
+"n": 7,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 29.4
+},
+"alexsdelight:cooked_bunfungus_drumstick": {
+"n": 3,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 7.2
+},
+"alexsdelight:cooked_catfish_slice": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"alexsdelight:cooked_centipede_leg": {
+"n": 6,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 25.2
+},
+"alexsdelight:cooked_kangaroo_shank": {
+"n": 4,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 9.6
+},
+"alexsdelight:cooked_loose_moose_rib": {
+"n": 4,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 9.6
+},
+"alexsdelight:gongylidia_bruschetta": {
+"n": 10,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 60.0
+},
+"alexsdelight:kangaroo_pasta": {
+"n": 10,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 48.0
+},
+"alexsdelight:kangaroo_shank": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexsdelight:kangaroo_stew": {
+"n": 10,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 48.0
+},
+"alexsdelight:lobster_pasta": {
+"n": 10,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 48.0
+},
+"alexsdelight:loose_moose_rib": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexsdelight:maggot_salad": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"alexsdelight:raw_bison": {
+"n": 4,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 12.0
+},
+"alexsdelight:raw_bunfungus": {
+"n": 4,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 9.6
+},
+"alexsdelight:raw_bunfungus_drumstick": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexsdelight:raw_catfish_slice": {
+"n": 1,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexsmobs:banana": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"alexsmobs:blobfish": {
+"n": 3,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 7.2
+},
+"alexsmobs:boiled_emu_egg": {
+"n": 4,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 24.0
+},
+"alexsmobs:cooked_catfish": {
+"n": 5,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 15.0
+},
+"alexsmobs:cooked_kangaroo_meat": {
+"n": 8,
+"sat": 0.85,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 40.8
+},
+"alexsmobs:cooked_lobster_tail": {
+"n": 6,
+"sat": 0.65,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 23.4
+},
+"alexsmobs:cooked_moose_ribs": {
+"n": 7,
+"sat": 0.85,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 35.7
+},
+"alexsmobs:cosmic_cod": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"alexsmobs:fish_oil": {
+"n": 0,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexsmobs:flying_fish": {
+"n": 3,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 7.2
+},
+"alexsmobs:gongylidia": {
+"n": 3,
+"sat": 1.2,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 21.6
+},
+"alexsmobs:kangaroo_burger": {
+"n": 12,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 72.0
+},
+"alexsmobs:kangaroo_meat": {
+"n": 4,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 14.4
+},
+"alexsmobs:lobster_tail": {
+"n": 2,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexsmobs:maggot": {
+"n": 1,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexsmobs:moose_ribs": {
+"n": 3,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 10.8
+},
+"alexsmobs:mosquito_repellent_stew": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"alexsmobs:rainbow_jelly": {
+"n": 1,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexsmobs:raw_catfish": {
+"n": 2,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"alexsmobs:shrimp_fried_rice": {
+"n": 12,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 72.0
+},
+"alexsmobs:sopa_de_macaco": {
+"n": 5,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 12.0
+},
+"alshanex_familiars:crystal_berry": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"aquamirae:cooked_spinefish": {
+"n": 6,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 14.4
+},
+"aquamirae:esca": {
+"n": 6,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 7.2
+},
+"aquamirae:fin": {
+"n": 1,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"aquamirae:poseidons_breakfast": {
+"n": 20,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 20,
+"regen": 2.0,
+"mins": 120.0
+},
+"aquamirae:sea_casserole": {
+"n": 6,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 14.4
+},
+"aquamirae:sea_stew": {
+"n": 12,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 57.6
+},
+"aquamirae:sharp_bones": {
+"n": 1,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"aquamirae:spinefish": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"aquamirae:sweet_lance": {
+"n": 2,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"ars_elemental:flashpine_pod": {
+"n": 4,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 14.4
+},
+"ars_nouveau:bastion_pod": {
+"n": 4,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 14.4
+},
+"ars_nouveau:bombegranate_pod": {
+"n": 4,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 14.4
+},
+"ars_nouveau:frostaya_pod": {
+"n": 4,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 14.4
+},
+"ars_nouveau:mendosteen_pod": {
+"n": 4,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 14.4
+},
+"ars_nouveau:potion_flask": {
+"n": 4,
+"sat": 0.75,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 18.0
+},
+"ars_nouveau:potion_flask_amplify": {
+"n": 4,
+"sat": 0.75,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 18.0
+},
+"ars_nouveau:potion_flask_extend_time": {
+"n": 4,
+"sat": 0.75,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 18.0
+},
+"ars_nouveau:source_berry_pie": {
+"n": 9,
+"sat": 0.9,
+"rm": 1.0,
+"hp": 9,
+"regen": 0.9,
+"mins": 48.6
+},
+"ars_nouveau:source_berry_roll": {
+"n": 8,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 28.8
+},
+"ars_nouveau:sourceberry_bush": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"artifacts:eternal_steak": {
+"n": 8,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 38.4
+},
+"artifacts:everlasting_beef": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"artifacts:onion_ring": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"botania:brew_flask": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"botania:brew_vial": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"botania:mana_bottle": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"botania:mana_cookie": {
+"n": 0,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"bth:ancient_cookie": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"bth:fruit_of_grisaia": {
+"n": 16,
+"sat": 0.8,
+"rm": 1.5,
+"hp": 16,
+"regen": 2,
+"mins": 76.8
+},
+"bth:honey_cake_slice": {
+"n": 6,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 36.0
+},
+"bth:lembas_bread": {
+"n": 4,
+"sat": 6.25,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 150.0
+},
+"bth:nanobot_soda_bottle": {
+"n": 20,
+"sat": 2.5,
+"rm": 1.0,
+"hp": 20,
+"regen": 2.0,
+"mins": 300.0
+},
+"bth:pancake": {
+"n": 6,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 36.0
+},
+"buzzier_bees:glazed_porkchop": {
+"n": 9,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 9,
+"regen": 0.9,
+"mins": 43.2
+},
+"buzzier_bees:honey_apple": {
+"n": 5,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 12.0
+},
+"buzzier_bees:honey_bread": {
+"n": 6,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 28.8
+},
+"cosmopolitan:abc_soup": {
+"n": 8,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 28.8
+},
+"cosmopolitan:abc_soup_cup": {
+"n": 4,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 14.4
+},
+"cosmopolitan:abyssal_cave_cone": {
+"n": 3,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 14.4
+},
+"cosmopolitan:acacia_snow_cone": {
+"n": 15,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 15,
+"regen": 1.5,
+"mins": 54.0
+},
+"cosmopolitan:adzuki_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:adzuki_mint_cream_bun": {
+"n": 5,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 30.0
+},
+"cosmopolitan:aloe_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:apple_ice_cream": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:apple_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:apple_milkshake": {
+"n": 2,
+"sat": 1.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 18.0
+},
+"cosmopolitan:arbutus_berries": {
+"n": 4,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"cosmopolitan:arbutus_berry_cookie": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:arbutus_berry_gummy": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:ardent_split_popsicle": {
+"n": 3,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"cosmopolitan:ardent_split_popsicle_double": {
+"n": 6,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 7.2
+},
+"cosmopolitan:arid_gulime": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"cosmopolitan:arid_gulime_small": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:astera_gummy": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:astera_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:aurora_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:aurora_kohakutou": {
+"n": 3,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 10.8
+},
+"cosmopolitan:autumn_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:azure_berry_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:bacon_egg_bagel": {
+"n": 9,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 9,
+"regen": 0.9,
+"mins": 43.2
+},
+"cosmopolitan:bagel": {
+"n": 4,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 14.4
+},
+"cosmopolitan:bagel_sandwich": {
+"n": 8,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 28.8
+},
+"cosmopolitan:baked_cod_with_mashed_potatoes": {
+"n": 16,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 16,
+"regen": 1.6,
+"mins": 67.2
+},
+"cosmopolitan:baked_fiddlehead": {
+"n": 2,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 7.2
+},
+"cosmopolitan:banana_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:bastion_gummy": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:beetroot_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:beetroot_mixed_rice": {
+"n": 14,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 14,
+"regen": 1.4,
+"mins": 84.0
+},
+"cosmopolitan:berry_cheesecake_bar": {
+"n": 6,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 7.2
+},
+"cosmopolitan:berry_cream_cheese_bagel": {
+"n": 7,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 33.6
+},
+"cosmopolitan:berry_duo_cream_bun": {
+"n": 5,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 30.0
+},
+"cosmopolitan:berry_popsicle": {
+"n": 3,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"cosmopolitan:berry_popsicle_double": {
+"n": 6,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 7.2
+},
+"cosmopolitan:berry_syrup_americano": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:berry_syrup_bottle": {
+"n": 5,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 5.0
+},
+"cosmopolitan:berry_syrup_gummy": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:berry_syrup_shaved_ice": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:berry_syrup_shaved_ice_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:birch_cookie": {
+"n": 2,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:birch_sap_bottle": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"cosmopolitan:black_cow": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"cosmopolitan:black_tea_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:blisterberry_droopfruit_cream_bun": {
+"n": 5,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 30.0
+},
+"cosmopolitan:blisterberry_gummy": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:blisterberry_popsicle": {
+"n": 3,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"cosmopolitan:blisterberry_popsicle_double": {
+"n": 6,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 7.2
+},
+"cosmopolitan:blisterberry_sorbet": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:blisterberry_tart": {
+"n": 5,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 15.0
+},
+"cosmopolitan:boilberry": {
+"n": 3,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"cosmopolitan:boilberry_gummy": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:broccoli_americano": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:broccoli_gummy": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:broccoli_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:bush_bread": {
+"n": 4,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 14.4
+},
+"cosmopolitan:cachaca": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:candy_cave_cone": {
+"n": 3,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 14.4
+},
+"cosmopolitan:carrot_gummy": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:carrot_ice_cream": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:carrot_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:carrot_milkshake": {
+"n": 2,
+"sat": 1.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 18.0
+},
+"cosmopolitan:cave_cone": {
+"n": 3,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 14.4
+},
+"cosmopolitan:cha_jau": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:chard": {
+"n": 1,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:chard_rolls": {
+"n": 5,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 24.0
+},
+"cosmopolitan:charmed_infusion": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:cherry_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:chocolate_banana_cream_bun": {
+"n": 5,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 30.0
+},
+"cosmopolitan:chocolate_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:chocolate_roll": {
+"n": 15,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 15,
+"regen": 1.5,
+"mins": 72.0
+},
+"cosmopolitan:chocolate_roll_slice": {
+"n": 5,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 24.0
+},
+"cosmopolitan:chorus_fruit_americano": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:chorus_fruit_cubecake": {
+"n": 3,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 9.0
+},
+"cosmopolitan:chorus_fruit_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:chorus_fruit_popsicle": {
+"n": 3,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"cosmopolitan:chorus_fruit_popsicle_double": {
+"n": 6,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 7.2
+},
+"cosmopolitan:chorus_gulime": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"cosmopolitan:chorus_gulime_small": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:classic_fruit_salad": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:classic_ice_cream": {
+"n": 12,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 21.6
+},
+"cosmopolitan:classic_ice_cream_sandwich": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:coffee_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:collective_ice_cream": {
+"n": 12,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 21.6
+},
+"cosmopolitan:collective_ice_cream_sandwich": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:colorful_cream_bun": {
+"n": 5,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 30.0
+},
+"cosmopolitan:condensed_milk_bottle": {
+"n": 3,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"cosmopolitan:condensed_milk_bucket": {
+"n": 3,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"cosmopolitan:cosmic_snow_cone": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"cosmopolitan:cosmopolitan_cocktail": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:couscous_with_mutton": {
+"n": 12,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 72.0
+},
+"cosmopolitan:couscous_with_vegetables": {
+"n": 12,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 72.0
+},
+"cosmopolitan:cream": {
+"n": 1,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:cream_bucket": {
+"n": 1,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:cream_bun": {
+"n": 5,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 30.0
+},
+"cosmopolitan:cut_potatoes": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:cut_tubers": {
+"n": 1,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:dandelion_coffee": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:delightful_ice_cream": {
+"n": 12,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 21.6
+},
+"cosmopolitan:delightful_ice_cream_sandwich": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:dripleaf_roll": {
+"n": 4,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 24.0
+},
+"cosmopolitan:droopfruit_gummy": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:droopfruit_sorbet": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:ectocaramel": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:ectocaramel_pomegranate_cream_bun": {
+"n": 5,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 30.0
+},
+"cosmopolitan:emerald_candy": {
+"n": 2,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:enchanted_cosmopolitan_cocktail": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:enchanted_fruit_gummy": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:enchanted_fruit_ice_cream": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:enchanted_fruit_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:enchanted_fruit_milkshake": {
+"n": 2,
+"sat": 1.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 18.0
+},
+"cosmopolitan:enchanted_golden_arbutus_berries": {
+"n": 4,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 24.0
+},
+"cosmopolitan:eton_mess": {
+"n": 8,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 24.0
+},
+"cosmopolitan:exotic_mirage": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:exquisite_ice_cream": {
+"n": 12,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 21.6
+},
+"cosmopolitan:exquisite_ice_cream_sandwich": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:farina": {
+"n": 4,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 12.0
+},
+"cosmopolitan:fiddlehead": {
+"n": 1,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:fiddlehead_tempura": {
+"n": 2,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 7.2
+},
+"cosmopolitan:fish_kebab": {
+"n": 8,
+"sat": 0.9,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 43.2
+},
+"cosmopolitan:flavored_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:flower_love": {
+"n": 9,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 9,
+"regen": 0.9,
+"mins": 37.8
+},
+"cosmopolitan:flying_dutchman_burger": {
+"n": 8,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 48.0
+},
+"cosmopolitan:forlorn_cave_cone": {
+"n": 3,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 14.4
+},
+"cosmopolitan:frost_gummy": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:frost_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:funguis_bottle": {
+"n": 3,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"cosmopolitan:gamblers_popsicle": {
+"n": 3,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"cosmopolitan:gamblers_popsicle_double": {
+"n": 6,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 7.2
+},
+"cosmopolitan:generic_romance": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:geode_bread": {
+"n": 3,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 12.6
+},
+"cosmopolitan:ghostcream": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"cosmopolitan:glacier_essence": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:glacier_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:glazed_fish": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"cosmopolitan:glazed_fish_roll": {
+"n": 9,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 9,
+"regen": 0.9,
+"mins": 32.4
+},
+"cosmopolitan:glimmering_gulime": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"cosmopolitan:glimmering_gulime_small": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:glitterkelp_burrito": {
+"n": 6,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 36.0
+},
+"cosmopolitan:glow_berry_cubecake": {
+"n": 3,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 9.0
+},
+"cosmopolitan:glow_berry_ice_cream": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:glow_berry_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:glow_berry_milkshake": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:glowy_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:golden_arbutus_berries": {
+"n": 4,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 24.0
+},
+"cosmopolitan:green_beer": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:green_cream_stew": {
+"n": 12,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 57.6
+},
+"cosmopolitan:green_cream_stew_cup": {
+"n": 12,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 57.6
+},
+"cosmopolitan:green_pasta": {
+"n": 16,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 16,
+"regen": 1.6,
+"mins": 67.2
+},
+"cosmopolitan:green_sauce": {
+"n": 4,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 24.0
+},
+"cosmopolitan:green_tea_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:greenday_juice": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:gulime": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"cosmopolitan:gulime_small": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:herbal_cookie": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:herbal_powder": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:hot_cattail": {
+"n": 5,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 30.0
+},
+"cosmopolitan:howling_cookie": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:ice_cream_float": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"cosmopolitan:iced_americano": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:ink_roll": {
+"n": 15,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 15,
+"regen": 1.5,
+"mins": 72.0
+},
+"cosmopolitan:ink_roll_slice": {
+"n": 5,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 24.0
+},
+"cosmopolitan:iron_fiddlehead": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:jello_salad": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"cosmopolitan:jello_salad_cup": {
+"n": 3,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 10.8
+},
+"cosmopolitan:jelly_ring_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:jelly_roll": {
+"n": 15,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 15,
+"regen": 1.5,
+"mins": 72.0
+},
+"cosmopolitan:jelly_roll_slice": {
+"n": 5,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 24.0
+},
+"cosmopolitan:kabloom_gummy": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:kabloom_ice_cream": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:kabloom_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:kabloom_milkshake": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:kykeon": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:lime_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:lime_popsicle_double": {
+"n": 6,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 7.2
+},
+"cosmopolitan:llama_marshmallow": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"cosmopolitan:llama_marshmallow_brown": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"cosmopolitan:llama_marshmallow_trader": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"cosmopolitan:lucuma_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:lush_confiture_bottle": {
+"n": 5,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 5.0
+},
+"cosmopolitan:lush_snow_cone": {
+"n": 15,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 15,
+"regen": 1.5,
+"mins": 54.0
+},
+"cosmopolitan:lush_stew": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"cosmopolitan:lush_stew_cup": {
+"n": 3,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 10.8
+},
+"cosmopolitan:magebloom_tart": {
+"n": 5,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 15.0
+},
+"cosmopolitan:magnetic_cave_cone": {
+"n": 3,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 14.4
+},
+"cosmopolitan:mana_salad": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"cosmopolitan:mashed_potato": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"cosmopolitan:mashed_potato_cone": {
+"n": 2,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 7.2
+},
+"cosmopolitan:matcha_cream_cheese_ink_bagel": {
+"n": 7,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 33.6
+},
+"cosmopolitan:matcha_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:matcha_salmonberry_cream_bun": {
+"n": 5,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 30.0
+},
+"cosmopolitan:mate": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:meadow_bread": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"cosmopolitan:mendosteen_gummy": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:mendosteen_tart": {
+"n": 5,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 15.0
+},
+"cosmopolitan:meringue": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:midnight_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:mint_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:mocha": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:mojang_mess": {
+"n": 8,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 24.0
+},
+"cosmopolitan:molasses_bottle": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"cosmopolitan:molasses_cookie": {
+"n": 2,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:morning_fog": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:moss_pie": {
+"n": 4,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"cosmopolitan:moss_pie_slice": {
+"n": 1,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:neapolitan_ice_cream_bagel": {
+"n": 8,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 28.8
+},
+"cosmopolitan:neapolitan_ice_cream_sandwich": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:netheresso": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:neverending_night": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:occult_apple": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:orange_americano": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:organic_muffin": {
+"n": 5,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 24.0
+},
+"cosmopolitan:passion_fruit_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:paw_cookie": {
+"n": 3,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 9.0
+},
+"cosmopolitan:peculiar_ice_cream": {
+"n": 12,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 21.6
+},
+"cosmopolitan:peculiar_ice_cream_sandwich": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:penuche": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:phytochemical_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:pink_dragon_fruit_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:pomegranate_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:popwart": {
+"n": 5,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 15.0
+},
+"cosmopolitan:potato_pancakes": {
+"n": 4,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 19.2
+},
+"cosmopolitan:potato_wedges": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"cosmopolitan:primordial_cave_cone": {
+"n": 3,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 14.4
+},
+"cosmopolitan:pumpkin_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:rainbow_ice_cream_sandwich": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:rainbow_ice_cream_sandwich_smc": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:raindroop_cake": {
+"n": 5,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 24.0
+},
+"cosmopolitan:recovery_lava_cake": {
+"n": 8,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 14.4
+},
+"cosmopolitan:refreshing_ice_cream_sandwich": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:respiteful_ice_cream_sandwich": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:rice_pudding": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"cosmopolitan:roasted_mushroom": {
+"n": 3,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"cosmopolitan:roasted_tuber": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"cosmopolitan:rodgrod": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"cosmopolitan:root_beer": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:salmonberry_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:salted_qingtuan": {
+"n": 5,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 9.0
+},
+"cosmopolitan:seasonal_ice_cream": {
+"n": 12,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 21.6
+},
+"cosmopolitan:seasonal_ice_cream_sandwich": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:shielding_butter_bun": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"cosmopolitan:shoofly_pie": {
+"n": 12,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 14.4
+},
+"cosmopolitan:shoofly_pie_slice": {
+"n": 3,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"cosmopolitan:slabfish_jelly_popsicle": {
+"n": 3,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 7.2
+},
+"cosmopolitan:slime_cone": {
+"n": 4,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 12.0
+},
+"cosmopolitan:smc_ice_cream_sandwich": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:smoggy_aperol": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:snow_cone": {
+"n": 3,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 10.8
+},
+"cosmopolitan:soulblight_funguis_bottle": {
+"n": 3,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"cosmopolitan:soulblight_ghostcream": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"cosmopolitan:source_berry_ice_cream": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:source_berry_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:source_berry_milkshake": {
+"n": 2,
+"sat": 1.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 18.0
+},
+"cosmopolitan:spaghettieis": {
+"n": 12,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 57.6
+},
+"cosmopolitan:spinalberry": {
+"n": 5,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 6.0
+},
+"cosmopolitan:spinalberry_gummy": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:spring_soda": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:starcloud_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:steeleaf_nectar": {
+"n": 6,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 7.2
+},
+"cosmopolitan:stobhach_gaelach": {
+"n": 12,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 57.6
+},
+"cosmopolitan:stobhach_gaelach_cup": {
+"n": 6,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 28.8
+},
+"cosmopolitan:strawberry_gulime": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"cosmopolitan:strawberry_gulime_small": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:strawberry_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:strawberry_matcha_latte": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:strawberry_tanghulu": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"cosmopolitan:strawberry_vanilla_cream_bun": {
+"n": 5,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 30.0
+},
+"cosmopolitan:sugarcane_juice": {
+"n": 3,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 7.2
+},
+"cosmopolitan:sugarcane_pieces": {
+"n": 2,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:summer_cordial": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:sunny_ice_cream_sandwich": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:sweet_berry_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:sweet_qingtuan": {
+"n": 5,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 9.0
+},
+"cosmopolitan:taiga_gulime": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"cosmopolitan:taiga_gulime_small": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:tisane": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:toffee_apple": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"cosmopolitan:toffee_golden_apple": {
+"n": 6,
+"sat": 1.2,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 43.2
+},
+"cosmopolitan:torchberry_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:toxic_cave_cone": {
+"n": 3,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 14.4
+},
+"cosmopolitan:tranquil_split_popsicle": {
+"n": 3,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"cosmopolitan:tranquil_split_popsicle_double": {
+"n": 6,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 7.2
+},
+"cosmopolitan:travelers_panini": {
+"n": 10,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 60.0
+},
+"cosmopolitan:tricolored_ice_cream_sandwich": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:trifle": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"cosmopolitan:tuber": {
+"n": 1,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:tuber_chip_bag": {
+"n": 3,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"cosmopolitan:tuber_chips": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:tuber_puree": {
+"n": 7,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 25.2
+},
+"cosmopolitan:tuber_puree_cone": {
+"n": 3,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 10.8
+},
+"cosmopolitan:tuber_puree_cone_with_confiture": {
+"n": 4,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 12.0
+},
+"cosmopolitan:tuber_puree_with_confiture": {
+"n": 12,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 36.0
+},
+"cosmopolitan:twilight_chartreuse": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:twilight_ice_cream_sandwich": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"cosmopolitan:underground_gulime": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"cosmopolitan:underground_gulime_small": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:vanilla_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:wafer": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:wafer_cone": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:wandering_gelato": {
+"n": 3,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 10.8
+},
+"cosmopolitan:warped_funguis_bottle": {
+"n": 3,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"cosmopolitan:warped_ghostcream": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"cosmopolitan:warped_gulime": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"cosmopolitan:warped_gulime_small": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:warped_velvet_cubecake": {
+"n": 3,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 9.0
+},
+"cosmopolitan:warzipan_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:water_pie": {
+"n": 8,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 9.6
+},
+"cosmopolitan:water_pie_slice": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:wattleseeds": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:wheatgrass": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"cosmopolitan:wheatgrass_cubecake": {
+"n": 3,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 9.0
+},
+"cosmopolitan:wild_risotto": {
+"n": 12,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 72.0
+},
+"cosmopolitan:wildberry": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:wildberry_medley": {
+"n": 6,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 5.0
+},
+"cosmopolitan:wildberry_punch": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:winter_glogg": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"cosmopolitan:woodland_sub": {
+"n": 10,
+"sat": 1.2,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 72.0
+},
+"cosmopolitan:yellow_tea_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:yucca_ice_cream_cone": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"cosmopolitan:yule_log": {
+"n": 15,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 15,
+"regen": 1.5,
+"mins": 72.0
+},
+"cosmopolitan:yule_log_slice": {
+"n": 5,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 24.0
+},
+"cosmopolitan:zebra_cake": {
+"n": 6,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 18.0
+},
+"create:bar_of_chocolate": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"create:builders_tea": {
+"n": 1,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"create:chocolate_glazed_berries": {
+"n": 7,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 33.6
+},
+"create:honeyed_apple": {
+"n": 8,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 38.4
+},
+"create:sweet_roll": {
+"n": 6,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 28.8
+},
+"deep_aether:antidote": {
+"n": 1,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"deep_aether:blue_squash_slice": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"deep_aether:cooked_aerglow_fish": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"deep_aether:cooked_quail": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"deep_aether:enchanted_antidote": {
+"n": 1,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"deep_aether:goldenleaf_berries": {
+"n": 3,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"deep_aether:green_squash_slice": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"deep_aether:poison_bucket": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"deep_aether:purple_squash_slice": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"deep_aether:raw_aerglow_fish": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"deep_aether:raw_quail": {
+"n": 2,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"domesticationinnovation:rotten_apple": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"domesticationinnovation:sinister_carrot": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"ecologics:coconut_slice": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"ecologics:cooked_prickly_pear": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"ecologics:crab_meat": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"ecologics:prickly_pear": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"ecologics:tropical_stew": {
+"n": 10,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 36.0
+},
+"ecologics:walnut": {
+"n": 1,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"eidolon:fungus_sprouts": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"eidolon:grape_candy": {
+"n": 2,
+"sat": 2.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 24.0
+},
+"eidolon:red_candy": {
+"n": 2,
+"sat": 2.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 24.0
+},
+"eidolon:warped_sprouts": {
+"n": 4,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 14.4
+},
+"eidolon:withered_heart": {
+"n": 2,
+"sat": 1.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 18.0
+},
+"eidolon:zombie_heart": {
+"n": 2,
+"sat": 1.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 18.0
+},
+"enderio:enderios": {
+"n": 10,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 48.0
+},
+"ends_delight:assorted_salad": {
+"n": 14,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 14,
+"regen": 1.4,
+"mins": 42.0
+},
+"ends_delight:bubble_tea": {
+"n": 8,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 24.0
+},
+"ends_delight:chorus_cookie": {
+"n": 2,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 7.2
+},
+"ends_delight:chorus_flower_pie": {
+"n": 4,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 14.4
+},
+"ends_delight:chorus_flower_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"ends_delight:chorus_fruit_grain": {
+"n": 1,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"ends_delight:chorus_fruit_milk_tea": {
+"n": 6,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 18.0
+},
+"ends_delight:chorus_fruit_pie_slice": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"ends_delight:chorus_fruit_popsicle": {
+"n": 3,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"ends_delight:chorus_fruit_wine": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"ends_delight:chorus_sauce": {
+"n": 3,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 9.0
+},
+"ends_delight:chorus_succulent": {
+"n": 2,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 9.6
+},
+"ends_delight:dragon_breath_and_chorus_soup": {
+"n": 16,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 16,
+"regen": 1.6,
+"mins": 57.6
+},
+"ends_delight:dragon_breath_soda": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"ends_delight:dragon_leg": {
+"n": 8,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 28.8
+},
+"ends_delight:dragon_leg_with_sauce": {
+"n": 10,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 42.0
+},
+"ends_delight:dragon_meat_stew": {
+"n": 10,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 36.0
+},
+"ends_delight:dried_endermite_meat": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"ends_delight:end_barbecue_stick": {
+"n": 10,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 42.0
+},
+"ends_delight:end_mixed_salad": {
+"n": 10,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 36.0
+},
+"ends_delight:ender_bamboo_rice": {
+"n": 15,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 15,
+"regen": 1.5,
+"mins": 54.0
+},
+"ends_delight:ender_congee": {
+"n": 10,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 36.0
+},
+"ends_delight:ender_noodle": {
+"n": 8,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 28.8
+},
+"ends_delight:ender_sausage": {
+"n": 9,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 9,
+"regen": 0.9,
+"mins": 32.4
+},
+"ends_delight:enderman_gristle": {
+"n": 2,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 9.6
+},
+"ends_delight:enderman_gristle_stew": {
+"n": 7,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 29.4
+},
+"ends_delight:fried_dragon_egg": {
+"n": 20,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 20,
+"regen": 2.0,
+"mins": 60.0
+},
+"ends_delight:grilled_shulker": {
+"n": 8,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 28.8
+},
+"ends_delight:liquid_dragon_egg": {
+"n": 14,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 14,
+"regen": 1.4,
+"mins": 42.0
+},
+"ends_delight:raw_dragon_meat": {
+"n": 8,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 28.8
+},
+"ends_delight:raw_dragon_meat_cuts": {
+"n": 3,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 10.8
+},
+"ends_delight:raw_ender_mite_meat": {
+"n": 3,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 10.8
+},
+"ends_delight:raw_ender_sausage": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"ends_delight:roasted_dragon_meat": {
+"n": 15,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 15,
+"regen": 1.5,
+"mins": 54.0
+},
+"ends_delight:roasted_dragon_meat_cuts": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"ends_delight:roasted_dragon_steak": {
+"n": 18,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 18,
+"regen": 1.8,
+"mins": 54.0
+},
+"ends_delight:roasted_shulker_meat": {
+"n": 6,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 18.0
+},
+"ends_delight:roasted_shulker_meat_slice": {
+"n": 3,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 14.4
+},
+"ends_delight:shulker_meat": {
+"n": 4,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 12.0
+},
+"ends_delight:shulker_meat_slice": {
+"n": 2,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 7.2
+},
+"ends_delight:shulker_omelette": {
+"n": 11,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 11,
+"regen": 1.1,
+"mins": 39.6
+},
+"ends_delight:shulker_omelette_mixture": {
+"n": 5,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 15.0
+},
+"ends_delight:shulker_soup": {
+"n": 8,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 28.8
+},
+"ends_delight:smoked_dragon_leg": {
+"n": 15,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 15,
+"regen": 1.5,
+"mins": 54.0
+},
+"ends_delight:steamed_dragon_egg": {
+"n": 12,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 43.2
+},
+"ends_delight:stir_fried_shulker_meat": {
+"n": 10,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 48.0
+},
+"ends_delight:stuffed_rice_cake": {
+"n": 6,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 25.2
+},
+"enlightened_end:ancient_root": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"enlightened_end:azure_berries": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"enlightened_end:bubble_jelly_bottle": {
+"n": 4,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 24.0
+},
+"enlightened_end:chorus_soup": {
+"n": 7,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 21.0
+},
+"enlightened_end:cooked_stalker": {
+"n": 10,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 48.0
+},
+"enlightened_end:elevibloom": {
+"n": 2,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"enlightened_end:everglint_mirror": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"enlightened_end:frost_fruit": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"enlightened_end:glow_gourd_slice": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"enlightened_end:ooze_bottle": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"enlightened_end:raw_stalker": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"enlightened_end:squished_bouncer": {
+"n": 2,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersdelight:apple_cider": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersdelight:apple_pie_slice": {
+"n": 3,
+"sat": 0.33,
+"rm": 1.25,
+"hp": 3,
+"regen": 0.375,
+"mins": 5.9
+},
+"farmersdelight:bacon": {
+"n": 2,
+"sat": 0.33,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersdelight:bacon_and_eggs": {
+"n": 12,
+"sat": 0.66,
+"rm": 1.25,
+"hp": 12,
+"regen": 1.5,
+"mins": 47.5
+},
+"farmersdelight:bacon_sandwich": {
+"n": 12,
+"sat": 0.88,
+"rm": 1.25,
+"hp": 12,
+"regen": 1.5,
+"mins": 63.4
+},
+"farmersdelight:baked_cod_stew": {
+"n": 17,
+"sat": 0.825,
+"rm": 1.25,
+"hp": 17,
+"regen": 2,
+"mins": 84.2
+},
+"farmersdelight:barbecue_stick": {
+"n": 10,
+"sat": 0.99,
+"rm": 1.25,
+"hp": 10,
+"regen": 1.25,
+"mins": 59.4
+},
+"farmersdelight:beef_patty": {
+"n": 5,
+"sat": 0.88,
+"rm": 1.25,
+"hp": 5,
+"regen": 0.625,
+"mins": 26.4
+},
+"farmersdelight:beef_stew": {
+"n": 15,
+"sat": 0.88,
+"rm": 1.25,
+"hp": 15,
+"regen": 1.875,
+"mins": 79.2
+},
+"farmersdelight:bone_broth": {
+"n": 10,
+"sat": 0.77,
+"rm": 1.25,
+"hp": 10,
+"regen": 1.25,
+"mins": 46.2
+},
+"farmersdelight:cabbage": {
+"n": 2,
+"sat": 0.44,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.3
+},
+"farmersdelight:cabbage_leaf": {
+"n": 1,
+"sat": 0.44,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersdelight:cabbage_rolls": {
+"n": 6,
+"sat": 0.55,
+"rm": 1.25,
+"hp": 6,
+"regen": 0.75,
+"mins": 19.8
+},
+"farmersdelight:cake_slice": {
+"n": 6,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 36.0
+},
+"farmersdelight:chicken_cuts": {
+"n": 1,
+"sat": 0.33,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersdelight:chicken_sandwich": {
+"n": 12,
+"sat": 0.88,
+"rm": 1.25,
+"hp": 12,
+"regen": 1.5,
+"mins": 63.4
+},
+"farmersdelight:chicken_soup": {
+"n": 17,
+"sat": 0.825,
+"rm": 1.25,
+"hp": 17,
+"regen": 2,
+"mins": 84.2
+},
+"farmersdelight:chocolate_pie_slice": {
+"n": 3,
+"sat": 0.33,
+"rm": 1.25,
+"hp": 3,
+"regen": 0.375,
+"mins": 5.9
+},
+"farmersdelight:cod_roll": {
+"n": 8,
+"sat": 0.66,
+"rm": 1.25,
+"hp": 8,
+"regen": 1.0,
+"mins": 31.7
+},
+"farmersdelight:cod_slice": {
+"n": 1,
+"sat": 0.11,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersdelight:cooked_bacon": {
+"n": 5,
+"sat": 0.88,
+"rm": 1.25,
+"hp": 5,
+"regen": 0.625,
+"mins": 26.4
+},
+"farmersdelight:cooked_chicken_cuts": {
+"n": 3,
+"sat": 0.66,
+"rm": 1.25,
+"hp": 3,
+"regen": 0.375,
+"mins": 11.9
+},
+"farmersdelight:cooked_cod_slice": {
+"n": 3,
+"sat": 0.55,
+"rm": 1.25,
+"hp": 3,
+"regen": 0.375,
+"mins": 9.9
+},
+"farmersdelight:cooked_mutton_chops": {
+"n": 3,
+"sat": 0.88,
+"rm": 1.25,
+"hp": 3,
+"regen": 0.375,
+"mins": 15.8
+},
+"farmersdelight:cooked_rice": {
+"n": 7,
+"sat": 0.44,
+"rm": 1.25,
+"hp": 7,
+"regen": 0.875,
+"mins": 18.5
+},
+"farmersdelight:cooked_salmon_slice": {
+"n": 3,
+"sat": 0.88,
+"rm": 1.25,
+"hp": 3,
+"regen": 0.375,
+"mins": 15.8
+},
+"farmersdelight:dog_food": {
+"n": 5,
+"sat": 0.22,
+"rm": 1.25,
+"hp": 5,
+"regen": 0.625,
+"mins": 6.6
+},
+"farmersdelight:dumplings": {
+"n": 10,
+"sat": 0.88,
+"rm": 1.25,
+"hp": 10,
+"regen": 1.25,
+"mins": 52.8
+},
+"farmersdelight:egg_sandwich": {
+"n": 10,
+"sat": 0.88,
+"rm": 1.25,
+"hp": 10,
+"regen": 1.25,
+"mins": 52.8
+},
+"farmersdelight:fish_stew": {
+"n": 15,
+"sat": 0.88,
+"rm": 1.25,
+"hp": 15,
+"regen": 1.875,
+"mins": 79.2
+},
+"farmersdelight:fried_egg": {
+"n": 5,
+"sat": 0.44,
+"rm": 1.25,
+"hp": 5,
+"regen": 0.625,
+"mins": 13.2
+},
+"farmersdelight:fried_rice": {
+"n": 17,
+"sat": 0.825,
+"rm": 1.25,
+"hp": 17,
+"regen": 2,
+"mins": 84.2
+},
+"farmersdelight:fruit_salad": {
+"n": 7,
+"sat": 0.66,
+"rm": 1.25,
+"hp": 7,
+"regen": 0.875,
+"mins": 27.7
+},
+"farmersdelight:glow_berry_custard": {
+"n": 8,
+"sat": 0.66,
+"rm": 1.25,
+"hp": 8,
+"regen": 1.0,
+"mins": 31.7
+},
+"farmersdelight:grilled_salmon": {
+"n": 17,
+"sat": 0.825,
+"rm": 1.25,
+"hp": 17,
+"regen": 2,
+"mins": 84.2
+},
+"farmersdelight:ham": {
+"n": 6,
+"sat": 0.33,
+"rm": 1.25,
+"hp": 6,
+"regen": 0.75,
+"mins": 11.9
+},
+"farmersdelight:hamburger": {
+"n": 13,
+"sat": 0.88,
+"rm": 1.25,
+"hp": 13,
+"regen": 1.625,
+"mins": 68.6
+},
+"farmersdelight:honey_cookie": {
+"n": 2,
+"sat": 0.11,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersdelight:honey_glazed_ham": {
+"n": 17,
+"sat": 0.825,
+"rm": 1.25,
+"hp": 17,
+"regen": 2,
+"mins": 84.2
+},
+"farmersdelight:hot_cocoa": {
+"n": 2,
+"sat": 0.55,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.6
+},
+"farmersdelight:kelp_roll": {
+"n": 15,
+"sat": 0.66,
+"rm": 1.25,
+"hp": 15,
+"regen": 1.875,
+"mins": 59.4
+},
+"farmersdelight:kelp_roll_slice": {
+"n": 7,
+"sat": 0.55,
+"rm": 1.25,
+"hp": 7,
+"regen": 0.875,
+"mins": 23.1
+},
+"farmersdelight:melon_juice": {
+"n": 2,
+"sat": 0.55,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.6
+},
+"farmersdelight:melon_popsicle": {
+"n": 3,
+"sat": 0.22,
+"rm": 1.25,
+"hp": 3,
+"regen": 0.375,
+"mins": 5.0
+},
+"farmersdelight:milk_bottle": {
+"n": 7,
+"sat": 1.1,
+"rm": 1.25,
+"hp": 7,
+"regen": 0.875,
+"mins": 46.2
+},
+"farmersdelight:minced_beef": {
+"n": 2,
+"sat": 0.33,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersdelight:mixed_salad": {
+"n": 7,
+"sat": 0.66,
+"rm": 1.25,
+"hp": 7,
+"regen": 0.875,
+"mins": 27.7
+},
+"farmersdelight:mushroom_rice": {
+"n": 15,
+"sat": 0.88,
+"rm": 1.25,
+"hp": 15,
+"regen": 1.875,
+"mins": 79.2
+},
+"farmersdelight:mutton_chops": {
+"n": 1,
+"sat": 0.33,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersdelight:mutton_wrap": {
+"n": 12,
+"sat": 0.88,
+"rm": 1.25,
+"hp": 12,
+"regen": 1.5,
+"mins": 63.4
+},
+"farmersdelight:nether_salad": {
+"n": 6,
+"sat": 0.44,
+"rm": 1.25,
+"hp": 6,
+"regen": 0.75,
+"mins": 15.8
+},
+"farmersdelight:noodle_soup": {
+"n": 17,
+"sat": 0.825,
+"rm": 1.25,
+"hp": 17,
+"regen": 2,
+"mins": 84.2
+},
+"farmersdelight:onion": {
+"n": 2,
+"sat": 0.44,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.3
+},
+"farmersdelight:pasta_with_meatballs": {
+"n": 15,
+"sat": 0.88,
+"rm": 1.25,
+"hp": 15,
+"regen": 1.875,
+"mins": 79.2
+},
+"farmersdelight:pasta_with_mutton_chop": {
+"n": 15,
+"sat": 0.88,
+"rm": 1.25,
+"hp": 15,
+"regen": 1.875,
+"mins": 79.2
+},
+"farmersdelight:pie_crust": {
+"n": 2,
+"sat": 0.22,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersdelight:pumpkin_slice": {
+"n": 3,
+"sat": 0.33,
+"rm": 1.25,
+"hp": 3,
+"regen": 0.375,
+"mins": 5.9
+},
+"farmersdelight:pumpkin_soup": {
+"n": 17,
+"sat": 0.825,
+"rm": 1.25,
+"hp": 17,
+"regen": 2,
+"mins": 84.2
+},
+"farmersdelight:ratatouille": {
+"n": 12,
+"sat": 0.66,
+"rm": 1.25,
+"hp": 12,
+"regen": 1.5,
+"mins": 47.5
+},
+"farmersdelight:raw_pasta": {
+"n": 2,
+"sat": 0.33,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersdelight:roast_chicken": {
+"n": 17,
+"sat": 0.825,
+"rm": 1.25,
+"hp": 17,
+"regen": 2,
+"mins": 84.2
+},
+"farmersdelight:roasted_mutton_chops": {
+"n": 17,
+"sat": 0.825,
+"rm": 1.25,
+"hp": 17,
+"regen": 2,
+"mins": 84.2
+},
+"farmersdelight:salmon_roll": {
+"n": 8,
+"sat": 0.66,
+"rm": 1.25,
+"hp": 8,
+"regen": 1.0,
+"mins": 31.7
+},
+"farmersdelight:salmon_slice": {
+"n": 1,
+"sat": 0.11,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersdelight:shepherds_pie": {
+"n": 17,
+"sat": 0.825,
+"rm": 1.25,
+"hp": 17,
+"regen": 2,
+"mins": 84.2
+},
+"farmersdelight:smoked_ham": {
+"n": 12,
+"sat": 0.88,
+"rm": 1.25,
+"hp": 12,
+"regen": 1.5,
+"mins": 63.4
+},
+"farmersdelight:squid_ink_pasta": {
+"n": 17,
+"sat": 0.825,
+"rm": 1.25,
+"hp": 17,
+"regen": 2,
+"mins": 84.2
+},
+"farmersdelight:steak_and_potatoes": {
+"n": 15,
+"sat": 0.88,
+"rm": 1.25,
+"hp": 15,
+"regen": 1.875,
+"mins": 79.2
+},
+"farmersdelight:stuffed_potato": {
+"n": 12,
+"sat": 0.77,
+"rm": 1.25,
+"hp": 12,
+"regen": 1.5,
+"mins": 55.4
+},
+"farmersdelight:stuffed_pumpkin": {
+"n": 17,
+"sat": 0.825,
+"rm": 1.25,
+"hp": 17,
+"regen": 2,
+"mins": 84.2
+},
+"farmersdelight:sweet_berry_cheesecake_slice": {
+"n": 3,
+"sat": 0.33,
+"rm": 1.25,
+"hp": 3,
+"regen": 0.375,
+"mins": 5.9
+},
+"farmersdelight:sweet_berry_cookie": {
+"n": 2,
+"sat": 0.11,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersdelight:tomato": {
+"n": 1,
+"sat": 0.33,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersdelight:tomato_sauce": {
+"n": 5,
+"sat": 0.44,
+"rm": 1.25,
+"hp": 5,
+"regen": 0.625,
+"mins": 13.2
+},
+"farmersdelight:vegetable_noodles": {
+"n": 17,
+"sat": 0.825,
+"rm": 1.25,
+"hp": 17,
+"regen": 2,
+"mins": 84.2
+},
+"farmersdelight:vegetable_soup": {
+"n": 15,
+"sat": 0.88,
+"rm": 1.25,
+"hp": 15,
+"regen": 1.875,
+"mins": 79.2
+},
+"farmersdelight:wheat_dough": {
+"n": 2,
+"sat": 0.33,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:black_cod": {
+"n": 12,
+"sat": 0.99,
+"rm": 1.25,
+"hp": 12,
+"regen": 1.5,
+"mins": 71.3
+},
+"farmersrespite:black_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:blazing_chili": {
+"n": 12,
+"sat": 0.44,
+"rm": 1.25,
+"hp": 12,
+"regen": 1.5,
+"mins": 31.7
+},
+"farmersrespite:coffee": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:coffee_berries": {
+"n": 2,
+"sat": 0.44,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.3
+},
+"farmersrespite:coffee_cake_slice": {
+"n": 6,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 36.0
+},
+"farmersrespite:dandelion_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:gamblers_tea": {
+"n": 2,
+"sat": 0.55,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.6
+},
+"farmersrespite:green_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:green_tea_cookie": {
+"n": 2,
+"sat": 0.11,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:long_apple_cider": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:long_black_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:long_coffee": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:long_dandelion_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:long_gamblers_tea": {
+"n": 2,
+"sat": 0.55,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.6
+},
+"farmersrespite:long_green_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:long_purulent_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:long_rose_hip_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:long_yellow_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:nether_wart_sourdough": {
+"n": 5,
+"sat": 0.22,
+"rm": 1.25,
+"hp": 5,
+"regen": 0.625,
+"mins": 6.6
+},
+"farmersrespite:purulent_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:rose_hip_pie_slice": {
+"n": 3,
+"sat": 0.33,
+"rm": 1.25,
+"hp": 3,
+"regen": 0.375,
+"mins": 5.9
+},
+"farmersrespite:rose_hip_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:strong_apple_cider": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:strong_black_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:strong_coffee": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:strong_gamblers_tea": {
+"n": 2,
+"sat": 0.55,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.6
+},
+"farmersrespite:strong_green_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:strong_hot_cocoa": {
+"n": 2,
+"sat": 0.55,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.6
+},
+"farmersrespite:strong_melon_juice": {
+"n": 2,
+"sat": 0.55,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.6
+},
+"farmersrespite:strong_purulent_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:strong_rose_hip_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:strong_yellow_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"farmersrespite:tea_curry": {
+"n": 12,
+"sat": 0.88,
+"rm": 1.25,
+"hp": 12,
+"regen": 1.5,
+"mins": 63.4
+},
+"farmersrespite:yellow_tea": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.25,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"forbidden_arcanus:aureal_bottle": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"forbidden_arcanus:bat_soup": {
+"n": 7,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 29.4
+},
+"forbidden_arcanus:bat_wing": {
+"n": 3,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"forbidden_arcanus:cooked_tentacle": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"forbidden_arcanus:edelwood_bat_soup_bucket": {
+"n": 7,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 29.4
+},
+"forbidden_arcanus:edelwood_beetroot_soup_bucket": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"forbidden_arcanus:edelwood_milk_bucket": {
+"n": 6,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 36.0
+},
+"forbidden_arcanus:edelwood_mushroom_stew_bucket": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"forbidden_arcanus:edelwood_suspicious_stew_bucket": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"forbidden_arcanus:strange_root": {
+"n": 3,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 10.8
+},
+"forbidden_arcanus:tentacle": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"galosphere:golden_lichen_cordyceps": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"galosphere:lichen_cordyceps": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"galosphere:preserved_flesh": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"galosphere:salted_jerky": {
+"n": 6,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 7.2
+},
+"hauntedharvest:candy_corn": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"hauntedharvest:corn_on_the_cob": {
+"n": 4,
+"sat": 0.9,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 21.6
+},
+"hauntedharvest:cornbread": {
+"n": 4,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 14.4
+},
+"hauntedharvest:grim_apple": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"hauntedharvest:popcorn": {
+"n": 2,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"hauntedharvest:rotten_apple": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"hauntedharvest:succotash": {
+"n": 12,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 57.6
+},
+"incubation:fried_egg": {
+"n": 3,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 10.8
+},
+"incubation:scrambled_eggs": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"integrateddynamics:menril_berries": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"irons_spellbooks:evasion_elixir": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"irons_spellbooks:fire_ale": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"irons_spellbooks:greater_evasion_elixir": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"irons_spellbooks:greater_healing_potion": {
+"n": 4,
+"sat": 0.75,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 18.0
+},
+"irons_spellbooks:greater_invisibility_elixir": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"irons_spellbooks:greater_oakskin_elixir": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"irons_spellbooks:invisibility_elixir": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"irons_spellbooks:netherward_tincture": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"irons_spellbooks:oakskin_elixir": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"irons_spellbooks:ominous_bottle": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"lightmanscurrency:coin_chocolate_copper": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"lightmanscurrency:coin_chocolate_diamond": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"lightmanscurrency:coin_chocolate_emerald": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"lightmanscurrency:coin_chocolate_gold": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"lightmanscurrency:coin_chocolate_iron": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"lightmanscurrency:coin_chocolate_netherite": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecolonies:apple_pie": {
+"n": 7,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 10.5
+},
+"minecolonies:baked_salmon": {
+"n": 9,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 9,
+"regen": 0.9,
+"mins": 13.5
+},
+"minecolonies:bell_pepper": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecolonies:borscht": {
+"n": 9,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 9,
+"regen": 0.9,
+"mins": 13.5
+},
+"minecolonies:butternut_squash": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecolonies:cabbage": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecolonies:cabochis": {
+"n": 11,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 11,
+"regen": 1.1,
+"mins": 16.5
+},
+"minecolonies:cheddar_cheese": {
+"n": 6,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 5.0
+},
+"minecolonies:cheese_pizza": {
+"n": 13,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 13,
+"regen": 1.3,
+"mins": 19.5
+},
+"minecolonies:cheese_ravioli": {
+"n": 7,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 5.0
+},
+"minecolonies:chicken_broth": {
+"n": 6,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 5.0
+},
+"minecolonies:chickpea": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecolonies:chorus_bread": {
+"n": 5,
+"sat": 2.0,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 60.0
+},
+"minecolonies:congee": {
+"n": 9,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 9,
+"regen": 0.9,
+"mins": 13.5
+},
+"minecolonies:cooked_rice": {
+"n": 6,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 5.0
+},
+"minecolonies:corn": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecolonies:corn_chowder": {
+"n": 7,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 5.0
+},
+"minecolonies:durum": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecolonies:eggdrop_soup": {
+"n": 13,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 13,
+"regen": 1.3,
+"mins": 19.5
+},
+"minecolonies:eggplant": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecolonies:eggplant_dolma": {
+"n": 12,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 18.0
+},
+"minecolonies:feta_cheese": {
+"n": 6,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 5.0
+},
+"minecolonies:fish_dinner": {
+"n": 12,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 18.0
+},
+"minecolonies:fish_n_chips": {
+"n": 13,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 13,
+"regen": 1.3,
+"mins": 19.5
+},
+"minecolonies:flatbread": {
+"n": 6,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 5.0
+},
+"minecolonies:fried_rice": {
+"n": 13,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 13,
+"regen": 1.3,
+"mins": 19.5
+},
+"minecolonies:garlic": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecolonies:golden_bread": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"minecolonies:hand_pie": {
+"n": 13,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 13,
+"regen": 1.3,
+"mins": 19.5
+},
+"minecolonies:kebab": {
+"n": 8,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 12.0
+},
+"minecolonies:kimchi": {
+"n": 11,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 11,
+"regen": 1.1,
+"mins": 16.5
+},
+"minecolonies:lamb_stew": {
+"n": 13,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 13,
+"regen": 1.3,
+"mins": 19.5
+},
+"minecolonies:lembas_scone": {
+"n": 8,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 12.0
+},
+"minecolonies:manchet_bread": {
+"n": 6,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 5.0
+},
+"minecolonies:meat_ravioli": {
+"n": 7,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 5.0
+},
+"minecolonies:milky_bread": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"minecolonies:mint": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecolonies:mint_jelly": {
+"n": 7,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 5.0
+},
+"minecolonies:mint_tea": {
+"n": 7,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 5.0
+},
+"minecolonies:mintchoco_cheesecake": {
+"n": 13,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 13,
+"regen": 1.3,
+"mins": 19.5
+},
+"minecolonies:muffin": {
+"n": 8,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 12.0
+},
+"minecolonies:mushroom_pizza": {
+"n": 12,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 18.0
+},
+"minecolonies:mutton_dinner": {
+"n": 8,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 12.0
+},
+"minecolonies:nether_pepper": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecolonies:onion": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecolonies:pasta_plain": {
+"n": 11,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 11,
+"regen": 1.1,
+"mins": 16.5
+},
+"minecolonies:pasta_tomato": {
+"n": 11,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 11,
+"regen": 1.1,
+"mins": 16.5
+},
+"minecolonies:pea_soup": {
+"n": 7,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 5.0
+},
+"minecolonies:peas": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecolonies:pepper_hummus": {
+"n": 9,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 9,
+"regen": 0.9,
+"mins": 13.5
+},
+"minecolonies:pierogi": {
+"n": 11,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 11,
+"regen": 1.1,
+"mins": 16.5
+},
+"minecolonies:pita_hummus": {
+"n": 12,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 18.0
+},
+"minecolonies:plain_cheesecake": {
+"n": 11,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 11,
+"regen": 1.1,
+"mins": 16.5
+},
+"minecolonies:polenta": {
+"n": 6,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 5.0
+},
+"minecolonies:potato_soup": {
+"n": 6,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 5.0
+},
+"minecolonies:pottage": {
+"n": 9,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 9,
+"regen": 0.9,
+"mins": 13.5
+},
+"minecolonies:ramen": {
+"n": 13,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 13,
+"regen": 1.3,
+"mins": 19.5
+},
+"minecolonies:rice": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecolonies:rice_ball": {
+"n": 9,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 9,
+"regen": 0.9,
+"mins": 13.5
+},
+"minecolonies:schnitzel": {
+"n": 13,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 13,
+"regen": 1.3,
+"mins": 19.5
+},
+"minecolonies:soybean": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecolonies:spicy_eggplant": {
+"n": 12,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 18.0
+},
+"minecolonies:spicy_grilled_chicken": {
+"n": 7,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 5.0
+},
+"minecolonies:squash_soup": {
+"n": 6,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 5.0
+},
+"minecolonies:steak_dinner": {
+"n": 12,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 18.0
+},
+"minecolonies:stew_trencher": {
+"n": 13,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 13,
+"regen": 1.3,
+"mins": 19.5
+},
+"minecolonies:stuffed_pepper": {
+"n": 13,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 13,
+"regen": 1.3,
+"mins": 19.5
+},
+"minecolonies:stuffed_pita": {
+"n": 13,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 13,
+"regen": 1.3,
+"mins": 19.5
+},
+"minecolonies:sugary_bread": {
+"n": 6,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 25.2
+},
+"minecolonies:sushi_roll": {
+"n": 13,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 13,
+"regen": 1.3,
+"mins": 19.5
+},
+"minecolonies:tacos": {
+"n": 13,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 13,
+"regen": 1.3,
+"mins": 19.5
+},
+"minecolonies:tofu": {
+"n": 6,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 5.0
+},
+"minecolonies:tomato": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecolonies:tortillas": {
+"n": 6,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 5.0
+},
+"minecolonies:veggie_quiche": {
+"n": 7,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 10.5
+},
+"minecolonies:veggie_ravioli": {
+"n": 6,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 5.0
+},
+"minecolonies:veggie_soup": {
+"n": 11,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 11,
+"regen": 1.1,
+"mins": 16.5
+},
+"minecolonies:yogurt": {
+"n": 6,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 5.0
+},
+"minecolonies:yogurt_with_berries": {
+"n": 9,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 9,
+"regen": 0.9,
+"mins": 13.5
+},
+"minecraft:apple": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"minecraft:baked_potato": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"minecraft:beef": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"minecraft:beetroot": {
+"n": 1,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecraft:beetroot_soup": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"minecraft:bread": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"minecraft:cake": {
+"n": 6,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 36.0
+},
+"minecraft:carrot": {
+"n": 3,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 10.8
+},
+"minecraft:chicken": {
+"n": 2,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecraft:chorus_fruit": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"minecraft:cod": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecraft:cooked_beef": {
+"n": 8,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 38.4
+},
+"minecraft:cooked_chicken": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"minecraft:cooked_cod": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"minecraft:cooked_mutton": {
+"n": 6,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 28.8
+},
+"minecraft:cooked_porkchop": {
+"n": 8,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 38.4
+},
+"minecraft:cooked_rabbit": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"minecraft:cooked_salmon": {
+"n": 6,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 28.8
+},
+"minecraft:cookie": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecraft:dried_kelp": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecraft:enchanted_golden_apple": {
+"n": 10,
+"sat": 1.2,
+"rm": 1.5,
+"hp": 10,
+"regen": 1.5,
+"mins": 72.0
+},
+"minecraft:glow_berries": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecraft:golden_apple": {
+"n": 10,
+"sat": 1.2,
+"rm": 1.5,
+"hp": 10,
+"regen": 1.5,
+"mins": 72.0
+},
+"minecraft:golden_carrot": {
+"n": 6,
+"sat": 1.2,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 43.2
+},
+"minecraft:honey_bottle": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"minecraft:lingering_potion": {
+"n": 4,
+"sat": 0.75,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 18.0
+},
+"minecraft:melon_slice": {
+"n": 2,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecraft:milk_bucket": {
+"n": 6,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 36.0
+},
+"minecraft:mushroom_stew": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"minecraft:mutton": {
+"n": 2,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecraft:poisonous_potato": {
+"n": 2,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecraft:porkchop": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"minecraft:potato": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecraft:potion": {
+"n": 4,
+"sat": 0.75,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 18.0
+},
+"minecraft:pufferfish": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecraft:pumpkin_pie": {
+"n": 8,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 14.4
+},
+"minecraft:rabbit": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"minecraft:rabbit_stew": {
+"n": 10,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 36.0
+},
+"minecraft:rotten_flesh": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"minecraft:salmon": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecraft:spider_eye": {
+"n": 2,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 9.6
+},
+"minecraft:splash_potion": {
+"n": 4,
+"sat": 0.75,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 18.0
+},
+"minecraft:suspicious_stew": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"minecraft:sweet_berries": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"minecraft:tropical_fish": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"miners_delight:arthropod": {
+"n": 3,
+"sat": 0.15,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"miners_delight:baked_cave_carrot": {
+"n": 5,
+"sat": 0.45,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 13.5
+},
+"miners_delight:baked_cod_stew_cup": {
+"n": 7,
+"sat": 0.375,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 15.8
+},
+"miners_delight:baked_squid": {
+"n": 6,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 14.4
+},
+"miners_delight:baked_tentacles": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"miners_delight:bat_cookie": {
+"n": 1,
+"sat": 0.05,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"miners_delight:bat_rolls": {
+"n": 7,
+"sat": 0.45,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 18.9
+},
+"miners_delight:bat_soup": {
+"n": 7,
+"sat": 0.45,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 18.9
+},
+"miners_delight:bat_soup_cup": {
+"n": 3,
+"sat": 0.225,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"miners_delight:bat_wing": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"miners_delight:beef_stew_cup": {
+"n": 6,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 14.4
+},
+"miners_delight:beetroot_soup_cup": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"miners_delight:bone_broth_cup": {
+"n": 4,
+"sat": 0.35,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 8.4
+},
+"miners_delight:bowl_of_stuffed_squid": {
+"n": 10,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 48.0
+},
+"miners_delight:cave_carrot": {
+"n": 3,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"miners_delight:cave_soup": {
+"n": 10,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 24.0
+},
+"miners_delight:cave_soup_cup": {
+"n": 5,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 6.0
+},
+"miners_delight:chicken_soup_cup": {
+"n": 7,
+"sat": 0.375,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 15.8
+},
+"miners_delight:cooked_arthropod": {
+"n": 5,
+"sat": 0.15,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 5.0
+},
+"miners_delight:copper_carrot": {
+"n": 3,
+"sat": 0.45,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 8.1
+},
+"miners_delight:fish_stew_cup": {
+"n": 6,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 14.4
+},
+"miners_delight:glow_ink_pasta": {
+"n": 14,
+"sat": 1.1,
+"rm": 1.0,
+"hp": 14,
+"regen": 1.4,
+"mins": 92.4
+},
+"miners_delight:glow_squid": {
+"n": 3,
+"sat": 0.15,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"miners_delight:improvised_barbecue_stick": {
+"n": 7,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 29.4
+},
+"miners_delight:insect_sandwich": {
+"n": 10,
+"sat": 0.55,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 33.0
+},
+"miners_delight:insect_stew": {
+"n": 8,
+"sat": 0.45,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 21.6
+},
+"miners_delight:insect_stew_cup": {
+"n": 4,
+"sat": 0.225,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.4
+},
+"miners_delight:insect_wrap": {
+"n": 12,
+"sat": 0.55,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 39.6
+},
+"miners_delight:milk_cup": {
+"n": 6,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 36.0
+},
+"miners_delight:moss": {
+"n": 1,
+"sat": 0.05,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"miners_delight:mushroom_stew_cup": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"miners_delight:noodle_soup_cup": {
+"n": 7,
+"sat": 0.375,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 15.8
+},
+"miners_delight:pasta_with_veggieballs": {
+"n": 12,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 72.0
+},
+"miners_delight:pumpkin_soup_cup": {
+"n": 7,
+"sat": 0.375,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 15.8
+},
+"miners_delight:rabbit_stew_cup": {
+"n": 5,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 9.0
+},
+"miners_delight:seasoned_arthropods": {
+"n": 14,
+"sat": 0.75,
+"rm": 1.0,
+"hp": 14,
+"regen": 1.4,
+"mins": 63.0
+},
+"miners_delight:silverfish_eggs": {
+"n": 1,
+"sat": 0.05,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"miners_delight:smoked_bat_wing": {
+"n": 3,
+"sat": 0.15,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"miners_delight:squid": {
+"n": 3,
+"sat": 0.15,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"miners_delight:squid_sandwich": {
+"n": 10,
+"sat": 0.45,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 27.0
+},
+"miners_delight:takoyaki": {
+"n": 12,
+"sat": 0.55,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 39.6
+},
+"miners_delight:tentacles": {
+"n": 1,
+"sat": 0.05,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"miners_delight:vegan_hamburger": {
+"n": 11,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 11,
+"regen": 1.1,
+"mins": 52.8
+},
+"miners_delight:vegan_patty": {
+"n": 3,
+"sat": 0.15,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"miners_delight:vegan_steak_and_potatoes": {
+"n": 12,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 43.2
+},
+"miners_delight:vegan_wrap": {
+"n": 10,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 42.0
+},
+"miners_delight:vegetable_soup_cup": {
+"n": 6,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 14.4
+},
+"miners_delight:weird_caviar": {
+"n": 5,
+"sat": 0.15,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 5.0
+},
+"neapolitan:adzuki_bun": {
+"n": 5,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 9.0
+},
+"neapolitan:adzuki_curry": {
+"n": 6,
+"sat": 1.2,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 43.2
+},
+"neapolitan:adzuki_ice_cream": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"neapolitan:adzuki_milkshake": {
+"n": 2,
+"sat": 1.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 18.0
+},
+"neapolitan:adzuki_stew": {
+"n": 8,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 28.8
+},
+"neapolitan:banana": {
+"n": 2,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"neapolitan:banana_bread": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"neapolitan:banana_ice_cream": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"neapolitan:banana_milkshake": {
+"n": 2,
+"sat": 1.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 18.0
+},
+"neapolitan:chocolate_bar": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"neapolitan:chocolate_ice_cream": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"neapolitan:chocolate_milkshake": {
+"n": 2,
+"sat": 1.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 18.0
+},
+"neapolitan:chocolate_spider_eye": {
+"n": 2,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"neapolitan:chocolate_strawberries": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"neapolitan:cooked_mint_chops": {
+"n": 7,
+"sat": 1.2,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 50.4
+},
+"neapolitan:dried_banana": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"neapolitan:dried_vanilla_pods": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"neapolitan:ice_cubes": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"neapolitan:milk_bottle": {
+"n": 6,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 36.0
+},
+"neapolitan:mint_candies": {
+"n": 3,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 10.8
+},
+"neapolitan:mint_chocolate": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"neapolitan:mint_chops": {
+"n": 3,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 10.8
+},
+"neapolitan:mint_ice_cream": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"neapolitan:mint_leaves": {
+"n": 2,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"neapolitan:mint_milkshake": {
+"n": 2,
+"sat": 1.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 18.0
+},
+"neapolitan:neapolitan_ice_cream": {
+"n": 12,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 21.6
+},
+"neapolitan:roasted_adzuki_beans": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"neapolitan:strawberries": {
+"n": 3,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"neapolitan:strawberry_banana_smoothie": {
+"n": 3,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"neapolitan:strawberry_bean_bonbons": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"neapolitan:strawberry_ice_cream": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"neapolitan:strawberry_milkshake": {
+"n": 2,
+"sat": 1.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 14.4
+},
+"neapolitan:strawberry_scones": {
+"n": 5,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 5.0
+},
+"neapolitan:vanilla_chocolate_fingers": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"neapolitan:vanilla_fudge": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"neapolitan:vanilla_ice_cream": {
+"n": 6,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 10.8
+},
+"neapolitan:vanilla_milkshake": {
+"n": 2,
+"sat": 1.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 18.0
+},
+"neapolitan:vanilla_pudding": {
+"n": 6,
+"sat": 1.2,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 43.2
+},
+"neapolitan:white_strawberries": {
+"n": 5,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 5.0
+},
+"nethersdelight:grilled_strider": {
+"n": 10,
+"sat": 0.9,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 54.0
+},
+"nethersdelight:ground_strider": {
+"n": 2,
+"sat": 0.75,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 9.0
+},
+"nethersdelight:hoglin_ear": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"nethersdelight:hoglin_loin": {
+"n": 3,
+"sat": 0.25,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"nethersdelight:hoglin_sirloin": {
+"n": 7,
+"sat": 0.75,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 31.5
+},
+"nethersdelight:magma_gelatin": {
+"n": 1,
+"sat": 6.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 36.0
+},
+"nethersdelight:nether_skewer": {
+"n": 7,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 21.0
+},
+"nethersdelight:plate_of_stuffed_hoglin_ham": {
+"n": 10,
+"sat": 0.75,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 45.0
+},
+"nethersdelight:plate_of_stuffed_hoglin_roast": {
+"n": 8,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 28.8
+},
+"nethersdelight:plate_of_stuffed_hoglin_snout": {
+"n": 14,
+"sat": 0.9,
+"rm": 1.0,
+"hp": 14,
+"regen": 1.4,
+"mins": 75.6
+},
+"nethersdelight:propelpearl": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"nethersdelight:strider_moss_stew": {
+"n": 8,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 28.8
+},
+"nethersdelight:strider_slice": {
+"n": 4,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 16.8
+},
+"nethersdelight:warped_moldy_meat": {
+"n": 9,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 9,
+"regen": 0.9,
+"mins": 43.2
+},
+"obscure_api:vial_of_knowledge": {
+"n": 0,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"oceansdelight:baked_tentacle_on_a_stick": {
+"n": 6,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 21.6
+},
+"oceansdelight:bowl_of_guardian_soup": {
+"n": 15,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 15,
+"regen": 1.5,
+"mins": 72.0
+},
+"oceansdelight:braised_sea_pickle": {
+"n": 8,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 24.0
+},
+"oceansdelight:cabbage_wrapped_elder_guardian": {
+"n": 15,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 15,
+"regen": 1.5,
+"mins": 90.0
+},
+"oceansdelight:cooked_elder_guardian_slice": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"oceansdelight:cooked_guardian_tail": {
+"n": 6,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 14.4
+},
+"oceansdelight:cooked_stuffed_cod": {
+"n": 6,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 28.8
+},
+"oceansdelight:cut_tentacles": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"oceansdelight:elder_guardian_roll": {
+"n": 7,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 25.2
+},
+"oceansdelight:elder_guardian_slab": {
+"n": 9,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 9,
+"regen": 0.9,
+"mins": 21.6
+},
+"oceansdelight:elder_guardian_slice": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"oceansdelight:fugu_roll": {
+"n": 7,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 25.2
+},
+"oceansdelight:fugu_slice": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"oceansdelight:guardian_tail": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"oceansdelight:honey_fried_kelp": {
+"n": 4,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"oceansdelight:seagrass_salad": {
+"n": 2,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"oceansdelight:squid_rings": {
+"n": 5,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 15.0
+},
+"oceansdelight:stuffed_cod": {
+"n": 3,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"oceansdelight:tentacle_on_a_stick": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"oceansdelight:tentacles": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"phantasm:behemoth_meat": {
+"n": 6,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 18.0
+},
+"phantasm:behemoth_steak": {
+"n": 10,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 10,
+"regen": 1.0,
+"mins": 48.0
+},
+"phantasm:chorus_fruit_salad": {
+"n": 6,
+"sat": 1.5,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 54.0
+},
+"phantasm:eggs_nihilo": {
+"n": 5,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 24.0
+},
+"phantasm:oblifruit": {
+"n": 6,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 36.0
+},
+"phantasm:pomb_slice": {
+"n": 4,
+"sat": 1.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 31.2
+},
+"phantasm:pop_rock_candy": {
+"n": 3,
+"sat": 2.0,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 36.0
+},
+"phantasm:pream_berry": {
+"n": 4,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"pneumaticcraft:chips": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"pneumaticcraft:cod_n_chips": {
+"n": 12,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 72.0
+},
+"pneumaticcraft:salmon_tempura": {
+"n": 12,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 12,
+"regen": 1.2,
+"mins": 72.0
+},
+"pneumaticcraft:sourdough_bread": {
+"n": 7,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 42.0
+},
+"quark:ancient_fruit": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"quark:cooked_crab_leg": {
+"n": 8,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 38.4
+},
+"quark:crab_leg": {
+"n": 1,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"railways:black_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:blue_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:brown_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:chartreuse_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:cyan_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:diorite_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:dripstone_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:granite_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:gray_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:green_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:light_blue_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:light_gray_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:lime_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:limestone_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:magenta_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:maroon_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:ochrum_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:olive_green_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:orange_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:pine_green_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:pink_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:purple_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:red_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:royal_blue_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:sandy_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:scorchia_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:sea_green_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:tuff_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:turquoise_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:vermilion_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:white_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"railways:yellow_paint_pitcher": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"rats:assorted_vegetables": {
+"n": 7,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 12.6
+},
+"rats:blue_cheese": {
+"n": 3,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 9.0
+},
+"rats:cheese": {
+"n": 3,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 9.0
+},
+"rats:confit_byaldi": {
+"n": 20,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 20,
+"regen": 2.0,
+"mins": 48.0
+},
+"rats:contaminated_food": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"rats:cooked_rat": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"rats:herb_bundle": {
+"n": 1,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"rats:nether_cheese": {
+"n": 3,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 9.0
+},
+"rats:plague_stew": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+},
+"rats:potato_knishes": {
+"n": 20,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 20,
+"regen": 2.0,
+"mins": 48.0
+},
+"rats:potato_pancake": {
+"n": 4,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 12.0
+},
+"rats:rat_burger": {
+"n": 8,
+"sat": 1.0,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 48.0
+},
+"rats:ratfish": {
+"n": 1,
+"sat": 0.35,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"rats:raw_rat": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"rats:string_cheese": {
+"n": 2,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"rats:treacle": {
+"n": 2,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 7.2
+},
+"sullysmod:cooked_lanternfish": {
+"n": 5,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 18.0
+},
+"sullysmod:cooked_piranha": {
+"n": 7,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 21.0
+},
+"sullysmod:lanternfish": {
+"n": 2,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"sullysmod:petrified_cookie": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"sullysmod:piranha": {
+"n": 3,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"sullysmod:venom_vial": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"supplementaries:candy": {
+"n": 1,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"supplementaries:jar": {
+"n": 2,
+"sat": 0.5,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 6.0
+},
+"supplementaries:lumisene_bottle": {
+"n": 0,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"supplementaries:soap": {
+"n": 0,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"upgrade_aquatic:boiled_pickerelweed": {
+"n": 2,
+"sat": 0.0,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"upgrade_aquatic:cooked_lionfish": {
+"n": 6,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 6,
+"regen": 0.6,
+"mins": 25.2
+},
+"upgrade_aquatic:cooked_perch": {
+"n": 5,
+"sat": 0.7,
+"rm": 1.0,
+"hp": 5,
+"regen": 0.5,
+"mins": 21.0
+},
+"upgrade_aquatic:cooked_pike": {
+"n": 8,
+"sat": 0.8,
+"rm": 1.0,
+"hp": 8,
+"regen": 0.8,
+"mins": 38.4
+},
+"upgrade_aquatic:lionfish": {
+"n": 2,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"upgrade_aquatic:mulberry": {
+"n": 3,
+"sat": 0.1,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.0
+},
+"upgrade_aquatic:mulberry_bread": {
+"n": 9,
+"sat": 0.4,
+"rm": 1.0,
+"hp": 9,
+"regen": 0.9,
+"mins": 21.6
+},
+"upgrade_aquatic:mulberry_jam_bottle": {
+"n": 4,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 5.0
+},
+"upgrade_aquatic:mulberry_pie": {
+"n": 7,
+"sat": 0.6,
+"rm": 1.0,
+"hp": 7,
+"regen": 0.7,
+"mins": 25.2
+},
+"upgrade_aquatic:perch": {
+"n": 2,
+"sat": 0.2,
+"rm": 1.0,
+"hp": 2,
+"regen": 0.25,
+"mins": 5.0
+},
+"upgrade_aquatic:pike": {
+"n": 3,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 3,
+"regen": 0.3,
+"mins": 5.4
+},
+"yungscavebiomes:prickly_peach": {
+"n": 4,
+"sat": 0.3,
+"rm": 1.0,
+"hp": 4,
+"regen": 0.4,
+"mins": 7.2
+}
+}

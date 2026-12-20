@@ -7,6 +7,7 @@ All notable changes to this project will be documented in this file.
 ### Changed
 - Wheat must be ground into flour for dough; crush it on a cutting board with a hammer
 - Hammer crafting recipes work with any hammer, not just the Engineer's Hammer
+- Rebalanced Sol Valheim food values: better food takes more work, and dishes are always worth more than their ingredients
 
 ### Fixed
 - BTH Tweaks 1.2.1: armored Better Horses no longer crash the game (thanks rwallac)

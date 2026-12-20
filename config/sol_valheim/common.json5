@@ -30,15 +30,4431 @@
 	       - extraEffects: Extra effects provided by eating the food. Format: { String ID, float duration, int amplifier }
 	*/
 	"foodConfigs": {
-		"minecraft:cooked_porkchop": {
-			"nutrition": 8,
-			"saturationModifier": 0.800000011920929,
+		"abnormals_delight:adzuki_cake_slice": {
+			"nutrition": 9,
+			"saturationModifier": 0.715,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:banana_cake_slice": {
+			"nutrition": 9,
+			"saturationModifier": 0.717,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:cherry_cookie": {
+			"nutrition": 2,
+			"saturationModifier": 0.417,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:cherry_cream_soda": {
+			"nutrition": 3,
+			"saturationModifier": 0.439,
 			"healthRegenModifier": 1.0,
 			"extraEffects": []
 		},
 		"abnormals_delight:chocolate_cake_slice": {
+			"nutrition": 9,
+			"saturationModifier": 0.717,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:cooked_duck_fillet": {
+			"nutrition": 4,
+			"saturationModifier": 0.379,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:cooked_perch_slice": {
 			"nutrition": 6,
-			"saturationModifier": 1.0,
+			"saturationModifier": 0.364,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:cooked_pike_slice": {
+			"nutrition": 7,
+			"saturationModifier": 0.352,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:cooked_venison_shanks": {
+			"nutrition": 4,
+			"saturationModifier": 0.375,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:duck_fillet": {
+			"nutrition": 2,
+			"saturationModifier": 0.417,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:escargot": {
+			"nutrition": 4,
+			"saturationModifier": 0.412,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:maple_cookie": {
+			"nutrition": 2,
+			"saturationModifier": 0.417,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:mint_cake_slice": {
+			"nutrition": 9,
+			"saturationModifier": 0.719,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:mulberry_cookie": {
+			"nutrition": 2,
+			"saturationModifier": 0.425,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:passion_aloe_nectar": {
+			"nutrition": 3,
+			"saturationModifier": 0.439,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:perch_slice": {
+			"nutrition": 3,
+			"saturationModifier": 0.278,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:perch_with_mushrooms": {
+			"nutrition": 10,
+			"saturationModifier": 0.732,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:pickerelweed_juice": {
+			"nutrition": 8,
+			"saturationModifier": 0.652,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:pike_slice": {
+			"nutrition": 3,
+			"saturationModifier": 0.278,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:pike_with_beetroot": {
+			"nutrition": 10,
+			"saturationModifier": 0.698,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:seared_venison": {
+			"nutrition": 4,
+			"saturationModifier": 0.417,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:slabdish": {
+			"nutrition": 4,
+			"saturationModifier": 0.375,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:strawberry_cake_slice": {
+			"nutrition": 9,
+			"saturationModifier": 0.72,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:vanilla_cake_slice": {
+			"nutrition": 9,
+			"saturationModifier": 0.722,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:venison_shanks": {
+			"nutrition": 2,
+			"saturationModifier": 0.425,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"abnormals_delight:yucca_gateau_slice": {
+			"nutrition": 2,
+			"saturationModifier": 0.425,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aether:blue_berry": {
+			"nutrition": 2,
+			"saturationModifier": 0.425,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aether:blue_gummy_swet": {
+			"nutrition": 4,
+			"saturationModifier": 0.417,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aether:candy_cane": {
+			"nutrition": 2,
+			"saturationModifier": 0.425,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aether:enchanted_berry": {
+			"nutrition": 7,
+			"saturationModifier": 0.671,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aether:gingerbread_man": {
+			"nutrition": 2,
+			"saturationModifier": 0.433,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aether:golden_gummy_swet": {
+			"nutrition": 7,
+			"saturationModifier": 0.714,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aether:healing_stone": {
+			"nutrition": 5,
+			"saturationModifier": 0.667,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aether:white_apple": {
+			"nutrition": 2,
+			"saturationModifier": 0.433,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aetherdelight:aetherflower_tea": {
+			"nutrition": 8,
+			"saturationModifier": 0.625,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aetherdelight:ambrosia_dew": {
+			"nutrition": 2,
+			"saturationModifier": 0.433,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aetherdelight:ambrosia_glazed_apple": {
+			"nutrition": 9,
+			"saturationModifier": 0.657,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aetherdelight:blueberry_pie_slice": {
+			"nutrition": 11,
+			"saturationModifier": 0.682,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aetherdelight:bowl_of_blue_berries": {
+			"nutrition": 9,
+			"saturationModifier": 0.741,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aetherdelight:bowl_of_enchanted_berries": {
+			"nutrition": 13,
+			"saturationModifier": 0.765,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aetherdelight:bowl_of_ginger_cookies": {
+			"nutrition": 9,
+			"saturationModifier": 0.759,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aetherdelight:cooked_aerfillet": {
+			"nutrition": 6,
+			"saturationModifier": 0.353,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aetherdelight:enchanted_pie_slice": {
+			"nutrition": 11,
+			"saturationModifier": 0.708,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aetherdelight:festive_sweets": {
+			"nutrition": 10,
+			"saturationModifier": 0.705,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aetherdelight:goldenleaf_salad": {
+			"nutrition": 9,
+			"saturationModifier": 0.746,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aetherdelight:oat_cookie": {
+			"nutrition": 4,
+			"saturationModifier": 0.367,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aetherdelight:quail_stew": {
+			"nutrition": 10,
+			"saturationModifier": 0.698,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aetherdelight:raw_aerfillet": {
+			"nutrition": 3,
+			"saturationModifier": 0.278,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aetherdelight:sweet_and_sour_soup": {
+			"nutrition": 15,
+			"saturationModifier": 0.753,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aetherdelight:swet_pudding": {
+			"nutrition": 10,
+			"saturationModifier": 0.707,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aetherdelight:swet_syrup": {
+			"nutrition": 8,
+			"saturationModifier": 0.627,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:alex_meal": {
+			"nutrition": 20,
+			"saturationModifier": 0.75,
+			"healthRegenModifier": 1.5,
+			"extraEffects": []
+		},
+		"alexscaves:biome_treat": {
+			"nutrition": 5,
+			"saturationModifier": 0.75,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:block_of_chiseled_chocolate": {
+			"nutrition": 2,
+			"saturationModifier": 0.433,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:block_of_chocolate": {
+			"nutrition": 2,
+			"saturationModifier": 0.433,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:block_of_chocolate_frosting": {
+			"nutrition": 5,
+			"saturationModifier": 0.67,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:block_of_frosted_chocolate": {
+			"nutrition": 5,
+			"saturationModifier": 0.67,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:block_of_frosting": {
+			"nutrition": 2,
+			"saturationModifier": 0.433,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:block_of_polished_chocolate": {
+			"nutrition": 2,
+			"saturationModifier": 0.442,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:block_of_vanilla_frosting": {
+			"nutrition": 2,
+			"saturationModifier": 0.442,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:candy_cane": {
+			"nutrition": 2,
+			"saturationModifier": 0.442,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:candy_cane_pole": {
+			"nutrition": 2,
+			"saturationModifier": 0.442,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:caramel": {
+			"nutrition": 2,
+			"saturationModifier": 0.442,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:caramel_apple": {
+			"nutrition": 6,
+			"saturationModifier": 0.742,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:chocolate_ice_cream": {
+			"nutrition": 6,
+			"saturationModifier": 0.664,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:cooked_lanternfish": {
+			"nutrition": 5,
+			"saturationModifier": 0.673,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:cooked_mussel": {
+			"nutrition": 6,
+			"saturationModifier": 0.672,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:cooked_radgill": {
+			"nutrition": 6,
+			"saturationModifier": 0.692,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:cooked_trilocaris_tail": {
+			"nutrition": 6,
+			"saturationModifier": 0.7,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:cooked_tripodfish": {
+			"nutrition": 6,
+			"saturationModifier": 0.694,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:darkened_apple": {
+			"nutrition": 6,
+			"saturationModifier": 0.678,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:deep_sea_sushi_roll": {
+			"nutrition": 12,
+			"saturationModifier": 0.703,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:dinosaur_nugget": {
+			"nutrition": 3,
+			"saturationModifier": 0.478,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:frostmint": {
+			"nutrition": 3,
+			"saturationModifier": 0.456,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:gelatin_blue": {
+			"nutrition": 6,
+			"saturationModifier": 0.639,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:gelatin_green": {
+			"nutrition": 6,
+			"saturationModifier": 0.642,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:gelatin_pink": {
+			"nutrition": 6,
+			"saturationModifier": 0.642,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:gelatin_red": {
+			"nutrition": 6,
+			"saturationModifier": 0.644,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:gelatin_yellow": {
+			"nutrition": 6,
+			"saturationModifier": 0.644,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:giant_sweetberry": {
+			"nutrition": 4,
+			"saturationModifier": 0.404,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:gingerbarrel": {
+			"nutrition": 5,
+			"saturationModifier": 0.673,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:gingerbread_crumbs": {
+			"nutrition": 2,
+			"saturationModifier": 0.45,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:green_soylent": {
+			"nutrition": 3,
+			"saturationModifier": 0.483,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:gumball_pile": {
+			"nutrition": 3,
+			"saturationModifier": 0.456,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:gummy_ring_blue": {
+			"nutrition": 3,
+			"saturationModifier": 0.456,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:gummy_ring_green": {
+			"nutrition": 3,
+			"saturationModifier": 0.456,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:gummy_ring_pink": {
+			"nutrition": 3,
+			"saturationModifier": 0.456,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:gummy_ring_red": {
+			"nutrition": 3,
+			"saturationModifier": 0.461,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:gummy_ring_yellow": {
+			"nutrition": 3,
+			"saturationModifier": 0.461,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:hot_chocolate_bottle": {
+			"nutrition": 8,
+			"saturationModifier": 0.702,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:jelly_bean": {
+			"nutrition": 2,
+			"saturationModifier": 0.45,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:lanternfish": {
+			"nutrition": 2,
+			"saturationModifier": 0.45,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:large_peppermint": {
+			"nutrition": 4,
+			"saturationModifier": 0.4,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:licoroot": {
+			"nutrition": 3,
+			"saturationModifier": 0.461,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:licoroot_sprout": {
+			"nutrition": 5,
+			"saturationModifier": 0.677,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:licoroot_vine": {
+			"nutrition": 2,
+			"saturationModifier": 0.45,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:lollipop_bunch": {
+			"nutrition": 2,
+			"saturationModifier": 0.45,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:peppermint_powder": {
+			"nutrition": 2,
+			"saturationModifier": 0.458,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:pine_nuts": {
+			"nutrition": 2,
+			"saturationModifier": 0.458,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:primordial_soup": {
+			"nutrition": 12,
+			"saturationModifier": 0.686,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:purple_soda_bottle": {
+			"nutrition": 2,
+			"saturationModifier": 0.458,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:radgill": {
+			"nutrition": 2,
+			"saturationModifier": 0.458,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:rock_candy_black": {
+			"nutrition": 2,
+			"saturationModifier": 0.458,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:rock_candy_blue": {
+			"nutrition": 2,
+			"saturationModifier": 0.467,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:rock_candy_brown": {
+			"nutrition": 2,
+			"saturationModifier": 0.467,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:rock_candy_cyan": {
+			"nutrition": 2,
+			"saturationModifier": 0.467,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:rock_candy_gray": {
+			"nutrition": 2,
+			"saturationModifier": 0.467,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:rock_candy_green": {
+			"nutrition": 2,
+			"saturationModifier": 0.467,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:rock_candy_light_blue": {
+			"nutrition": 2,
+			"saturationModifier": 0.467,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:rock_candy_light_gray": {
+			"nutrition": 2,
+			"saturationModifier": 0.475,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:rock_candy_lime": {
+			"nutrition": 2,
+			"saturationModifier": 0.475,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:rock_candy_magenta": {
+			"nutrition": 2,
+			"saturationModifier": 0.475,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:rock_candy_orange": {
+			"nutrition": 2,
+			"saturationModifier": 0.475,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:rock_candy_pink": {
+			"nutrition": 2,
+			"saturationModifier": 0.475,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:rock_candy_purple": {
+			"nutrition": 2,
+			"saturationModifier": 0.483,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:rock_candy_red": {
+			"nutrition": 2,
+			"saturationModifier": 0.483,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:rock_candy_white": {
+			"nutrition": 2,
+			"saturationModifier": 0.483,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:rock_candy_yellow": {
+			"nutrition": 2,
+			"saturationModifier": 0.483,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:sea_pig": {
+			"nutrition": 2,
+			"saturationModifier": 0.483,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:seething_stew": {
+			"nutrition": 9,
+			"saturationModifier": 0.698,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:serene_salad": {
+			"nutrition": 9,
+			"saturationModifier": 0.667,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:sharpened_candy_cane": {
+			"nutrition": 2,
+			"saturationModifier": 0.492,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:slam": {
+			"nutrition": 9,
+			"saturationModifier": 0.646,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:small_peppermint": {
+			"nutrition": 3,
+			"saturationModifier": 0.461,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:spelunkie": {
+			"nutrition": 8,
+			"saturationModifier": 0.627,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:sprinkles": {
+			"nutrition": 2,
+			"saturationModifier": 0.492,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:stinky_fish": {
+			"nutrition": 2,
+			"saturationModifier": 0.492,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:stripped_candy_cane_pole": {
+			"nutrition": 2,
+			"saturationModifier": 0.492,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:sugar_glass": {
+			"nutrition": 5,
+			"saturationModifier": 0.677,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:sundae": {
+			"nutrition": 10,
+			"saturationModifier": 0.72,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:sundrop": {
+			"nutrition": 9,
+			"saturationModifier": 0.659,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:sweet_puff": {
+			"nutrition": 2,
+			"saturationModifier": 0.492,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:sweetberry_ice_cream": {
+			"nutrition": 6,
+			"saturationModifier": 0.667,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:sweetish_fish_blue": {
+			"nutrition": 2,
+			"saturationModifier": 0.5,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:sweetish_fish_green": {
+			"nutrition": 2,
+			"saturationModifier": 0.5,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:sweetish_fish_pink": {
+			"nutrition": 2,
+			"saturationModifier": 0.5,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:sweetish_fish_red": {
+			"nutrition": 2,
+			"saturationModifier": 0.5,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:sweetish_fish_yellow": {
+			"nutrition": 2,
+			"saturationModifier": 0.5,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:trilocaris_tail": {
+			"nutrition": 2,
+			"saturationModifier": 0.5,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:tripodfish": {
+			"nutrition": 2,
+			"saturationModifier": 0.508,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:vanilla_ice_cream": {
+			"nutrition": 6,
+			"saturationModifier": 0.667,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:vesper_stew": {
+			"nutrition": 9,
+			"saturationModifier": 0.663,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexscaves:vesper_wing": {
+			"nutrition": 3,
+			"saturationModifier": 0.461,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:acacia_blossom_soup": {
+			"nutrition": 10,
+			"saturationModifier": 0.723,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:bison_burger": {
+			"nutrition": 13,
+			"saturationModifier": 0.732,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:bison_mince": {
+			"nutrition": 4,
+			"saturationModifier": 0.208,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:bison_patty": {
+			"nutrition": 6,
+			"saturationModifier": 0.722,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:bunfungus_sandwich": {
+			"nutrition": 12,
+			"saturationModifier": 0.749,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:cooked_bison": {
+			"nutrition": 7,
+			"saturationModifier": 0.707,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:cooked_bunfungus": {
+			"nutrition": 7,
+			"saturationModifier": 0.686,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:cooked_bunfungus_drumstick": {
+			"nutrition": 6,
+			"saturationModifier": 0.661,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:cooked_catfish_slice": {
+			"nutrition": 6,
+			"saturationModifier": 0.653,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:cooked_centipede_leg": {
+			"nutrition": 7,
+			"saturationModifier": 0.667,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:cooked_kangaroo_shank": {
+			"nutrition": 6,
+			"saturationModifier": 0.681,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:cooked_loose_moose_rib": {
+			"nutrition": 6,
+			"saturationModifier": 0.681,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:gongylidia_bruschetta": {
+			"nutrition": 15,
+			"saturationModifier": 0.784,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:kangaroo_pasta": {
+			"nutrition": 12,
+			"saturationModifier": 0.742,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:kangaroo_shank": {
+			"nutrition": 4,
+			"saturationModifier": 0.208,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:kangaroo_stew": {
+			"nutrition": 12,
+			"saturationModifier": 0.743,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:lobster_pasta": {
+			"nutrition": 12,
+			"saturationModifier": 0.744,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:loose_moose_rib": {
+			"nutrition": 4,
+			"saturationModifier": 0.208,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:maggot_salad": {
+			"nutrition": 12,
+			"saturationModifier": 0.688,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:raw_bison": {
+			"nutrition": 4,
+			"saturationModifier": 0.392,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:raw_bunfungus": {
+			"nutrition": 4,
+			"saturationModifier": 0.388,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:raw_bunfungus_drumstick": {
+			"nutrition": 4,
+			"saturationModifier": 0.208,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsdelight:raw_catfish_slice": {
+			"nutrition": 2,
+			"saturationModifier": 0.417,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:banana": {
+			"nutrition": 4,
+			"saturationModifier": 0.379,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:blobfish": {
+			"nutrition": 4,
+			"saturationModifier": 0.367,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:boiled_emu_egg": {
+			"nutrition": 6,
+			"saturationModifier": 0.683,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:cooked_catfish": {
+			"nutrition": 6,
+			"saturationModifier": 0.703,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:cooked_kangaroo_meat": {
+			"nutrition": 7,
+			"saturationModifier": 0.702,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:cooked_lobster_tail": {
+			"nutrition": 7,
+			"saturationModifier": 0.667,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:cooked_moose_ribs": {
+			"nutrition": 7,
+			"saturationModifier": 0.688,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:cosmic_cod": {
+			"nutrition": 4,
+			"saturationModifier": 0.408,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:fish_oil": {
+			"nutrition": 8,
+			"saturationModifier": 0.629,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:flying_fish": {
+			"nutrition": 4,
+			"saturationModifier": 0.367,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:gongylidia": {
+			"nutrition": 4,
+			"saturationModifier": 0.375,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:kangaroo_burger": {
+			"nutrition": 13,
+			"saturationModifier": 0.728,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:kangaroo_meat": {
+			"nutrition": 4,
+			"saturationModifier": 0.392,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:lobster_tail": {
+			"nutrition": 2,
+			"saturationModifier": 0.508,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:maggot": {
+			"nutrition": 2,
+			"saturationModifier": 0.508,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:moose_ribs": {
+			"nutrition": 4,
+			"saturationModifier": 0.371,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:mosquito_repellent_stew": {
+			"nutrition": 9,
+			"saturationModifier": 0.626,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:rainbow_jelly": {
+			"nutrition": 2,
+			"saturationModifier": 0.508,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:raw_catfish": {
+			"nutrition": 2,
+			"saturationModifier": 0.508,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alexsmobs:sopa_de_macaco": {
+			"nutrition": 9,
+			"saturationModifier": 0.667,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"alshanex_familiars:crystal_berry": {
+			"nutrition": 2,
+			"saturationModifier": 0.517,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aquamirae:cooked_spinefish": {
+			"nutrition": 6,
+			"saturationModifier": 0.761,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aquamirae:esca": {
+			"nutrition": 4,
+			"saturationModifier": 0.408,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aquamirae:fin": {
+			"nutrition": 2,
+			"saturationModifier": 0.517,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aquamirae:poseidons_breakfast": {
+			"nutrition": 20,
+			"saturationModifier": 0.738,
+			"healthRegenModifier": 1.5,
+			"extraEffects": []
+		},
+		"aquamirae:sea_casserole": {
+			"nutrition": 15,
+			"saturationModifier": 0.739,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aquamirae:sea_stew": {
+			"nutrition": 12,
+			"saturationModifier": 0.779,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aquamirae:sharp_bones": {
+			"nutrition": 2,
+			"saturationModifier": 0.517,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aquamirae:spinefish": {
+			"nutrition": 2,
+			"saturationModifier": 0.517,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"aquamirae:sweet_lance": {
+			"nutrition": 2,
+			"saturationModifier": 0.517,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ars_elemental:flashpine_pod": {
+			"nutrition": 4,
+			"saturationModifier": 0.392,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ars_nouveau:bastion_pod": {
+			"nutrition": 4,
+			"saturationModifier": 0.392,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ars_nouveau:bombegranate_pod": {
+			"nutrition": 4,
+			"saturationModifier": 0.396,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ars_nouveau:frostaya_pod": {
+			"nutrition": 4,
+			"saturationModifier": 0.396,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ars_nouveau:mendosteen_pod": {
+			"nutrition": 4,
+			"saturationModifier": 0.396,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ars_nouveau:source_berry_pie": {
+			"nutrition": 10,
+			"saturationModifier": 0.702,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ars_nouveau:source_berry_roll": {
+			"nutrition": 9,
+			"saturationModifier": 0.761,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ars_nouveau:sourceberry_bush": {
+			"nutrition": 3,
+			"saturationModifier": 0.35,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"artifacts:eternal_steak": {
+			"nutrition": 4,
+			"saturationModifier": 0.412,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"artifacts:everlasting_beef": {
+			"nutrition": 3,
+			"saturationModifier": 0.478,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"artifacts:onion_ring": {
+			"nutrition": 3,
+			"saturationModifier": 0.35,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"botania:mana_bottle": {
+			"nutrition": 3,
+			"saturationModifier": 0.35,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"botania:mana_cookie": {
+			"nutrition": 3,
+			"saturationModifier": 0.35,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"bth:fruit_of_grisaia": {
+			"nutrition": 19,
+			"saturationModifier": 0.754,
+			"healthRegenModifier": 1.5,
+			"extraEffects": []
+		},
+		"bth:honey_cake_slice": {
+			"nutrition": 9,
+			"saturationModifier": 0.722,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"bth:lembas_bread": {
+			"nutrition": 4,
+			"saturationModifier": 6.25,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"bth:nanobot_soda_bottle": {
+			"nutrition": 20,
+			"saturationModifier": 2.5,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"bth:pancake": {
+			"nutrition": 9,
+			"saturationModifier": 0.724,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"buzzier_bees:glazed_porkchop": {
+			"nutrition": 10,
+			"saturationModifier": 0.7,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"buzzier_bees:honey_apple": {
+			"nutrition": 4,
+			"saturationModifier": 0.404,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"buzzier_bees:honey_bread": {
+			"nutrition": 9,
+			"saturationModifier": 0.713,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:abc_soup": {
+			"nutrition": 9,
+			"saturationModifier": 0.763,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:abyssal_cave_cone": {
+			"nutrition": 8,
+			"saturationModifier": 0.685,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:adzuki_ice_cream_cone": {
+			"nutrition": 11,
+			"saturationModifier": 0.729,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:adzuki_mint_cream_bun": {
+			"nutrition": 15,
+			"saturationModifier": 0.716,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:apple_ice_cream": {
+			"nutrition": 6,
+			"saturationModifier": 0.747,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:apple_ice_cream_cone": {
+			"nutrition": 9,
+			"saturationModifier": 0.626,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:apple_milkshake": {
+			"nutrition": 8,
+			"saturationModifier": 0.66,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:arbutus_berries": {
+			"nutrition": 4,
+			"saturationModifier": 0.375,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:arbutus_berry_cookie": {
+			"nutrition": 5,
+			"saturationModifier": 0.68,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:ardent_split_popsicle": {
+			"nutrition": 9,
+			"saturationModifier": 0.343,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:ardent_split_popsicle_double": {
+			"nutrition": 9,
+			"saturationModifier": 0.685,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:autumn_tea": {
+			"nutrition": 8,
+			"saturationModifier": 0.631,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:bacon_egg_bagel": {
+			"nutrition": 12,
+			"saturationModifier": 0.728,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:bagel": {
+			"nutrition": 9,
+			"saturationModifier": 0.65,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:bagel_sandwich": {
+			"nutrition": 12,
+			"saturationModifier": 0.714,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:baked_cod_with_mashed_potatoes": {
+			"nutrition": 16,
+			"saturationModifier": 0.764,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:baked_fiddlehead": {
+			"nutrition": 6,
+			"saturationModifier": 0.639,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:banana_ice_cream_cone": {
+			"nutrition": 9,
+			"saturationModifier": 0.628,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:beetroot_mixed_rice": {
+			"nutrition": 16,
+			"saturationModifier": 0.753,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:berry_cheesecake_bar": {
+			"nutrition": 12,
+			"saturationModifier": 0.679,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:berry_cream_cheese_bagel": {
+			"nutrition": 12,
+			"saturationModifier": 0.711,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:berry_duo_cream_bun": {
+			"nutrition": 15,
+			"saturationModifier": 0.72,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:berry_popsicle": {
+			"nutrition": 12,
+			"saturationModifier": 0.34,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:berry_popsicle_double": {
+			"nutrition": 12,
+			"saturationModifier": 0.681,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:berry_syrup_americano": {
+			"nutrition": 14,
+			"saturationModifier": 0.714,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:berry_syrup_bottle": {
+			"nutrition": 6,
+			"saturationModifier": 0.689,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:berry_syrup_shaved_ice": {
+			"nutrition": 12,
+			"saturationModifier": 0.682,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:berry_syrup_shaved_ice_cone": {
+			"nutrition": 14,
+			"saturationModifier": 0.751,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:birch_cookie": {
+			"nutrition": 8,
+			"saturationModifier": 0.633,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:birch_sap_bottle": {
+			"nutrition": 6,
+			"saturationModifier": 0.669,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:black_tea_ice_cream_cone": {
+			"nutrition": 9,
+			"saturationModifier": 0.63,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:bush_bread": {
+			"nutrition": 9,
+			"saturationModifier": 0.652,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:candy_cave_cone": {
+			"nutrition": 8,
+			"saturationModifier": 0.688,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:carrot_ice_cream": {
+			"nutrition": 6,
+			"saturationModifier": 0.747,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:carrot_ice_cream_cone": {
+			"nutrition": 9,
+			"saturationModifier": 0.631,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:carrot_milkshake": {
+			"nutrition": 8,
+			"saturationModifier": 0.662,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:cave_cone": {
+			"nutrition": 8,
+			"saturationModifier": 0.69,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:cha_jau": {
+			"nutrition": 11,
+			"saturationModifier": 0.683,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:chard_rolls": {
+			"nutrition": 9,
+			"saturationModifier": 0.676,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:charmed_infusion": {
+			"nutrition": 8,
+			"saturationModifier": 0.633,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:chocolate_banana_cream_bun": {
+			"nutrition": 15,
+			"saturationModifier": 0.723,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:chocolate_ice_cream_cone": {
+			"nutrition": 9,
+			"saturationModifier": 0.631,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:chocolate_roll": {
+			"nutrition": 10,
+			"saturationModifier": 0.737,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:chocolate_roll_slice": {
+			"nutrition": 10,
+			"saturationModifier": 0.245,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:chorus_fruit_americano": {
+			"nutrition": 14,
+			"saturationModifier": 0.718,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:chorus_fruit_cubecake": {
+			"nutrition": 14,
+			"saturationModifier": 0.735,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:chorus_fruit_popsicle": {
+			"nutrition": 9,
+			"saturationModifier": 0.344,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:chorus_fruit_popsicle_double": {
+			"nutrition": 9,
+			"saturationModifier": 0.687,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:chorus_gulime_small": {
+			"nutrition": 11,
+			"saturationModifier": 0.685,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:classic_fruit_salad": {
+			"nutrition": 9,
+			"saturationModifier": 0.691,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:classic_ice_cream": {
+			"nutrition": 10,
+			"saturationModifier": 0.718,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:classic_ice_cream_sandwich": {
+			"nutrition": 12,
+			"saturationModifier": 0.683,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:coffee_ice_cream_cone": {
+			"nutrition": 9,
+			"saturationModifier": 0.633,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:condensed_milk_bottle": {
+			"nutrition": 6,
+			"saturationModifier": 0.647,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:condensed_milk_bucket": {
+			"nutrition": 8,
+			"saturationModifier": 0.673,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:couscous_with_mutton": {
+			"nutrition": 10,
+			"saturationModifier": 0.727,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:couscous_with_vegetables": {
+			"nutrition": 10,
+			"saturationModifier": 0.728,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:cream": {
+			"nutrition": 3,
+			"saturationModifier": 0.35,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:cream_bucket": {
+			"nutrition": 11,
+			"saturationModifier": 0.686,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:cream_bun": {
+			"nutrition": 15,
+			"saturationModifier": 0.728,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:cut_potatoes": {
+			"nutrition": 3,
+			"saturationModifier": 0.278,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:cut_tubers": {
+			"nutrition": 3,
+			"saturationModifier": 0.278,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:dandelion_coffee": {
+			"nutrition": 8,
+			"saturationModifier": 0.635,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:dripleaf_roll": {
+			"nutrition": 6,
+			"saturationModifier": 0.686,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:ectocaramel": {
+			"nutrition": 8,
+			"saturationModifier": 0.637,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:enchanted_fruit_ice_cream": {
+			"nutrition": 6,
+			"saturationModifier": 0.75,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:enchanted_fruit_ice_cream_cone": {
+			"nutrition": 9,
+			"saturationModifier": 0.635,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:enchanted_fruit_milkshake": {
+			"nutrition": 8,
+			"saturationModifier": 0.662,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:eton_mess": {
+			"nutrition": 15,
+			"saturationModifier": 0.75,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:farina": {
+			"nutrition": 9,
+			"saturationModifier": 0.648,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:fiddlehead": {
+			"nutrition": 3,
+			"saturationModifier": 0.356,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:fish_kebab": {
+			"nutrition": 12,
+			"saturationModifier": 0.719,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:flying_dutchman_burger": {
+			"nutrition": 12,
+			"saturationModifier": 0.721,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:forlorn_cave_cone": {
+			"nutrition": 8,
+			"saturationModifier": 0.69,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:gamblers_popsicle": {
+			"nutrition": 9,
+			"saturationModifier": 0.344,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:gamblers_popsicle_double": {
+			"nutrition": 9,
+			"saturationModifier": 0.689,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:ghostcream": {
+			"nutrition": 15,
+			"saturationModifier": 0.712,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:glazed_fish": {
+			"nutrition": 11,
+			"saturationModifier": 0.733,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:glazed_fish_roll": {
+			"nutrition": 15,
+			"saturationModifier": 0.769,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:glimmering_gulime_small": {
+			"nutrition": 11,
+			"saturationModifier": 0.689,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:glow_berry_cubecake": {
+			"nutrition": 14,
+			"saturationModifier": 0.738,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:glow_berry_ice_cream": {
+			"nutrition": 6,
+			"saturationModifier": 0.75,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:glow_berry_ice_cream_cone": {
+			"nutrition": 9,
+			"saturationModifier": 0.635,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:glow_berry_milkshake": {
+			"nutrition": 9,
+			"saturationModifier": 0.693,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:golden_arbutus_berries": {
+			"nutrition": 6,
+			"saturationModifier": 0.686,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:green_cream_stew": {
+			"nutrition": 15,
+			"saturationModifier": 0.788,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:green_pasta": {
+			"nutrition": 16,
+			"saturationModifier": 0.767,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:green_sauce": {
+			"nutrition": 9,
+			"saturationModifier": 0.654,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:green_tea_ice_cream_cone": {
+			"nutrition": 9,
+			"saturationModifier": 0.637,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:gulime": {
+			"nutrition": 11,
+			"saturationModifier": 0.726,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:gulime_small": {
+			"nutrition": 11,
+			"saturationModifier": 0.182,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:herbal_powder": {
+			"nutrition": 6,
+			"saturationModifier": 0.319,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:howling_cookie": {
+			"nutrition": 14,
+			"saturationModifier": 0.723,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:ice_cream_float": {
+			"nutrition": 11,
+			"saturationModifier": 0.709,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:iced_americano": {
+			"nutrition": 11,
+			"saturationModifier": 0.691,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:ink_roll": {
+			"nutrition": 10,
+			"saturationModifier": 0.738,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:ink_roll_slice": {
+			"nutrition": 10,
+			"saturationModifier": 0.247,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:iron_fiddlehead": {
+			"nutrition": 5,
+			"saturationModifier": 0.68,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:jello_salad": {
+			"nutrition": 9,
+			"saturationModifier": 0.7,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:jelly_roll": {
+			"nutrition": 13,
+			"saturationModifier": 0.756,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:jelly_roll_slice": {
+			"nutrition": 13,
+			"saturationModifier": 0.253,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:llama_marshmallow": {
+			"nutrition": 8,
+			"saturationModifier": 0.654,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:llama_marshmallow_brown": {
+			"nutrition": 8,
+			"saturationModifier": 0.654,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:lush_confiture_bottle": {
+			"nutrition": 9,
+			"saturationModifier": 0.656,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:lush_stew": {
+			"nutrition": 9,
+			"saturationModifier": 0.702,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:magebloom_tart": {
+			"nutrition": 9,
+			"saturationModifier": 0.669,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:magnetic_cave_cone": {
+			"nutrition": 8,
+			"saturationModifier": 0.692,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:mana_salad": {
+			"nutrition": 9,
+			"saturationModifier": 0.704,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:mashed_potato": {
+			"nutrition": 9,
+			"saturationModifier": 0.704,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:mashed_potato_cone": {
+			"nutrition": 14,
+			"saturationModifier": 0.731,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:meadow_bread": {
+			"nutrition": 11,
+			"saturationModifier": 0.735,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:mendosteen_tart": {
+			"nutrition": 4,
+			"saturationModifier": 0.404,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:meringue": {
+			"nutrition": 8,
+			"saturationModifier": 0.637,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:mint_ice_cream_cone": {
+			"nutrition": 9,
+			"saturationModifier": 0.639,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:mocha": {
+			"nutrition": 11,
+			"saturationModifier": 0.692,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:mojang_mess": {
+			"nutrition": 19,
+			"saturationModifier": 0.682,
+			"healthRegenModifier": 1.5,
+			"extraEffects": []
+		},
+		"cosmopolitan:molasses_bottle": {
+			"nutrition": 8,
+			"saturationModifier": 0.696,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:molasses_cookie": {
+			"nutrition": 11,
+			"saturationModifier": 0.694,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:moss_pie": {
+			"nutrition": 8,
+			"saturationModifier": 0.698,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:moss_pie_slice": {
+			"nutrition": 8,
+			"saturationModifier": 0.233,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:neapolitan_ice_cream_bagel": {
+			"nutrition": 15,
+			"saturationModifier": 0.758,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:neapolitan_ice_cream_sandwich": {
+			"nutrition": 15,
+			"saturationModifier": 0.734,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:netheresso": {
+			"nutrition": 8,
+			"saturationModifier": 0.64,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:occult_apple": {
+			"nutrition": 19,
+			"saturationModifier": 0.658,
+			"healthRegenModifier": 1.5,
+			"extraEffects": []
+		},
+		"cosmopolitan:paw_cookie": {
+			"nutrition": 8,
+			"saturationModifier": 0.681,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:penuche": {
+			"nutrition": 11,
+			"saturationModifier": 0.695,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:popwart": {
+			"nutrition": 14,
+			"saturationModifier": 0.76,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:potato_wedges": {
+			"nutrition": 6,
+			"saturationModifier": 0.653,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:primordial_cave_cone": {
+			"nutrition": 8,
+			"saturationModifier": 0.694,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:recovery_lava_cake": {
+			"nutrition": 9,
+			"saturationModifier": 0.757,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:rice_pudding": {
+			"nutrition": 9,
+			"saturationModifier": 0.672,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:roasted_mushroom": {
+			"nutrition": 6,
+			"saturationModifier": 0.647,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:roasted_tuber": {
+			"nutrition": 7,
+			"saturationModifier": 0.66,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:rodgrod": {
+			"nutrition": 12,
+			"saturationModifier": 0.689,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:salted_qingtuan": {
+			"nutrition": 9,
+			"saturationModifier": 0.663,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:shielding_butter_bun": {
+			"nutrition": 9,
+			"saturationModifier": 0.672,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:shoofly_pie": {
+			"nutrition": 12,
+			"saturationModifier": 0.758,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:shoofly_pie_slice": {
+			"nutrition": 12,
+			"saturationModifier": 0.253,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:slime_cone": {
+			"nutrition": 9,
+			"saturationModifier": 0.648,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:snow_cone": {
+			"nutrition": 11,
+			"saturationModifier": 0.721,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:source_berry_ice_cream": {
+			"nutrition": 6,
+			"saturationModifier": 0.753,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:source_berry_ice_cream_cone": {
+			"nutrition": 9,
+			"saturationModifier": 0.639,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:source_berry_milkshake": {
+			"nutrition": 8,
+			"saturationModifier": 0.665,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:spaghettieis": {
+			"nutrition": 16,
+			"saturationModifier": 0.742,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:spring_soda": {
+			"nutrition": 8,
+			"saturationModifier": 0.642,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:steeleaf_nectar": {
+			"nutrition": 6,
+			"saturationModifier": 0.744,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:stobhach_gaelach": {
+			"nutrition": 10,
+			"saturationModifier": 0.725,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:strawberry_gulime_small": {
+			"nutrition": 11,
+			"saturationModifier": 0.697,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:strawberry_ice_cream_cone": {
+			"nutrition": 9,
+			"saturationModifier": 0.641,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:strawberry_tanghulu": {
+			"nutrition": 12,
+			"saturationModifier": 0.69,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:strawberry_vanilla_cream_bun": {
+			"nutrition": 15,
+			"saturationModifier": 0.731,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:sugarcane_juice": {
+			"nutrition": 8,
+			"saturationModifier": 0.679,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:sugarcane_pieces": {
+			"nutrition": 3,
+			"saturationModifier": 0.356,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:summer_cordial": {
+			"nutrition": 8,
+			"saturationModifier": 0.644,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:sweet_qingtuan": {
+			"nutrition": 9,
+			"saturationModifier": 0.665,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:taiga_gulime_small": {
+			"nutrition": 11,
+			"saturationModifier": 0.698,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:tisane": {
+			"nutrition": 8,
+			"saturationModifier": 0.644,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:toffee_apple": {
+			"nutrition": 12,
+			"saturationModifier": 0.692,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:toffee_golden_apple": {
+			"nutrition": 19,
+			"saturationModifier": 0.67,
+			"healthRegenModifier": 1.5,
+			"extraEffects": []
+		},
+		"cosmopolitan:toxic_cave_cone": {
+			"nutrition": 8,
+			"saturationModifier": 0.694,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:tranquil_split_popsicle": {
+			"nutrition": 9,
+			"saturationModifier": 0.344,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:tranquil_split_popsicle_double": {
+			"nutrition": 9,
+			"saturationModifier": 0.691,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:trifle": {
+			"nutrition": 11,
+			"saturationModifier": 0.738,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:tuber": {
+			"nutrition": 3,
+			"saturationModifier": 0.356,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:tuber_chip_bag": {
+			"nutrition": 3,
+			"saturationModifier": 0.467,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:tuber_chips": {
+			"nutrition": 5,
+			"saturationModifier": 0.683,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:tuber_puree": {
+			"nutrition": 9,
+			"saturationModifier": 0.741,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:tuber_puree_cone": {
+			"nutrition": 11,
+			"saturationModifier": 0.723,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:tuber_puree_cone_with_confiture": {
+			"nutrition": 14,
+			"saturationModifier": 0.755,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:tuber_puree_with_confiture": {
+			"nutrition": 12,
+			"saturationModifier": 0.771,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:underground_gulime_small": {
+			"nutrition": 11,
+			"saturationModifier": 0.702,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:vanilla_ice_cream_cone": {
+			"nutrition": 11,
+			"saturationModifier": 0.73,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:wafer": {
+			"nutrition": 8,
+			"saturationModifier": 0.646,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:wafer_cone": {
+			"nutrition": 3,
+			"saturationModifier": 0.356,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:warped_velvet_cubecake": {
+			"nutrition": 14,
+			"saturationModifier": 0.743,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:water_pie": {
+			"nutrition": 9,
+			"saturationModifier": 0.752,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:water_pie_slice": {
+			"nutrition": 9,
+			"saturationModifier": 0.25,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:wattleseeds": {
+			"nutrition": 3,
+			"saturationModifier": 0.356,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:wheatgrass": {
+			"nutrition": 3,
+			"saturationModifier": 0.439,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:wheatgrass_cubecake": {
+			"nutrition": 14,
+			"saturationModifier": 0.746,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:wild_risotto": {
+			"nutrition": 16,
+			"saturationModifier": 0.746,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:wildberry": {
+			"nutrition": 3,
+			"saturationModifier": 0.361,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:wildberry_medley": {
+			"nutrition": 9,
+			"saturationModifier": 0.678,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:winter_glogg": {
+			"nutrition": 8,
+			"saturationModifier": 0.648,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:woodland_sub": {
+			"nutrition": 12,
+			"saturationModifier": 0.75,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:yellow_tea_ice_cream_cone": {
+			"nutrition": 9,
+			"saturationModifier": 0.643,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:yule_log_slice": {
+			"nutrition": 12,
+			"saturationModifier": 0.678,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"cosmopolitan:zebra_cake": {
+			"nutrition": 15,
+			"saturationModifier": 0.742,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"create:bar_of_chocolate": {
+			"nutrition": 6,
+			"saturationModifier": 0.756,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"create:builders_tea": {
+			"nutrition": 5,
+			"saturationModifier": 0.683,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"create:chocolate_glazed_berries": {
+			"nutrition": 7,
+			"saturationModifier": 0.688,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"create:honeyed_apple": {
+			"nutrition": 7,
+			"saturationModifier": 0.698,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"create:sweet_roll": {
+			"nutrition": 9,
+			"saturationModifier": 0.713,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"deep_aether:antidote": {
+			"nutrition": 3,
+			"saturationModifier": 0.361,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"deep_aether:blue_squash_slice": {
+			"nutrition": 3,
+			"saturationModifier": 0.361,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"deep_aether:cooked_aerglow_fish": {
+			"nutrition": 6,
+			"saturationModifier": 0.706,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"deep_aether:cooked_quail": {
+			"nutrition": 7,
+			"saturationModifier": 0.66,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"deep_aether:enchanted_antidote": {
+			"nutrition": 5,
+			"saturationModifier": 0.687,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"deep_aether:goldenleaf_berries": {
+			"nutrition": 3,
+			"saturationModifier": 0.467,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"deep_aether:green_squash_slice": {
+			"nutrition": 3,
+			"saturationModifier": 0.361,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"deep_aether:purple_squash_slice": {
+			"nutrition": 3,
+			"saturationModifier": 0.361,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"deep_aether:raw_aerglow_fish": {
+			"nutrition": 3,
+			"saturationModifier": 0.361,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"deep_aether:raw_quail": {
+			"nutrition": 3,
+			"saturationModifier": 0.367,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"domesticationinnovation:rotten_apple": {
+			"nutrition": 3,
+			"saturationModifier": 0.478,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"domesticationinnovation:sinister_carrot": {
+			"nutrition": 3,
+			"saturationModifier": 0.367,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ecologics:coconut_slice": {
+			"nutrition": 3,
+			"saturationModifier": 0.367,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ecologics:cooked_prickly_pear": {
+			"nutrition": 6,
+			"saturationModifier": 0.672,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ecologics:crab_meat": {
+			"nutrition": 6,
+			"saturationModifier": 0.706,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ecologics:prickly_pear": {
+			"nutrition": 4,
+			"saturationModifier": 0.383,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ecologics:tropical_stew": {
+			"nutrition": 10,
+			"saturationModifier": 0.707,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ecologics:walnut": {
+			"nutrition": 3,
+			"saturationModifier": 0.367,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"eidolon:fungus_sprouts": {
+			"nutrition": 3,
+			"saturationModifier": 0.367,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"eidolon:grape_candy": {
+			"nutrition": 3,
+			"saturationModifier": 0.45,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"eidolon:red_candy": {
+			"nutrition": 3,
+			"saturationModifier": 0.45,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"eidolon:warped_sprouts": {
+			"nutrition": 4,
+			"saturationModifier": 0.396,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"eidolon:withered_heart": {
+			"nutrition": 3,
+			"saturationModifier": 0.45,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"eidolon:zombie_heart": {
+			"nutrition": 3,
+			"saturationModifier": 0.45,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"enderio:enderios": {
+			"nutrition": 15,
+			"saturationModifier": 0.777,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:assorted_salad": {
+			"nutrition": 13,
+			"saturationModifier": 0.753,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:bubble_tea": {
+			"nutrition": 12,
+			"saturationModifier": 0.713,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:chorus_cookie": {
+			"nutrition": 3,
+			"saturationModifier": 0.444,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:chorus_flower_pie": {
+			"nutrition": 9,
+			"saturationModifier": 0.654,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:chorus_flower_tea": {
+			"nutrition": 5,
+			"saturationModifier": 0.687,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:chorus_fruit_grain": {
+			"nutrition": 6,
+			"saturationModifier": 0.169,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:chorus_fruit_milk_tea": {
+			"nutrition": 9,
+			"saturationModifier": 0.698,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:chorus_fruit_pie_slice": {
+			"nutrition": 11,
+			"saturationModifier": 0.711,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:chorus_fruit_popsicle": {
+			"nutrition": 8,
+			"saturationModifier": 0.673,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:chorus_fruit_wine": {
+			"nutrition": 11,
+			"saturationModifier": 0.703,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:chorus_sauce": {
+			"nutrition": 8,
+			"saturationModifier": 0.683,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:chorus_succulent": {
+			"nutrition": 3,
+			"saturationModifier": 0.45,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:dragon_breath_and_chorus_soup": {
+			"nutrition": 16,
+			"saturationModifier": 0.76,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:dragon_breath_soda": {
+			"nutrition": 8,
+			"saturationModifier": 0.648,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:dragon_leg": {
+			"nutrition": 7,
+			"saturationModifier": 0.695,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:dragon_leg_with_sauce": {
+			"nutrition": 19,
+			"saturationModifier": 0.706,
+			"healthRegenModifier": 1.5,
+			"extraEffects": []
+		},
+		"ends_delight:dragon_meat_stew": {
+			"nutrition": 19,
+			"saturationModifier": 0.694,
+			"healthRegenModifier": 1.5,
+			"extraEffects": []
+		},
+		"ends_delight:dried_endermite_meat": {
+			"nutrition": 6,
+			"saturationModifier": 0.708,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:end_barbecue_stick": {
+			"nutrition": 12,
+			"saturationModifier": 0.738,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:end_mixed_salad": {
+			"nutrition": 12,
+			"saturationModifier": 0.733,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:ender_bamboo_rice": {
+			"nutrition": 10,
+			"saturationModifier": 0.735,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:ender_congee": {
+			"nutrition": 12,
+			"saturationModifier": 0.735,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:ender_noodle": {
+			"nutrition": 15,
+			"saturationModifier": 0.761,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:ender_sausage": {
+			"nutrition": 15,
+			"saturationModifier": 0.772,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:enderman_gristle": {
+			"nutrition": 3,
+			"saturationModifier": 0.45,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:enderman_gristle_stew": {
+			"nutrition": 9,
+			"saturationModifier": 0.748,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:fried_dragon_egg": {
+			"nutrition": 10,
+			"saturationModifier": 0.75,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:grilled_shulker": {
+			"nutrition": 15,
+			"saturationModifier": 0.766,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:liquid_dragon_egg": {
+			"nutrition": 7,
+			"saturationModifier": 0.71,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:raw_dragon_meat": {
+			"nutrition": 7,
+			"saturationModifier": 0.695,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:raw_dragon_meat_cuts": {
+			"nutrition": 7,
+			"saturationModifier": 0.231,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:raw_ender_mite_meat": {
+			"nutrition": 4,
+			"saturationModifier": 0.371,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:raw_ender_sausage": {
+			"nutrition": 15,
+			"saturationModifier": 0.747,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:roasted_dragon_meat": {
+			"nutrition": 10,
+			"saturationModifier": 0.735,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:roasted_dragon_meat_cuts": {
+			"nutrition": 10,
+			"saturationModifier": 0.245,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:roasted_dragon_steak": {
+			"nutrition": 20,
+			"saturationModifier": 0.728,
+			"healthRegenModifier": 1.5,
+			"extraEffects": []
+		},
+		"ends_delight:roasted_shulker_meat": {
+			"nutrition": 7,
+			"saturationModifier": 0.657,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:roasted_shulker_meat_slice": {
+			"nutrition": 7,
+			"saturationModifier": 0.219,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:shulker_meat": {
+			"nutrition": 4,
+			"saturationModifier": 0.392,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:shulker_meat_slice": {
+			"nutrition": 4,
+			"saturationModifier": 0.208,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:shulker_omelette": {
+			"nutrition": 12,
+			"saturationModifier": 0.756,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:shulker_omelette_mixture": {
+			"nutrition": 9,
+			"saturationModifier": 0.67,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:shulker_soup": {
+			"nutrition": 9,
+			"saturationModifier": 0.763,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:smoked_dragon_leg": {
+			"nutrition": 10,
+			"saturationModifier": 0.735,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:steamed_dragon_egg": {
+			"nutrition": 19,
+			"saturationModifier": 0.741,
+			"healthRegenModifier": 1.5,
+			"extraEffects": []
+		},
+		"ends_delight:stir_fried_shulker_meat": {
+			"nutrition": 12,
+			"saturationModifier": 0.746,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"ends_delight:stuffed_rice_cake": {
+			"nutrition": 4,
+			"saturationModifier": 0.408,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"enlightened_end:ancient_root": {
+			"nutrition": 4,
+			"saturationModifier": 0.404,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"enlightened_end:azure_berries": {
+			"nutrition": 3,
+			"saturationModifier": 0.372,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"enlightened_end:bubble_jelly_bottle": {
+			"nutrition": 4,
+			"saturationModifier": 0.4,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"enlightened_end:cooked_stalker": {
+			"nutrition": 7,
+			"saturationModifier": 0.705,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"enlightened_end:elevibloom": {
+			"nutrition": 3,
+			"saturationModifier": 0.372,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"enlightened_end:everglint_mirror": {
+			"nutrition": 3,
+			"saturationModifier": 0.372,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"enlightened_end:frost_fruit": {
+			"nutrition": 4,
+			"saturationModifier": 0.383,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"enlightened_end:glow_gourd_slice": {
+			"nutrition": 4,
+			"saturationModifier": 0.383,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"enlightened_end:ooze_bottle": {
+			"nutrition": 3,
+			"saturationModifier": 0.372,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"enlightened_end:raw_stalker": {
+			"nutrition": 4,
+			"saturationModifier": 0.375,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"enlightened_end:squished_bouncer": {
+			"nutrition": 3,
+			"saturationModifier": 0.372,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:apple_cider": {
+			"nutrition": 5,
+			"saturationModifier": 0.69,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:apple_pie_slice": {
+			"nutrition": 11,
+			"saturationModifier": 0.715,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:bacon": {
+			"nutrition": 4,
+			"saturationModifier": 0.208,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:bacon_and_eggs": {
+			"nutrition": 12,
+			"saturationModifier": 0.776,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:bacon_sandwich": {
+			"nutrition": 13,
+			"saturationModifier": 0.722,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:baked_cod_stew": {
+			"nutrition": 10,
+			"saturationModifier": 0.743,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:barbecue_stick": {
+			"nutrition": 10,
+			"saturationModifier": 0.712,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:beef_patty": {
+			"nutrition": 6,
+			"saturationModifier": 0.725,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:beef_stew": {
+			"nutrition": 10,
+			"saturationModifier": 0.74,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:bone_broth": {
+			"nutrition": 7,
+			"saturationModifier": 0.705,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:cabbage": {
+			"nutrition": 3,
+			"saturationModifier": 0.433,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:cabbage_leaf": {
+			"nutrition": 3,
+			"saturationModifier": 0.278,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:cabbage_rolls": {
+			"nutrition": 7,
+			"saturationModifier": 0.657,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:cake_slice": {
+			"nutrition": 9,
+			"saturationModifier": 0.726,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:chicken_cuts": {
+			"nutrition": 3,
+			"saturationModifier": 0.278,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:chicken_sandwich": {
+			"nutrition": 13,
+			"saturationModifier": 0.724,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:chicken_soup": {
+			"nutrition": 10,
+			"saturationModifier": 0.743,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:chocolate_pie_slice": {
+			"nutrition": 11,
+			"saturationModifier": 0.717,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:cod_roll": {
+			"nutrition": 12,
+			"saturationModifier": 0.715,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:cod_slice": {
+			"nutrition": 3,
+			"saturationModifier": 0.278,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:cooked_bacon": {
+			"nutrition": 6,
+			"saturationModifier": 0.728,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:cooked_chicken_cuts": {
+			"nutrition": 7,
+			"saturationModifier": 0.331,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:cooked_cod_slice": {
+			"nutrition": 6,
+			"saturationModifier": 0.358,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:cooked_mutton_chops": {
+			"nutrition": 7,
+			"saturationModifier": 0.336,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:cooked_rice": {
+			"nutrition": 7,
+			"saturationModifier": 0.679,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:cooked_salmon_slice": {
+			"nutrition": 7,
+			"saturationModifier": 0.338,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:dog_food": {
+			"nutrition": 9,
+			"saturationModifier": 0.661,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:dumplings": {
+			"nutrition": 10,
+			"saturationModifier": 0.708,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:egg_sandwich": {
+			"nutrition": 12,
+			"saturationModifier": 0.747,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:fish_stew": {
+			"nutrition": 13,
+			"saturationModifier": 0.758,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:fried_egg": {
+			"nutrition": 6,
+			"saturationModifier": 0.697,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:fried_rice": {
+			"nutrition": 10,
+			"saturationModifier": 0.745,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:fruit_salad": {
+			"nutrition": 9,
+			"saturationModifier": 0.744,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:glow_berry_custard": {
+			"nutrition": 10,
+			"saturationModifier": 0.69,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:grilled_salmon": {
+			"nutrition": 13,
+			"saturationModifier": 0.767,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:ham": {
+			"nutrition": 4,
+			"saturationModifier": 0.408,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:hamburger": {
+			"nutrition": 13,
+			"saturationModifier": 0.751,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:honey_cookie": {
+			"nutrition": 3,
+			"saturationModifier": 0.378,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:honey_glazed_ham": {
+			"nutrition": 16,
+			"saturationModifier": 0.771,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:hot_cocoa": {
+			"nutrition": 8,
+			"saturationModifier": 0.656,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:kelp_roll": {
+			"nutrition": 13,
+			"saturationModifier": 0.755,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:kelp_roll_slice": {
+			"nutrition": 13,
+			"saturationModifier": 0.251,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:melon_juice": {
+			"nutrition": 6,
+			"saturationModifier": 0.628,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:melon_popsicle": {
+			"nutrition": 6,
+			"saturationModifier": 0.65,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:milk_bottle": {
+			"nutrition": 7,
+			"saturationModifier": 0.69,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:minced_beef": {
+			"nutrition": 3,
+			"saturationModifier": 0.278,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:mixed_salad": {
+			"nutrition": 9,
+			"saturationModifier": 0.744,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:mushroom_rice": {
+			"nutrition": 10,
+			"saturationModifier": 0.74,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:mutton_chops": {
+			"nutrition": 3,
+			"saturationModifier": 0.278,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:mutton_wrap": {
+			"nutrition": 13,
+			"saturationModifier": 0.726,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:nether_salad": {
+			"nutrition": 9,
+			"saturationModifier": 0.696,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:noodle_soup": {
+			"nutrition": 13,
+			"saturationModifier": 0.768,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:onion": {
+			"nutrition": 3,
+			"saturationModifier": 0.439,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:pasta_with_meatballs": {
+			"nutrition": 13,
+			"saturationModifier": 0.759,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:pasta_with_mutton_chop": {
+			"nutrition": 13,
+			"saturationModifier": 0.76,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:pie_crust": {
+			"nutrition": 5,
+			"saturationModifier": 0.693,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:pumpkin_slice": {
+			"nutrition": 3,
+			"saturationModifier": 0.483,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:pumpkin_soup": {
+			"nutrition": 10,
+			"saturationModifier": 0.747,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:ratatouille": {
+			"nutrition": 10,
+			"saturationModifier": 0.723,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:raw_pasta": {
+			"nutrition": 3,
+			"saturationModifier": 0.378,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:roast_chicken": {
+			"nutrition": 16,
+			"saturationModifier": 0.774,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:roasted_mutton_chops": {
+			"nutrition": 13,
+			"saturationModifier": 0.769,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:salmon_roll": {
+			"nutrition": 12,
+			"saturationModifier": 0.717,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:salmon_slice": {
+			"nutrition": 3,
+			"saturationModifier": 0.278,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:shepherds_pie": {
+			"nutrition": 16,
+			"saturationModifier": 0.778,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:smoked_ham": {
+			"nutrition": 7,
+			"saturationModifier": 0.71,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:squid_ink_pasta": {
+			"nutrition": 10,
+			"saturationModifier": 0.748,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:steak_and_potatoes": {
+			"nutrition": 13,
+			"saturationModifier": 0.762,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:stuffed_potato": {
+			"nutrition": 12,
+			"saturationModifier": 0.778,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:stuffed_pumpkin": {
+			"nutrition": 16,
+			"saturationModifier": 0.781,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:sweet_berry_cheesecake_slice": {
+			"nutrition": 11,
+			"saturationModifier": 0.718,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:sweet_berry_cookie": {
+			"nutrition": 3,
+			"saturationModifier": 0.378,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:tomato": {
+			"nutrition": 3,
+			"saturationModifier": 0.378,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:tomato_sauce": {
+			"nutrition": 6,
+			"saturationModifier": 0.697,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:vegetable_noodles": {
+			"nutrition": 10,
+			"saturationModifier": 0.748,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:vegetable_soup": {
+			"nutrition": 10,
+			"saturationModifier": 0.742,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersdelight:wheat_dough": {
+			"nutrition": 3,
+			"saturationModifier": 0.378,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:black_cod": {
+			"nutrition": 13,
+			"saturationModifier": 0.727,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:black_tea": {
+			"nutrition": 5,
+			"saturationModifier": 0.693,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:blazing_chili": {
+			"nutrition": 10,
+			"saturationModifier": 0.72,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:coffee": {
+			"nutrition": 5,
+			"saturationModifier": 0.697,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:coffee_berries": {
+			"nutrition": 3,
+			"saturationModifier": 0.439,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:coffee_cake_slice": {
+			"nutrition": 9,
+			"saturationModifier": 0.726,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:dandelion_tea": {
+			"nutrition": 5,
+			"saturationModifier": 0.697,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:gamblers_tea": {
+			"nutrition": 6,
+			"saturationModifier": 0.631,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:green_tea": {
+			"nutrition": 5,
+			"saturationModifier": 0.7,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:green_tea_cookie": {
+			"nutrition": 5,
+			"saturationModifier": 0.7,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:long_apple_cider": {
+			"nutrition": 5,
+			"saturationModifier": 0.703,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:long_black_tea": {
+			"nutrition": 5,
+			"saturationModifier": 0.703,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:long_coffee": {
+			"nutrition": 5,
+			"saturationModifier": 0.707,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:long_dandelion_tea": {
+			"nutrition": 5,
+			"saturationModifier": 0.707,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:long_gamblers_tea": {
+			"nutrition": 6,
+			"saturationModifier": 0.631,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:long_green_tea": {
+			"nutrition": 5,
+			"saturationModifier": 0.71,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:long_purulent_tea": {
+			"nutrition": 5,
+			"saturationModifier": 0.71,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:long_rose_hip_tea": {
+			"nutrition": 5,
+			"saturationModifier": 0.713,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:long_yellow_tea": {
+			"nutrition": 5,
+			"saturationModifier": 0.717,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:nether_wart_sourdough": {
+			"nutrition": 6,
+			"saturationModifier": 0.692,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:purulent_tea": {
+			"nutrition": 5,
+			"saturationModifier": 0.717,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:rose_hip_pie_slice": {
+			"nutrition": 11,
+			"saturationModifier": 0.72,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:rose_hip_tea": {
+			"nutrition": 5,
+			"saturationModifier": 0.72,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:strong_apple_cider": {
+			"nutrition": 5,
+			"saturationModifier": 0.72,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:strong_black_tea": {
+			"nutrition": 5,
+			"saturationModifier": 0.723,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:strong_coffee": {
+			"nutrition": 5,
+			"saturationModifier": 0.723,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:strong_gamblers_tea": {
+			"nutrition": 6,
+			"saturationModifier": 0.633,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:strong_green_tea": {
+			"nutrition": 5,
+			"saturationModifier": 0.727,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:strong_hot_cocoa": {
+			"nutrition": 6,
+			"saturationModifier": 0.633,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:strong_melon_juice": {
+			"nutrition": 6,
+			"saturationModifier": 0.636,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:strong_purulent_tea": {
+			"nutrition": 5,
+			"saturationModifier": 0.727,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:strong_rose_hip_tea": {
+			"nutrition": 5,
+			"saturationModifier": 0.73,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:strong_yellow_tea": {
+			"nutrition": 5,
+			"saturationModifier": 0.73,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:tea_curry": {
+			"nutrition": 10,
+			"saturationModifier": 0.727,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"farmersrespite:yellow_tea": {
+			"nutrition": 5,
+			"saturationModifier": 0.733,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"forbidden_arcanus:aureal_bottle": {
+			"nutrition": 6,
+			"saturationModifier": 0.625,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"forbidden_arcanus:bat_soup": {
+			"nutrition": 9,
+			"saturationModifier": 0.75,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"forbidden_arcanus:bat_wing": {
+			"nutrition": 3,
+			"saturationModifier": 0.467,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"forbidden_arcanus:cooked_tentacle": {
+			"nutrition": 6,
+			"saturationModifier": 0.708,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"forbidden_arcanus:edelwood_bat_soup_bucket": {
+			"nutrition": 12,
+			"saturationModifier": 0.708,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"forbidden_arcanus:edelwood_beetroot_soup_bucket": {
+			"nutrition": 12,
+			"saturationModifier": 0.693,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"forbidden_arcanus:edelwood_mushroom_stew_bucket": {
+			"nutrition": 9,
+			"saturationModifier": 0.706,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"forbidden_arcanus:strange_root": {
+			"nutrition": 4,
+			"saturationModifier": 0.371,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"forbidden_arcanus:tentacle": {
+			"nutrition": 3,
+			"saturationModifier": 0.378,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"galosphere:golden_lichen_cordyceps": {
+			"nutrition": 5,
+			"saturationModifier": 0.733,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"galosphere:lichen_cordyceps": {
+			"nutrition": 3,
+			"saturationModifier": 0.383,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"galosphere:preserved_flesh": {
+			"nutrition": 4,
+			"saturationModifier": 0.379,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"galosphere:salted_jerky": {
+			"nutrition": 6,
+			"saturationModifier": 0.744,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"hauntedharvest:candy_corn": {
+			"nutrition": 5,
+			"saturationModifier": 0.737,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"hauntedharvest:corn_on_the_cob": {
+			"nutrition": 6,
+			"saturationModifier": 0.683,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"hauntedharvest:cornbread": {
+			"nutrition": 4,
+			"saturationModifier": 0.396,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"hauntedharvest:grim_apple": {
+			"nutrition": 9,
+			"saturationModifier": 0.644,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"hauntedharvest:popcorn": {
+			"nutrition": 5,
+			"saturationModifier": 0.74,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"hauntedharvest:rotten_apple": {
+			"nutrition": 3,
+			"saturationModifier": 0.383,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"hauntedharvest:succotash": {
+			"nutrition": 12,
+			"saturationModifier": 0.781,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"incubation:fried_egg": {
+			"nutrition": 4,
+			"saturationModifier": 0.371,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"incubation:scrambled_eggs": {
+			"nutrition": 9,
+			"saturationModifier": 0.707,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"integrateddynamics:menril_berries": {
+			"nutrition": 4,
+			"saturationModifier": 0.383,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"lightmanscurrency:coin_chocolate_copper": {
+			"nutrition": 3,
+			"saturationModifier": 0.383,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"lightmanscurrency:coin_chocolate_diamond": {
+			"nutrition": 3,
+			"saturationModifier": 0.383,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"lightmanscurrency:coin_chocolate_emerald": {
+			"nutrition": 3,
+			"saturationModifier": 0.383,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"lightmanscurrency:coin_chocolate_gold": {
+			"nutrition": 3,
+			"saturationModifier": 0.383,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"lightmanscurrency:coin_chocolate_iron": {
+			"nutrition": 3,
+			"saturationModifier": 0.389,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"lightmanscurrency:coin_chocolate_netherite": {
+			"nutrition": 3,
+			"saturationModifier": 0.389,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:apple_pie": {
+			"nutrition": 9,
+			"saturationModifier": 0.737,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:baked_salmon": {
+			"nutrition": 10,
+			"saturationModifier": 0.693,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:bell_pepper": {
+			"nutrition": 3,
+			"saturationModifier": 0.389,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:borscht": {
+			"nutrition": 10,
+			"saturationModifier": 0.695,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:butternut_squash": {
+			"nutrition": 3,
+			"saturationModifier": 0.389,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:cabbage": {
+			"nutrition": 3,
+			"saturationModifier": 0.389,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:cabochis": {
+			"nutrition": 12,
+			"saturationModifier": 0.753,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:cheddar_cheese": {
+			"nutrition": 6,
+			"saturationModifier": 0.731,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:cheese_pizza": {
+			"nutrition": 13,
+			"saturationModifier": 0.735,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:cheese_ravioli": {
+			"nutrition": 12,
+			"saturationModifier": 0.7,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:chicken_broth": {
+			"nutrition": 9,
+			"saturationModifier": 0.68,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:chickpea": {
+			"nutrition": 3,
+			"saturationModifier": 0.394,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:chorus_bread": {
+			"nutrition": 6,
+			"saturationModifier": 0.728,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:congee": {
+			"nutrition": 12,
+			"saturationModifier": 0.722,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:cooked_rice": {
+			"nutrition": 6,
+			"saturationModifier": 0.731,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:corn": {
+			"nutrition": 3,
+			"saturationModifier": 0.394,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:corn_chowder": {
+			"nutrition": 9,
+			"saturationModifier": 0.731,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:durum": {
+			"nutrition": 3,
+			"saturationModifier": 0.394,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:eggdrop_soup": {
+			"nutrition": 10,
+			"saturationModifier": 0.73,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:eggplant": {
+			"nutrition": 3,
+			"saturationModifier": 0.394,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:eggplant_dolma": {
+			"nutrition": 12,
+			"saturationModifier": 0.76,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:feta_cheese": {
+			"nutrition": 6,
+			"saturationModifier": 0.733,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:fish_dinner": {
+			"nutrition": 12,
+			"saturationModifier": 0.761,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:fish_n_chips": {
+			"nutrition": 10,
+			"saturationModifier": 0.732,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:flatbread": {
+			"nutrition": 6,
+			"saturationModifier": 0.736,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:fried_rice": {
+			"nutrition": 13,
+			"saturationModifier": 0.736,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:garlic": {
+			"nutrition": 3,
+			"saturationModifier": 0.394,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:golden_bread": {
+			"nutrition": 6,
+			"saturationModifier": 0.711,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:hand_pie": {
+			"nutrition": 13,
+			"saturationModifier": 0.737,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:kebab": {
+			"nutrition": 9,
+			"saturationModifier": 0.754,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:kimchi": {
+			"nutrition": 10,
+			"saturationModifier": 0.712,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:lamb_stew": {
+			"nutrition": 13,
+			"saturationModifier": 0.738,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:lembas_scone": {
+			"nutrition": 9,
+			"saturationModifier": 0.754,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:manchet_bread": {
+			"nutrition": 6,
+			"saturationModifier": 0.736,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:meat_ravioli": {
+			"nutrition": 7,
+			"saturationModifier": 0.676,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:milky_bread": {
+			"nutrition": 6,
+			"saturationModifier": 0.711,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:mint": {
+			"nutrition": 3,
+			"saturationModifier": 0.4,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:mint_jelly": {
+			"nutrition": 9,
+			"saturationModifier": 0.733,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:mint_tea": {
+			"nutrition": 12,
+			"saturationModifier": 0.701,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:mintchoco_cheesecake": {
+			"nutrition": 13,
+			"saturationModifier": 0.74,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:muffin": {
+			"nutrition": 7,
+			"saturationModifier": 0.693,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:mushroom_pizza": {
+			"nutrition": 12,
+			"saturationModifier": 0.764,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:mutton_dinner": {
+			"nutrition": 9,
+			"saturationModifier": 0.756,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:nether_pepper": {
+			"nutrition": 3,
+			"saturationModifier": 0.4,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:onion": {
+			"nutrition": 3,
+			"saturationModifier": 0.4,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:pasta_plain": {
+			"nutrition": 10,
+			"saturationModifier": 0.713,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:pasta_tomato": {
+			"nutrition": 10,
+			"saturationModifier": 0.715,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:pea_soup": {
+			"nutrition": 9,
+			"saturationModifier": 0.735,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:peas": {
+			"nutrition": 3,
+			"saturationModifier": 0.4,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:pepper_hummus": {
+			"nutrition": 10,
+			"saturationModifier": 0.695,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:pierogi": {
+			"nutrition": 12,
+			"saturationModifier": 0.754,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:pita_hummus": {
+			"nutrition": 12,
+			"saturationModifier": 0.765,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:plain_cheesecake": {
+			"nutrition": 10,
+			"saturationModifier": 0.715,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:polenta": {
+			"nutrition": 9,
+			"saturationModifier": 0.681,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:potato_soup": {
+			"nutrition": 9,
+			"saturationModifier": 0.681,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:pottage": {
+			"nutrition": 10,
+			"saturationModifier": 0.697,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:ramen": {
+			"nutrition": 13,
+			"saturationModifier": 0.741,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:rice": {
+			"nutrition": 3,
+			"saturationModifier": 0.4,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:rice_ball": {
+			"nutrition": 12,
+			"saturationModifier": 0.724,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:schnitzel": {
+			"nutrition": 13,
+			"saturationModifier": 0.742,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:soybean": {
+			"nutrition": 3,
+			"saturationModifier": 0.406,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:spicy_eggplant": {
+			"nutrition": 12,
+			"saturationModifier": 0.767,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:spicy_grilled_chicken": {
+			"nutrition": 9,
+			"saturationModifier": 0.735,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:squash_soup": {
+			"nutrition": 9,
+			"saturationModifier": 0.683,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:steak_dinner": {
+			"nutrition": 12,
+			"saturationModifier": 0.768,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:stew_trencher": {
+			"nutrition": 13,
+			"saturationModifier": 0.745,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:stuffed_pepper": {
+			"nutrition": 13,
+			"saturationModifier": 0.746,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:stuffed_pita": {
+			"nutrition": 13,
+			"saturationModifier": 0.747,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:sugary_bread": {
+			"nutrition": 7,
+			"saturationModifier": 0.669,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:sushi_roll": {
+			"nutrition": 13,
+			"saturationModifier": 0.749,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:tacos": {
+			"nutrition": 13,
+			"saturationModifier": 0.75,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:tofu": {
+			"nutrition": 6,
+			"saturationModifier": 0.739,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:tomato": {
+			"nutrition": 3,
+			"saturationModifier": 0.406,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:tortillas": {
+			"nutrition": 6,
+			"saturationModifier": 0.739,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:veggie_quiche": {
+			"nutrition": 9,
+			"saturationModifier": 0.739,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:veggie_ravioli": {
+			"nutrition": 9,
+			"saturationModifier": 0.685,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:veggie_soup": {
+			"nutrition": 10,
+			"saturationModifier": 0.717,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:yogurt": {
+			"nutrition": 6,
+			"saturationModifier": 0.742,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecolonies:yogurt_with_berries": {
+			"nutrition": 12,
+			"saturationModifier": 0.725,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:apple": {
+			"nutrition": 4,
+			"saturationModifier": 0.383,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:baked_potato": {
+			"nutrition": 6,
+			"saturationModifier": 0.714,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:beef": {
+			"nutrition": 3,
+			"saturationModifier": 0.478,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:beetroot": {
+			"nutrition": 3,
+			"saturationModifier": 0.406,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:beetroot_soup": {
+			"nutrition": 9,
+			"saturationModifier": 0.707,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:bread": {
+			"nutrition": 6,
+			"saturationModifier": 0.717,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:cake": {
+			"nutrition": 9,
+			"saturationModifier": 0.728,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:carrot": {
+			"nutrition": 4,
+			"saturationModifier": 0.371,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:chicken": {
+			"nutrition": 3,
+			"saturationModifier": 0.406,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:chorus_fruit": {
+			"nutrition": 6,
+			"saturationModifier": 0.675,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:cod": {
+			"nutrition": 3,
+			"saturationModifier": 0.406,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:cooked_beef": {
+			"nutrition": 7,
+			"saturationModifier": 0.7,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:cooked_chicken": {
+			"nutrition": 7,
+			"saturationModifier": 0.662,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:cooked_cod": {
+			"nutrition": 6,
+			"saturationModifier": 0.717,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:cooked_mutton": {
+			"nutrition": 7,
+			"saturationModifier": 0.671,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:cooked_porkchop": {
+			"nutrition": 7,
+			"saturationModifier": 0.355,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:cooked_rabbit": {
+			"nutrition": 6,
+			"saturationModifier": 0.719,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:cooked_salmon": {
+			"nutrition": 7,
+			"saturationModifier": 0.674,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:cookie": {
+			"nutrition": 5,
+			"saturationModifier": 0.74,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:dried_kelp": {
+			"nutrition": 5,
+			"saturationModifier": 0.743,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:enchanted_golden_apple": {
+			"nutrition": 19,
+			"saturationModifier": 0.718,
+			"healthRegenModifier": 1.5,
+			"extraEffects": []
+		},
+		"minecraft:glow_berries": {
+			"nutrition": 3,
+			"saturationModifier": 0.406,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:golden_apple": {
+			"nutrition": 19,
+			"saturationModifier": 0.73,
+			"healthRegenModifier": 1.5,
+			"extraEffects": []
+		},
+		"minecraft:golden_carrot": {
+			"nutrition": 9,
+			"saturationModifier": 0.73,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:honey_bottle": {
+			"nutrition": 6,
+			"saturationModifier": 0.628,
 			"healthRegenModifier": 1.0,
 			"extraEffects": []
 		},
@@ -48,195 +4464,45 @@
 			"healthRegenModifier": 1.0,
 			"extraEffects": []
 		},
+		"minecraft:melon_slice": {
+			"nutrition": 3,
+			"saturationModifier": 0.411,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
 		"minecraft:milk_bucket": {
 			"nutrition": 6,
 			"saturationModifier": 1.0,
 			"healthRegenModifier": 1.0,
 			"extraEffects": []
 		},
-		"bth:fruit_of_grisaia": {
-			"nutrition": 16,
-			"saturationModifier": 0.800000011920929,
-			"healthRegenModifier": 1.5,
-			"extraEffects": []
-		},
-		"bth:pancake": {
-			"nutrition": 6,
-			"saturationModifier": 1.0,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:bread": {
-			"nutrition": 5,
-			"saturationModifier": 0.6000000238418579,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:rotten_flesh": {
-			"nutrition": 4,
-			"saturationModifier": 0.10000000149011612,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:beetroot": {
-			"nutrition": 1,
-			"saturationModifier": 0.6000000238418579,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:carrot": {
-			"nutrition": 3,
-			"saturationModifier": 0.6000000238418579,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:pumpkin_pie": {
-			"nutrition": 8,
-			"saturationModifier": 0.30000001192092896,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:cake": {
-			"nutrition": 6,
-			"saturationModifier": 1.0,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"abnormals_delight:banana_cake_slice": {
-			"nutrition": 6,
-			"saturationModifier": 1.0,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:apple": {
-			"nutrition": 4,
-			"saturationModifier": 0.30000001192092896,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:beetroot_soup": {
-			"nutrition": 6,
-			"saturationModifier": 0.6000000238418579,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:beef": {
-			"nutrition": 3,
-			"saturationModifier": 0.30000001192092896,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"farmersdelight:cake_slice": {
-			"nutrition": 6,
-			"saturationModifier": 1.0,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:cooked_cod": {
-			"nutrition": 5,
-			"saturationModifier": 0.6000000238418579,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:glow_berries": {
-			"nutrition": 2,
-			"saturationModifier": 0.10000000149011612,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:suspicious_stew": {
-			"nutrition": 6,
-			"saturationModifier": 0.6000000238418579,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:cooked_beef": {
-			"nutrition": 8,
-			"saturationModifier": 0.800000011920929,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"abnormals_delight:strawberry_cake_slice": {
-			"nutrition": 6,
-			"saturationModifier": 1.0,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
 		"minecraft:mushroom_stew": {
-			"nutrition": 6,
-			"saturationModifier": 0.6000000238418579,
+			"nutrition": 7,
+			"saturationModifier": 0.662,
 			"healthRegenModifier": 1.0,
 			"extraEffects": []
 		},
-		"rats:confit_byaldi": {
-			"nutrition": 20,
-			"saturationModifier": 0.40000003576278687,
+		"minecraft:mutton": {
+			"nutrition": 3,
+			"saturationModifier": 0.411,
 			"healthRegenModifier": 1.0,
 			"extraEffects": []
 		},
-		"minecraft:cooked_chicken": {
-			"nutrition": 6,
-			"saturationModifier": 0.6000000238418579,
+		"minecraft:poisonous_potato": {
+			"nutrition": 3,
+			"saturationModifier": 0.411,
 			"healthRegenModifier": 1.0,
 			"extraEffects": []
 		},
-		"minecraft:cod": {
-			"nutrition": 2,
-			"saturationModifier": 0.10000000149011612,
+		"minecraft:porkchop": {
+			"nutrition": 4,
+			"saturationModifier": 0.208,
 			"healthRegenModifier": 1.0,
 			"extraEffects": []
 		},
 		"minecraft:potato": {
-			"nutrition": 1,
-			"saturationModifier": 0.30000001192092896,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:enchanted_golden_apple": {
-			"nutrition": 10,
-			"saturationModifier": 1.2000000476837158,
-			"healthRegenModifier": 1.5,
-			"extraEffects": []
-		},
-		"abnormals_delight:adzuki_cake_slice": {
-			"nutrition": 6,
-			"saturationModifier": 1.0,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:melon_slice": {
-			"nutrition": 2,
-			"saturationModifier": 0.30000001192092896,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:golden_carrot": {
-			"nutrition": 6,
-			"saturationModifier": 1.2000000476837158,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:splash_potion": {
-			"nutrition": 4,
-			"saturationModifier": 0.75,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"rats:potato_knishes": {
-			"nutrition": 20,
-			"saturationModifier": 0.40000003576278687,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"abnormals_delight:mint_cake_slice": {
-			"nutrition": 6,
-			"saturationModifier": 1.0,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:honey_bottle": {
-			"nutrition": 2,
-			"saturationModifier": 0.5,
+			"nutrition": 3,
+			"saturationModifier": 0.411,
 			"healthRegenModifier": 1.0,
 			"extraEffects": []
 		},
@@ -246,129 +4512,999 @@
 			"healthRegenModifier": 1.0,
 			"extraEffects": []
 		},
-		"minecraft:mutton": {
-			"nutrition": 2,
-			"saturationModifier": 0.30000001192092896,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:poisonous_potato": {
-			"nutrition": 2,
-			"saturationModifier": 0.30000001192092896,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:sweet_berries": {
-			"nutrition": 2,
-			"saturationModifier": 0.10000000149011612,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
 		"minecraft:pufferfish": {
-			"nutrition": 1,
-			"saturationModifier": 0.10000000149011612,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:porkchop": {
 			"nutrition": 3,
-			"saturationModifier": 0.30000001192092896,
+			"saturationModifier": 0.411,
 			"healthRegenModifier": 1.0,
 			"extraEffects": []
 		},
-		"minecraft:dried_kelp": {
-			"nutrition": 1,
-			"saturationModifier": 0.30000001192092896,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:rabbit_stew": {
-			"nutrition": 10,
-			"saturationModifier": 0.6000000238418579,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:salmon": {
-			"nutrition": 2,
-			"saturationModifier": 0.10000000149011612,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:cooked_rabbit": {
-			"nutrition": 5,
-			"saturationModifier": 0.6000000238418579,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"abnormals_delight:vanilla_cake_slice": {
-			"nutrition": 6,
-			"saturationModifier": 1.0,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"farmersrespite:coffee_cake_slice": {
-			"nutrition": 6,
-			"saturationModifier": 1.0,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:spider_eye": {
-			"nutrition": 2,
-			"saturationModifier": 0.800000011920929,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:tropical_fish": {
-			"nutrition": 1,
-			"saturationModifier": 0.10000000149011612,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:golden_apple": {
-			"nutrition": 10,
-			"saturationModifier": 1.2000000476837158,
-			"healthRegenModifier": 1.5,
-			"extraEffects": []
-		},
-		"minecraft:cooked_mutton": {
-			"nutrition": 6,
-			"saturationModifier": 0.800000011920929,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:chicken": {
-			"nutrition": 2,
-			"saturationModifier": 0.30000001192092896,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:baked_potato": {
-			"nutrition": 5,
-			"saturationModifier": 0.6000000238418579,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:chorus_fruit": {
-			"nutrition": 4,
-			"saturationModifier": 0.30000001192092896,
-			"healthRegenModifier": 1.0,
-			"extraEffects": []
-		},
-		"minecraft:cookie": {
-			"nutrition": 2,
-			"saturationModifier": 0.10000000149011612,
+		"minecraft:pumpkin_pie": {
+			"nutrition": 7,
+			"saturationModifier": 0.693,
 			"healthRegenModifier": 1.0,
 			"extraEffects": []
 		},
 		"minecraft:rabbit": {
 			"nutrition": 3,
-			"saturationModifier": 0.30000001192092896,
+			"saturationModifier": 0.478,
 			"healthRegenModifier": 1.0,
 			"extraEffects": []
 		},
-		"minecraft:cooked_salmon": {
+		"minecraft:rabbit_stew": {
+			"nutrition": 12,
+			"saturationModifier": 0.736,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:rotten_flesh": {
+			"nutrition": 4,
+			"saturationModifier": 0.379,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:salmon": {
+			"nutrition": 3,
+			"saturationModifier": 0.417,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:spider_eye": {
+			"nutrition": 8,
+			"saturationModifier": 0.658,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:splash_potion": {
+			"nutrition": 4,
+			"saturationModifier": 0.75,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:suspicious_stew": {
 			"nutrition": 6,
-			"saturationModifier": 0.800000011920929,
+			"saturationModifier": 0.6000000238418579,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:sweet_berries": {
+			"nutrition": 3,
+			"saturationModifier": 0.417,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"minecraft:tropical_fish": {
+			"nutrition": 3,
+			"saturationModifier": 0.417,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:arthropod": {
+			"nutrition": 3,
+			"saturationModifier": 0.467,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:baked_cave_carrot": {
+			"nutrition": 6,
+			"saturationModifier": 0.7,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:baked_squid": {
+			"nutrition": 6,
+			"saturationModifier": 0.764,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:baked_tentacles": {
+			"nutrition": 6,
+			"saturationModifier": 0.256,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:bat_cookie": {
+			"nutrition": 3,
+			"saturationModifier": 0.417,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:bat_rolls": {
+			"nutrition": 7,
+			"saturationModifier": 0.679,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:bat_soup": {
+			"nutrition": 7,
+			"saturationModifier": 0.681,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:bat_wing": {
+			"nutrition": 3,
+			"saturationModifier": 0.417,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:bone_broth_cup": {
+			"nutrition": 4,
+			"saturationModifier": 0.388,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:bowl_of_stuffed_squid": {
+			"nutrition": 15,
+			"saturationModifier": 0.78,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:cave_carrot": {
+			"nutrition": 3,
+			"saturationModifier": 0.467,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:cave_soup": {
+			"nutrition": 10,
+			"saturationModifier": 0.703,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:cooked_arthropod": {
+			"nutrition": 6,
+			"saturationModifier": 0.689,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:copper_carrot": {
+			"nutrition": 8,
+			"saturationModifier": 0.679,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:glow_ink_pasta": {
+			"nutrition": 10,
+			"saturationModifier": 0.733,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:glow_squid": {
+			"nutrition": 3,
+			"saturationModifier": 0.472,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:improvised_barbecue_stick": {
+			"nutrition": 12,
+			"saturationModifier": 0.71,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:insect_sandwich": {
+			"nutrition": 12,
+			"saturationModifier": 0.732,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:insect_stew": {
+			"nutrition": 7,
+			"saturationModifier": 0.695,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:insect_wrap": {
+			"nutrition": 12,
+			"saturationModifier": 0.772,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:milk_cup": {
+			"nutrition": 7,
+			"saturationModifier": 0.674,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:moss": {
+			"nutrition": 3,
+			"saturationModifier": 0.422,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:pasta_with_veggieballs": {
+			"nutrition": 13,
+			"saturationModifier": 0.729,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:seasoned_arthropods": {
+			"nutrition": 16,
+			"saturationModifier": 0.749,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:silverfish_eggs": {
+			"nutrition": 3,
+			"saturationModifier": 0.422,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:smoked_bat_wing": {
+			"nutrition": 6,
+			"saturationModifier": 0.65,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:squid": {
+			"nutrition": 3,
+			"saturationModifier": 0.472,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:squid_sandwich": {
+			"nutrition": 10,
+			"saturationModifier": 0.703,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:takoyaki": {
+			"nutrition": 10,
+			"saturationModifier": 0.722,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:tentacles": {
+			"nutrition": 3,
+			"saturationModifier": 0.278,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:vegan_hamburger": {
+			"nutrition": 12,
+			"saturationModifier": 0.757,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:vegan_patty": {
+			"nutrition": 6,
+			"saturationModifier": 0.35,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:vegan_steak_and_potatoes": {
+			"nutrition": 12,
+			"saturationModifier": 0.775,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:vegan_wrap": {
+			"nutrition": 12,
+			"saturationModifier": 0.739,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"miners_delight:weird_caviar": {
+			"nutrition": 9,
+			"saturationModifier": 0.657,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:adzuki_bun": {
+			"nutrition": 11,
+			"saturationModifier": 0.732,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:adzuki_curry": {
+			"nutrition": 9,
+			"saturationModifier": 0.731,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:adzuki_ice_cream": {
+			"nutrition": 9,
+			"saturationModifier": 0.694,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:adzuki_milkshake": {
+			"nutrition": 11,
+			"saturationModifier": 0.705,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:adzuki_stew": {
+			"nutrition": 10,
+			"saturationModifier": 0.688,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:banana": {
+			"nutrition": 3,
+			"saturationModifier": 0.422,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:banana_bread": {
+			"nutrition": 9,
+			"saturationModifier": 0.674,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:banana_ice_cream": {
+			"nutrition": 6,
+			"saturationModifier": 0.756,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:banana_milkshake": {
+			"nutrition": 8,
+			"saturationModifier": 0.667,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:chocolate_bar": {
+			"nutrition": 4,
+			"saturationModifier": 0.388,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:chocolate_ice_cream": {
+			"nutrition": 6,
+			"saturationModifier": 0.758,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:chocolate_milkshake": {
+			"nutrition": 8,
+			"saturationModifier": 0.669,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:chocolate_spider_eye": {
+			"nutrition": 14,
+			"saturationModifier": 0.726,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:chocolate_strawberries": {
+			"nutrition": 6,
+			"saturationModifier": 0.669,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:cooked_mint_chops": {
+			"nutrition": 9,
+			"saturationModifier": 0.75,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:dried_banana": {
+			"nutrition": 6,
+			"saturationModifier": 0.678,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:dried_vanilla_pods": {
+			"nutrition": 5,
+			"saturationModifier": 0.743,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:ice_cubes": {
+			"nutrition": 3,
+			"saturationModifier": 0.422,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:milk_bottle": {
+			"nutrition": 7,
+			"saturationModifier": 0.676,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:mint_candies": {
+			"nutrition": 8,
+			"saturationModifier": 0.683,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:mint_chocolate": {
+			"nutrition": 7,
+			"saturationModifier": 0.664,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:mint_chops": {
+			"nutrition": 6,
+			"saturationModifier": 0.664,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:mint_ice_cream": {
+			"nutrition": 6,
+			"saturationModifier": 0.758,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:mint_leaves": {
+			"nutrition": 3,
+			"saturationModifier": 0.422,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:mint_milkshake": {
+			"nutrition": 8,
+			"saturationModifier": 0.669,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:neapolitan_ice_cream": {
+			"nutrition": 12,
+			"saturationModifier": 0.769,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:roasted_adzuki_beans": {
+			"nutrition": 6,
+			"saturationModifier": 0.656,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:strawberries": {
+			"nutrition": 3,
+			"saturationModifier": 0.472,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:strawberry_banana_smoothie": {
+			"nutrition": 8,
+			"saturationModifier": 0.675,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:strawberry_bean_bonbons": {
+			"nutrition": 11,
+			"saturationModifier": 0.727,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:strawberry_ice_cream": {
+			"nutrition": 6,
+			"saturationModifier": 0.761,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:strawberry_milkshake": {
+			"nutrition": 8,
+			"saturationModifier": 0.658,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:strawberry_scones": {
+			"nutrition": 4,
+			"saturationModifier": 0.4,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:vanilla_chocolate_fingers": {
+			"nutrition": 9,
+			"saturationModifier": 0.709,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:vanilla_fudge": {
+			"nutrition": 11,
+			"saturationModifier": 0.714,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:vanilla_ice_cream": {
+			"nutrition": 9,
+			"saturationModifier": 0.694,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:vanilla_milkshake": {
+			"nutrition": 11,
+			"saturationModifier": 0.706,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:vanilla_pudding": {
+			"nutrition": 12,
+			"saturationModifier": 0.697,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"neapolitan:white_strawberries": {
+			"nutrition": 4,
+			"saturationModifier": 0.404,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"nethersdelight:grilled_strider": {
+			"nutrition": 10,
+			"saturationModifier": 0.71,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"nethersdelight:ground_strider": {
+			"nutrition": 4,
+			"saturationModifier": 0.208,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"nethersdelight:hoglin_ear": {
+			"nutrition": 3,
+			"saturationModifier": 0.444,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"nethersdelight:hoglin_loin": {
+			"nutrition": 3,
+			"saturationModifier": 0.472,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"nethersdelight:hoglin_sirloin": {
+			"nutrition": 7,
+			"saturationModifier": 0.686,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"nethersdelight:magma_gelatin": {
+			"nutrition": 8,
+			"saturationModifier": 0.671,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"nethersdelight:nether_skewer": {
+			"nutrition": 7,
+			"saturationModifier": 0.683,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"nethersdelight:propelpearl": {
+			"nutrition": 3,
+			"saturationModifier": 0.444,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"nethersdelight:strider_moss_stew": {
+			"nutrition": 10,
+			"saturationModifier": 0.69,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"nethersdelight:strider_slice": {
+			"nutrition": 4,
+			"saturationModifier": 0.4,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"nethersdelight:warped_moldy_meat": {
+			"nutrition": 12,
+			"saturationModifier": 0.731,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"obscure_api:vial_of_knowledge": {
+			"nutrition": 3,
+			"saturationModifier": 0.428,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:baked_tentacle_on_a_stick": {
+			"nutrition": 9,
+			"saturationModifier": 0.711,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:bowl_of_guardian_soup": {
+			"nutrition": 16,
+			"saturationModifier": 0.756,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:braised_sea_pickle": {
+			"nutrition": 9,
+			"saturationModifier": 0.757,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:cabbage_wrapped_elder_guardian": {
+			"nutrition": 13,
+			"saturationModifier": 0.763,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:cooked_elder_guardian_slice": {
+			"nutrition": 6,
+			"saturationModifier": 0.658,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:cooked_guardian_tail": {
+			"nutrition": 7,
+			"saturationModifier": 0.655,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:cooked_stuffed_cod": {
+			"nutrition": 12,
+			"saturationModifier": 0.694,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:cut_tentacles": {
+			"nutrition": 3,
+			"saturationModifier": 0.278,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:elder_guardian_roll": {
+			"nutrition": 12,
+			"saturationModifier": 0.704,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:elder_guardian_slab": {
+			"nutrition": 4,
+			"saturationModifier": 0.412,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:elder_guardian_slice": {
+			"nutrition": 4,
+			"saturationModifier": 0.208,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:fugu_roll": {
+			"nutrition": 12,
+			"saturationModifier": 0.706,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:fugu_slice": {
+			"nutrition": 3,
+			"saturationModifier": 0.278,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:guardian_tail": {
+			"nutrition": 3,
+			"saturationModifier": 0.428,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:honey_fried_kelp": {
+			"nutrition": 8,
+			"saturationModifier": 0.7,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:seagrass_salad": {
+			"nutrition": 5,
+			"saturationModifier": 0.747,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:squid_rings": {
+			"nutrition": 6,
+			"saturationModifier": 0.703,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:stuffed_cod": {
+			"nutrition": 8,
+			"saturationModifier": 0.677,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:tentacle_on_a_stick": {
+			"nutrition": 6,
+			"saturationModifier": 0.658,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"oceansdelight:tentacles": {
+			"nutrition": 3,
+			"saturationModifier": 0.483,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"phantasm:behemoth_meat": {
+			"nutrition": 4,
+			"saturationModifier": 0.408,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"phantasm:behemoth_steak": {
+			"nutrition": 7,
+			"saturationModifier": 0.707,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"phantasm:chorus_fruit_salad": {
+			"nutrition": 12,
+			"saturationModifier": 0.699,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"phantasm:eggs_nihilo": {
+			"nutrition": 9,
+			"saturationModifier": 0.676,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"phantasm:oblifruit": {
+			"nutrition": 4,
+			"saturationModifier": 0.412,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"phantasm:pomb_slice": {
+			"nutrition": 4,
+			"saturationModifier": 0.4,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"phantasm:pop_rock_candy": {
+			"nutrition": 4,
+			"saturationModifier": 0.375,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"phantasm:pream_berry": {
+			"nutrition": 4,
+			"saturationModifier": 0.379,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"pneumaticcraft:chips": {
+			"nutrition": 4,
+			"saturationModifier": 0.408,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"pneumaticcraft:cod_n_chips": {
+			"nutrition": 13,
+			"saturationModifier": 0.731,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"pneumaticcraft:salmon_tempura": {
+			"nutrition": 4,
+			"saturationModifier": 0.417,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"pneumaticcraft:sourdough_bread": {
+			"nutrition": 7,
+			"saturationModifier": 0.69,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"quark:ancient_fruit": {
+			"nutrition": 4,
+			"saturationModifier": 0.388,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"quark:cooked_crab_leg": {
+			"nutrition": 7,
+			"saturationModifier": 0.7,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"quark:crab_leg": {
+			"nutrition": 3,
+			"saturationModifier": 0.428,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"rats:assorted_vegetables": {
+			"nutrition": 4,
+			"saturationModifier": 0.412,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"rats:blue_cheese": {
+			"nutrition": 4,
+			"saturationModifier": 0.367,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"rats:cheese": {
+			"nutrition": 6,
+			"saturationModifier": 0.661,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"rats:confit_byaldi": {
+			"nutrition": 7,
+			"saturationModifier": 0.712,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"rats:contaminated_food": {
+			"nutrition": 3,
+			"saturationModifier": 0.444,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"rats:cooked_rat": {
+			"nutrition": 6,
+			"saturationModifier": 0.719,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"rats:herb_bundle": {
+			"nutrition": 3,
+			"saturationModifier": 0.428,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"rats:nether_cheese": {
+			"nutrition": 4,
+			"saturationModifier": 0.367,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"rats:plague_stew": {
+			"nutrition": 9,
+			"saturationModifier": 0.644,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"rats:potato_knishes": {
+			"nutrition": 7,
+			"saturationModifier": 0.712,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"rats:potato_pancake": {
+			"nutrition": 4,
+			"saturationModifier": 0.392,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"rats:rat_burger": {
+			"nutrition": 10,
+			"saturationModifier": 0.692,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"rats:ratfish": {
+			"nutrition": 3,
+			"saturationModifier": 0.428,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"rats:raw_rat": {
+			"nutrition": 3,
+			"saturationModifier": 0.483,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"rats:string_cheese": {
+			"nutrition": 8,
+			"saturationModifier": 0.65,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"rats:treacle": {
+			"nutrition": 3,
+			"saturationModifier": 0.444,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"sullysmod:cooked_lanternfish": {
+			"nutrition": 6,
+			"saturationModifier": 0.722,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"sullysmod:cooked_piranha": {
+			"nutrition": 7,
+			"saturationModifier": 0.683,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"sullysmod:lanternfish": {
+			"nutrition": 3,
+			"saturationModifier": 0.428,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"sullysmod:petrified_cookie": {
+			"nutrition": 3,
+			"saturationModifier": 0.433,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"sullysmod:piranha": {
+			"nutrition": 3,
+			"saturationModifier": 0.472,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"supplementaries:candy": {
+			"nutrition": 3,
+			"saturationModifier": 0.433,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"upgrade_aquatic:boiled_pickerelweed": {
+			"nutrition": 5,
+			"saturationModifier": 0.747,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"upgrade_aquatic:cooked_lionfish": {
+			"nutrition": 7,
+			"saturationModifier": 0.669,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"upgrade_aquatic:cooked_perch": {
+			"nutrition": 6,
+			"saturationModifier": 0.725,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"upgrade_aquatic:cooked_pike": {
+			"nutrition": 7,
+			"saturationModifier": 0.702,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"upgrade_aquatic:lionfish": {
+			"nutrition": 3,
+			"saturationModifier": 0.433,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"upgrade_aquatic:mulberry": {
+			"nutrition": 3,
+			"saturationModifier": 0.472,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"upgrade_aquatic:mulberry_bread": {
+			"nutrition": 12,
+			"saturationModifier": 0.726,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"upgrade_aquatic:mulberry_jam_bottle": {
+			"nutrition": 8,
+			"saturationModifier": 0.7,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"upgrade_aquatic:mulberry_pie": {
+			"nutrition": 9,
+			"saturationModifier": 0.743,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"upgrade_aquatic:perch": {
+			"nutrition": 3,
+			"saturationModifier": 0.433,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"upgrade_aquatic:pike": {
+			"nutrition": 3,
+			"saturationModifier": 0.483,
+			"healthRegenModifier": 1.0,
+			"extraEffects": []
+		},
+		"yungscavebiomes:prickly_peach": {
+			"nutrition": 4,
+			"saturationModifier": 0.388,
 			"healthRegenModifier": 1.0,
 			"extraEffects": []
 		}

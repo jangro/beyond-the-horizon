@@ -1,0 +1,108 @@
+{
+ "alexscaves:cooked_dinosaur_chop": [],
+ "alexscaves:dinosaur_chop": [],
+ "amendments:directional_cake": [],
+ "amendments:double_cake": [],
+ "cosmopolitan:chocolate_roll_block": [
+  "cosmopolitan:chocolate_roll_slice",
+  "cosmopolitan:chocolate_roll"
+ ],
+ "cosmopolitan:chorus_fruit_cubecake_block": [
+  "cosmopolitan:chorus_fruit_cubecake"
+ ],
+ "cosmopolitan:glow_berry_cubecake_block": [
+  "cosmopolitan:glow_berry_cubecake"
+ ],
+ "cosmopolitan:ink_roll_block": [
+  "cosmopolitan:ink_roll_slice",
+  "cosmopolitan:ink_roll"
+ ],
+ "cosmopolitan:jelly_roll_block": [
+  "cosmopolitan:jelly_roll_slice",
+  "cosmopolitan:jelly_roll"
+ ],
+ "cosmopolitan:moss_pie_block": [
+  "cosmopolitan:moss_pie_slice",
+  "cosmopolitan:moss_pie"
+ ],
+ "cosmopolitan:shoofly_pie_block": [
+  "cosmopolitan:shoofly_pie_slice",
+  "cosmopolitan:shoofly_pie"
+ ],
+ "cosmopolitan:warped_velvet_cubecake_block": [
+  "cosmopolitan:warped_velvet_cubecake"
+ ],
+ "cosmopolitan:water_pie_block": [
+  "cosmopolitan:water_pie_slice",
+  "cosmopolitan:water_pie"
+ ],
+ "cosmopolitan:wheatgrass_cubecake_block": [
+  "cosmopolitan:wheatgrass_cubecake"
+ ],
+ "cosmopolitan:yule_log_block": [
+  "cosmopolitan:yule_log_slice",
+  "cosmopolitan:yule_log"
+ ],
+ "createaddition:chocolate_cake": [],
+ "createaddition:honey_cake": [],
+ "ends_delight:chorus_fruit_pie": [
+  "ends_delight:chorus_fruit_pie_slice",
+  "ends_delight:chorus_fruit_pie_slice"
+ ],
+ "ends_delight:dragon_leg_with_sauce_block": [
+  "ends_delight:dragon_leg_with_sauce"
+ ],
+ "ends_delight:dragon_meat_stew_block": [
+  "ends_delight:dragon_meat_stew"
+ ],
+ "ends_delight:grilled_shulker_block": [
+  "ends_delight:grilled_shulker"
+ ],
+ "ends_delight:steamed_dragon_egg_block": [
+  "ends_delight:steamed_dragon_egg"
+ ],
+ "farmersdelight:apple_pie": [
+  "farmersdelight:apple_pie_slice",
+  "farmersdelight:apple_pie_slice"
+ ],
+ "farmersdelight:chocolate_pie": [
+  "farmersdelight:chocolate_pie_slice",
+  "farmersdelight:chocolate_pie_slice"
+ ],
+ "farmersdelight:honey_glazed_ham_block": [
+  "farmersdelight:honey_glazed_ham"
+ ],
+ "farmersdelight:rice_roll_medley_block": [],
+ "farmersdelight:roast_chicken_block": [
+  "farmersdelight:roast_chicken"
+ ],
+ "farmersdelight:shepherds_pie_block": [
+  "farmersdelight:shepherds_pie"
+ ],
+ "farmersdelight:stuffed_pumpkin_block": [
+  "farmersdelight:stuffed_pumpkin"
+ ],
+ "farmersdelight:sweet_berry_cheesecake": [
+  "farmersdelight:sweet_berry_cheesecake_slice",
+  "farmersdelight:sweet_berry_cheesecake_slice"
+ ],
+ "farmersrespite:coffee_cake": [
+  "farmersrespite:coffee_cake_slice",
+  "farmersrespite:coffee_cake_slice"
+ ],
+ "farmersrespite:rose_hip_pie": [
+  "farmersrespite:rose_hip_pie_slice",
+  "farmersrespite:rose_hip_pie_slice"
+ ],
+ "irons_spellbooks:cooked_ice_spider_egg": [],
+ "miners_delight:stuffed_squid": [],
+ "neapolitan:adzuki_cake": [],
+ "neapolitan:banana_cake": [],
+ "neapolitan:chocolate_cake": [],
+ "neapolitan:mint_cake": [],
+ "neapolitan:strawberry_cake": [],
+ "neapolitan:vanilla_cake": [],
+ "nethersdelight:stuffed_hoglin": [],
+ "oceansdelight:guardian_soup": [],
+ "phantasm:eggs_nihilo": []
+}

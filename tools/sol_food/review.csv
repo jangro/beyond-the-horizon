@@ -1,0 +1,1161 @@
+id,name,mod,tier,reason,current_hp,current_min,new_hp,new_min,new_regen,drink
+abnormals_delight:adzuki_cake_slice,Slice of Adzuki Cake,abnormals_delight,2 meal,cake slice (7 per cake),6,36.0,9,38.6,0.9,False
+abnormals_delight:banana_cake_slice,Slice of Banana Cake,abnormals_delight,2 meal,cake slice (7 per cake),6,36.0,9,38.7,0.9,False
+abnormals_delight:cherry_cookie,Cherry Cookie,abnormals_delight,0 raw,recipe depth 0,2,5.0,2,5.0,0.25,False
+abnormals_delight:cherry_cream_soda,Cherry Cream Soda,abnormals_delight,0 raw,recipe depth 0,2,6.0,3,7.9,0.3,True
+abnormals_delight:chocolate_cake_slice,Slice of Chocolate Cake,abnormals_delight,2 meal,cake slice (7 per cake),6,36.0,9,38.7,0.9,False
+abnormals_delight:cooked_duck_fillet,Cooked Duck Fillet,abnormals_delight,0 raw,recipe depth 0,4,7.2,4,9.1,0.4,False
+abnormals_delight:cooked_perch_slice,Cooked Perch Slice,abnormals_delight,portion,cut from (2 pieces) of upgrade_aquatic:cooked_perch,2,8.4,6,13.1,0.6,False
+abnormals_delight:cooked_pike_slice,Cooked Pike Slice,abnormals_delight,portion,cut from (2 pieces) of upgrade_aquatic:cooked_pike,4,19.2,7,14.8,0.7,False
+abnormals_delight:cooked_venison_shanks,Cooked Venison Shanks,abnormals_delight,0 raw,recipe depth 0,3,14.4,4,9.0,0.4,False
+abnormals_delight:duck_fillet,Raw Duck Fillet,abnormals_delight,0 raw,recipe depth 0,2,5.0,2,5.0,0.25,False
+abnormals_delight:duck_noodles,Duck Noodles,abnormals_delight,,excluded: no recipe in pack (compat for missing mod),12,57.6,,,,False
+abnormals_delight:dune_platter,Dune Platter,abnormals_delight,,excluded: no recipe in pack (compat for missing mod),10,48.0,,,,False
+abnormals_delight:escargot,Escargot,abnormals_delight,0 raw,recipe depth 0,8,24.0,4,9.9,0.4,False
+abnormals_delight:maple_cookie,Maple Cookie,abnormals_delight,0 raw,recipe depth 0,2,5.0,2,5.0,0.25,False
+abnormals_delight:maple_glazed_bacon,Maple Glazed Bacon,abnormals_delight,,excluded: no recipe in pack (compat for missing mod),6,28.8,,,,False
+abnormals_delight:mint_cake_slice,Slice of Mint Cake,abnormals_delight,2 meal,cake slice (7 per cake),6,36.0,9,38.8,0.9,False
+abnormals_delight:mulberry_cookie,Mulberry Cookie,abnormals_delight,0 raw,recipe depth 0,2,5.0,2,5.1,0.25,False
+abnormals_delight:passion_aloe_nectar,Passion Aloe Nectar,abnormals_delight,0 raw,recipe depth 0,2,6.0,3,7.9,0.3,True
+abnormals_delight:passion_fruit_glazed_duck,Passion Fruit Glazed Duck,abnormals_delight,,excluded: no recipe in pack (compat for missing mod),14,75.6,,,,False
+abnormals_delight:perch_slice,Raw Perch Slice,abnormals_delight,portion,cut from (2 pieces) of upgrade_aquatic:perch,2,5.0,3,5.0,0.3,False
+abnormals_delight:perch_with_mushrooms,Perch with Mushrooms,abnormals_delight,2 meal,recipe depth 2,14,75.6,10,43.9,1.0,False
+abnormals_delight:pickerelweed_juice,Pickerelweed Juice,abnormals_delight,2 meal,recipe depth 2,2,6.0,8,31.3,0.8,True
+abnormals_delight:pike_slice,Raw Pike Slice,abnormals_delight,portion,cut from (2 pieces) of upgrade_aquatic:pike,2,5.0,3,5.0,0.3,False
+abnormals_delight:pike_with_beetroot,Pike with Beetroot,abnormals_delight,2 meal,recipe depth 2,9,37.8,10,41.9,1.0,False
+abnormals_delight:seared_venison,Seared Venison,abnormals_delight,0 raw,recipe depth 0,12,64.8,4,10.0,0.4,False
+abnormals_delight:slabdish,Slabdish,abnormals_delight,0 raw,recipe depth 0,4,5.0,4,9.0,0.4,False
+abnormals_delight:strawberry_cake_slice,Slice of Strawberry Cake,abnormals_delight,2 meal,cake slice (7 per cake),6,36.0,9,38.9,0.9,False
+abnormals_delight:vanilla_cake_slice,Slice of Vanilla Cake,abnormals_delight,2 meal,cake slice (7 per cake),6,36.0,9,39.0,0.9,False
+abnormals_delight:venison_shanks,Raw Venison Shanks,abnormals_delight,0 raw,recipe depth 0,2,5.0,2,5.1,0.25,False
+abnormals_delight:venison_with_bamboo_shoots,Venison with Bamboo Shoots,abnormals_delight,,excluded: no recipe in pack (compat for missing mod),11,59.4,,,,False
+abnormals_delight:yucca_gateau_slice,Slice of Yucca Gateau,abnormals_delight,0 raw,recipe depth 0,2,5.0,2,5.1,0.25,False
+aether:blue_berry,Blue Berry,aether,0 raw,recipe depth 0,2,5.0,2,5.1,0.25,False
+aether:blue_gummy_swet,Blue Gummy Swet,aether,0 raw,recipe depth 0,20,108.0,4,10.0,0.4,False
+aether:candy_cane,Candy Cane,aether,0 raw,recipe depth 0,2,5.0,2,5.1,0.25,False
+aether:enchanted_berry,Enchanted Berry,aether,1 cooked/simple,recipe depth 1,6,28.8,7,28.2,0.7,False
+aether:gingerbread_man,Ginger Bread Man,aether,0 raw,recipe depth 0,2,5.0,2,5.2,0.25,False
+aether:golden_gummy_swet,Golden Gummy Swet,aether,1 cooked/simple,recipe depth 0 +1 rare ingredient,20,108.0,7,30.0,0.7,False
+aether:healing_stone,Healing Stone,aether,1 cooked/simple,recipe depth 1,2,5.0,5,20.0,0.5,False
+aether:skyroot_milk_bucket,Skyroot Milk Bucket,aether,,excluded: effect drink / potion,6,36.0,,,,True
+aether:skyroot_poison_bucket,Skyroot Poison Bucket,aether,,excluded: effect drink / potion,2,6.0,,,,True
+aether:skyroot_remedy_bucket,Skyroot Remedy Bucket,aether,,excluded: effect drink / potion,2,6.0,,,,True
+aether:white_apple,White Apple,aether,0 raw,recipe depth 0,2,5.0,2,5.2,0.25,False
+aetherdelight:aetherflower_tea,Aetherflower Tea,aetherdelight,2 meal,recipe depth 2,2,5.0,8,30.0,0.8,True
+aetherdelight:ambrosia_dew,Ambrosia Dew,aetherdelight,0 raw,recipe depth 0,2,5.0,2,5.2,0.25,False
+aetherdelight:ambrosia_glazed_apple,Ambrosia Glazed Apple,aetherdelight,2 meal,recipe depth 2,5,6.0,9,35.5,0.9,False
+aetherdelight:blueberry_pie_slice,Blueberry Pie Slice,aetherdelight,3 hearty meal,slice of a placed pie,2,5.0,11,45.0,1.1,False
+aetherdelight:bowl_of_blue_berries,Bowl of Blue Berries,aetherdelight,2 meal,recipe depth 2,7,21.0,9,40.0,0.9,False
+aetherdelight:bowl_of_enchanted_berries,Bowl of Enchanted Berries,aetherdelight,3 hearty meal,recipe depth 3,16,67.2,13,59.7,1.3,False
+aetherdelight:bowl_of_ginger_cookies,Bowl of Ginger Cookies,aetherdelight,2 meal,recipe depth 2,8,28.8,9,41.0,0.9,False
+aetherdelight:cooked_aerfillet,Cooked Aerfillet,aetherdelight,portion,cut from (2 pieces) of deep_aether:cooked_aerglow_fish,3,9.0,6,12.7,0.6,False
+aetherdelight:enchanted_pie_slice,Enchanted Pie Slice,aetherdelight,3 hearty meal,slice of a placed pie,3,5.4,11,46.7,1.1,False
+aetherdelight:festive_sweets,Festive Sweets,aetherdelight,2 meal,recipe depth 2,10,36.0,10,42.3,1.0,False
+aetherdelight:goldenleaf_salad,Goldenleaf Salad,aetherdelight,2 meal,recipe depth 2,7,29.4,9,40.3,0.9,False
+aetherdelight:luxbuds_salad,Luxbuds Salad,aetherdelight,,excluded: no recipe in pack (compat for missing mod),9,27.0,,,,False
+aetherdelight:oat_cookie,Oat Cookie,aetherdelight,0 raw,recipe depth 0,3,7.2,4,8.8,0.4,False
+aetherdelight:quail_stew,Quail Stew,aetherdelight,2 meal,recipe depth 2,9,27.0,10,41.9,1.0,False
+aetherdelight:raw_aerfillet,Raw Aerfillet,aetherdelight,portion,cut from (2 pieces) of deep_aether:raw_aerglow_fish,2,5.0,3,5.0,0.3,False
+aetherdelight:strange_root_salad,Strange Root Salad,aetherdelight,,excluded: no recipe in pack (compat for missing mod),7,21.0,,,,False
+aetherdelight:sweet_and_sour_soup,Sweet and Sour Soup,aetherdelight,4 feast/complex,recipe depth 4,8,28.8,15,67.8,1.5,False
+aetherdelight:swet_pudding,Swet Pudding,aetherdelight,2 meal,recipe depth 2,10,42.0,10,42.4,1.0,False
+aetherdelight:swet_syrup,Swet Syrup,aetherdelight,2 meal,recipe depth 2,2,5.0,8,30.1,0.8,True
+alexscaves:alex_meal,Alex Meal,alexscaves,5 legendary,legendary list,40,1200.0,20,90.0,2,False
+alexscaves:biome_treat,Biome Treat,alexscaves,1 cooked/simple,recipe depth 1,2,6.0,5,22.5,0.5,True
+alexscaves:block_of_chiseled_chocolate,Block of Chiseled Chocolate,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.2,0.25,False
+alexscaves:block_of_chocolate,Block of Chocolate,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.2,0.25,False
+alexscaves:block_of_chocolate_frosting,Block of Chocolate Frosting,alexscaves,1 cooked/simple,recipe depth 1,2,5.0,5,20.1,0.5,False
+alexscaves:block_of_frosted_chocolate,Block of Frosted Chocolate,alexscaves,1 cooked/simple,recipe depth 1,2,5.0,5,20.1,0.5,False
+alexscaves:block_of_frosting,Block of Frosting,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.2,0.25,False
+alexscaves:block_of_polished_chocolate,Block of Polished Chocolate,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.3,0.25,False
+alexscaves:block_of_vanilla_frosting,Block of Vanilla Frosting,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.3,0.25,False
+alexscaves:cake_layer,Cake Layer,alexscaves,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+alexscaves:candy_cane,Candy Cane,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.3,0.25,False
+alexscaves:candy_cane_block,Candy Cane Block,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:candy_cane_pole,Candy Cane Pole,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.3,0.25,False
+alexscaves:caramel,Caramel,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.3,0.25,False
+alexscaves:caramel_apple,Caramel Apple,alexscaves,1 cooked/simple,recipe depth 1,6,7.2,6,26.7,0.6,False
+alexscaves:chiseled_candy_cane_block,Chiseled Candy Cane Block,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:chocolate_ice_cream,Chocolate Ice Cream,alexscaves,1 cooked/simple,recipe depth 1,4,5.0,6,23.9,0.6,False
+alexscaves:cooked_lanternfish,Cooked Lanternfish,alexscaves,1 cooked/simple,recipe depth 1,2,5.0,5,20.2,0.5,False
+alexscaves:cooked_mussel,Cooked Mussel,alexscaves,1 cooked/simple,recipe depth 1,4,7.2,6,24.2,0.6,False
+alexscaves:cooked_radgill,Cooked Radgill,alexscaves,1 cooked/simple,recipe depth 1,5,9.0,6,24.9,0.6,False
+alexscaves:cooked_trilocaris_tail,Cooked Trilocaris Tail,alexscaves,1 cooked/simple,recipe depth 1,5,15.0,6,25.2,0.6,False
+alexscaves:cooked_tripodfish,Cooked Tripodfish,alexscaves,1 cooked/simple,recipe depth 1,5,10.2,6,25.0,0.6,False
+alexscaves:cookie_block,Cookie Block,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:darkened_apple,Darkened Apple,alexscaves,1 cooked/simple,recipe depth 1,4,8.4,6,24.4,0.6,False
+alexscaves:deep_sea_sushi_roll,Deep Sea Sushi Roll,alexscaves,3 hearty meal,recipe depth 3,7,16.8,12,50.6,1.2,False
+alexscaves:dinosaur_nugget,Dinosaur Nugget,alexscaves,0 raw,recipe depth 0,3,5.4,3,8.6,0.3,False
+alexscaves:dough_block,Dough Block,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:frosted_gingerbread_block,Frosted Gingerbread Block,alexscaves,,excluded: edible building block,4,5.0,,,,False
+alexscaves:frosted_gingerbread_brick_slab,Frosted Gingerbread Brick Slab,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:frosted_gingerbread_brick_stairs,Frosted Gingerbread Brick Stairs,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:frosted_gingerbread_brick_wall,Frosted Gingerbread Brick Wall,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:frosted_gingerbread_bricks,Frosted Gingerbread Bricks,alexscaves,,excluded: edible building block,4,5.0,,,,False
+alexscaves:frosted_gingerbread_door,Frosted Gingerbread Door,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:frosted_gingerbread_slab,Frosted Gingerbread Slab,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:frosted_gingerbread_stairs,Frosted Gingerbread Stairs,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:frosted_gingerbread_wall,Frosted Gingerbread Wall,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:frostmint,Frostmint,alexscaves,0 raw,recipe depth 0,3,5.0,3,8.2,0.3,False
+alexscaves:gelatin_blue,Blue Gelatin,alexscaves,1 cooked/simple,recipe depth 1,3,5.0,6,23.0,0.6,False
+alexscaves:gelatin_green,Green Gelatin,alexscaves,1 cooked/simple,recipe depth 1,3,5.0,6,23.1,0.6,False
+alexscaves:gelatin_pink,Pink Gelatin,alexscaves,1 cooked/simple,recipe depth 1,3,5.0,6,23.1,0.6,False
+alexscaves:gelatin_red,Red Gelatin,alexscaves,1 cooked/simple,recipe depth 1,3,5.0,6,23.2,0.6,False
+alexscaves:gelatin_yellow,Yellow Gelatin,alexscaves,1 cooked/simple,recipe depth 1,3,5.0,6,23.2,0.6,False
+alexscaves:giant_sweetberry,Giant Sweetberry,alexscaves,0 raw,recipe depth 0,5,6.0,4,9.7,0.4,False
+alexscaves:gingerbarrel,Gingerbarrel,alexscaves,1 cooked/simple,recipe depth 1,2,5.0,5,20.2,0.5,False
+alexscaves:gingerbread_block,Gingerbread Block,alexscaves,,excluded: edible building block,4,5.0,,,,False
+alexscaves:gingerbread_brick_slab,Gingerbread Brick Slab,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:gingerbread_brick_stairs,Gingerbread Brick Stairs,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:gingerbread_brick_wall,Gingerbread Brick Wall,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:gingerbread_bricks,Gingerbread Bricks,alexscaves,,excluded: edible building block,4,5.0,,,,False
+alexscaves:gingerbread_crumbs,Gingerbread Crumbs,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.4,0.25,False
+alexscaves:gingerbread_door,Gingerbread Door,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:gingerbread_slab,Gingerbread Slab,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:gingerbread_stairs,Gingerbread Stairs,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:gingerbread_wall,Gingerbread Wall,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:green_soylent,Green Soylent,alexscaves,0 raw,recipe depth 0,3,6.3,3,8.7,0.3,True
+alexscaves:gumball_pile,Gumball Pile,alexscaves,0 raw,recipe depth 0,3,5.0,3,8.2,0.3,False
+alexscaves:gummy_ring_blue,Blue Gummy Ring,alexscaves,0 raw,recipe depth 0,3,5.0,3,8.2,0.3,False
+alexscaves:gummy_ring_green,Green Gummy Ring,alexscaves,0 raw,recipe depth 0,3,5.0,3,8.2,0.3,False
+alexscaves:gummy_ring_pink,Pink Gummy Ring,alexscaves,0 raw,recipe depth 0,3,5.0,3,8.2,0.3,False
+alexscaves:gummy_ring_red,Red Gummy Ring,alexscaves,0 raw,recipe depth 0,3,5.0,3,8.3,0.3,False
+alexscaves:gummy_ring_yellow,Yellow Gummy Ring,alexscaves,0 raw,recipe depth 0,3,5.0,3,8.3,0.3,False
+alexscaves:hot_chocolate_bottle,Hot Chocolate Bottle,alexscaves,2 meal,recipe depth 2,4,6.0,8,33.7,0.8,True
+alexscaves:jelly_bean,Jelly Bean,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.4,0.25,True
+alexscaves:lanternfish,Lanternfish,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.4,0.25,False
+alexscaves:large_peppermint,Large Peppermint,alexscaves,0 raw,recipe depth 0,5,5.0,4,9.6,0.4,False
+alexscaves:licoroot,Licoroot,alexscaves,0 raw,recipe depth 0,3,5.0,3,8.3,0.3,False
+alexscaves:licoroot_sprout,Licoroot Sprout,alexscaves,1 cooked/simple,recipe depth 1,2,5.0,5,20.3,0.5,False
+alexscaves:licoroot_vine,Licoroot Vine,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.4,0.25,False
+alexscaves:lollipop_bunch,Lollipop Bunch,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.4,0.25,False
+alexscaves:peppermint_powder,Peppermint Powder,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.5,0.25,False
+alexscaves:pine_nuts,Pine Nuts,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.5,0.25,False
+alexscaves:primordial_soup,Primordial Soup,alexscaves,3 hearty meal,recipe depth 3,6,21.6,12,49.4,1.2,False
+alexscaves:purple_soda_bottle,Purple Soda Bottle,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.5,0.25,True
+alexscaves:radgill,Radgill,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.5,0.25,False
+alexscaves:rock_candy_black,Black Rock Candy,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.5,0.25,False
+alexscaves:rock_candy_blue,Blue Rock Candy,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.6,0.25,False
+alexscaves:rock_candy_brown,Brown Rock Candy,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.6,0.25,False
+alexscaves:rock_candy_cyan,Cyan Rock Candy,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.6,0.25,False
+alexscaves:rock_candy_gray,Gray Rock Candy,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.6,0.25,False
+alexscaves:rock_candy_green,Green Rock Candy,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.6,0.25,False
+alexscaves:rock_candy_light_blue,Light Blue Rock Candy,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.6,0.25,False
+alexscaves:rock_candy_light_gray,Light Gray Rock Candy,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.7,0.25,False
+alexscaves:rock_candy_lime,Lime Rock Candy,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.7,0.25,False
+alexscaves:rock_candy_magenta,Magenta Rock Candy,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.7,0.25,False
+alexscaves:rock_candy_orange,Orange Rock Candy,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.7,0.25,False
+alexscaves:rock_candy_pink,Pink Rock Candy,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.7,0.25,False
+alexscaves:rock_candy_purple,Purple Rock Candy,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.8,0.25,False
+alexscaves:rock_candy_red,Red Rock Candy,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.8,0.25,False
+alexscaves:rock_candy_white,White Rock Candy,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.8,0.25,False
+alexscaves:rock_candy_yellow,Yellow Rock Candy,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.8,0.25,False
+alexscaves:sea_pig,Sea Pig,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.8,0.25,False
+alexscaves:seething_stew,Seething Stew,alexscaves,2 meal,recipe depth 2,6,21.6,9,37.7,0.9,False
+alexscaves:serene_salad,Serene Salad,alexscaves,2 meal,recipe depth 2,5,10.5,9,36.0,0.9,False
+alexscaves:sharpened_candy_cane,Sharpened Candy Cane,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.9,0.25,False
+alexscaves:slam,Slam,alexscaves,2 meal,recipe depth 2,4,12.0,9,34.9,0.9,False
+alexscaves:small_peppermint,Small Peppermint,alexscaves,0 raw,recipe depth 0,3,5.0,3,8.3,0.3,False
+alexscaves:spelunkie,Spelunkie,alexscaves,2 meal,recipe depth 2,2,5.0,8,30.1,0.8,False
+alexscaves:sprinkles,Sprinkles,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.9,0.25,False
+alexscaves:stinky_fish,Stinky Fish,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.9,0.25,False
+alexscaves:stripped_candy_cane_block,Stripped Candy Cane Block,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:stripped_candy_cane_pole,Stripped Candy Cane Pole,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.9,0.25,False
+alexscaves:sugar_glass,Sugar Glass,alexscaves,1 cooked/simple,recipe depth 1,2,5.0,5,20.3,0.5,False
+alexscaves:sundae,Sundae,alexscaves,2 meal,recipe depth 2,12,25.2,10,43.2,1.0,False
+alexscaves:sundrop,Sundrop,alexscaves,2 meal,recipe depth 2,5,6.0,9,35.6,0.9,False
+alexscaves:sweet_puff,Sweet Puff,alexscaves,0 raw,recipe depth 0,2,5.0,2,5.9,0.25,False
+alexscaves:sweetberry_ice_cream,Sweet Berry Ice Cream,alexscaves,1 cooked/simple,recipe depth 1,4,5.0,6,24.0,0.6,False
+alexscaves:sweetish_fish_blue,Blue Sweetish Fish,alexscaves,0 raw,recipe depth 0,2,5.0,2,6.0,0.25,False
+alexscaves:sweetish_fish_green,Green Sweetish Fish,alexscaves,0 raw,recipe depth 0,2,5.0,2,6.0,0.25,False
+alexscaves:sweetish_fish_pink,Pink Sweetish Fish,alexscaves,0 raw,recipe depth 0,2,5.0,2,6.0,0.25,False
+alexscaves:sweetish_fish_red,Red Sweetish Fish,alexscaves,0 raw,recipe depth 0,2,5.0,2,6.0,0.25,False
+alexscaves:sweetish_fish_yellow,Yellow Sweetish Fish,alexscaves,0 raw,recipe depth 0,2,5.0,2,6.0,0.25,False
+alexscaves:trilocaris_tail,Raw Trilocaris Tail,alexscaves,0 raw,recipe depth 0,2,5.0,2,6.0,0.25,False
+alexscaves:tripodfish,Tripodfish,alexscaves,0 raw,recipe depth 0,2,5.0,2,6.1,0.25,False
+alexscaves:vanilla_ice_cream,Vanilla Ice Cream,alexscaves,1 cooked/simple,recipe depth 1,4,5.0,6,24.0,0.6,False
+alexscaves:vesper_stew,Vesper Stew,alexscaves,2 meal,recipe depth 2,5,9.0,9,35.8,0.9,False
+alexscaves:vesper_wing,Vesper Wing,alexscaves,0 raw,recipe depth 0,3,5.0,3,8.3,0.3,False
+alexscaves:wafer_cookie_block,Wafer Cookie Block,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:wafer_cookie_slab,Wafer Cookie Slab,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:wafer_cookie_stairs,Wafer Cookie Stairs,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexscaves:wafer_cookie_wall,Wafer Cookie Wall,alexscaves,,excluded: edible building block,2,5.0,,,,False
+alexsdelight:acacia_blossom_soup,Acacia Blossom Soup,alexsdelight,2 meal,recipe depth 2,12,57.6,10,43.4,1.0,False
+alexsdelight:bison_burger,Bison Burger,alexsdelight,3 hearty meal,recipe depth 3,12,79.2,13,57.1,1.3,False
+alexsdelight:bison_mince,Bison Mince,alexsdelight,portion,cut from (2 pieces) of alexsdelight:raw_bison,2,5.0,4,5,0.4,False
+alexsdelight:bison_patty,Bison Patty,alexsdelight,1 cooked/simple,recipe depth 1,5,21.0,6,26.0,0.6,False
+alexsdelight:bunfungus_sandwich,Bunfungus Sandwich,alexsdelight,3 hearty meal,recipe depth 3,10,60.0,12,53.9,1.2,False
+alexsdelight:cooked_bison,Cooked Bison,alexsdelight,1 cooked/simple,recipe depth 1,10,60.0,7,29.7,0.7,False
+alexsdelight:cooked_bunfungus,Cooked Bunfungus,alexsdelight,1 cooked/simple,recipe depth 1,7,29.4,7,28.8,0.7,False
+alexsdelight:cooked_bunfungus_drumstick,Cooked Bunfungus Drumstick,alexsdelight,1 cooked/simple,recipe depth 1,3,7.2,6,23.8,0.6,False
+alexsdelight:cooked_catfish_slice,Cooked Catfish Slice,alexsdelight,1 cooked/simple,recipe depth 1,3,5.4,6,23.5,0.6,False
+alexsdelight:cooked_centipede_leg,Cooked Centipede Leg,alexsdelight,1 cooked/simple,recipe depth 1,6,25.2,7,28.0,0.7,False
+alexsdelight:cooked_kangaroo_shank,Cooked Kangaroo Shank,alexsdelight,1 cooked/simple,recipe depth 1,4,9.6,6,24.5,0.6,False
+alexsdelight:cooked_loose_moose_rib,Cooked Loose Moose Rib,alexsdelight,1 cooked/simple,recipe depth 1,4,9.6,6,24.5,0.6,False
+alexsdelight:gongylidia_bruschetta,Gongylidia Bruschetta,alexsdelight,4 feast/complex,recipe depth 4,10,60.0,15,70.6,1.5,False
+alexsdelight:kangaroo_pasta,Kangaroo Pasta,alexsdelight,3 hearty meal,recipe depth 3,10,48.0,12,53.4,1.2,False
+alexsdelight:kangaroo_shank,Kangaroo Shank,alexsdelight,portion,cut from (2 pieces) of alexsmobs:kangaroo_meat,2,5.0,4,5,0.4,False
+alexsdelight:kangaroo_stew,Kangaroo Stew,alexsdelight,3 hearty meal,recipe depth 3,10,48.0,12,53.5,1.2,False
+alexsdelight:lobster_pasta,Lobster Pasta,alexsdelight,3 hearty meal,recipe depth 3,10,48.0,12,53.6,1.2,False
+alexsdelight:loose_moose_rib,Loose Moose Rib,alexsdelight,portion,cut from (2 pieces) of alexsmobs:moose_ribs,2,5.0,4,5,0.4,False
+alexsdelight:maggot_salad,Maggot Salad,alexsdelight,3 hearty meal,recipe depth 2; above ingredient (alexsdelight:maggot_salad_recipe_2),6,21.6,12,49.5,1.2,False
+alexsdelight:raw_bison,Raw Bison,alexsdelight,0 raw,recipe depth 0,4,12.0,4,9.4,0.4,False
+alexsdelight:raw_bunfungus,Raw Bunfungus,alexsdelight,0 raw,recipe depth 0,4,9.6,4,9.3,0.4,False
+alexsdelight:raw_bunfungus_drumstick,Raw Bunfungus Drumstick,alexsdelight,portion,cut from (2 pieces) of alexsdelight:raw_bunfungus,2,5.0,4,5,0.4,False
+alexsdelight:raw_catfish_slice,Raw Catfish Slice,alexsdelight,portion,cut from (2 pieces) of alexsmobs:raw_catfish,2,5.0,2,5.0,0.25,False
+alexsmobs:banana,Banana,alexsmobs,0 raw,recipe depth 0,4,7.2,4,9.1,0.4,False
+alexsmobs:blobfish,Blobfish,alexsmobs,0 raw,recipe depth 0,3,7.2,4,8.8,0.4,False
+alexsmobs:boiled_emu_egg,Boiled Emu Egg,alexsmobs,1 cooked/simple,recipe depth 1,4,24.0,6,24.6,0.6,False
+alexsmobs:cooked_catfish,Cooked Catfish,alexsmobs,1 cooked/simple,recipe depth 1,5,15.0,6,25.3,0.6,False
+alexsmobs:cooked_kangaroo_meat,Cooked Kangaroo Meat,alexsmobs,1 cooked/simple,recipe depth 1,8,40.8,7,29.5,0.7,False
+alexsmobs:cooked_lobster_tail,Cooked Lobster Tail,alexsmobs,1 cooked/simple,recipe depth 1,6,23.4,7,28.0,0.7,False
+alexsmobs:cooked_moose_ribs,Cooked Moose Ribs,alexsmobs,1 cooked/simple,recipe depth 1,7,35.7,7,28.9,0.7,False
+alexsmobs:cosmic_cod,Cosmic Cod,alexsmobs,0 raw,recipe depth 0,6,10.8,4,9.8,0.4,False
+alexsmobs:fish_oil,Fish Oil,alexsmobs,2 meal,recipe depth 2,2,5.0,8,30.2,0.8,True
+alexsmobs:flying_fish,Flying Fish,alexsmobs,0 raw,recipe depth 0,3,7.2,4,8.8,0.4,False
+alexsmobs:gongylidia,Gongylidia,alexsmobs,0 raw,recipe depth 0,3,21.6,4,9.0,0.4,False
+alexsmobs:kangaroo_burger,Kangaroo Burger,alexsmobs,3 hearty meal,recipe depth 3,12,72.0,13,56.8,1.3,False
+alexsmobs:kangaroo_meat,Kangaroo Meat,alexsmobs,0 raw,recipe depth 0,4,14.4,4,9.4,0.4,False
+alexsmobs:lobster_tail,Lobster Tail,alexsmobs,0 raw,recipe depth 0,2,5.0,2,6.1,0.25,False
+alexsmobs:maggot,Maggot,alexsmobs,0 raw,recipe depth 0,2,5.0,2,6.1,0.25,False
+alexsmobs:moose_ribs,Raw Moose Ribs,alexsmobs,0 raw,recipe depth 0,3,10.8,4,8.9,0.4,False
+alexsmobs:mosquito_repellent_stew,Mosquito Repellent Stew,alexsmobs,2 meal,recipe depth 2,4,7.2,9,33.8,0.9,False
+alexsmobs:rainbow_jelly,Rainbow Jelly,alexsmobs,0 raw,recipe depth 0,2,5.0,2,6.1,0.25,False
+alexsmobs:raw_catfish,Raw Catfish,alexsmobs,0 raw,recipe depth 0,2,5.0,2,6.1,0.25,False
+alexsmobs:shrimp_fried_rice,Shrimp-Fried Rice,alexsmobs,,excluded: no recipe in pack (compat for missing mod),12,72.0,,,,False
+alexsmobs:sopa_de_macaco,Sopa De Macaco,alexsmobs,2 meal,recipe depth 2,5,12.0,9,36.0,0.9,False
+alshanex_familiars:crystal_berry,Crystal Berry,alshanex_familiars,0 raw,recipe depth 0,2,5.0,2,6.2,0.25,False
+aquamirae:cooked_spinefish,Cooked Spinefish,aquamirae,1 cooked/simple,recipe depth 1,6,14.4,6,27.4,0.6,False
+aquamirae:esca,Esca,aquamirae,0 raw,recipe depth 0,6,7.2,4,9.8,0.4,False
+aquamirae:fin,Fin,aquamirae,0 raw,recipe depth 0,2,5.0,2,6.2,0.25,False
+aquamirae:poseidons_breakfast,Poseidon's Breakfast,aquamirae,5 legendary,recipe depth 5; above ingredient (aquamirae:poseidons_breakfast),20,120.0,20,88.6,2,False
+aquamirae:sea_casserole,Sea Casserole,aquamirae,4 feast/complex,recipe depth 5,6,14.4,15,66.5,1.5,False
+aquamirae:sea_stew,Sea Stew,aquamirae,3 hearty meal,recipe depth 3,12,57.6,12,56.1,1.2,False
+aquamirae:sharp_bones,Sharp Bones,aquamirae,0 raw,recipe depth 0,2,5.0,2,6.2,0.25,False
+aquamirae:spinefish,Spinefish,aquamirae,0 raw,recipe depth 0,2,5.0,2,6.2,0.25,False
+aquamirae:sweet_lance,Sweet Lance,aquamirae,0 raw,recipe depth 0,2,5.0,2,6.2,0.25,False
+ars_elemental:flashpine_pod,Flashpine,ars_elemental,0 raw,recipe depth 0,4,14.4,4,9.4,0.4,False
+ars_nouveau:bastion_pod,Bastion Fruit,ars_nouveau,0 raw,recipe depth 0,4,14.4,4,9.4,0.4,False
+ars_nouveau:bombegranate_pod,Bombegranate,ars_nouveau,0 raw,recipe depth 0,4,14.4,4,9.5,0.4,False
+ars_nouveau:frostaya_pod,Frostaya,ars_nouveau,0 raw,recipe depth 0,4,14.4,4,9.5,0.4,False
+ars_nouveau:mendosteen_pod,Mendosteen,ars_nouveau,0 raw,recipe depth 0,4,14.4,4,9.5,0.4,False
+ars_nouveau:potion_flask,Potion Flask,ars_nouveau,,excluded: effect drink / potion,4,18.0,,,,True
+ars_nouveau:potion_flask_amplify,Enchanted Potion Flask: Amplify,ars_nouveau,,excluded: effect drink / potion,4,18.0,,,,True
+ars_nouveau:potion_flask_extend_time,Enchanted Potion Flask: Extend Time,ars_nouveau,,excluded: effect drink / potion,4,18.0,,,,True
+ars_nouveau:source_berry_pie,Source Berry Pie,ars_nouveau,2 meal,recipe depth 2,9,48.6,10,42.1,1.0,False
+ars_nouveau:source_berry_roll,Source Berry Roll,ars_nouveau,2 meal,recipe depth 2,8,28.8,9,41.1,0.9,False
+ars_nouveau:sourceberry_bush,Sourceberry,ars_nouveau,0 raw,recipe depth 0,2,5.0,3,6.3,0.3,False
+artifacts:eternal_steak,Eternal Steak,artifacts,0 raw,recipe depth 0,8,38.4,4,9.9,0.4,False
+artifacts:everlasting_beef,Everlasting Beef,artifacts,0 raw,recipe depth 0,3,5.4,3,8.6,0.3,False
+artifacts:onion_ring,Onion Ring,artifacts,0 raw,recipe depth 0,2,5.0,3,6.3,0.3,False
+botania:brew_flask,Flask of Fallback (6),botania,,excluded: effect drink / potion,2,6.0,,,,True
+botania:brew_vial,Vial of Fallback (4),botania,,excluded: effect drink / potion,2,6.0,,,,True
+botania:mana_bottle,Mana in a Bottle,botania,0 raw,recipe depth 0,2,5.0,3,6.3,0.3,True
+botania:mana_cookie,Biscuit of Totality,botania,0 raw,recipe depth 0,2,5.0,3,6.3,0.3,False
+bth:ancient_cookie,Ancient Cookie,bth,,excluded: teleport item,2,5.0,,,,False
+bth:fruit_of_grisaia,Fruit of Grisaia,bth,5 legendary,legendary list,16,76.8,19,86.0,2,False
+bth:honey_cake_slice,Honey Cake Slice,bth,2 meal,cake slice (7 per cake),6,36.0,9,39.0,0.9,False
+bth:lembas_bread,Lembas Bread,bth,manual,BTH mid-game super food (designed),4,150.0,4,150.0,0.4,False
+bth:nanobot_soda_bottle,Nanobot Soda Bottle,bth,manual,BTH end-game super food (designed),20,300.0,20,300.0,2.0,False
+bth:pancake,Pancake,bth,2 meal,set by hand,6,36.0,9,39.1,0.9,False
+buzzier_bees:glazed_porkchop,Honey Glazed Porkchop,buzzier_bees,2 meal,recipe depth 2,9,43.2,10,42.0,1.0,False
+buzzier_bees:honey_apple,Honey Apple,buzzier_bees,0 raw,recipe depth 0,5,12.0,4,9.7,0.4,False
+buzzier_bees:honey_bread,Honey Bread,buzzier_bees,2 meal,recipe depth 2,6,28.8,9,38.5,0.9,False
+cosmopolitan:abc_soup,ABC Soup,cosmopolitan,2 meal,recipe depth 2,8,28.8,9,41.2,0.9,False
+cosmopolitan:abc_soup_cup,ABC Soup Cup,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,14.4,,,,False
+cosmopolitan:abyssal_cave_cone,Abyssal Cave Cone,cosmopolitan,2 meal,recipe depth 2,3,14.4,8,32.9,0.8,False
+cosmopolitan:acacia_snow_cone,Acacia Snow Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),15,54.0,,,,False
+cosmopolitan:adzuki_ice_cream_cone,Adzuki Ice Cream Cone,cosmopolitan,3 hearty meal,recipe depth 1; above ingredient (cosmopolitan:neapolitan/adzuki_ice_cream_cone); above ingredient (cosmopolitan:neapolitan/adzuki_ice_cream_cone_from_ice_cream),4,7.2,11,48.1,1.1,False
+cosmopolitan:adzuki_mint_cream_bun,Adzuki Mint Cream Bun,cosmopolitan,4 feast/complex,recipe depth 4,5,30.0,15,64.4,1.5,False
+cosmopolitan:aloe_ice_cream_cone,Aloe Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:apple_ice_cream,Apple Ice Cream,cosmopolitan,1 cooked/simple,recipe depth 1,6,10.8,6,26.9,0.6,False
+cosmopolitan:apple_ice_cream_cone,Apple Ice Cream Cone,cosmopolitan,2 meal,recipe depth 1; above ingredient (cosmopolitan:neapolitan/apple_ice_cream_cone_from_ice_cream),4,7.2,9,33.8,0.9,False
+cosmopolitan:apple_milkshake,Apple Milkshake,cosmopolitan,2 meal,recipe depth 2,2,18.0,8,31.7,0.8,True
+cosmopolitan:arbutus_berries,Arbutus Berries,cosmopolitan,0 raw,recipe depth 0,4,5.0,4,9.0,0.4,False
+cosmopolitan:arbutus_berry_cookie,Arbutus Berry Cookie,cosmopolitan,1 cooked/simple,recipe depth 1,2,5.0,5,20.4,0.5,False
+cosmopolitan:arbutus_berry_gummy,Arbutus Berry Gummy,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:ardent_split_popsicle,Ardent Split Popsicle,cosmopolitan,portion,cut from (2 pieces) of cosmopolitan:ardent_split_popsicle_double,3,5.0,9,18.5,0.9,False
+cosmopolitan:ardent_split_popsicle_double,Ardent Split Popsicle Double,cosmopolitan,2 meal,recipe depth 2,6,7.2,9,37.0,0.9,False
+cosmopolitan:arid_gulime,Arid Gulime,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,5.0,,,,False
+cosmopolitan:arid_gulime_small,Small Arid Gulime,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:astera_gummy,Astera Gummy,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:astera_ice_cream_cone,Astera Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:aurora_ice_cream_cone,Aurora Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:aurora_kohakutou,Aurora Kohakutou,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),3,10.8,,,,False
+cosmopolitan:autumn_tea,Autumn Tea,cosmopolitan,2 meal,recipe depth 2,2,5.0,8,30.3,0.8,True
+cosmopolitan:azure_berry_ice_cream_cone,Azure Berry Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:bacon_egg_bagel,Bacon Egg Bagel,cosmopolitan,3 hearty meal,recipe depth 3,9,43.2,12,52.4,1.2,False
+cosmopolitan:bagel,Bagel,cosmopolitan,2 meal,recipe depth 1; above ingredient (cosmopolitan:farmersdelight/cooking/bagel),4,14.4,9,35.1,0.9,False
+cosmopolitan:bagel_sandwich,Bagel Sandwich,cosmopolitan,3 hearty meal,recipe depth 3,8,28.8,12,51.4,1.2,False
+cosmopolitan:baked_cod_with_mashed_potatoes,Baked Cod with Mashed Potatoes,cosmopolitan,4 feast/complex,recipe depth 4,16,67.2,16,73.3,1.6,False
+cosmopolitan:baked_fiddlehead,Baked Fiddlehead,cosmopolitan,1 cooked/simple,recipe depth 1,2,7.2,6,23.0,0.6,False
+cosmopolitan:banana_ice_cream_cone,Banana Ice Cream Cone,cosmopolitan,2 meal,recipe depth 1; above ingredient (cosmopolitan:neapolitan/banana_ice_cream_cone_from_ice_cream),4,7.2,9,33.9,0.9,False
+cosmopolitan:bastion_gummy,Bastion Gummy,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:beetroot_ice_cream_cone,Beetroot Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:beetroot_mixed_rice,Beetroot Mixed Rice,cosmopolitan,4 feast/complex,recipe depth 4,14,84.0,16,72.3,1.6,False
+cosmopolitan:berry_cheesecake_bar,Berry Cheesecake Bar,cosmopolitan,3 hearty meal,recipe depth 3,6,7.2,12,48.9,1.2,False
+cosmopolitan:berry_cream_cheese_bagel,Berry Cream Cheese Bagel,cosmopolitan,3 hearty meal,recipe depth 3,7,33.6,12,51.2,1.2,False
+cosmopolitan:berry_duo_cream_bun,Berry Duo Cream Bun,cosmopolitan,4 feast/complex,recipe depth 4,5,30.0,15,64.8,1.5,False
+cosmopolitan:berry_popsicle,Berry Popsicle,cosmopolitan,portion,cut from (2 pieces) of cosmopolitan:berry_popsicle_double,3,5.0,12,24.5,1.2,False
+cosmopolitan:berry_popsicle_double,Double Berry Popsicle,cosmopolitan,3 hearty meal,recipe depth 3,6,7.2,12,49.0,1.2,False
+cosmopolitan:berry_syrup_americano,Berry Syrup Americano,cosmopolitan,4 feast/complex,recipe depth 5,2,5.0,14,60.0,1.4,True
+cosmopolitan:berry_syrup_bottle,Berry Syrup Bottle,cosmopolitan,1 cooked/simple,recipe depth 1,5,5.0,6,24.8,0.6,True
+cosmopolitan:berry_syrup_gummy,Berry Syrup Gummy,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:berry_syrup_shaved_ice,Berry Syrup Shaved Ice,cosmopolitan,3 hearty meal,recipe depth 3,6,10.8,12,49.1,1.2,False
+cosmopolitan:berry_syrup_shaved_ice_cone,Berry Syrup Shaved Ice Cone,cosmopolitan,4 feast/complex,recipe depth 3; above ingredient (cosmopolitan:berry_syrup_shaved_ice_cone_from_berry_syrup_shaved_ice),4,7.2,14,63.1,1.4,False
+cosmopolitan:birch_cookie,Birch Cookie,cosmopolitan,2 meal,recipe depth 2,2,5.0,8,30.4,0.8,False
+cosmopolitan:birch_sap_bottle,Birch Sap Bottle,cosmopolitan,1 cooked/simple,recipe depth 1,4,5.0,6,24.1,0.6,True
+cosmopolitan:black_cow,Black Cow,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),3,5.4,,,,True
+cosmopolitan:black_tea_ice_cream_cone,Black Tea Ice Cream Cone,cosmopolitan,2 meal,recipe depth 2,4,7.2,9,34.0,0.9,False
+cosmopolitan:blisterberry_droopfruit_cream_bun,Blisterberry Droopfruit Cream Bun,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),5,30.0,,,,False
+cosmopolitan:blisterberry_gummy,Blisterberry Gummy,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:blisterberry_popsicle,Blisterberry Popsicle,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),3,5.0,,,,False
+cosmopolitan:blisterberry_popsicle_double,Double Blisterberry Popsicle,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,7.2,,,,False
+cosmopolitan:blisterberry_sorbet,Blisterberry Sorbet,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,10.8,,,,False
+cosmopolitan:blisterberry_tart,Blisterberry Tart,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),5,15.0,,,,False
+cosmopolitan:boilberry,Boilberry,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),3,5.0,,,,False
+cosmopolitan:boilberry_gummy,Boilberry Gummy,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:broccoli_americano,Broccoli Americano,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,True
+cosmopolitan:broccoli_gummy,Broccoli Gummy,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:broccoli_ice_cream_cone,Broccoli Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:bush_bread,Bush Bread,cosmopolitan,2 meal,recipe depth 2,4,14.4,9,35.2,0.9,False
+cosmopolitan:cachaca,Cachaça,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,True
+cosmopolitan:candy_cave_cone,Candy Cave Cone,cosmopolitan,2 meal,recipe depth 2,3,14.4,8,33.0,0.8,False
+cosmopolitan:carrot_gummy,Carrot Gummy,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:carrot_ice_cream,Carrot Ice Cream,cosmopolitan,1 cooked/simple,recipe depth 1,6,10.8,6,26.9,0.6,False
+cosmopolitan:carrot_ice_cream_cone,Carrot Ice Cream Cone,cosmopolitan,2 meal,recipe depth 1; above ingredient (cosmopolitan:neapolitan/carrot_ice_cream_cone_from_ice_cream),4,7.2,9,34.1,0.9,False
+cosmopolitan:carrot_milkshake,Carrot Milkshake,cosmopolitan,2 meal,recipe depth 2,2,18.0,8,31.8,0.8,True
+cosmopolitan:cave_cone,Cave Cone,cosmopolitan,2 meal,recipe depth 2,3,14.4,8,33.1,0.8,False
+cosmopolitan:cha_jau,Cha Jau,cosmopolitan,3 hearty meal,recipe depth 3,2,5.0,11,45.1,1.1,True
+cosmopolitan:chard,Chard,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:chard_rolls,Chard Rolls,cosmopolitan,2 meal,recipe depth 2,5,24.0,9,36.5,0.9,False
+cosmopolitan:charmed_infusion,Charmed Infusion,cosmopolitan,2 meal,recipe depth 2,2,5.0,8,30.4,0.8,True
+cosmopolitan:cherry_ice_cream_cone,Cherry Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:chocolate_banana_cream_bun,Chocolate Banana Cream Bun,cosmopolitan,4 feast/complex,recipe depth 4,5,30.0,15,65.1,1.5,False
+cosmopolitan:chocolate_ice_cream_cone,Chocolate Ice Cream Cone,cosmopolitan,2 meal,recipe depth 1; above ingredient (cosmopolitan:neapolitan/chocolate_ice_cream_cone_from_ice_cream),4,7.2,9,34.1,0.9,False
+cosmopolitan:chocolate_roll,Chocolate Roll,cosmopolitan,2 meal,recipe depth 2,15,72.0,10,44.2,1.0,False
+cosmopolitan:chocolate_roll_slice,Slice of Chocolate Roll,cosmopolitan,portion,slice of cosmopolitan:chocolate_roll,5,24.0,10,14.7,1.0,False
+cosmopolitan:chorus_fruit_americano,Chorus Fruit Americano,cosmopolitan,4 feast/complex,recipe depth 5,2,5.0,14,60.3,1.4,True
+cosmopolitan:chorus_fruit_cubecake,Chorus Fruit Cubecake,cosmopolitan,4 feast/complex,feast serving,3,9.0,14,61.7,1.4,False
+cosmopolitan:chorus_fruit_ice_cream_cone,Chorus Fruit Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:chorus_fruit_popsicle,Chorus Fruit Popsicle,cosmopolitan,portion,cut from (2 pieces) of cosmopolitan:chorus_fruit_popsicle_double,3,5.0,9,18.6,0.9,False
+cosmopolitan:chorus_fruit_popsicle_double,Double Chorus Fruit Popsicle,cosmopolitan,2 meal,recipe depth 2,6,7.2,9,37.1,0.9,False
+cosmopolitan:chorus_gulime,Chorus Gulime,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,5.0,,,,False
+cosmopolitan:chorus_gulime_small,Small Chorus Gulime,cosmopolitan,3 hearty meal,slice of a placed pie,2,5.0,11,45.2,1.1,False
+cosmopolitan:classic_fruit_salad,Vintage Fruit Salad,cosmopolitan,2 meal,recipe depth 2,6,10.8,9,37.3,0.9,False
+cosmopolitan:classic_ice_cream,Classic Ice Cream,cosmopolitan,2 meal,recipe depth 1; above ingredient (cosmopolitan:neapolitan/classic_ice_cream_from_apple),12,21.6,10,43.1,1.0,False
+cosmopolitan:classic_ice_cream_sandwich,Classic Ice Cream Sandwich,cosmopolitan,3 hearty meal,recipe depth 3,6,10.8,12,49.2,1.2,False
+cosmopolitan:coffee_ice_cream_cone,Coffee Ice Cream Cone,cosmopolitan,2 meal,recipe depth 2,4,7.2,9,34.2,0.9,False
+cosmopolitan:collective_ice_cream,Collective Ice Cream,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),12,21.6,,,,False
+cosmopolitan:collective_ice_cream_sandwich,Collective Ice Cream Sandwich,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,10.8,,,,False
+cosmopolitan:colorful_cream_bun,Colorful Cream Bun,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),5,30.0,,,,False
+cosmopolitan:condensed_milk_bottle,Condensed Milk Bottle,cosmopolitan,1 cooked/simple,recipe depth 1,3,5.0,6,23.3,0.6,True
+cosmopolitan:condensed_milk_bucket,Condensed Milk Bucket,cosmopolitan,2 meal,recipe depth 1; above ingredient (cosmopolitan:general/condensed_milk_bucket_from_bottle),3,5.0,8,32.3,0.8,True
+cosmopolitan:cosmic_snow_cone,The Eternal Snow Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),5,18.0,,,,False
+cosmopolitan:cosmopolitan_cocktail,Cosmopolitan Cocktail,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,True
+cosmopolitan:couscous_with_mutton,Couscous with Mutton,cosmopolitan,2 meal,recipe depth 2,12,72.0,10,43.6,1.0,False
+cosmopolitan:couscous_with_vegetables,Couscous with Vegetables,cosmopolitan,2 meal,recipe depth 2,12,72.0,10,43.7,1.0,False
+cosmopolitan:cream,Cream,cosmopolitan,0 raw,recipe depth 0,2,5.0,3,6.3,0.3,False
+cosmopolitan:cream_bucket,Cream Bucket,cosmopolitan,3 hearty meal,recipe depth 1; above ingredient (cosmopolitan:farmersdelight/cooking/cream_bucket); above ingredient (cosmopolitan:farmersdelight/cooking/cream_bucket),2,5.0,11,45.3,1.1,True
+cosmopolitan:cream_bun,Cream Bun,cosmopolitan,4 feast/complex,recipe depth 2; above ingredient (cosmopolitan:general/cream_bun_from_bucket); above ingredient (cosmopolitan:general/cream_bun_from_bucket),5,30.0,15,65.5,1.5,False
+cosmopolitan:cut_potatoes,Cut Potatoes,cosmopolitan,portion,cut from (2 pieces) of minecraft:potato,2,5.0,3,5.0,0.3,False
+cosmopolitan:cut_tubers,Cut Tubers,cosmopolitan,portion,cut from (2 pieces) of cosmopolitan:tuber,2,5.0,3,5.0,0.3,False
+cosmopolitan:dandelion_coffee,Dandelion Coffee,cosmopolitan,2 meal,recipe depth 2,2,5.0,8,30.5,0.8,True
+cosmopolitan:delightful_ice_cream,Delightful Ice Cream,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),12,21.6,,,,False
+cosmopolitan:delightful_ice_cream_sandwich,Delightful Ice Cream Sandwich,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,10.8,,,,False
+cosmopolitan:dripleaf_roll,Dripleaf Roll,cosmopolitan,1 cooked/simple,recipe depth 1,4,24.0,6,24.7,0.6,False
+cosmopolitan:droopfruit_gummy,Droopfruit Gummy,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:droopfruit_sorbet,Droopfruit Sorbet,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,10.8,,,,False
+cosmopolitan:ectocaramel,Ectocaramel,cosmopolitan,2 meal,recipe depth 2,2,5.0,8,30.6,0.8,False
+cosmopolitan:ectocaramel_pomegranate_cream_bun,Ectocaramel Pomegranate Cream Bun,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),5,30.0,,,,False
+cosmopolitan:emerald_candy,Emerald Candy,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:enchanted_cosmopolitan_cocktail,Enchanted Cosmopolitan Cocktail,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,True
+cosmopolitan:enchanted_fruit_gummy,Enchanted Fruit Gummy,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:enchanted_fruit_ice_cream,Enchanted Fruit Ice Cream,cosmopolitan,1 cooked/simple,recipe depth 1,6,10.8,6,27.0,0.6,False
+cosmopolitan:enchanted_fruit_ice_cream_cone,Enchanted Fruit Ice Cream Cone,cosmopolitan,2 meal,recipe depth 1; above ingredient (cosmopolitan:neapolitan/xquark/enchanted_fruit_ice_cream_cone_from_ice_cream),4,7.2,9,34.3,0.9,False
+cosmopolitan:enchanted_fruit_milkshake,Enchanted Fruit Milkshake,cosmopolitan,2 meal,recipe depth 2,2,18.0,8,31.8,0.8,True
+cosmopolitan:enchanted_golden_arbutus_berries,Enchanted Golden Arbutus Berries,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,24.0,,,,False
+cosmopolitan:eton_mess,Eton Mess,cosmopolitan,4 feast/complex,recipe depth 4,8,24.0,15,67.5,1.5,False
+cosmopolitan:exotic_mirage,Exotic Mirage,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,True
+cosmopolitan:exquisite_ice_cream,Exquisite Ice Cream,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),12,21.6,,,,False
+cosmopolitan:exquisite_ice_cream_sandwich,Exquisite Ice Cream Sandwich,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,10.8,,,,False
+cosmopolitan:farina,Farina,cosmopolitan,2 meal,recipe depth 2,4,12.0,9,35.0,0.9,False
+cosmopolitan:fiddlehead,Fiddlehead,cosmopolitan,0 raw,recipe depth 0,2,5.0,3,6.4,0.3,False
+cosmopolitan:fiddlehead_tempura,Fiddlehead Tempura,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,7.2,,,,False
+cosmopolitan:fish_kebab,Fish Kebab,cosmopolitan,3 hearty meal,recipe depth 3,8,43.2,12,51.8,1.2,False
+cosmopolitan:flavored_ice_cream_cone,Flavored Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:flower_love,Flower Love,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),9,37.8,,,,False
+cosmopolitan:flying_dutchman_burger,Flying Dutchman Burger,cosmopolitan,3 hearty meal,recipe depth 3,8,48.0,12,51.9,1.2,False
+cosmopolitan:forlorn_cave_cone,Forlorn Cave Cone,cosmopolitan,2 meal,recipe depth 2,3,14.4,8,33.1,0.8,False
+cosmopolitan:frost_gummy,Frost Gummy,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:frost_ice_cream_cone,Frost Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:funguis_bottle,Funguis Bottle,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),3,5.0,,,,True
+cosmopolitan:gamblers_popsicle,Gambler's Popsicle,cosmopolitan,portion,cut from (2 pieces) of cosmopolitan:gamblers_popsicle_double,3,5.0,9,18.6,0.9,False
+cosmopolitan:gamblers_popsicle_double,Double Gambler's Popsicle,cosmopolitan,2 meal,recipe depth 2,6,7.2,9,37.2,0.9,False
+cosmopolitan:generic_romance,Generic Romance,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,True
+cosmopolitan:geode_bread,Geode Bread,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),3,12.6,,,,False
+cosmopolitan:ghostcream,Ghostcream,cosmopolitan,4 feast/complex,recipe depth 4,5,18.0,15,64.1,1.5,False
+cosmopolitan:glacier_essence,Glacier Essence,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:glacier_ice_cream_cone,Glacier Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:glazed_fish,Glazed Fish,cosmopolitan,3 hearty meal,recipe depth 1; above ingredient (cosmopolitan:farmersdelight/cooking/glazed_fish),5,18.0,11,48.4,1.1,False
+cosmopolitan:glazed_fish_roll,Glazed Fish Roll,cosmopolitan,4 feast/complex,recipe depth 3; above ingredient (cosmopolitan:glazed_fish_roll_from_glazed_fish),9,32.4,15,69.2,1.5,False
+cosmopolitan:glimmering_gulime,Glimmering Gulime,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,5.0,,,,False
+cosmopolitan:glimmering_gulime_small,Small Glimmering Gulime,cosmopolitan,3 hearty meal,slice of a placed pie,2,5.0,11,45.5,1.1,False
+cosmopolitan:glitterkelp_burrito,Glitterkelp Burrito,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,36.0,,,,False
+cosmopolitan:glow_berry_cubecake,Glow Berry Cubecake,cosmopolitan,4 feast/complex,feast serving,3,9.0,14,62.0,1.4,False
+cosmopolitan:glow_berry_ice_cream,Glow Berry Ice Cream,cosmopolitan,1 cooked/simple,recipe depth 1,6,10.8,6,27.0,0.6,False
+cosmopolitan:glow_berry_ice_cream_cone,Glow Berry Ice Cream Cone,cosmopolitan,2 meal,recipe depth 1; above ingredient (cosmopolitan:neapolitan/glow_berry_ice_cream_cone_from_ice_cream),4,7.2,9,34.3,0.9,False
+cosmopolitan:glow_berry_milkshake,Glow Berry Milkshake,cosmopolitan,2 meal,recipe depth 2,6,10.8,9,37.4,0.9,True
+cosmopolitan:glowy_ice_cream_cone,Glowy Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:golden_arbutus_berries,Golden Arbutus Berries,cosmopolitan,1 cooked/simple,recipe depth 1,4,24.0,6,24.7,0.6,False
+cosmopolitan:green_beer,Green Beer,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,True
+cosmopolitan:green_cream_stew,Green Cream Stew,cosmopolitan,4 feast/complex,recipe depth 4,12,57.6,15,70.9,1.5,False
+cosmopolitan:green_cream_stew_cup,Green Cream Stew Cup,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),12,57.6,,,,False
+cosmopolitan:green_pasta,Green Pasta,cosmopolitan,4 feast/complex,recipe depth 4,16,67.2,16,73.6,1.6,False
+cosmopolitan:green_sauce,Green Sauce,cosmopolitan,2 meal,recipe depth 2,4,24.0,9,35.3,0.9,False
+cosmopolitan:green_tea_ice_cream_cone,Green Tea Ice Cream Cone,cosmopolitan,2 meal,recipe depth 2,4,7.2,9,34.4,0.9,False
+cosmopolitan:greenday_juice,Greenday Juice,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,True
+cosmopolitan:gulime,Gulime,cosmopolitan,3 hearty meal,slice of a placed pie,4,5.0,11,47.9,1.1,False
+cosmopolitan:gulime_small,Small Gulime,cosmopolitan,portion,cut from (4 pieces) of cosmopolitan:gulime,2,5.0,11,12.0,1.1,False
+cosmopolitan:herbal_cookie,Herbal Cookie,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:herbal_powder,Herbal Powder,cosmopolitan,portion,cut from (2 pieces) of cosmopolitan:baked_fiddlehead,2,5.0,6,11.5,0.6,False
+cosmopolitan:hot_cattail,Hot Cattail,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),5,30.0,,,,False
+cosmopolitan:howling_cookie,Howling Cookie,cosmopolitan,4 feast/complex,recipe depth 4,2,5.0,14,60.7,1.4,False
+cosmopolitan:ice_cream_float,Ice Cream Float,cosmopolitan,3 hearty meal,recipe depth 3,3,5.4,11,46.8,1.1,True
+cosmopolitan:iced_americano,Iced Americano,cosmopolitan,3 hearty meal,recipe depth 3,2,5.0,11,45.6,1.1,True
+cosmopolitan:ink_roll,Ink Roll,cosmopolitan,2 meal,recipe depth 2,15,72.0,10,44.3,1.0,False
+cosmopolitan:ink_roll_slice,Slice of Ink Roll,cosmopolitan,portion,slice of cosmopolitan:ink_roll,5,24.0,10,14.8,1.0,False
+cosmopolitan:iron_fiddlehead,Iron Fiddlehead,cosmopolitan,1 cooked/simple,recipe depth 1,2,5.0,5,20.4,0.5,False
+cosmopolitan:jello_salad,Jello Salad,cosmopolitan,2 meal,recipe depth 2,6,21.6,9,37.8,0.9,False
+cosmopolitan:jello_salad_cup,Jello Salad Cup,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),3,10.8,,,,False
+cosmopolitan:jelly_ring_ice_cream_cone,Jelly Ring Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:jelly_roll,Jelly Roll,cosmopolitan,3 hearty meal,recipe depth 3,15,72.0,13,59.0,1.3,False
+cosmopolitan:jelly_roll_slice,Slice of Jelly Roll,cosmopolitan,portion,slice of cosmopolitan:jelly_roll,5,24.0,13,19.7,1.3,False
+cosmopolitan:kabloom_gummy,Kabloom Gummy,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:kabloom_ice_cream,Kabloom Ice Cream,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,10.8,,,,False
+cosmopolitan:kabloom_ice_cream_cone,Kabloom Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:kabloom_milkshake,Kabloom Milkshake,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,10.8,,,,True
+cosmopolitan:kykeon,Kykeon,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,True
+cosmopolitan:lime_ice_cream_cone,Lime Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:lime_popsicle_double,Double Lime Popsicle,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,7.2,,,,False
+cosmopolitan:llama_marshmallow,Llama Marshmallow,cosmopolitan,2 meal,recipe depth 2,2,6.0,8,31.4,0.8,False
+cosmopolitan:llama_marshmallow_brown,Brown Llama Marshmallow,cosmopolitan,2 meal,recipe depth 2,2,6.0,8,31.4,0.8,False
+cosmopolitan:llama_marshmallow_trader,Trader Llama Marshmallow,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,6.0,,,,False
+cosmopolitan:lucuma_ice_cream_cone,Lucuma Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:lush_confiture_bottle,Lush Confiture Bottle,cosmopolitan,2 meal,recipe depth 2,5,5.0,9,35.4,0.9,True
+cosmopolitan:lush_snow_cone,Lush Snow Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),15,54.0,,,,False
+cosmopolitan:lush_stew,Lush Stew,cosmopolitan,2 meal,recipe depth 2,6,21.6,9,37.9,0.9,False
+cosmopolitan:lush_stew_cup,Lush Stew Cup,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),3,10.8,,,,False
+cosmopolitan:magebloom_tart,Magebloom Tart,cosmopolitan,2 meal,recipe depth 2,5,15.0,9,36.1,0.9,False
+cosmopolitan:magnetic_cave_cone,Magnetic Cave Cone,cosmopolitan,2 meal,recipe depth 2,3,14.4,8,33.2,0.8,False
+cosmopolitan:mana_salad,Mana Salad,cosmopolitan,2 meal,recipe depth 2,6,21.6,9,38.0,0.9,False
+cosmopolitan:mashed_potato,Mashed Potato,cosmopolitan,2 meal,recipe depth 2,6,21.6,9,38.0,0.9,False
+cosmopolitan:mashed_potato_cone,Mashed Potato Cone,cosmopolitan,4 feast/complex,recipe depth 4,2,7.2,14,61.4,1.4,False
+cosmopolitan:matcha_cream_cheese_ink_bagel,Matcha Cream Cheese Ink Bagel,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),7,33.6,,,,False
+cosmopolitan:matcha_ice_cream_cone,Matcha Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:matcha_salmonberry_cream_bun,Matcha Salmonberry Cream Bun,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),5,30.0,,,,False
+cosmopolitan:mate,Mate,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,True
+cosmopolitan:meadow_bread,Meadow Bread,cosmopolitan,3 hearty meal,recipe depth 3,5,18.0,11,48.5,1.1,False
+cosmopolitan:mendosteen_gummy,Mendosteen Gummy,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:mendosteen_tart,Mendosteen Tart,cosmopolitan,0 raw,recipe depth 0,5,15.0,4,9.7,0.4,False
+cosmopolitan:meringue,Meringue,cosmopolitan,2 meal,recipe depth 2,2,5.0,8,30.6,0.8,False
+cosmopolitan:midnight_ice_cream_cone,Midnight Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:mint_ice_cream_cone,Mint Ice Cream Cone,cosmopolitan,2 meal,recipe depth 1; above ingredient (cosmopolitan:neapolitan/mint_ice_cream_cone_from_ice_cream),4,7.2,9,34.5,0.9,False
+cosmopolitan:mocha,Mocha,cosmopolitan,3 hearty meal,recipe depth 3,2,5.0,11,45.7,1.1,True
+cosmopolitan:mojang_mess,Mojang Mess,cosmopolitan,5 legendary,recipe depth 4; above ingredient (cosmopolitan:mojang_mess_from_bowl); matched top-tier ingredient,8,24.0,19,77.7,2,False
+cosmopolitan:molasses_bottle,Molasses Bottle,cosmopolitan,2 meal,recipe depth 1; above ingredient (cosmopolitan:farmersdelight/cooking/molasses_bottle_from_birch_sap),4,5.0,8,33.4,0.8,True
+cosmopolitan:molasses_cookie,Molasses Cookie,cosmopolitan,3 hearty meal,recipe depth 2; above ingredient (cosmopolitan:farmersdelight/molasses_cookie_from_dough),2,5.0,11,45.8,1.1,False
+cosmopolitan:morning_fog,Morning Fog,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,True
+cosmopolitan:moss_pie,Moss Pie,cosmopolitan,2 meal,recipe depth 2,4,5.0,8,33.5,0.8,False
+cosmopolitan:moss_pie_slice,Slice of Moss Pie,cosmopolitan,portion,slice of cosmopolitan:moss_pie,2,5.0,8,11.2,0.8,False
+cosmopolitan:neapolitan_ice_cream_bagel,Neapolitan Ice Cream Bagel,cosmopolitan,4 feast/complex,recipe depth 3; above ingredient (cosmopolitan:neapolitan/neapolitan_ice_cream_bagel),8,28.8,15,68.2,1.5,False
+cosmopolitan:neapolitan_ice_cream_sandwich,Neapolitan Ice Cream Sandwich,cosmopolitan,4 feast/complex,recipe depth 3; above ingredient (cosmopolitan:neapolitan/neapolitan_ice_cream_sandwich),6,10.8,15,66.1,1.5,False
+cosmopolitan:netheresso,Netheresso,cosmopolitan,2 meal,recipe depth 2,2,5.0,8,30.7,0.8,True
+cosmopolitan:neverending_night,Neverending Night,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,True
+cosmopolitan:occult_apple,Occult Apple,cosmopolitan,5 legendary,recipe depth 3; above ingredient (cosmopolitan:occult_apple); matched top-tier ingredient,2,5.0,19,75.0,2,False
+cosmopolitan:orange_americano,Orange Americano,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,True
+cosmopolitan:organic_muffin,Organic Muffin,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),5,24.0,,,,False
+cosmopolitan:passion_fruit_ice_cream_cone,Passion Fruit Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:paw_cookie,Paw Cookie,cosmopolitan,2 meal,recipe depth 2,3,9.0,8,32.7,0.8,False
+cosmopolitan:peculiar_ice_cream,Peculiar Ice Cream,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),12,21.6,,,,False
+cosmopolitan:peculiar_ice_cream_sandwich,Peculiar Ice Cream Sandwich,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,10.8,,,,False
+cosmopolitan:penuche,Penuche,cosmopolitan,3 hearty meal,recipe depth 1; above ingredient (cosmopolitan:farmersdelight/cooking/penuche),2,5.0,11,45.9,1.1,False
+cosmopolitan:phytochemical_ice_cream_cone,Phytochemical Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:pink_dragon_fruit_ice_cream_cone,Pink Dragon Fruit Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:pomegranate_ice_cream_cone,Pomegranate Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:popwart,Popwart,cosmopolitan,4 feast/complex,recipe depth 4,5,15.0,14,63.8,1.4,False
+cosmopolitan:potato_pancakes,Potato Pancakes,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,19.2,,,,False
+cosmopolitan:potato_wedges,Potato Wedges,cosmopolitan,1 cooked/simple,recipe depth 1,3,5.4,6,23.5,0.6,False
+cosmopolitan:primordial_cave_cone,Primordial Cave Cone,cosmopolitan,2 meal,recipe depth 2,3,14.4,8,33.3,0.8,False
+cosmopolitan:pumpkin_ice_cream_cone,Pumpkin Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:rainbow_ice_cream_sandwich,Rainbow Ice Cream Sandwich,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,10.8,,,,False
+cosmopolitan:rainbow_ice_cream_sandwich_smc,Rainbow Ice Cream Sandwich,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,10.8,,,,False
+cosmopolitan:raindroop_cake,Raindroop Cake,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),5,24.0,,,,False
+cosmopolitan:recovery_lava_cake,Recovery Lava Cake,cosmopolitan,2 meal,recipe depth 2,8,14.4,9,40.9,0.9,False
+cosmopolitan:refreshing_ice_cream_sandwich,Refreshing Ice Cream Sandwich,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,10.8,,,,False
+cosmopolitan:respiteful_ice_cream_sandwich,Respiteful Ice Cream Sandwich,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,10.8,,,,False
+cosmopolitan:rice_pudding,Rice Pudding,cosmopolitan,2 meal,recipe depth 2,5,18.0,9,36.3,0.9,False
+cosmopolitan:roasted_mushroom,Roasted Mushroom,cosmopolitan,1 cooked/simple,recipe depth 1,3,5.0,6,23.3,0.6,False
+cosmopolitan:roasted_tuber,Roasted Tuber,cosmopolitan,1 cooked/simple,recipe depth 1,6,21.6,7,27.7,0.7,False
+cosmopolitan:rodgrod,Rødgrød,cosmopolitan,3 hearty meal,recipe depth 3,6,21.6,12,49.6,1.2,False
+cosmopolitan:root_beer,Root Beer,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,True
+cosmopolitan:salmonberry_ice_cream_cone,Salmonberry Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:salted_qingtuan,Salted Qingtuan,cosmopolitan,2 meal,recipe depth 2,5,9.0,9,35.8,0.9,False
+cosmopolitan:seasonal_ice_cream,Seasonal Ice Cream,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),12,21.6,,,,False
+cosmopolitan:seasonal_ice_cream_sandwich,Seasonal Ice Cream Sandwich,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,10.8,,,,False
+cosmopolitan:shielding_butter_bun,Shielding Butter Bun,cosmopolitan,2 meal,recipe depth 2,5,18.0,9,36.3,0.9,False
+cosmopolitan:shoofly_pie,Shoofly Pie,cosmopolitan,3 hearty meal,recipe depth 3,12,14.4,12,54.6,1.2,False
+cosmopolitan:shoofly_pie_slice,Slice of Shoofly Pie,cosmopolitan,portion,slice of cosmopolitan:shoofly_pie,3,5.0,12,18.2,1.2,False
+cosmopolitan:slabfish_jelly_popsicle,Slabfish Jelly Popsicle,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),3,7.2,,,,False
+cosmopolitan:slime_cone,Slime Cone,cosmopolitan,2 meal,recipe depth 2,4,12.0,9,35.0,0.9,False
+cosmopolitan:smc_ice_cream_sandwich,SMC Ice Cream Sandwich,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,10.8,,,,False
+cosmopolitan:smoggy_aperol,Smoggy Aperol,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,True
+cosmopolitan:snow_cone,Snow Cone,cosmopolitan,3 hearty meal,recipe depth 3,3,10.8,11,47.6,1.1,False
+cosmopolitan:soulblight_funguis_bottle,Soulblight Funguis Bottle,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),3,5.0,,,,True
+cosmopolitan:soulblight_ghostcream,Soulblight Ghostcream,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),5,18.0,,,,False
+cosmopolitan:source_berry_ice_cream,Source Berry Ice Cream,cosmopolitan,1 cooked/simple,recipe depth 1,6,10.8,6,27.1,0.6,False
+cosmopolitan:source_berry_ice_cream_cone,Source Berry Ice Cream Cone,cosmopolitan,2 meal,recipe depth 1; above ingredient (cosmopolitan:neapolitan/xars_nouveau/source_berry_ice_cream_cone_from_ice_cream),4,7.2,9,34.5,0.9,False
+cosmopolitan:source_berry_milkshake,Source Berry Milkshake,cosmopolitan,2 meal,recipe depth 2,2,18.0,8,31.9,0.8,True
+cosmopolitan:spaghettieis,Spaghettieis,cosmopolitan,4 feast/complex,recipe depth 4,12,57.6,16,71.2,1.6,False
+cosmopolitan:spinalberry,Spinalberry,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),5,6.0,,,,False
+cosmopolitan:spinalberry_gummy,Spinalberry Gummy,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:spring_soda,Spring Soda,cosmopolitan,2 meal,recipe depth 2,2,5.0,8,30.8,0.8,True
+cosmopolitan:starcloud_ice_cream_cone,Starcloud Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:steeleaf_nectar,Steeleaf Nectar,cosmopolitan,1 cooked/simple,recipe depth 1,6,7.2,6,26.8,0.6,True
+cosmopolitan:stobhach_gaelach,Stobhach Gaelach,cosmopolitan,2 meal,recipe depth 2,12,57.6,10,43.5,1.0,False
+cosmopolitan:stobhach_gaelach_cup,Stobhach Gaelach Cup,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,28.8,,,,False
+cosmopolitan:strawberry_gulime,Strawberry Gulime,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,5.0,,,,False
+cosmopolitan:strawberry_gulime_small,Small Strawberry Gulime,cosmopolitan,3 hearty meal,slice of a placed pie,2,5.0,11,46.0,1.1,False
+cosmopolitan:strawberry_ice_cream_cone,Strawberry Ice Cream Cone,cosmopolitan,2 meal,recipe depth 1; above ingredient (cosmopolitan:neapolitan/strawberry_ice_cream_cone_from_ice_cream),4,7.2,9,34.6,0.9,False
+cosmopolitan:strawberry_matcha_latte,Strawberry Matcha Latte,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,True
+cosmopolitan:strawberry_tanghulu,Strawberry Tanghulu,cosmopolitan,3 hearty meal,recipe depth 3,6,21.6,12,49.7,1.2,False
+cosmopolitan:strawberry_vanilla_cream_bun,Strawberry Vanilla Cream Bun,cosmopolitan,4 feast/complex,recipe depth 4,5,30.0,15,65.8,1.5,False
+cosmopolitan:sugarcane_juice,Sugarcane Juice,cosmopolitan,2 meal,recipe depth 2,3,7.2,8,32.6,0.8,True
+cosmopolitan:sugarcane_pieces,Pieces of Sugarcane,cosmopolitan,0 raw,recipe depth 0,2,5.0,3,6.4,0.3,False
+cosmopolitan:summer_cordial,Summer Cordial,cosmopolitan,2 meal,recipe depth 2,2,5.0,8,30.9,0.8,True
+cosmopolitan:sunny_ice_cream_sandwich,Sunny Ice Cream Sandwich,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,10.8,,,,False
+cosmopolitan:sweet_berry_ice_cream_cone,Sweet Berry Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:sweet_qingtuan,Sweet Qingtuan,cosmopolitan,2 meal,recipe depth 2,5,9.0,9,35.9,0.9,False
+cosmopolitan:taiga_gulime,Taiga Gulime,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,5.0,,,,False
+cosmopolitan:taiga_gulime_small,Small Taiga Gulime,cosmopolitan,3 hearty meal,slice of a placed pie,2,5.0,11,46.1,1.1,False
+cosmopolitan:tisane,Tisane,cosmopolitan,2 meal,recipe depth 2,2,5.0,8,30.9,0.8,True
+cosmopolitan:toffee_apple,Toffee Apple,cosmopolitan,3 hearty meal,recipe depth 3,6,21.6,12,49.8,1.2,False
+cosmopolitan:toffee_golden_apple,Toffee Golden Apple,cosmopolitan,5 legendary,recipe depth 3; above ingredient (cosmopolitan:general/toffee_golden_apple); matched top-tier ingredient,6,43.2,19,76.4,2,False
+cosmopolitan:torchberry_ice_cream_cone,Torchberry Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:toxic_cave_cone,Toxic Cave Cone,cosmopolitan,2 meal,recipe depth 2,3,14.4,8,33.3,0.8,False
+cosmopolitan:tranquil_split_popsicle,Tranquil Split Popsicle,cosmopolitan,portion,cut from (2 pieces) of cosmopolitan:tranquil_split_popsicle_double,3,5.0,9,18.6,0.9,False
+cosmopolitan:tranquil_split_popsicle_double,Tranquil Split Popsicle Double,cosmopolitan,2 meal,recipe depth 2,6,7.2,9,37.3,0.9,False
+cosmopolitan:travelers_panini,Traveler's Panini,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),10,60.0,,,,False
+cosmopolitan:tricolored_ice_cream_sandwich,Tricolored Ice Cream Sandwich,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,10.8,,,,False
+cosmopolitan:trifle,Trifle,cosmopolitan,3 hearty meal,recipe depth 3,5,18.0,11,48.7,1.1,False
+cosmopolitan:tuber,Tuber,cosmopolitan,0 raw,recipe depth 0,2,5.0,3,6.4,0.3,False
+cosmopolitan:tuber_chip_bag,Bag of Tuber Chips,cosmopolitan,0 raw,recipe depth 0,3,5.0,3,8.4,0.3,False
+cosmopolitan:tuber_chips,Tuber Chips,cosmopolitan,1 cooked/simple,recipe depth 1,2,5.0,5,20.5,0.5,False
+cosmopolitan:tuber_puree,Tuber Puree,cosmopolitan,2 meal,recipe depth 2,7,25.2,9,40.0,0.9,False
+cosmopolitan:tuber_puree_cone,Tuber Puree Cone,cosmopolitan,3 hearty meal,recipe depth 3,3,10.8,11,47.7,1.1,False
+cosmopolitan:tuber_puree_cone_with_confiture,Tuber Puree Cone with Confiture,cosmopolitan,4 feast/complex,recipe depth 5,4,12.0,14,63.4,1.4,False
+cosmopolitan:tuber_puree_with_confiture,Tuber Puree with Confiture,cosmopolitan,3 hearty meal,recipe depth 3,12,36.0,12,55.5,1.2,False
+cosmopolitan:twilight_chartreuse,Twilight Chartreuse,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,True
+cosmopolitan:twilight_ice_cream_sandwich,Twilight Ice Cream Sandwich,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),6,10.8,,,,False
+cosmopolitan:underground_gulime,Underground Gulime,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,5.0,,,,False
+cosmopolitan:underground_gulime_small,Small Underground Gulime,cosmopolitan,3 hearty meal,slice of a placed pie,2,5.0,11,46.3,1.1,False
+cosmopolitan:vanilla_ice_cream_cone,Vanilla Ice Cream Cone,cosmopolitan,3 hearty meal,recipe depth 1; above ingredient (cosmopolitan:neapolitan/vanilla_ice_cream_cone); above ingredient (cosmopolitan:neapolitan/vanilla_ice_cream_cone_from_ice_cream),4,7.2,11,48.2,1.1,False
+cosmopolitan:wafer,Wafer,cosmopolitan,2 meal,recipe depth 2,2,5.0,8,31.0,0.8,False
+cosmopolitan:wafer_cone,Wafer Cone,cosmopolitan,0 raw,recipe depth 0,2,5.0,3,6.4,0.3,False
+cosmopolitan:wandering_gelato,Wandering Gelato,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),3,10.8,,,,False
+cosmopolitan:warped_funguis_bottle,Warped Funguis Bottle,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),3,5.0,,,,True
+cosmopolitan:warped_ghostcream,Warped Ghostcream,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),5,18.0,,,,False
+cosmopolitan:warped_gulime,Warped Gulime,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,5.0,,,,False
+cosmopolitan:warped_gulime_small,Small Warped Gulime,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,False
+cosmopolitan:warped_velvet_cubecake,Warped Velvet Cubecake,cosmopolitan,4 feast/complex,feast serving,3,9.0,14,62.4,1.4,False
+cosmopolitan:warzipan_ice_cream_cone,Warzipan Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:water_pie,Water Pie,cosmopolitan,2 meal,recipe depth 2,8,9.6,9,40.6,0.9,False
+cosmopolitan:water_pie_slice,Slice of Water Pie,cosmopolitan,portion,slice of cosmopolitan:water_pie,2,5.0,9,13.5,0.9,False
+cosmopolitan:wattleseeds,Wattleseeds,cosmopolitan,0 raw,recipe depth 0,2,5.0,3,6.4,0.3,False
+cosmopolitan:wheatgrass,Wheatgrass,cosmopolitan,0 raw,recipe depth 0,2,6.0,3,7.9,0.3,False
+cosmopolitan:wheatgrass_cubecake,Wheatgrass Cubecake,cosmopolitan,4 feast/complex,feast serving,3,9.0,14,62.7,1.4,False
+cosmopolitan:wild_risotto,Wild Risotto,cosmopolitan,4 feast/complex,recipe depth 4,12,72.0,16,71.6,1.6,False
+cosmopolitan:wildberry,Wildberry,cosmopolitan,0 raw,recipe depth 0,2,5.0,3,6.5,0.3,False
+cosmopolitan:wildberry_medley,Wildberry Medley,cosmopolitan,2 meal,recipe depth 2,6,5.0,9,36.6,0.9,False
+cosmopolitan:wildberry_punch,Wildberry Punch,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),2,5.0,,,,True
+cosmopolitan:winter_glogg,Winter Glögg,cosmopolitan,2 meal,recipe depth 2,2,5.0,8,31.1,0.8,True
+cosmopolitan:woodland_sub,Woodland Sub,cosmopolitan,3 hearty meal,recipe depth 3,10,72.0,12,54.0,1.2,False
+cosmopolitan:yellow_tea_ice_cream_cone,Yellow Tea Ice Cream Cone,cosmopolitan,2 meal,recipe depth 2,4,7.2,9,34.7,0.9,False
+cosmopolitan:yucca_ice_cream_cone,Yucca Ice Cream Cone,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),4,7.2,,,,False
+cosmopolitan:yule_log,Yule Log,cosmopolitan,,excluded: no recipe in pack (compat for missing mod),15,72.0,,,,False
+cosmopolitan:yule_log_slice,Slice of Yule Log,cosmopolitan,3 hearty meal,slice of a placed pie,5,24.0,12,48.8,1.2,False
+cosmopolitan:zebra_cake,Zebra Cake,cosmopolitan,4 feast/complex,recipe depth 4,6,18.0,15,66.8,1.5,False
+create:bar_of_chocolate,Bar of Chocolate,create,1 cooked/simple,recipe depth 1,6,10.8,6,27.2,0.6,False
+create:builders_tea,Builder's Tea,create,1 cooked/simple,recipe depth 1,2,5.0,5,20.5,0.5,True
+create:chocolate_glazed_berries,Chocolate Glazed Berries,create,1 cooked/simple,recipe depth 1,7,33.6,7,28.9,0.7,False
+create:honeyed_apple,Honeyed Apple,create,1 cooked/simple,recipe depth 1,8,38.4,7,29.3,0.7,False
+create:sweet_roll,Sweet Roll,create,2 meal,recipe depth 2,6,28.8,9,38.5,0.9,False
+deep_aether:antidote,Antidote,deep_aether,0 raw,recipe depth 0,2,5.0,3,6.5,0.3,True
+deep_aether:blue_squash_slice,Blue Squash Slice,deep_aether,0 raw,recipe depth 0,2,5.0,3,6.5,0.3,False
+deep_aether:cooked_aerglow_fish,Cooked Aerglow Fish,deep_aether,1 cooked/simple,recipe depth 1,5,18.0,6,25.4,0.6,False
+deep_aether:cooked_quail,Cooked Quail,deep_aether,1 cooked/simple,recipe depth 1,6,21.6,7,27.7,0.7,False
+deep_aether:enchanted_antidote,Enchanted Antidote,deep_aether,1 cooked/simple,recipe depth 1,2,5.0,5,20.6,0.5,True
+deep_aether:goldenleaf_berries,Goldenleaf Berries,deep_aether,0 raw,recipe depth 0,3,5.0,3,8.4,0.3,False
+deep_aether:green_squash_slice,Green Squash Slice,deep_aether,0 raw,recipe depth 0,2,5.0,3,6.5,0.3,False
+deep_aether:poison_bucket,Poison Bucket,deep_aether,,excluded: effect drink / potion,2,6.0,,,,True
+deep_aether:purple_squash_slice,Purple Squash Slice,deep_aether,0 raw,recipe depth 0,2,5.0,3,6.5,0.3,False
+deep_aether:raw_aerglow_fish,Raw Aerglow Fish,deep_aether,0 raw,recipe depth 0,2,5.0,3,6.5,0.3,False
+deep_aether:raw_quail,Raw Quail,deep_aether,0 raw,recipe depth 0,2,5.0,3,6.6,0.3,False
+domesticationinnovation:rotten_apple,Rotten Apple,domesticationinnovation,0 raw,recipe depth 0,3,5.4,3,8.6,0.3,False
+domesticationinnovation:sinister_carrot,Sinister Carrot,domesticationinnovation,0 raw,recipe depth 0,2,5.0,3,6.6,0.3,False
+ecologics:coconut_slice,Coconut Slice,ecologics,0 raw,recipe depth 0,2,5.0,3,6.6,0.3,False
+ecologics:cooked_prickly_pear,Cooked Prickly Pear,ecologics,1 cooked/simple,recipe depth 1,4,7.2,6,24.2,0.6,False
+ecologics:crab_meat,Crab Meat,ecologics,1 cooked/simple,recipe depth 1,5,18.0,6,25.4,0.6,False
+ecologics:prickly_pear,Prickly Pear,ecologics,0 raw,recipe depth 0,4,7.2,4,9.2,0.4,False
+ecologics:tropical_stew,Tropical Stew,ecologics,2 meal,recipe depth 2,10,36.0,10,42.4,1.0,False
+ecologics:walnut,Walnut,ecologics,0 raw,recipe depth 0,2,5.0,3,6.6,0.3,False
+eidolon:fungus_sprouts,Sprouting Fungus,eidolon,0 raw,recipe depth 0,2,5.0,3,6.6,0.3,False
+eidolon:grape_candy,Soul Candy,eidolon,0 raw,recipe depth 0,2,24.0,3,8.1,0.3,False
+eidolon:red_candy,Soul Candy,eidolon,0 raw,recipe depth 0,2,24.0,3,8.1,0.3,False
+eidolon:warped_sprouts,Warped Sprouts,eidolon,0 raw,recipe depth 0,4,14.4,4,9.5,0.4,False
+eidolon:withered_heart,Withered Heart,eidolon,0 raw,recipe depth 0,2,18.0,3,8.1,0.3,False
+eidolon:zombie_heart,Zombie Heart,eidolon,0 raw,recipe depth 0,2,18.0,3,8.1,0.3,False
+enderio:enderios,"""Enderios""",enderio,4 feast/complex,recipe depth 5,10,48.0,15,69.9,1.5,False
+ends_delight:assorted_salad,Assorted Salad,ends_delight,3 hearty meal,recipe depth 3,14,42.0,13,58.7,1.3,False
+ends_delight:bubble_tea,Bubble Tea,ends_delight,3 hearty meal,recipe depth 3,8,24.0,12,51.3,1.2,True
+ends_delight:chorus_cookie,Chorus Cookie,ends_delight,0 raw,recipe depth 0,2,7.2,3,8.0,0.3,False
+ends_delight:chorus_flower_pie,Chorus Flower Pie,ends_delight,2 meal,recipe depth 2,4,14.4,9,35.3,0.9,False
+ends_delight:chorus_flower_tea,Chorus Flower Tea,ends_delight,1 cooked/simple,recipe depth 1,2,5.0,5,20.6,0.5,True
+ends_delight:chorus_fruit_grain,Chorus Fruit Grain,ends_delight,portion,cut from (4 pieces) of minecraft:chorus_fruit,2,5.0,6,6.1,0.6,False
+ends_delight:chorus_fruit_milk_tea,Chorus Fruit Milk Tea,ends_delight,2 meal,recipe depth 2,6,18.0,9,37.7,0.9,True
+ends_delight:chorus_fruit_pie_slice,Slice of Chorus Fruit Pie,ends_delight,3 hearty meal,slice of a placed pie,3,5.4,11,46.9,1.1,False
+ends_delight:chorus_fruit_popsicle,Chorus Fruit Popsicle,ends_delight,2 meal,recipe depth 2,3,5.0,8,32.3,0.8,False
+ends_delight:chorus_fruit_wine,Chorus Fruit Wine,ends_delight,3 hearty meal,recipe depth 3,2,5.0,11,46.4,1.1,True
+ends_delight:chorus_sauce,Chorus Sauce,ends_delight,2 meal,recipe depth 2,3,9.0,8,32.8,0.8,False
+ends_delight:chorus_succulent,Chorus Succulent,ends_delight,0 raw,recipe depth 0,2,9.6,3,8.1,0.3,False
+ends_delight:dragon_breath_and_chorus_soup,Dragon's Breath and Chorus Soup,ends_delight,4 feast/complex,recipe depth 3 +1 rare ingredient,16,57.6,16,73.0,1.6,False
+ends_delight:dragon_breath_soda,Dragon's Breath Soda,ends_delight,2 meal,recipe depth 1 +1 rare ingredient,2,5.0,8,31.1,0.8,True
+ends_delight:dragon_leg,Dragon Leg,ends_delight,1 cooked/simple,recipe depth 0 +1 rare ingredient,8,28.8,7,29.2,0.7,False
+ends_delight:dragon_leg_with_sauce,Plate of Dragon Leg with Sauce,ends_delight,5 legendary,feast serving +1 rare ingredient,10,42.0,19,80.5,2,False
+ends_delight:dragon_meat_stew,Bowl of Dragon Meat Stew,ends_delight,5 legendary,feast serving +1 rare ingredient,10,36.0,19,79.1,2,False
+ends_delight:dried_endermite_meat,Dried Endermite Meat,ends_delight,1 cooked/simple,recipe depth 1,5,18.0,6,25.5,0.6,False
+ends_delight:end_barbecue_stick,End Barbecue Stick,ends_delight,3 hearty meal,recipe depth 3,10,42.0,12,53.1,1.2,False
+ends_delight:end_mixed_salad,End Mixed Salad,ends_delight,3 hearty meal,recipe depth 3,10,36.0,12,52.8,1.2,False
+ends_delight:ender_bamboo_rice,Ender Bamboo Rice,ends_delight,2 meal,recipe depth 2,15,54.0,10,44.1,1.0,False
+ends_delight:ender_congee,Ender Congee,ends_delight,3 hearty meal,recipe depth 3,10,36.0,12,52.9,1.2,False
+ends_delight:ender_noodle,Ender Noodle,ends_delight,4 feast/complex,recipe depth 4,8,28.8,15,68.5,1.5,False
+ends_delight:ender_sausage,Ender Sausage,ends_delight,4 feast/complex,recipe depth 5,9,32.4,15,69.5,1.5,False
+ends_delight:enderman_gristle,Enderman Gristle,ends_delight,0 raw,recipe depth 0,2,9.6,3,8.1,0.3,False
+ends_delight:enderman_gristle_stew,Enderman Gristle Stew,ends_delight,2 meal,recipe depth 2,7,29.4,9,40.4,0.9,False
+ends_delight:fried_dragon_egg,Fried Dragon Egg,ends_delight,2 meal,recipe depth 1 +1 rare ingredient,20,60.0,10,45.0,1.0,False
+ends_delight:grilled_shulker,Plate of Grilled Shulker,ends_delight,4 feast/complex,feast serving,8,28.8,15,68.9,1.5,False
+ends_delight:liquid_dragon_egg,Liquid Dragon Egg,ends_delight,1 cooked/simple,recipe depth 0 +1 rare ingredient,14,42.0,7,29.8,0.7,False
+ends_delight:raw_dragon_meat,Raw Dragon Meat,ends_delight,portion,cut from (1 pieces) of ends_delight:dragon_leg,8,28.8,7,29.2,0.7,False
+ends_delight:raw_dragon_meat_cuts,Raw Dragon Meat Cuts,ends_delight,portion,slice of ends_delight:raw_dragon_meat,3,10.8,7,9.7,0.7,False
+ends_delight:raw_ender_mite_meat,Raw Endermite Meat,ends_delight,0 raw,recipe depth 0,3,10.8,4,8.9,0.4,False
+ends_delight:raw_ender_sausage,Raw Ender Sausage,ends_delight,4 feast/complex,recipe depth 4,6,21.6,15,67.2,1.5,False
+ends_delight:roasted_dragon_meat,Roasted Dragon Meat,ends_delight,portion,cut from (1 pieces) of ends_delight:smoked_dragon_leg,15,54.0,10,44.1,1.0,False
+ends_delight:roasted_dragon_meat_cuts,Roasted Dragon Meat Cuts,ends_delight,portion,slice of ends_delight:roasted_dragon_meat,6,21.6,10,14.7,1.0,False
+ends_delight:roasted_dragon_steak,Roasted Dragon Steak,ends_delight,5 legendary,recipe depth 4 +1 rare ingredient,18,54.0,20,87.4,2,False
+ends_delight:roasted_shulker_meat,Roasted Shulker Meat,ends_delight,1 cooked/simple,recipe depth 1,6,18.0,7,27.6,0.7,False
+ends_delight:roasted_shulker_meat_slice,Roasted Shulker Meat Slice,ends_delight,portion,slice of ends_delight:roasted_shulker_meat,3,14.4,7,9.2,0.7,False
+ends_delight:shulker_meat,Shulker Meat,ends_delight,0 raw,recipe depth 0,4,12.0,4,9.4,0.4,False
+ends_delight:shulker_meat_slice,Shulker Meat Slice,ends_delight,portion,slice of ends_delight:shulker_meat,2,7.2,4,5,0.4,False
+ends_delight:shulker_omelette,Shulker Omelette,ends_delight,3 hearty meal,recipe depth 3,11,39.6,12,54.4,1.2,False
+ends_delight:shulker_omelette_mixture,Shulker Omelette Mixture,ends_delight,2 meal,recipe depth 2,5,15.0,9,36.2,0.9,False
+ends_delight:shulker_soup,Shulker Soup,ends_delight,2 meal,recipe depth 2,8,28.8,9,41.2,0.9,False
+ends_delight:smoked_dragon_leg,Smoked Dragon Leg,ends_delight,2 meal,recipe depth 1 +1 rare ingredient,15,54.0,10,44.1,1.0,False
+ends_delight:steamed_dragon_egg,Bowl of Steamed Dragon Egg,ends_delight,5 legendary,feast serving +1 rare ingredient,12,43.2,19,84.5,2,False
+ends_delight:stir_fried_shulker_meat,Stir Fried Shulker Meat,ends_delight,3 hearty meal,recipe depth 3,10,48.0,12,53.7,1.2,False
+ends_delight:stuffed_rice_cake,Stuffed Rice Cake,ends_delight,0 raw,recipe depth 0,6,25.2,4,9.8,0.4,False
+enlightened_end:ancient_root,Ancient Root,enlightened_end,0 raw,recipe depth 0,5,18.0,4,9.7,0.4,False
+enlightened_end:azure_berries,Azure Berries,enlightened_end,0 raw,recipe depth 0,2,5.0,3,6.7,0.3,False
+enlightened_end:bubble_jelly_bottle,Bubble Jelly Bottle,enlightened_end,0 raw,recipe depth 0,4,24.0,4,9.6,0.4,True
+enlightened_end:chorus_soup,Chorus Stew,enlightened_end,,excluded: no recipe in pack (compat for missing mod),7,21.0,,,,False
+enlightened_end:cooked_stalker,Cooked Stalker,enlightened_end,1 cooked/simple,recipe depth 1,10,48.0,7,29.6,0.7,False
+enlightened_end:elevibloom,Elevibloom,enlightened_end,0 raw,recipe depth 0,2,5.0,3,6.7,0.3,False
+enlightened_end:everglint_mirror,Everglint Mirror,enlightened_end,0 raw,recipe depth 0,2,5.0,3,6.7,0.3,False
+enlightened_end:frost_fruit,Frost Fruit,enlightened_end,0 raw,recipe depth 0,4,7.2,4,9.2,0.4,False
+enlightened_end:glow_gourd_slice,Glow Gourd Slice,enlightened_end,0 raw,recipe depth 0,4,7.2,4,9.2,0.4,False
+enlightened_end:ooze_bottle,Ooze Bottle,enlightened_end,0 raw,recipe depth 0,2,5.0,3,6.7,0.3,True
+enlightened_end:raw_stalker,Raw Stalker,enlightened_end,0 raw,recipe depth 0,4,5.0,4,9.0,0.4,False
+enlightened_end:squished_bouncer,Squished Bouncer,enlightened_end,0 raw,recipe depth 0,2,5.0,3,6.7,0.3,False
+farmersdelight:apple_cider,Apple Cider,farmersdelight,1 cooked/simple,recipe depth 1,2,5.0,5,20.7,0.5,True
+farmersdelight:apple_pie_slice,Slice of Apple Pie,farmersdelight,3 hearty meal,slice of a placed pie,3,5.9,11,47.2,1.1,False
+farmersdelight:bacon,Raw Bacon,farmersdelight,portion,cut from (2 pieces) of minecraft:porkchop,2,5.0,4,5,0.4,False
+farmersdelight:bacon_and_eggs,Bacon and Eggs,farmersdelight,3 hearty meal,recipe depth 3,12,47.5,12,55.9,1.2,False
+farmersdelight:bacon_sandwich,Bacon Sandwich,farmersdelight,3 hearty meal,recipe depth 3,12,63.4,13,56.3,1.3,False
+farmersdelight:baked_cod_stew,Baked Cod Stew,farmersdelight,2 meal,recipe depth 2,17,84.2,10,44.6,1.0,False
+farmersdelight:barbecue_stick,Barbecue on a Stick,farmersdelight,2 meal,recipe depth 2,10,59.4,10,42.7,1.0,False
+farmersdelight:beef_patty,Beef Patty,farmersdelight,1 cooked/simple,recipe depth 1,5,26.4,6,26.1,0.6,False
+farmersdelight:beef_stew,Beef Stew,farmersdelight,2 meal,recipe depth 2,15,79.2,10,44.4,1.0,False
+farmersdelight:bone_broth,Bone Broth,farmersdelight,1 cooked/simple,recipe depth 1,10,46.2,7,29.6,0.7,True
+farmersdelight:cabbage,Cabbage,farmersdelight,0 raw,recipe depth 0,2,5.3,3,7.8,0.3,False
+farmersdelight:cabbage_leaf,Cabbage Leaf,farmersdelight,portion,cut from (2 pieces) of farmersdelight:cabbage,2,5.0,3,5.0,0.3,False
+farmersdelight:cabbage_rolls,Cabbage Rolls,farmersdelight,1 cooked/simple,recipe depth 1,6,19.8,7,27.6,0.7,False
+farmersdelight:cake_slice,Slice of Cake,farmersdelight,2 meal,cake slice (7 per cake),6,36.0,9,39.2,0.9,False
+farmersdelight:chicken_cuts,Raw Chicken Cuts,farmersdelight,portion,cut from (2 pieces) of minecraft:chicken,2,5.0,3,5.0,0.3,False
+farmersdelight:chicken_sandwich,Chicken Sandwich,farmersdelight,3 hearty meal,recipe depth 3,12,63.4,13,56.5,1.3,False
+farmersdelight:chicken_soup,Chicken Soup,farmersdelight,2 meal,recipe depth 2,17,84.2,10,44.6,1.0,False
+farmersdelight:chocolate_pie_slice,Slice of Chocolate Pie,farmersdelight,3 hearty meal,slice of a placed pie,3,5.9,11,47.3,1.1,False
+farmersdelight:cod_roll,Cod Roll,farmersdelight,3 hearty meal,recipe depth 3,8,31.7,12,51.5,1.2,False
+farmersdelight:cod_slice,Raw Cod Slice,farmersdelight,portion,cut from (2 pieces) of minecraft:cod,2,5.0,3,5.0,0.3,False
+farmersdelight:cooked_bacon,Cooked Bacon,farmersdelight,1 cooked/simple,recipe depth 1,5,26.4,6,26.2,0.6,False
+farmersdelight:cooked_chicken_cuts,Cooked Chicken Cuts,farmersdelight,portion,cut from (2 pieces) of minecraft:cooked_chicken,3,11.9,7,13.9,0.7,False
+farmersdelight:cooked_cod_slice,Cooked Cod Slice,farmersdelight,portion,cut from (2 pieces) of minecraft:cooked_cod,3,9.9,6,12.9,0.6,False
+farmersdelight:cooked_mutton_chops,Cooked Mutton Chops,farmersdelight,portion,cut from (2 pieces) of minecraft:cooked_mutton,3,15.8,7,14.1,0.7,False
+farmersdelight:cooked_rice,Cooked Rice,farmersdelight,1 cooked/simple,recipe depth 1,7,18.5,7,28.5,0.7,False
+farmersdelight:cooked_salmon_slice,Cooked Salmon Slice,farmersdelight,portion,cut from (2 pieces) of minecraft:cooked_salmon,3,15.8,7,14.2,0.7,False
+farmersdelight:dog_food,Dog Food,farmersdelight,2 meal,recipe depth 2,5,6.6,9,35.7,0.9,False
+farmersdelight:dumplings,Dumplings,farmersdelight,2 meal,recipe depth 2,10,52.8,10,42.5,1.0,False
+farmersdelight:egg_sandwich,Egg Sandwich,farmersdelight,3 hearty meal,recipe depth 3,10,52.8,12,53.8,1.2,False
+farmersdelight:fish_stew,Fish Stew,farmersdelight,3 hearty meal,recipe depth 3,15,79.2,13,59.1,1.3,False
+farmersdelight:fried_egg,Fried Egg,farmersdelight,1 cooked/simple,recipe depth 1,5,13.2,6,25.1,0.6,False
+farmersdelight:fried_rice,Fried Rice,farmersdelight,2 meal,recipe depth 2,17,84.2,10,44.7,1.0,False
+farmersdelight:fruit_salad,Fruit Salad,farmersdelight,2 meal,recipe depth 2,7,27.7,9,40.2,0.9,False
+farmersdelight:glow_berry_custard,Glow Berry Custard,farmersdelight,2 meal,recipe depth 2,8,31.7,10,41.4,1.0,False
+farmersdelight:grilled_salmon,Grilled Salmon,farmersdelight,3 hearty meal,recipe depth 3,17,84.2,13,59.8,1.3,False
+farmersdelight:ham,Ham,farmersdelight,0 raw,recipe depth 0,6,11.9,4,9.8,0.4,False
+farmersdelight:hamburger,Hamburger,farmersdelight,3 hearty meal,recipe depth 3,13,68.6,13,58.6,1.3,False
+farmersdelight:honey_cookie,Honey Cookie,farmersdelight,0 raw,recipe depth 0,2,5.0,3,6.8,0.3,False
+farmersdelight:honey_glazed_ham,Plate of Honey Glazed Ham,farmersdelight,4 feast/complex,feast serving,17,84.2,16,74.0,1.6,False
+farmersdelight:hot_cocoa,Hot Cocoa,farmersdelight,2 meal,recipe depth 1; above ingredient (sliceanddice:cooking/farmersdelight/cooking/hot_cocoa_3),2,6.6,8,31.5,0.8,True
+farmersdelight:kelp_roll,Kelp Roll,farmersdelight,3 hearty meal,recipe depth 3,15,59.4,13,58.9,1.3,False
+farmersdelight:kelp_roll_slice,Kelp Roll Slice,farmersdelight,portion,slice of farmersdelight:kelp_roll,7,23.1,13,19.6,1.3,False
+farmersdelight:melon_juice,Melon Juice,farmersdelight,1 cooked/simple,recipe depth 1,2,6.6,6,22.6,0.6,True
+farmersdelight:melon_popsicle,Melon Popsicle,farmersdelight,1 cooked/simple,recipe depth 1,3,5.0,6,23.4,0.6,False
+farmersdelight:milk_bottle,Milk Bottle,farmersdelight,1 cooked/simple,recipe depth 1,7,46.2,7,29.0,0.7,True
+farmersdelight:minced_beef,Minced Beef,farmersdelight,portion,cut from (2 pieces) of minecraft:beef,2,5.0,3,5.0,0.3,False
+farmersdelight:mixed_salad,Mixed Salad,farmersdelight,2 meal,recipe depth 2,7,27.7,9,40.2,0.9,False
+farmersdelight:mushroom_rice,Mushroom Rice,farmersdelight,2 meal,recipe depth 2,15,79.2,10,44.4,1.0,False
+farmersdelight:mutton_chops,Raw Mutton Chops,farmersdelight,portion,cut from (2 pieces) of minecraft:mutton,2,5.0,3,5.0,0.3,False
+farmersdelight:mutton_wrap,Mutton Wrap,farmersdelight,3 hearty meal,recipe depth 3,12,63.4,13,56.6,1.3,False
+farmersdelight:nether_salad,Nether Salad,farmersdelight,2 meal,recipe depth 2,6,15.8,9,37.6,0.9,False
+farmersdelight:noodle_soup,Noodle Soup,farmersdelight,3 hearty meal,recipe depth 3,17,84.2,13,59.9,1.3,False
+farmersdelight:onion,Onion,farmersdelight,0 raw,recipe depth 0,2,5.3,3,7.9,0.3,False
+farmersdelight:pasta_with_meatballs,Pasta with Meatballs,farmersdelight,3 hearty meal,recipe depth 3,15,79.2,13,59.2,1.3,False
+farmersdelight:pasta_with_mutton_chop,Pasta with Mutton Chop,farmersdelight,3 hearty meal,recipe depth 3,15,79.2,13,59.3,1.3,False
+farmersdelight:pie_crust,Pie Crust,farmersdelight,1 cooked/simple,recipe depth 1,2,5.0,5,20.8,0.5,False
+farmersdelight:pumpkin_slice,Pumpkin Slice,farmersdelight,0 raw,recipe depth 0,3,5.9,3,8.7,0.3,False
+farmersdelight:pumpkin_soup,Pumpkin Soup,farmersdelight,2 meal,recipe depth 2,17,84.2,10,44.8,1.0,False
+farmersdelight:ratatouille,Ratatouille,farmersdelight,2 meal,recipe depth 2,12,47.5,10,43.4,1.0,False
+farmersdelight:raw_pasta,Raw Pasta,farmersdelight,portion,cut from (1 pieces) of farmersdelight:wheat_dough,2,5.0,3,6.8,0.3,False
+farmersdelight:roast_chicken,Plate of Roast Chicken,farmersdelight,4 feast/complex,feast serving,17,84.2,16,74.3,1.6,False
+farmersdelight:roasted_mutton_chops,Roasted Mutton Chops,farmersdelight,3 hearty meal,recipe depth 3,17,84.2,13,60.0,1.3,False
+farmersdelight:salmon_roll,Salmon Roll,farmersdelight,3 hearty meal,recipe depth 3,8,31.7,12,51.6,1.2,False
+farmersdelight:salmon_slice,Raw Salmon Slice,farmersdelight,portion,cut from (2 pieces) of minecraft:salmon,2,5.0,3,5.0,0.3,False
+farmersdelight:shepherds_pie,Plate of Shepherd's Pie,farmersdelight,4 feast/complex,feast serving,17,84.2,16,74.7,1.6,False
+farmersdelight:smoked_ham,Smoked Ham,farmersdelight,1 cooked/simple,recipe depth 1,12,63.4,7,29.8,0.7,False
+farmersdelight:squid_ink_pasta,Squid Ink Pasta,farmersdelight,2 meal,recipe depth 2,17,84.2,10,44.9,1.0,False
+farmersdelight:steak_and_potatoes,Steak and Potatoes,farmersdelight,3 hearty meal,recipe depth 3,15,79.2,13,59.4,1.3,False
+farmersdelight:stuffed_potato,Stuffed Potato,farmersdelight,3 hearty meal,recipe depth 3,12,55.4,12,56.0,1.2,False
+farmersdelight:stuffed_pumpkin,Bowl of Stuffed Pumpkin,farmersdelight,4 feast/complex,feast serving,17,84.2,16,75.0,1.6,False
+farmersdelight:sweet_berry_cheesecake_slice,Slice of Sweet Berry Cheesecake,farmersdelight,3 hearty meal,slice of a placed pie,3,5.9,11,47.4,1.1,False
+farmersdelight:sweet_berry_cookie,Sweet Berry Cookie,farmersdelight,0 raw,recipe depth 0,2,5.0,3,6.8,0.3,False
+farmersdelight:tomato,Tomato,farmersdelight,0 raw,recipe depth 0,2,5.0,3,6.8,0.3,False
+farmersdelight:tomato_sauce,Tomato Sauce,farmersdelight,1 cooked/simple,recipe depth 1,5,13.2,6,25.1,0.6,False
+farmersdelight:vegetable_noodles,Vegetable Noodles,farmersdelight,2 meal,recipe depth 2,17,84.2,10,44.9,1.0,False
+farmersdelight:vegetable_soup,Vegetable Soup,farmersdelight,2 meal,recipe depth 2,15,79.2,10,44.5,1.0,False
+farmersdelight:wheat_dough,Wheat Dough,farmersdelight,0 raw,recipe depth 0,2,5.0,3,6.8,0.3,False
+farmersrespite:black_cod,Black Cod,farmersrespite,3 hearty meal,recipe depth 3,12,71.3,13,56.7,1.3,False
+farmersrespite:black_tea,Black Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,20.8,0.5,True
+farmersrespite:blazing_chili,Blazing Chili,farmersrespite,2 meal,recipe depth 2,12,31.7,10,43.2,1.0,False
+farmersrespite:coffee,Coffee,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,20.9,0.5,True
+farmersrespite:coffee_berries,Coffee Berries,farmersrespite,0 raw,recipe depth 0,2,5.3,3,7.9,0.3,False
+farmersrespite:coffee_cake_slice,Slice of Coffee Cake,farmersrespite,2 meal,cake slice (7 per cake),6,36.0,9,39.2,0.9,False
+farmersrespite:dandelion_tea,Dandelion Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,20.9,0.5,True
+farmersrespite:gamblers_tea,Gambler's Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,6.6,6,22.7,0.6,True
+farmersrespite:green_tea,Green Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,21.0,0.5,True
+farmersrespite:green_tea_cookie,Green Tea Cookie,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,21.0,0.5,False
+farmersrespite:long_apple_cider,Apple Cider,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,21.1,0.5,True
+farmersrespite:long_black_tea,Black Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,21.1,0.5,True
+farmersrespite:long_coffee,Coffee,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,21.2,0.5,True
+farmersrespite:long_dandelion_tea,Dandelion Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,21.2,0.5,True
+farmersrespite:long_gamblers_tea,Gambler's Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,6.6,6,22.7,0.6,True
+farmersrespite:long_green_tea,Green Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,21.3,0.5,True
+farmersrespite:long_purulent_tea,Purulent Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,21.3,0.5,True
+farmersrespite:long_rose_hip_tea,Rose Hip Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,21.4,0.5,True
+farmersrespite:long_yellow_tea,Yellow Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,21.5,0.5,True
+farmersrespite:nether_wart_sourdough,Nether Wart Sourdough,farmersrespite,1 cooked/simple,recipe depth 1,5,6.6,6,24.9,0.6,False
+farmersrespite:purulent_tea,Purulent Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,21.5,0.5,True
+farmersrespite:rose_hip_pie_slice,Rose Hip Pie Slice,farmersrespite,3 hearty meal,slice of a placed pie,3,5.9,11,47.5,1.1,False
+farmersrespite:rose_hip_tea,Rose Hip Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,21.6,0.5,True
+farmersrespite:strong_apple_cider,Apple Cider,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,21.6,0.5,True
+farmersrespite:strong_black_tea,Black Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,21.7,0.5,True
+farmersrespite:strong_coffee,Coffee,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,21.7,0.5,True
+farmersrespite:strong_gamblers_tea,Gambler's Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,6.6,6,22.8,0.6,True
+farmersrespite:strong_green_tea,Green Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,21.8,0.5,True
+farmersrespite:strong_hot_cocoa,Hot Cocoa,farmersrespite,1 cooked/simple,recipe depth 1,2,6.6,6,22.8,0.6,True
+farmersrespite:strong_melon_juice,Melon Juice,farmersrespite,1 cooked/simple,recipe depth 1,2,6.6,6,22.9,0.6,True
+farmersrespite:strong_purulent_tea,Purulent Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,21.8,0.5,True
+farmersrespite:strong_rose_hip_tea,Rose Hip Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,21.9,0.5,True
+farmersrespite:strong_yellow_tea,Yellow Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,21.9,0.5,True
+farmersrespite:tea_curry,Tea Curry,farmersrespite,2 meal,recipe depth 2,12,63.4,10,43.6,1.0,False
+farmersrespite:yellow_tea,Yellow Tea,farmersrespite,1 cooked/simple,recipe depth 1,2,5.0,5,22.0,0.5,True
+forbidden_arcanus:aureal_bottle,Aureal Bottle,forbidden_arcanus,1 cooked/simple,recipe depth 1,2,6.0,6,22.5,0.6,True
+forbidden_arcanus:bat_soup,Bat Soup,forbidden_arcanus,2 meal,recipe depth 2,7,29.4,9,40.5,0.9,False
+forbidden_arcanus:bat_wing,Bat Wing,forbidden_arcanus,0 raw,recipe depth 0,3,5.0,3,8.4,0.3,False
+forbidden_arcanus:cooked_tentacle,Cooked Tentacle,forbidden_arcanus,1 cooked/simple,recipe depth 1,5,18.0,6,25.5,0.6,False
+forbidden_arcanus:edelwood_bat_soup_bucket,Edelwood Bucket of Bat Soup,forbidden_arcanus,3 hearty meal,recipe depth 3,7,29.4,12,51.0,1.2,False
+forbidden_arcanus:edelwood_beetroot_soup_bucket,Edelwood Bucket of Beetroot Soup,forbidden_arcanus,3 hearty meal,recipe depth 3,6,21.6,12,49.9,1.2,False
+forbidden_arcanus:edelwood_milk_bucket,Edelwood Milk Bucket,forbidden_arcanus,,excluded: effect drink / potion,6,36.0,,,,True
+forbidden_arcanus:edelwood_mushroom_stew_bucket,Edelwood Bucket of Mushroom Stew,forbidden_arcanus,2 meal,recipe depth 2,6,21.6,9,38.1,0.9,False
+forbidden_arcanus:edelwood_suspicious_stew_bucket,Edelwood Bucket of Suspicious Stew,forbidden_arcanus,,excluded: no recipe in pack (compat for missing mod),6,21.6,,,,False
+forbidden_arcanus:strange_root,Strange Root,forbidden_arcanus,0 raw,recipe depth 0,3,10.8,4,8.9,0.4,False
+forbidden_arcanus:tentacle,Tentacle,forbidden_arcanus,0 raw,recipe depth 0,2,5.0,3,6.8,0.3,False
+galosphere:golden_lichen_cordyceps,Golden Lichen Cordyceps,galosphere,1 cooked/simple,recipe depth 1,2,5.0,5,22.0,0.5,False
+galosphere:lichen_cordyceps,Lichen Cordyceps,galosphere,0 raw,recipe depth 0,2,5.0,3,6.9,0.3,False
+galosphere:preserved_flesh,Preserved Flesh,galosphere,0 raw,recipe depth 0,4,5.0,4,9.1,0.4,False
+galosphere:salted_jerky,Salted Jerky,galosphere,1 cooked/simple,recipe depth 1,6,7.2,6,26.8,0.6,False
+hauntedharvest:candy_corn,Candy Corn,hauntedharvest,1 cooked/simple,recipe depth 1,2,5.0,5,22.1,0.5,False
+hauntedharvest:corn_on_the_cob,Corn on the Cob,hauntedharvest,1 cooked/simple,recipe depth 1,4,21.6,6,24.6,0.6,False
+hauntedharvest:cornbread,Cornbread,hauntedharvest,0 raw,recipe depth 0,4,14.4,4,9.5,0.4,False
+hauntedharvest:grim_apple,Grim Apple,hauntedharvest,2 meal,recipe depth 2,4,7.2,9,34.8,0.9,False
+hauntedharvest:popcorn,Popcorn,hauntedharvest,1 cooked/simple,recipe depth 1,2,5.0,5,22.2,0.5,False
+hauntedharvest:rotten_apple,Rotten Apple,hauntedharvest,0 raw,recipe depth 0,2,5.0,3,6.9,0.3,False
+hauntedharvest:succotash,Succotash,hauntedharvest,3 hearty meal,recipe depth 3,12,57.6,12,56.2,1.2,False
+incubation:fried_egg,Fried Egg,incubation,0 raw,recipe depth 0,3,10.8,4,8.9,0.4,False
+incubation:scrambled_eggs,Scrambled Eggs,incubation,2 meal,recipe depth 2,6,21.6,9,38.2,0.9,False
+integrateddynamics:menril_berries,Menril Berries,integrateddynamics,0 raw,recipe depth 0,4,7.2,4,9.2,0.4,False
+irons_spellbooks:evasion_elixir,Evasion Elixir,irons_spellbooks,,excluded: effect drink / potion,2,6.0,,,,True
+irons_spellbooks:fire_ale,Fire Ale,irons_spellbooks,,excluded: effect drink / potion,2,6.0,,,,True
+irons_spellbooks:greater_evasion_elixir,Greater Evasion Elixir,irons_spellbooks,,excluded: effect drink / potion,2,6.0,,,,True
+irons_spellbooks:greater_healing_potion,Greater Potion of Healing,irons_spellbooks,,excluded: effect drink / potion,4,18.0,,,,True
+irons_spellbooks:greater_invisibility_elixir,Greater Invisibility Elixir,irons_spellbooks,,excluded: effect drink / potion,2,6.0,,,,True
+irons_spellbooks:greater_oakskin_elixir,Greater Oakskin Elixir,irons_spellbooks,,excluded: effect drink / potion,2,6.0,,,,True
+irons_spellbooks:invisibility_elixir,Invisibility Elixir,irons_spellbooks,,excluded: effect drink / potion,2,6.0,,,,True
+irons_spellbooks:netherward_tincture,Netherward Tincture,irons_spellbooks,,excluded: effect drink / potion,2,6.0,,,,True
+irons_spellbooks:oakskin_elixir,Oakskin Elixir,irons_spellbooks,,excluded: effect drink / potion,2,6.0,,,,True
+irons_spellbooks:ominous_bottle,Ominous Bottle,irons_spellbooks,,excluded: effect drink / potion,2,6.0,,,,True
+lightmanscurrency:coin_chocolate_copper,Chocolate Copper Coin,lightmanscurrency,0 raw,recipe depth 0,2,5.0,3,6.9,0.3,False
+lightmanscurrency:coin_chocolate_diamond,Chocolate Diamond Coin,lightmanscurrency,0 raw,recipe depth 0,2,5.0,3,6.9,0.3,False
+lightmanscurrency:coin_chocolate_emerald,Chocolate Emerald Coin,lightmanscurrency,0 raw,recipe depth 0,2,5.0,3,6.9,0.3,False
+lightmanscurrency:coin_chocolate_gold,Chocolate Gold Coin,lightmanscurrency,0 raw,recipe depth 0,2,5.0,3,6.9,0.3,False
+lightmanscurrency:coin_chocolate_iron,Chocolate Iron Coin,lightmanscurrency,0 raw,recipe depth 0,2,5.0,3,7.0,0.3,False
+lightmanscurrency:coin_chocolate_netherite,Chocolate Netherite Coin,lightmanscurrency,0 raw,recipe depth 0,2,5.0,3,7.0,0.3,False
+minecolonies:apple_pie,Apple Pie,minecolonies,2 meal,recipe depth 2,7,10.5,9,39.8,0.9,False
+minecolonies:baked_salmon,Baked Salmon,minecolonies,2 meal,recipe depth 2,9,13.5,10,41.6,1.0,False
+minecolonies:bell_pepper,Bell Pepper,minecolonies,0 raw,MineColonies colony food (its nutrition 1),2,5.0,3,7.0,0.3,False
+minecolonies:borscht,Borscht,minecolonies,2 meal,MineColonies colony food (its nutrition 9),9,13.5,10,41.7,1.0,False
+minecolonies:butternut_squash,Butternut Squash,minecolonies,0 raw,MineColonies colony food (its nutrition 1),2,5.0,3,7.0,0.3,False
+minecolonies:cabbage,Cabbage,minecolonies,0 raw,MineColonies colony food (its nutrition 1),2,5.0,3,7.0,0.3,False
+minecolonies:cabochis,Cabochis,minecolonies,3 hearty meal,recipe depth 3,11,16.5,12,54.2,1.2,False
+minecolonies:cheddar_cheese,Cheddar Cheese,minecolonies,1 cooked/simple,recipe depth 1,6,5.0,6,26.3,0.6,False
+minecolonies:cheese_pizza,Cheese Pizza,minecolonies,3 hearty meal,recipe depth 3,13,19.5,13,57.3,1.3,False
+minecolonies:cheese_ravioli,Cheese Ravioli,minecolonies,3 hearty meal,recipe depth 3,7,5.0,12,50.4,1.2,False
+minecolonies:chicken_broth,Chicken Broth,minecolonies,2 meal,recipe depth 2,6,5.0,9,36.7,0.9,False
+minecolonies:chickpea,Chickpea,minecolonies,0 raw,MineColonies colony food (its nutrition 1),2,5.0,3,7.1,0.3,False
+minecolonies:chorus_bread,Chorus Fruit Bread,minecolonies,1 cooked/simple,MineColonies colony food (its nutrition 5),5,60.0,6,26.2,0.6,False
+minecolonies:congee,Congee,minecolonies,3 hearty meal,recipe depth 3,9,13.5,12,52.0,1.2,False
+minecolonies:cooked_rice,Cooked Rice,minecolonies,1 cooked/simple,recipe depth 1,6,5.0,6,26.3,0.6,False
+minecolonies:corn,Corn,minecolonies,0 raw,MineColonies colony food (its nutrition 1),2,5.0,3,7.1,0.3,False
+minecolonies:corn_chowder,Corn Chowder,minecolonies,2 meal,recipe depth 2,7,5.0,9,39.5,0.9,False
+minecolonies:durum,Durum Wheat,minecolonies,0 raw,MineColonies colony food (its nutrition 1),2,5.0,3,7.1,0.3,False
+minecolonies:eggdrop_soup,Eggdrop Soup,minecolonies,2 meal,recipe depth 2,13,19.5,10,43.8,1.0,False
+minecolonies:eggplant,Eggplant,minecolonies,0 raw,MineColonies colony food (its nutrition 1),2,5.0,3,7.1,0.3,False
+minecolonies:eggplant_dolma,Eggplant Dolma,minecolonies,3 hearty meal,MineColonies colony food (its nutrition 12),12,18.0,12,54.7,1.2,False
+minecolonies:feta_cheese,Feta Cheese,minecolonies,1 cooked/simple,recipe depth 1,6,5.0,6,26.4,0.6,False
+minecolonies:fish_dinner,Fish Dinner,minecolonies,3 hearty meal,MineColonies colony food (its nutrition 12),12,18.0,12,54.8,1.2,False
+minecolonies:fish_n_chips,Fish N Chips,minecolonies,2 meal,recipe depth 2,13,19.5,10,43.9,1.0,False
+minecolonies:flatbread,Flatbread,minecolonies,1 cooked/simple,MineColonies colony food (its nutrition 6),6,5.0,6,26.5,0.6,False
+minecolonies:fried_rice,Fried Rice,minecolonies,3 hearty meal,recipe depth 3,13,19.5,13,57.4,1.3,False
+minecolonies:garlic,Garlic,minecolonies,0 raw,MineColonies colony food (its nutrition 1),2,5.0,3,7.1,0.3,False
+minecolonies:golden_bread,Golden Bread,minecolonies,1 cooked/simple,MineColonies colony food (its nutrition 5),5,18.0,6,25.6,0.6,False
+minecolonies:hand_pie,Hand Pie,minecolonies,3 hearty meal,MineColonies colony food (its nutrition 13),13,19.5,13,57.5,1.3,False
+minecolonies:kebab,Kebab,minecolonies,2 meal,recipe depth 2,8,12.0,9,40.7,0.9,False
+minecolonies:kimchi,Kimchi,minecolonies,2 meal,recipe depth 2,11,16.5,10,42.7,1.0,False
+minecolonies:lamb_stew,Lamb Stew,minecolonies,3 hearty meal,MineColonies colony food (its nutrition 13),13,19.5,13,57.6,1.3,False
+minecolonies:lembas_scone,Lembas Scone,minecolonies,2 meal,MineColonies colony food (its nutrition 8),8,12.0,9,40.7,0.9,False
+minecolonies:manchet_bread,Manchet Bread,minecolonies,1 cooked/simple,recipe depth 1,6,5.0,6,26.5,0.6,False
+minecolonies:meat_ravioli,Meat Ravioli,minecolonies,1 cooked/simple,recipe depth 1,7,5.0,7,28.4,0.7,False
+minecolonies:milky_bread,Milk-Infused Bread,minecolonies,1 cooked/simple,MineColonies colony food (its nutrition 5),5,18.0,6,25.6,0.6,False
+minecolonies:mint,Mint,minecolonies,0 raw,MineColonies colony food (its nutrition 1),2,5.0,3,7.2,0.3,False
+minecolonies:mint_jelly,Mint Jelly,minecolonies,2 meal,MineColonies colony food (its nutrition 7),7,5.0,9,39.6,0.9,False
+minecolonies:mint_tea,Mint Tea,minecolonies,3 hearty meal,recipe depth 3,7,5.0,12,50.5,1.2,False
+minecolonies:mintchoco_cheesecake,Mintchoco Cheesecake,minecolonies,3 hearty meal,MineColonies colony food (its nutrition 13),13,19.5,13,57.7,1.3,False
+minecolonies:muffin,Muffin,minecolonies,1 cooked/simple,recipe depth 1,8,12.0,7,29.1,0.7,False
+minecolonies:mushroom_pizza,Mushroom Pizza,minecolonies,3 hearty meal,MineColonies colony food (its nutrition 12),12,18.0,12,55.0,1.2,False
+minecolonies:mutton_dinner,Mutton Dinner,minecolonies,2 meal,recipe depth 2,8,12.0,9,40.8,0.9,False
+minecolonies:nether_pepper,Nether Pepper,minecolonies,0 raw,MineColonies colony food (its nutrition 1),2,5.0,3,7.2,0.3,False
+minecolonies:onion,Onion,minecolonies,0 raw,MineColonies colony food (its nutrition 1),2,5.0,3,7.2,0.3,False
+minecolonies:pasta_plain,Plain Pasta,minecolonies,2 meal,recipe depth 2,11,16.5,10,42.8,1.0,False
+minecolonies:pasta_tomato,Tomato Pasta,minecolonies,2 meal,recipe depth 2,11,16.5,10,42.9,1.0,False
+minecolonies:pea_soup,Pea Soup,minecolonies,2 meal,recipe depth 2,7,5.0,9,39.7,0.9,False
+minecolonies:peas,Peas,minecolonies,0 raw,MineColonies colony food (its nutrition 1),2,5.0,3,7.2,0.3,False
+minecolonies:pepper_hummus,Pepper Hummus,minecolonies,2 meal,recipe depth 2,9,13.5,10,41.7,1.0,False
+minecolonies:pierogi,Pierogi,minecolonies,3 hearty meal,recipe depth 3,11,16.5,12,54.3,1.2,False
+minecolonies:pita_hummus,Hummus Pita,minecolonies,3 hearty meal,MineColonies colony food (its nutrition 12),12,18.0,12,55.1,1.2,False
+minecolonies:plain_cheesecake,Plain Cheesecake,minecolonies,2 meal,recipe depth 2,11,16.5,10,42.9,1.0,False
+minecolonies:polenta,Polenta,minecolonies,2 meal,recipe depth 2,6,5.0,9,36.8,0.9,False
+minecolonies:potato_soup,Potato Soup,minecolonies,2 meal,recipe depth 2,6,5.0,9,36.8,0.9,False
+minecolonies:pottage,Pottage,minecolonies,2 meal,recipe depth 2,9,13.5,10,41.8,1.0,False
+minecolonies:ramen,Ramen,minecolonies,3 hearty meal,MineColonies colony food (its nutrition 13),13,19.5,13,57.8,1.3,False
+minecolonies:rice,Rice,minecolonies,0 raw,MineColonies colony food (its nutrition 1),2,5.0,3,7.2,0.3,False
+minecolonies:rice_ball,Rice Ball,minecolonies,3 hearty meal,recipe depth 3,9,13.5,12,52.1,1.2,False
+minecolonies:schnitzel,Schnitzel,minecolonies,3 hearty meal,MineColonies colony food (its nutrition 13),13,19.5,13,57.9,1.3,False
+minecolonies:soybean,Soybean,minecolonies,0 raw,MineColonies colony food (its nutrition 1),2,5.0,3,7.3,0.3,False
+minecolonies:spicy_eggplant,Spicy Eggplant,minecolonies,3 hearty meal,MineColonies colony food (its nutrition 12),12,18.0,12,55.2,1.2,False
+minecolonies:spicy_grilled_chicken,Spicy Grilled Chicken,minecolonies,2 meal,recipe depth 2,7,5.0,9,39.7,0.9,False
+minecolonies:squash_soup,Squash Soup,minecolonies,2 meal,recipe depth 2,6,5.0,9,36.9,0.9,False
+minecolonies:steak_dinner,Steak Dinner,minecolonies,3 hearty meal,MineColonies colony food (its nutrition 12),12,18.0,12,55.3,1.2,False
+minecolonies:stew_trencher,Stew Trencher,minecolonies,3 hearty meal,MineColonies colony food (its nutrition 13),13,19.5,13,58.1,1.3,False
+minecolonies:stuffed_pepper,Stuffed Pepper,minecolonies,3 hearty meal,MineColonies colony food (its nutrition 13),13,19.5,13,58.2,1.3,False
+minecolonies:stuffed_pita,Stuffed Pita,minecolonies,3 hearty meal,MineColonies colony food (its nutrition 13),13,19.5,13,58.3,1.3,False
+minecolonies:sugary_bread,Sweet Bread,minecolonies,1 cooked/simple,MineColonies colony food (its nutrition 6),6,25.2,7,28.1,0.7,False
+minecolonies:sushi_roll,Sushi Roll,minecolonies,3 hearty meal,MineColonies colony food (its nutrition 13),13,19.5,13,58.4,1.3,False
+minecolonies:tacos,Tacos,minecolonies,3 hearty meal,MineColonies colony food (its nutrition 13),13,19.5,13,58.5,1.3,False
+minecolonies:tofu,Tofu,minecolonies,1 cooked/simple,MineColonies colony food (its nutrition 6),6,5.0,6,26.6,0.6,False
+minecolonies:tomato,Tomato,minecolonies,0 raw,MineColonies colony food (its nutrition 1),2,5.0,3,7.3,0.3,False
+minecolonies:tortillas,Tortillas,minecolonies,1 cooked/simple,recipe depth 1,6,5.0,6,26.6,0.6,False
+minecolonies:veggie_quiche,Veggie Quiche,minecolonies,2 meal,recipe depth 2,7,10.5,9,39.9,0.9,False
+minecolonies:veggie_ravioli,Veggie Ravioli,minecolonies,2 meal,recipe depth 2,6,5.0,9,37.0,0.9,False
+minecolonies:veggie_soup,Veggie Soup,minecolonies,2 meal,recipe depth 2,11,16.5,10,43.0,1.0,False
+minecolonies:yogurt,Yogurt,minecolonies,1 cooked/simple,recipe depth 1,6,5.0,6,26.7,0.6,False
+minecolonies:yogurt_with_berries,Yogurt With Berries,minecolonies,3 hearty meal,recipe depth 3,9,13.5,12,52.2,1.2,False
+minecraft:apple,Apple,minecraft,0 raw,recipe depth 0,4,7.2,4,9.2,0.4,False
+minecraft:baked_potato,Baked Potato,minecraft,1 cooked/simple,recipe depth 1,5,18.0,6,25.7,0.6,False
+minecraft:beef,Raw Beef,minecraft,0 raw,recipe depth 0,3,5.4,3,8.6,0.3,False
+minecraft:beetroot,Beetroot,minecraft,0 raw,recipe depth 0,2,5.0,3,7.3,0.3,False
+minecraft:beetroot_soup,Beetroot Soup,minecraft,2 meal,recipe depth 2,6,21.6,9,38.2,0.9,False
+minecraft:bread,Bread,minecraft,1 cooked/simple,recipe depth 1,5,18.0,6,25.8,0.6,False
+minecraft:cake,Cake,minecraft,2 meal,set by hand,6,36.0,9,39.3,0.9,False
+minecraft:carrot,Carrot,minecraft,0 raw,recipe depth 0,3,10.8,4,8.9,0.4,False
+minecraft:chicken,Raw Chicken,minecraft,0 raw,recipe depth 0,2,5.0,3,7.3,0.3,False
+minecraft:chorus_fruit,Chorus Fruit,minecraft,1 cooked/simple,recipe depth 1,4,7.2,6,24.3,0.6,False
+minecraft:cod,Raw Cod,minecraft,0 raw,recipe depth 0,2,5.0,3,7.3,0.3,False
+minecraft:cooked_beef,Steak,minecraft,1 cooked/simple,recipe depth 1,8,38.4,7,29.4,0.7,False
+minecraft:cooked_chicken,Cooked Chicken,minecraft,1 cooked/simple,recipe depth 1,6,21.6,7,27.8,0.7,False
+minecraft:cooked_cod,Cooked Cod,minecraft,1 cooked/simple,recipe depth 1,5,18.0,6,25.8,0.6,False
+minecraft:cooked_mutton,Cooked Mutton,minecraft,1 cooked/simple,recipe depth 1,6,28.8,7,28.2,0.7,False
+minecraft:cooked_porkchop,Cooked Porkchop,minecraft,portion,cut from (2 pieces) of farmersdelight:smoked_ham,8,38.4,7,14.9,0.7,False
+minecraft:cooked_rabbit,Cooked Rabbit,minecraft,1 cooked/simple,recipe depth 1,5,18.0,6,25.9,0.6,False
+minecraft:cooked_salmon,Cooked Salmon,minecraft,1 cooked/simple,recipe depth 1,6,28.8,7,28.3,0.7,False
+minecraft:cookie,Cookie,minecraft,1 cooked/simple,recipe depth 1,2,5.0,5,22.2,0.5,False
+minecraft:dried_kelp,Dried Kelp,minecraft,1 cooked/simple,recipe depth 1,2,5.0,5,22.3,0.5,False
+minecraft:enchanted_golden_apple,Enchanted Golden Apple,minecraft,5 legendary,legendary list,10,72.0,19,81.9,2,False
+minecraft:glow_berries,Glow Berries,minecraft,0 raw,recipe depth 0,2,5.0,3,7.3,0.3,False
+minecraft:golden_apple,Golden Apple,minecraft,5 legendary,legendary list,10,72.0,19,83.2,2,False
+minecraft:golden_carrot,Golden Carrot,minecraft,2 meal,set by hand,6,43.2,9,39.4,0.9,False
+minecraft:honey_bottle,Honey Bottle,minecraft,1 cooked/simple,recipe depth 1,2,6.0,6,22.6,0.6,True
+minecraft:lingering_potion,Lingering Mixed Potion,minecraft,,excluded: effect drink / potion,4,18.0,,,,True
+minecraft:melon_slice,Melon Slice,minecraft,0 raw,recipe depth 0,2,5.0,3,7.4,0.3,False
+minecraft:milk_bucket,Milk Bucket,minecraft,,excluded: effect drink / potion,6,36.0,,,,True
+minecraft:mushroom_stew,Mushroom Stew,minecraft,1 cooked/simple,recipe depth 1,6,21.6,7,27.8,0.7,False
+minecraft:mutton,Raw Mutton,minecraft,0 raw,recipe depth 0,2,5.0,3,7.4,0.3,False
+minecraft:poisonous_potato,Poisonous Potato,minecraft,0 raw,recipe depth 0,2,5.0,3,7.4,0.3,False
+minecraft:porkchop,Raw Porkchop,minecraft,portion,cut from (2 pieces) of farmersdelight:ham,3,5.4,4,5,0.4,False
+minecraft:potato,Potato,minecraft,0 raw,recipe depth 0,2,5.0,3,7.4,0.3,False
+minecraft:potion,Mixed Potion,minecraft,,excluded: effect drink / potion,4,18.0,,,,True
+minecraft:pufferfish,Pufferfish,minecraft,0 raw,recipe depth 0,2,5.0,3,7.4,0.3,False
+minecraft:pumpkin_pie,Pumpkin Pie,minecraft,1 cooked/simple,recipe depth 1,8,14.4,7,29.1,0.7,False
+minecraft:rabbit,Raw Rabbit,minecraft,0 raw,recipe depth 0,3,5.4,3,8.6,0.3,False
+minecraft:rabbit_stew,Rabbit Stew,minecraft,3 hearty meal,recipe depth 3,10,36.0,12,53.0,1.2,False
+minecraft:rotten_flesh,Rotten Flesh,minecraft,0 raw,recipe depth 0,4,5.0,4,9.1,0.4,False
+minecraft:salmon,Raw Salmon,minecraft,0 raw,recipe depth 0,2,5.0,3,7.5,0.3,False
+minecraft:spider_eye,Spider Eye,minecraft,2 meal,recipe depth 2,2,9.6,8,31.6,0.8,False
+minecraft:splash_potion,Splash Mixed Potion,minecraft,,excluded: effect drink / potion,4,18.0,,,,True
+minecraft:suspicious_stew,Suspicious Stew,minecraft,,excluded: no recipe in pack (compat for missing mod),6,21.6,,,,False
+minecraft:sweet_berries,Sweet Berries,minecraft,0 raw,recipe depth 0,2,5.0,3,7.5,0.3,False
+minecraft:tropical_fish,Tropical Fish,minecraft,0 raw,recipe depth 0,2,5.0,3,7.5,0.3,False
+miners_delight:arthropod,Arthropod,miners_delight,0 raw,recipe depth 0,3,5.0,3,8.4,0.3,False
+miners_delight:baked_cave_carrot,Baked Cave Carrot,miners_delight,1 cooked/simple,recipe depth 1,5,13.5,6,25.2,0.6,False
+miners_delight:baked_cod_stew_cup,Baked Cod Stew Cup,miners_delight,,excluded: no recipe in pack (compat for missing mod),7,15.8,,,,False
+miners_delight:baked_squid,Baked Squid,miners_delight,1 cooked/simple,recipe depth 1,6,14.4,6,27.5,0.6,False
+miners_delight:baked_tentacles,Baked Tentacles,miners_delight,portion,cut from (3 pieces) of miners_delight:baked_squid,2,5.0,6,9.2,0.6,False
+miners_delight:bat_cookie,Bat Cookie,miners_delight,0 raw,recipe depth 0,2,5.0,3,7.5,0.3,False
+miners_delight:bat_rolls,Bat Rolls,miners_delight,1 cooked/simple,recipe depth 1,7,18.9,7,28.5,0.7,False
+miners_delight:bat_soup,Bat Soup,miners_delight,1 cooked/simple,recipe depth 1,7,18.9,7,28.6,0.7,False
+miners_delight:bat_soup_cup,Bat Soup Cup,miners_delight,,excluded: no recipe in pack (compat for missing mod),3,5.0,,,,False
+miners_delight:bat_wing,Bat Wing,miners_delight,0 raw,recipe depth 0,2,5.0,3,7.5,0.3,False
+miners_delight:beef_stew_cup,Beef Stew Cup,miners_delight,,excluded: no recipe in pack (compat for missing mod),6,14.4,,,,False
+miners_delight:beetroot_soup_cup,Beetroot Soup Cup,miners_delight,,excluded: no recipe in pack (compat for missing mod),3,5.4,,,,False
+miners_delight:bone_broth_cup,Bone Broth Cup,miners_delight,0 raw,recipe depth 0,4,8.4,4,9.3,0.4,False
+miners_delight:bowl_of_stuffed_squid,Bowl Of Stuffed Squid,miners_delight,4 feast/complex,feast serving,10,48.0,15,70.2,1.5,False
+miners_delight:cave_carrot,Cave Carrot,miners_delight,0 raw,recipe depth 0,3,5.0,3,8.4,0.3,False
+miners_delight:cave_soup,Cave Soup,miners_delight,2 meal,recipe depth 2,10,24.0,10,42.2,1.0,False
+miners_delight:cave_soup_cup,Cave Soup Cup,miners_delight,,excluded: no recipe in pack (compat for missing mod),5,6.0,,,,False
+miners_delight:chicken_soup_cup,Chicken Soup Cup,miners_delight,,excluded: no recipe in pack (compat for missing mod),7,15.8,,,,False
+miners_delight:cooked_arthropod,Cooked Arthropod,miners_delight,1 cooked/simple,recipe depth 1,5,5.0,6,24.8,0.6,False
+miners_delight:copper_carrot,Copper Carrot,miners_delight,2 meal,set by hand,3,8.1,8,32.6,0.8,False
+miners_delight:fish_stew_cup,Fish Stew Cup,miners_delight,,excluded: no recipe in pack (compat for missing mod),6,14.4,,,,False
+miners_delight:glow_ink_pasta,Glow Ink Pasta,miners_delight,2 meal,recipe depth 2,14,92.4,10,44.0,1.0,False
+miners_delight:glow_squid,Glow Squid,miners_delight,0 raw,recipe depth 0,3,5.0,3,8.5,0.3,False
+miners_delight:improvised_barbecue_stick,Improvised Barbecue Stick,miners_delight,3 hearty meal,recipe depth 3,7,29.4,12,51.1,1.2,False
+miners_delight:insect_sandwich,Insect Sandwich,miners_delight,3 hearty meal,recipe depth 3,10,33.0,12,52.7,1.2,False
+miners_delight:insect_stew,Insect Stew,miners_delight,1 cooked/simple,recipe depth 1,8,21.6,7,29.2,0.7,False
+miners_delight:insect_stew_cup,Insect Stew Cup,miners_delight,,excluded: no recipe in pack (compat for missing mod),4,5.4,,,,False
+miners_delight:insect_wrap,Insect Wrap,miners_delight,3 hearty meal,recipe depth 3,12,39.6,12,55.6,1.2,False
+miners_delight:milk_cup,Milk Cup,miners_delight,1 cooked/simple,recipe depth 1,6,36.0,7,28.3,0.7,True
+miners_delight:moss,Moss,miners_delight,0 raw,recipe depth 0,2,5.0,3,7.6,0.3,False
+miners_delight:mushroom_stew_cup,Mushroom Stew Cup,miners_delight,,excluded: no recipe in pack (compat for missing mod),3,5.4,,,,False
+miners_delight:noodle_soup_cup,Noodle Soup Cup,miners_delight,,excluded: no recipe in pack (compat for missing mod),7,15.8,,,,False
+miners_delight:pasta_with_veggieballs,Pasta With Veggieballs,miners_delight,3 hearty meal,recipe depth 3,12,72.0,13,56.9,1.3,False
+miners_delight:pumpkin_soup_cup,Pumpkin Soup Cup,miners_delight,,excluded: no recipe in pack (compat for missing mod),7,15.8,,,,False
+miners_delight:rabbit_stew_cup,Rabbit Stew Cup,miners_delight,,excluded: no recipe in pack (compat for missing mod),5,9.0,,,,False
+miners_delight:seasoned_arthropods,Seasoned Arthropods,miners_delight,4 feast/complex,recipe depth 4,14,63.0,16,71.9,1.6,False
+miners_delight:silverfish_eggs,Silverfish Eggs,miners_delight,0 raw,recipe depth 0,2,5.0,3,7.6,0.3,False
+miners_delight:smoked_bat_wing,Smoked Bat Wing,miners_delight,1 cooked/simple,recipe depth 1,3,5.0,6,23.4,0.6,False
+miners_delight:squid,Squid,miners_delight,0 raw,recipe depth 0,3,5.0,3,8.5,0.3,False
+miners_delight:squid_sandwich,Squid Sandwich,miners_delight,2 meal,recipe depth 2,10,27.0,10,42.2,1.0,False
+miners_delight:takoyaki,Takoyaki,miners_delight,2 meal,recipe depth 2,12,39.6,10,43.3,1.0,False
+miners_delight:tentacles,Tentacles,miners_delight,portion,cut from (3 pieces) of miners_delight:squid,2,5.0,3,5.0,0.3,False
+miners_delight:vegan_hamburger,Vegan Hamburger,miners_delight,3 hearty meal,recipe depth 3,11,52.8,12,54.5,1.2,False
+miners_delight:vegan_patty,Vegan Patty,miners_delight,portion,cut from (2 pieces) of miners_delight:baked_cave_carrot,3,5.0,6,12.6,0.6,False
+miners_delight:vegan_steak_and_potatoes,Vegan Steak And Potatoes,miners_delight,3 hearty meal,recipe depth 3,12,43.2,12,55.8,1.2,False
+miners_delight:vegan_wrap,Vegan Wrap,miners_delight,3 hearty meal,recipe depth 3,10,42.0,12,53.2,1.2,False
+miners_delight:vegetable_soup_cup,Vegetable Soup Cup,miners_delight,,excluded: no recipe in pack (compat for missing mod),6,14.4,,,,False
+miners_delight:weird_caviar,Weird Caviar,miners_delight,2 meal,recipe depth 2,5,5.0,9,35.5,0.9,False
+neapolitan:adzuki_bun,Adzuki Bun,neapolitan,3 hearty meal,recipe depth 3,5,9.0,11,48.3,1.1,False
+neapolitan:adzuki_curry,Adzuki Curry,neapolitan,2 meal,recipe depth 2,6,43.2,9,39.5,0.9,False
+neapolitan:adzuki_ice_cream,Adzuki Ice Cream,neapolitan,2 meal,recipe depth 1; above ingredient (neapolitan:adzuki/adzuki_ice_cream),6,10.8,9,37.5,0.9,False
+neapolitan:adzuki_milkshake,Adzuki Milkshake,neapolitan,3 hearty meal,recipe depth 2; above ingredient (neapolitan:adzuki/adzuki_milkshake),2,18.0,11,46.5,1.1,True
+neapolitan:adzuki_stew,Adzuki Stew,neapolitan,2 meal,recipe depth 2,8,28.8,10,41.3,1.0,False
+neapolitan:banana,Banana,neapolitan,0 raw,recipe depth 0,2,5.0,3,7.6,0.3,False
+neapolitan:banana_bread,Banana Bread,neapolitan,2 meal,recipe depth 2,5,18.0,9,36.4,0.9,False
+neapolitan:banana_ice_cream,Banana Ice Cream,neapolitan,1 cooked/simple,recipe depth 1,6,10.8,6,27.2,0.6,False
+neapolitan:banana_milkshake,Banana Milkshake,neapolitan,2 meal,recipe depth 2,2,18.0,8,32.0,0.8,True
+neapolitan:chocolate_bar,Chocolate Bar,neapolitan,0 raw,recipe depth 0,4,7.2,4,9.3,0.4,False
+neapolitan:chocolate_ice_cream,Chocolate Ice Cream,neapolitan,1 cooked/simple,recipe depth 1,6,10.8,6,27.3,0.6,False
+neapolitan:chocolate_milkshake,Chocolate Milkshake,neapolitan,2 meal,recipe depth 2,2,18.0,8,32.1,0.8,True
+neapolitan:chocolate_spider_eye,Chocolate Spider Eye,neapolitan,4 feast/complex,recipe depth 4,2,5.0,14,61.0,1.4,False
+neapolitan:chocolate_strawberries,Chocolate Strawberries,neapolitan,1 cooked/simple,recipe depth 1,4,5.0,6,24.1,0.6,False
+neapolitan:cooked_mint_chops,Cooked Mint Chops,neapolitan,2 meal,recipe depth 2,7,50.4,9,40.5,0.9,False
+neapolitan:dried_banana,Dried Banana,neapolitan,1 cooked/simple,recipe depth 1,4,7.2,6,24.4,0.6,False
+neapolitan:dried_vanilla_pods,Dried Vanilla Pods,neapolitan,1 cooked/simple,recipe depth 1,2,5.0,5,22.3,0.5,False
+neapolitan:ice_cubes,Ice Cubes,neapolitan,0 raw,recipe depth 0,2,5.0,3,7.6,0.3,False
+neapolitan:milk_bottle,Milk Bottle,neapolitan,1 cooked/simple,recipe depth 1,6,36.0,7,28.4,0.7,True
+neapolitan:mint_candies,Mint Candies,neapolitan,2 meal,recipe depth 2,3,10.8,8,32.8,0.8,False
+neapolitan:mint_chocolate,Mint Chocolate,neapolitan,1 cooked/simple,recipe depth 1,6,21.6,7,27.9,0.7,False
+neapolitan:mint_chops,Raw Mint Chops,neapolitan,1 cooked/simple,recipe depth 1,3,10.8,6,23.9,0.6,False
+neapolitan:mint_ice_cream,Mint Ice Cream,neapolitan,1 cooked/simple,recipe depth 1,6,10.8,6,27.3,0.6,False
+neapolitan:mint_leaves,Mint Leaves,neapolitan,0 raw,recipe depth 0,2,5.0,3,7.6,0.3,False
+neapolitan:mint_milkshake,Mint Milkshake,neapolitan,2 meal,recipe depth 2,2,18.0,8,32.1,0.8,True
+neapolitan:neapolitan_ice_cream,Neapolitan Ice Cream,neapolitan,3 hearty meal,recipe depth 1; above ingredient (neapolitan:mixed/neapolitan_ice_cream); above ingredient (neapolitan:mixed/neapolitan_ice_cream_from_vanilla),12,21.6,12,55.4,1.2,False
+neapolitan:roasted_adzuki_beans,Roasted Adzuki Beans,neapolitan,1 cooked/simple,recipe depth 1,3,5.4,6,23.6,0.6,False
+neapolitan:strawberries,Strawberries,neapolitan,0 raw,recipe depth 0,3,5.0,3,8.5,0.3,False
+neapolitan:strawberry_banana_smoothie,Strawberry Banana Smoothie,neapolitan,2 meal,recipe depth 2,3,5.0,8,32.4,0.8,True
+neapolitan:strawberry_bean_bonbons,Strawberry Bean Bonbons,neapolitan,3 hearty meal,recipe depth 3,4,5.0,11,48.0,1.1,False
+neapolitan:strawberry_ice_cream,Strawberry Ice Cream,neapolitan,1 cooked/simple,recipe depth 1,6,10.8,6,27.4,0.6,False
+neapolitan:strawberry_milkshake,Strawberry Milkshake,neapolitan,2 meal,recipe depth 2,2,14.4,8,31.6,0.8,True
+neapolitan:strawberry_scones,Strawberry Scones,neapolitan,0 raw,recipe depth 0,5,5.0,4,9.6,0.4,False
+neapolitan:vanilla_chocolate_fingers,Vanilla Chocolate Fingers,neapolitan,2 meal,recipe depth 2,6,21.6,9,38.3,0.9,False
+neapolitan:vanilla_fudge,Vanilla Fudge,neapolitan,3 hearty meal,recipe depth 3,3,5.4,11,47.1,1.1,False
+neapolitan:vanilla_ice_cream,Vanilla Ice Cream,neapolitan,2 meal,recipe depth 1; above ingredient (neapolitan:vanilla/vanilla_ice_cream),6,10.8,9,37.5,0.9,False
+neapolitan:vanilla_milkshake,Vanilla Milkshake,neapolitan,3 hearty meal,recipe depth 2; above ingredient (neapolitan:vanilla/vanilla_milkshake),2,18.0,11,46.6,1.1,True
+neapolitan:vanilla_pudding,Vanilla Pudding,neapolitan,3 hearty meal,recipe depth 3,6,43.2,12,50.2,1.2,False
+neapolitan:white_strawberries,White Strawberries,neapolitan,0 raw,recipe depth 0,5,5.0,4,9.7,0.4,False
+nethersdelight:grilled_strider,Grilled Strider,nethersdelight,2 meal,recipe depth 2,10,54.0,10,42.6,1.0,False
+nethersdelight:ground_strider,Ground Strider,nethersdelight,portion,cut from (2 pieces) of nethersdelight:strider_slice,2,9.0,4,5,0.4,False
+nethersdelight:hoglin_ear,Hoglin Ear,nethersdelight,0 raw,recipe depth 0,2,6.0,3,8.0,0.3,False
+nethersdelight:hoglin_loin,Hoglin Loin,nethersdelight,0 raw,recipe depth 0,3,5.0,3,8.5,0.3,False
+nethersdelight:hoglin_sirloin,Hoglin Sirloin,nethersdelight,1 cooked/simple,recipe depth 1,7,31.5,7,28.8,0.7,False
+nethersdelight:magma_gelatin,Magma Gelatin,nethersdelight,2 meal,recipe depth 2,2,36.0,8,32.2,0.8,False
+nethersdelight:nether_skewer,Nether Skewer,nethersdelight,1 cooked/simple,recipe depth 1,7,21.0,7,28.7,0.7,False
+nethersdelight:plate_of_stuffed_hoglin_ham,Plate of Stuffed Hoglin Ham,nethersdelight,,excluded: no recipe in pack (compat for missing mod),10,45.0,,,,False
+nethersdelight:plate_of_stuffed_hoglin_roast,Plate of Stuffed Hoglin Roast,nethersdelight,,excluded: no recipe in pack (compat for missing mod),8,28.8,,,,False
+nethersdelight:plate_of_stuffed_hoglin_snout,Plate of Stuffed Hoglin Snout,nethersdelight,,excluded: no recipe in pack (compat for missing mod),14,75.6,,,,False
+nethersdelight:propelpearl,Propelpearl,nethersdelight,0 raw,recipe depth 0,2,6.0,3,8.0,0.3,False
+nethersdelight:strider_moss_stew,Strider Moss Stew,nethersdelight,2 meal,recipe depth 2,8,28.8,10,41.4,1.0,False
+nethersdelight:strider_slice,Strider Slice,nethersdelight,0 raw,recipe depth 0,4,16.8,4,9.6,0.4,False
+nethersdelight:warped_moldy_meat,Warped Moldy Meat,nethersdelight,3 hearty meal,recipe depth 3,9,43.2,12,52.6,1.2,False
+obscure_api:vial_of_knowledge,Vial of Knowledge,obscure_api,0 raw,recipe depth 0,2,5.0,3,7.7,0.3,True
+oceansdelight:baked_tentacle_on_a_stick,Baked Tentacle on a Stick,oceansdelight,2 meal,recipe depth 2,6,21.6,9,38.4,0.9,False
+oceansdelight:bowl_of_guardian_soup,Bowl of Guardian Soup,oceansdelight,4 feast/complex,feast serving,15,72.0,16,72.6,1.6,False
+oceansdelight:braised_sea_pickle,Braised Sea Pickle,oceansdelight,2 meal,recipe depth 2,8,24.0,9,40.9,0.9,False
+oceansdelight:cabbage_wrapped_elder_guardian,Cabbage Wrapped Elder Guardian,oceansdelight,3 hearty meal,recipe depth 3,15,90.0,13,59.5,1.3,False
+oceansdelight:cooked_elder_guardian_slice,Cooked Slice of Elder Guardian,oceansdelight,1 cooked/simple,recipe depth 1,3,5.4,6,23.7,0.6,False
+oceansdelight:cooked_guardian_tail,Cooked Guardian Tail,oceansdelight,1 cooked/simple,recipe depth 1,6,14.4,7,27.5,0.7,False
+oceansdelight:cooked_stuffed_cod,Cooked Stuffed Cod,oceansdelight,3 hearty meal,recipe depth 3,6,28.8,12,50.0,1.2,False
+oceansdelight:cut_tentacles,Cut Tentacles,oceansdelight,portion,cut from (3 pieces) of oceansdelight:tentacles,2,5.0,3,5.0,0.3,False
+oceansdelight:elder_guardian_roll,Roll of Elder Guardian,oceansdelight,3 hearty meal,recipe depth 3,7,25.2,12,50.7,1.2,False
+oceansdelight:elder_guardian_slab,Slab of Elder Guardian,oceansdelight,0 raw,recipe depth 0,9,21.6,4,9.9,0.4,False
+oceansdelight:elder_guardian_slice,Slice of Elder Guardian,oceansdelight,portion,cut from (9 pieces) of oceansdelight:elder_guardian_slab,2,5.0,4,5,0.4,False
+oceansdelight:fugu_roll,Fugu Roll,oceansdelight,3 hearty meal,recipe depth 3,7,25.2,12,50.8,1.2,False
+oceansdelight:fugu_slice,Fugu Slice,oceansdelight,portion,cut from (6 pieces) of minecraft:pufferfish,2,5.0,3,5.0,0.3,False
+oceansdelight:guardian_tail,Guardian Tail,oceansdelight,0 raw,recipe depth 0,2,5.0,3,7.7,0.3,False
+oceansdelight:honey_fried_kelp,Honey Fried Kelp,oceansdelight,2 meal,recipe depth 2,4,5.0,8,33.6,0.8,False
+oceansdelight:seagrass_salad,Seagrass Salad,oceansdelight,1 cooked/simple,recipe depth 1,2,5.0,5,22.4,0.5,False
+oceansdelight:squid_rings,Squid Rings,oceansdelight,1 cooked/simple,recipe depth 1,5,15.0,6,25.3,0.6,False
+oceansdelight:stuffed_cod,Stuffed Cod,oceansdelight,2 meal,recipe depth 2,3,5.0,8,32.5,0.8,False
+oceansdelight:tentacle_on_a_stick,Tentacle on a Stick,oceansdelight,1 cooked/simple,recipe depth 1,3,5.4,6,23.7,0.6,False
+oceansdelight:tentacles,Tentacles,oceansdelight,0 raw,recipe depth 0,3,5.4,3,8.7,0.3,False
+phantasm:behemoth_meat,Behemoth Meat,phantasm,0 raw,recipe depth 0,6,18.0,4,9.8,0.4,False
+phantasm:behemoth_steak,Behemoth Steak,phantasm,1 cooked/simple,recipe depth 1,10,48.0,7,29.7,0.7,False
+phantasm:chorus_fruit_salad,Chorus Fruit Salad,phantasm,3 hearty meal,recipe depth 3,6,54.0,12,50.3,1.2,False
+phantasm:eggs_nihilo,Eggs Nihilo,phantasm,2 meal,recipe depth 2,5,24.0,9,36.5,0.9,False
+phantasm:oblifruit,Oblifruit,phantasm,0 raw,recipe depth 0,6,36.0,4,9.9,0.4,False
+phantasm:pomb_slice,Pomb Slice,phantasm,0 raw,recipe depth 0,4,31.2,4,9.6,0.4,False
+phantasm:pop_rock_candy,Pop Rock Candy,phantasm,0 raw,recipe depth 0,3,36.0,4,9.0,0.4,False
+phantasm:pream_berry,Pream Berry,phantasm,0 raw,recipe depth 0,4,5.0,4,9.1,0.4,False
+pneumaticcraft:chips,Chips,pneumaticcraft,0 raw,recipe depth 0,5,18.0,4,9.8,0.4,False
+pneumaticcraft:cod_n_chips,Cod n Chips,pneumaticcraft,3 hearty meal,recipe depth 3,12,72.0,13,57.0,1.3,False
+pneumaticcraft:salmon_tempura,Salmon Tempura,pneumaticcraft,0 raw,recipe depth 0,12,72.0,4,10.0,0.4,False
+pneumaticcraft:sourdough_bread,Sourdough Bread,pneumaticcraft,1 cooked/simple,recipe depth 1,7,42.0,7,29.0,0.7,False
+quark:ancient_fruit,Enchanted Fruit,quark,0 raw,recipe depth 0,4,7.2,4,9.3,0.4,False
+quark:cooked_crab_leg,Cooked Crab Leg,quark,1 cooked/simple,recipe depth 1,8,38.4,7,29.4,0.7,False
+quark:crab_leg,Raw Crab Leg,quark,0 raw,recipe depth 0,2,5.0,3,7.7,0.3,False
+railways:black_paint_pitcher,Black Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:blue_paint_pitcher,Blue Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:brown_paint_pitcher,Brown Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:chartreuse_paint_pitcher,Chartreuse Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:cyan_paint_pitcher,Cyan Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:diorite_paint_pitcher,Diorite Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:dripstone_paint_pitcher,Dripstone Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:granite_paint_pitcher,Granite Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:gray_paint_pitcher,Gray Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:green_paint_pitcher,Green Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:light_blue_paint_pitcher,Light Blue Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:light_gray_paint_pitcher,Light Gray Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:lime_paint_pitcher,Lime Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:limestone_paint_pitcher,Limestone Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:magenta_paint_pitcher,Magenta Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:maroon_paint_pitcher,Maroon Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:ochrum_paint_pitcher,Ochrum Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:olive_green_paint_pitcher,Olive Green Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:orange_paint_pitcher,Orange Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:pine_green_paint_pitcher,Pine Green Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:pink_paint_pitcher,Pink Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:purple_paint_pitcher,Purple Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:red_paint_pitcher,Red Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:royal_blue_paint_pitcher,Royal Blue Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:sandy_paint_pitcher,Sandy Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:scorchia_paint_pitcher,Scorchia Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:sea_green_paint_pitcher,Sea Green Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:tuff_paint_pitcher,Tuff Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:turquoise_paint_pitcher,Turquoise Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:vermilion_paint_pitcher,Vermilion Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:white_paint_pitcher,White Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+railways:yellow_paint_pitcher,Yellow Paint Pitcher,railways,,excluded: paint pitcher,2,6.0,,,,True
+rats:assorted_vegetables,Assorted Vegetables,rats,0 raw,recipe depth 0,7,12.6,4,9.9,0.4,False
+rats:blue_cheese,Blue Cheese,rats,0 raw,recipe depth 0,3,9.0,4,8.8,0.4,False
+rats:cheese,Cheese,rats,1 cooked/simple,recipe depth 1,3,9.0,6,23.8,0.6,False
+rats:confit_byaldi,Confit Byaldi,rats,1 cooked/simple,recipe depth 1,20,48.0,7,29.9,0.7,False
+rats:contaminated_food,Contaminated Food,rats,0 raw,recipe depth 0,2,6.0,3,8.0,0.3,False
+rats:cooked_rat,Cooked Rat,rats,1 cooked/simple,recipe depth 1,5,18.0,6,25.9,0.6,False
+rats:herb_bundle,Bundle of Sweet-Smelling Herbs,rats,0 raw,recipe depth 0,2,5.0,3,7.7,0.3,False
+rats:nether_cheese,Nether Cheese,rats,0 raw,recipe depth 0,3,9.0,4,8.8,0.4,False
+rats:plague_stew,Plague Stew,rats,2 meal,recipe depth 2,4,7.2,9,34.8,0.9,False
+rats:potato_knishes,Potato Knishes,rats,1 cooked/simple,recipe depth 1,20,48.0,7,29.9,0.7,False
+rats:potato_pancake,Potato Pancake,rats,0 raw,recipe depth 0,4,12.0,4,9.4,0.4,False
+rats:rat_burger,Rat Burger,rats,2 meal,recipe depth 2,8,48.0,10,41.5,1.0,False
+rats:ratfish,Ratfish,rats,0 raw,recipe depth 0,2,5.0,3,7.7,0.3,False
+rats:raw_rat,Raw Rat,rats,0 raw,recipe depth 0,3,5.4,3,8.7,0.3,False
+rats:string_cheese,String Cheese,rats,2 meal,recipe depth 2,2,5.0,8,31.2,0.8,False
+rats:treacle,Old Treacle,rats,0 raw,recipe depth 0,2,7.2,3,8.0,0.3,False
+sullysmod:cooked_lanternfish,Cooked Lanternfish,sullysmod,1 cooked/simple,recipe depth 1,5,18.0,6,26.0,0.6,False
+sullysmod:cooked_piranha,Cooked Piranha,sullysmod,1 cooked/simple,recipe depth 1,7,21.0,7,28.7,0.7,False
+sullysmod:lanternfish,Raw Lanternfish,sullysmod,0 raw,recipe depth 0,2,5.0,3,7.7,0.3,False
+sullysmod:petrified_cookie,Petrified Cookie,sullysmod,0 raw,recipe depth 0,2,5.0,3,7.8,0.3,False
+sullysmod:piranha,Raw Piranha,sullysmod,0 raw,recipe depth 0,3,5.0,3,8.5,0.3,False
+sullysmod:venom_vial,Vial of Jungle Venom,sullysmod,,excluded: effect drink / potion,2,6.0,,,,True
+supplementaries:candy,Candy,supplementaries,0 raw,recipe depth 0,2,5.0,3,7.8,0.3,False
+supplementaries:jar,Jar,supplementaries,,excluded: not food,2,6.0,,,,True
+supplementaries:lumisene_bottle,Lumisene Bottle,supplementaries,,excluded: not food,2,5.0,,,,True
+supplementaries:soap,Soap,supplementaries,,excluded: not food,2,5.0,,,,False
+upgrade_aquatic:boiled_pickerelweed,Boiled Pickerelweed,upgrade_aquatic,1 cooked/simple,recipe depth 1,2,5.0,5,22.4,0.5,False
+upgrade_aquatic:cooked_lionfish,Cooked Lionfish,upgrade_aquatic,1 cooked/simple,recipe depth 1,6,25.2,7,28.1,0.7,False
+upgrade_aquatic:cooked_perch,Cooked Perch,upgrade_aquatic,1 cooked/simple,recipe depth 1,5,21.0,6,26.1,0.6,False
+upgrade_aquatic:cooked_pike,Cooked Pike,upgrade_aquatic,1 cooked/simple,recipe depth 1,8,38.4,7,29.5,0.7,False
+upgrade_aquatic:lionfish,Raw Lionfish,upgrade_aquatic,0 raw,recipe depth 0,2,5.0,3,7.8,0.3,False
+upgrade_aquatic:mulberry,Mulberry,upgrade_aquatic,0 raw,recipe depth 0,3,5.0,3,8.5,0.3,False
+upgrade_aquatic:mulberry_bread,Mulberry Bread,upgrade_aquatic,3 hearty meal,recipe depth 3,9,21.6,12,52.3,1.2,False
+upgrade_aquatic:mulberry_jam_bottle,Mulberry Jam Bottle,upgrade_aquatic,2 meal,recipe depth 2,4,5.0,8,33.6,0.8,True
+upgrade_aquatic:mulberry_pie,Mulberry Pie,upgrade_aquatic,2 meal,recipe depth 2,7,25.2,9,40.1,0.9,False
+upgrade_aquatic:perch,Raw Perch,upgrade_aquatic,0 raw,recipe depth 0,2,5.0,3,7.8,0.3,False
+upgrade_aquatic:pike,Raw Pike,upgrade_aquatic,0 raw,recipe depth 0,3,5.4,3,8.7,0.3,False
+yungscavebiomes:prickly_peach,Prickly Peach,yungscavebiomes,0 raw,recipe depth 0,4,7.2,4,9.3,0.4,False

@@ -676,7 +676,7 @@ hash = "db4168068578ba4097ce47d5a6f9c6c7d35d886e7f2c8772a8741bbd4e60486f"
 
 [[files]]
 file = "config/sol_valheim/common.json5"
-hash = "1225e382f204ba3670a24b29d1a7df1a5a63971d83c3809379ab6582f23f5534"
+hash = "f18ed6fa4594b475e8eeb8a762b1b01d7807cb2724bb808b558f26d1610b8a79"
 
 [[files]]
 file = "config/sound_physics_remastered/allowed_sounds.properties"
