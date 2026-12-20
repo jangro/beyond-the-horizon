@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Fixed
+- Server lag and crashes near Incendium pipeline sentries
+
 ## [1.13.2] - 2026-12-20
 
 ### Changed
