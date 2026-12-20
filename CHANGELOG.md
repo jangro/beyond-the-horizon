@@ -11,6 +11,7 @@ All notable changes to this project will be documented in this file.
 
 ### Fixed
 - BTH Tweaks 1.2.1: armored Better Horses no longer crash the game (thanks rwallac)
+- Enchant Filter no longer floods the log
 
 ## [1.13.1] - 2026-12-19
 
