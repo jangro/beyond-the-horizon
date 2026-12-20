@@ -125,6 +125,9 @@ ServerEvents.recipes(event => {
     /^everycomp:.*\/domum_ornamentum\/cactus(_extra)?_(boards|parquet|half_drawers_\d)$/,
     /^suppsquared:domum_ornamentum\/item_shelf_cactus(_extra)?$/,
     'exposure:developing_color_film',
+    // Wheat must be ground to flour first (cutting board with a hammer, millstone, ...).
+    'farmersdelight:wheat_dough_from_egg',
+    'farmersdelight:wheat_dough_from_water',
     'galosphere:raw_silver',
     'galosphere:raw_block',
     'galosphere:silver_block',

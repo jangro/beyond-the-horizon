@@ -58,4 +58,19 @@ ServerEvents.recipes(event => {
     ]
   }).id(`${ID_PREFIX}honey_cake`);
 
+  // Crush wheat into flour with any hammer.
+  event.custom({
+    "type": "farmersdelight:cutting",
+    "ingredients": [
+      { "item": "minecraft:wheat" }
+    ],
+    "tool": {
+      "tag": "bth:tools/hammers"
+    },
+    "result": [
+      { "item": "create:wheat_flour" }
+    ],
+    "sound": "minecraft:block.gravel.break"
+  }).id(`${ID_PREFIX}wheat_flour`);
+
 });

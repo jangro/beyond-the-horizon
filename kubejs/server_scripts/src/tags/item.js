@@ -15,6 +15,25 @@ ServerEvents.tags('item', event => {
     'ecologics:walnut',
   ]);
 
+  // Hammers that grind wheat into flour on a Farmer's Delight cutting board.
+  event.add('bth:tools/hammers', [
+    '#forge:tools/hammers',
+    'aether:hammer_of_kingbdogz',
+    'bbb:hammer',
+    'createaddition:overcharged_hammer',
+    'framedblocks:framed_hammer',
+    'immersiveengineering:hammer',
+    'minecolonies:assistanthammer_diamond',
+    'minecolonies:assistanthammer_gold',
+    'minecolonies:assistanthammer_iron',
+    'mutantmonsters:hulk_hammer',
+    'simplyswords:diamond_greathammer',
+    'simplyswords:gold_greathammer',
+    'simplyswords:iron_greathammer',
+    'simplyswords:netherite_greathammer',
+    'simplyswords:runic_greathammer',
+  ]);
+
   event.add('bth:battery', [
     'ae2:dense_energy_cell',
     'ae2:energy_cell',

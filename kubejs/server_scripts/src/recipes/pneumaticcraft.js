@@ -131,4 +131,22 @@ ServerEvents.recipes(event => {
     }
   }).id(`${ID_PREFIX}thermo_plant/soul_mixture`);
 
+  // Wheat flour: make Create flour instead of PneumaticCraft's.
+  event.remove({id: 'pneumaticcraft:explosion_crafting/wheat_flour'});
+  event.remove({id: 'pneumaticcraft:pressure_chamber/wheat_flour'});
+
+  event.custom({
+    "type": "pneumaticcraft:explosion_crafting",
+    "input": { "tag": "forge:crops/wheat" },
+    "loss_rate": 50,
+    "results": [{ "item": "create:wheat_flour" }]
+  }).id(`${ID_PREFIX}explosion_crafting/wheat_flour`);
+
+  event.custom({
+    "type": "pneumaticcraft:pressure_chamber",
+    "inputs": [{ "tag": "forge:crops/wheat" }],
+    "pressure": 1.5,
+    "results": [{ "count": 3, "item": "create:wheat_flour" }]
+  }).id(`${ID_PREFIX}pressure_chamber/wheat_flour`);
+
 });

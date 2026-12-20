@@ -980,7 +980,7 @@ hash = "52e388a6fbaa726f0f7f32c85f6188e7376f665560c26d96da250fb76cd338ac"
 
 [[files]]
 file = "kubejs/client_scripts/src/jei_blacklist.js"
-hash = "b4dd16ba54b81ba3dee8af14671db9338f143ef9f0f338abf0f80a767a993991"
+hash = "38c366b4e4a39adcd381c85dcca492b29138dd49a8cd09f3e65b8ddb0a1b6b73"
 
 [[files]]
 file = "kubejs/client_scripts/src/jei_create_fix.js"
@@ -4296,7 +4296,7 @@ hash = "443fdc68b1c927a39bbb840c1b2c2038390e24abdb855195964f7c5f5a25f65f"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/cutting.js"
-hash = "c80aaf2c5afa9e94b0810ad31829bb25ff146c5e696ccba4a79b222a91213546"
+hash = "6e716c7d149f7527d6a9d521ec3e75297e67ec0ec4f330dde1f97197879b6d49"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/enderio.js"
@@ -4320,11 +4320,11 @@ hash = "1563258d72699ff0698c017a3366e6242297098fb9c8cb001060414f699c9178"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/pneumaticcraft.js"
-hash = "d69bafdbbc78dbdfab27d191a842876e9f3567a5674ee459c3765c6380656b72"
+hash = "8adbe71202b6d13b780759e110627870bfbd6d492cfa3a0a6ac2d7cb2347c603"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/remove.js"
-hash = "bc26a9d000dd0a6756289bb38d95596ec12b9ca83fd58ca9022f114ed55a7234"
+hash = "6ecbae1ecb4e51ddb238b05d70e0507f5af9463e1778562561c02142e3df8691"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/replace.js"
@@ -4384,7 +4384,7 @@ hash = "cc2cb97ead9bb6f057142a1be59be95d396aa6fede69cc31c4c78a1adf09f859"
 
 [[files]]
 file = "kubejs/server_scripts/src/tags/item.js"
-hash = "c97636712d848ce316dcf58180a4ff9a79fc426ad28a800692e9be0eb5cab26c"
+hash = "cdecb89e82a4bdfbf2d914525894e7ae3c118e68596c8e97ad5370298bd69a44"
 
 [[files]]
 file = "kubejs/server_scripts/src/tags/structure.js"
