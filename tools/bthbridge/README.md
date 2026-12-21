@@ -9,7 +9,7 @@ the game's own framebuffer, and evaluate KubeJS code live on the server or clien
 ## Use
 
 ```sh
-tools/bthdev.py test --bridge --keep          # launch bth-dev with the bridge and leave the game running
+tools/bthdev.py test --keep                   # launch bth-dev and leave the game running
 tools/bthbridge/bridge.py status              # state, position, what the player looks at, TPS/MSPT
 tools/bthbridge/bridge.py cmd "locate structure irons_spellbooks:citadel"
 tools/bthbridge/bridge.py eval 'level.getEntities().size()'
@@ -17,8 +17,9 @@ tools/bthbridge/bridge.py shot /tmp/game.png --no-hud
 tools/bthbridge/bridge.py quit
 ```
 
-`--bridge` builds the jar when its sources changed and adds it for that run only (the next sync
-removes it). Run `bridge.py --help` for every command.
+`tools/bthdev.py sync` (and `test`, which syncs first) builds the jar when its sources changed and
+installs it in the bth-dev instance, so the bridge is also there when bth-dev is started from Prism.
+Pass `--no-bridge` to leave it out. Run `bridge.py --help` for every command.
 
 ## How it works
 

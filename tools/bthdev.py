@@ -5,9 +5,9 @@ Keeps a dedicated Prism Launcher instance ("bth-dev") in sync with the packwiz
 repo, launches it straight into a test world and reports whether it got there.
 
   tools/bthdev.py setup  [--world-from <instance>/<world>]   create instance + world template
-  tools/bthdev.py sync   [--clean]                           mirror the repo into the instance
+  tools/bthdev.py sync   [--clean] [--no-bridge]             mirror the repo into the instance (+ BTH Bridge)
   tools/bthdev.py test   [--fresh] [--no-sync] [--play N]    sync, launch, auto-join, report
-                         [--bridge] [--keep]                 add BTH Bridge, leave the game running
+                         [--no-bridge] [--keep]              leave out BTH Bridge, leave the game running
   tools/bthdev.py configdiff [--diff] [--all]                repo configs the game rewrote
   tools/bthdev.py baseline [--merge]                         accept last run's errors/rewrites as known
 
@@ -197,6 +197,14 @@ def cmd_sync(args):
         else:
             changed += copy_if_changed(src, os.path.join(mc, rel))
             expected[rel] = sha1(src)
+
+    # BTH Bridge (local dev control mod, tools/bthbridge) is installed on every sync, built from
+    # source when it changed, unless --no-bridge. It is never part of the pack itself.
+    if not getattr(args, "no_bridge", False):
+        jar = build_bridge()
+        rel = os.path.join("mods", os.path.basename(jar))
+        changed += copy_if_changed(jar, os.path.join(mc, rel))
+        expected[rel] = sha1(jar)
 
     # Drop any jar in mods/ the pack no longer lists, plus anything else a previous
     # sync installed that is gone now (mods generate files like resourcepacks too).
@@ -531,7 +539,12 @@ def build_bridge():
 
 def cmd_test(args):
     if not args.no_sync:
-        cmd_sync(argparse.Namespace(clean=args.clean))
+        cmd_sync(argparse.Namespace(clean=args.clean, no_bridge=args.no_bridge))
+    elif args.no_bridge:
+        for n in os.listdir(os.path.join(mc_dir(), "mods")):
+            if n.startswith("bthbridge-") and n.endswith(".jar"):
+                os.remove(os.path.join(mc_dir(), "mods", n))
+                print(f"  removed mods/{n} (--no-bridge)")
     if game_pids():
         print("game already running for this instance; killing it")
         kill_game()
@@ -540,10 +553,7 @@ def cmd_test(args):
     restore_world(args.fresh, args.template)
     install_options(keep=args.keep_options, sound=args.sound)
     # Extra jars (diagnostic mods etc.) live only for this run; the next sync prunes them.
-    extra = list(args.extra_mod or [])
-    if args.bridge:
-        extra.append(build_bridge())
-    for jar in extra:
+    for jar in args.extra_mod or []:
         shutil.copy2(jar, os.path.join(mc_dir(), "mods", os.path.basename(jar)))
         print(f"extra mod: {os.path.basename(jar)}")
 
@@ -711,6 +721,7 @@ def main():
     s.add_argument("--java", default=DEFAULT_JAVA)
     s = sub.add_parser("sync")
     s.add_argument("--clean", action="store_true", help=f"wipe {', '.join(OWNED_DIRS)} first")
+    s.add_argument("--no-bridge", action="store_true", help="leave out BTH Bridge (installed by default)")
     s = sub.add_parser("test")
     s.add_argument("--fresh", action="store_true", help="regenerate terrain (keep only level.dat settings)")
     s.add_argument("--template", help="world folder to copy as the test world instead of the cached template")
@@ -721,7 +732,7 @@ def main():
     s.add_argument("--keep-options", action="store_true", help="don't reset options.txt to pack defaults")
     s.add_argument("--sound", action="store_true", help="don't mute master volume or disable voice chat (mic)")
     s.add_argument("--play", type=int, default=90, help="seconds to stay in world after joining")
-    s.add_argument("--bridge", action="store_true", help="add BTH Bridge (tools/bthbridge) for remote control")
+    s.add_argument("--no-bridge", action="store_true", help="leave out BTH Bridge (installed by default)")
     s.add_argument("--keep", action="store_true", help="leave the game running after a successful join")
     s.add_argument("--load-timeout", type=int, default=600)
     s.add_argument("--max-lines", type=int, default=60)
