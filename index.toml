@@ -4348,7 +4348,7 @@ hash = "48d7d237c36b1cf0ddacae048ca07f38ccae8ed2077b60369a0c2d7161edae50"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/shaped.js"
-hash = "0e53843b07eab402e257f19e3eb89e23158cabe34079867b9868df5e028c82b1"
+hash = "8281afd8bb752ccfcabaf18c706b90dd01dde1813253795dbecaf13b72825690"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/shapeless.js"

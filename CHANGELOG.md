@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 - Food recipes that used wheat (cakes, cookies, breads, pies) now take wheat flour
+- Backpacks can be crafted with canvas as well as leather
 
 ### Fixed
 - Server lag and crashes near Incendium pipeline sentries

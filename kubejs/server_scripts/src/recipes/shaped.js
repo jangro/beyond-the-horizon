@@ -107,6 +107,20 @@ ServerEvents.recipes(event => {
     R: ['minecraft:rabbit_hide', 'farmersdelight:canvas']
   }).id(`${ID_PREFIX}bundle`);
 
+  // Backpack: canvas works in place of leather. Keeps the mod's recipe type, which sets up the
+  // backpack's default colours.
+  event.remove({id: 'sophisticatedbackpacks:backpack'});
+  event.custom({
+    type: 'sophisticatedbackpacks:basic_backpack',
+    key: {
+      C: {tag: 'forge:chests/wooden'},
+      L: [{tag: 'forge:leather'}, {item: 'farmersdelight:canvas'}],
+      S: {tag: 'forge:string'}
+    },
+    pattern: ['SLS', 'SCS', 'LLL'],
+    result: {item: 'sophisticatedbackpacks:backpack'}
+  }).id(`${ID_PREFIX}sophisticatedbackpacks/backpack`);
+
   event.shaped('minecraft:chest', [
     'PPP',
     'P P',
