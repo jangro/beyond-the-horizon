@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="GPL-3.0"
+[[mods]]
+modId="bthbridge"
+version="1.0.0"
+displayName="BTH Bridge"
+authors="BTH Team"
+description="Local dev only: lets tools on this machine drive the game over HTTP (commands, player control, screenshots, KubeJS eval). Never ship this in the pack."
+[[dependencies.bthbridge]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="CLIENT"

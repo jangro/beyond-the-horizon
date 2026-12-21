@@ -7,6 +7,7 @@ repo, launches it straight into a test world and reports whether it got there.
   tools/bthdev.py setup  [--world-from <instance>/<world>]   create instance + world template
   tools/bthdev.py sync   [--clean]                           mirror the repo into the instance
   tools/bthdev.py test   [--fresh] [--no-sync] [--play N]    sync, launch, auto-join, report
+                         [--bridge] [--keep]                 add BTH Bridge, leave the game running
   tools/bthdev.py configdiff [--diff] [--all]                repo configs the game rewrote
   tools/bthdev.py baseline [--merge]                         accept last run's errors/rewrites as known
 
@@ -515,6 +516,19 @@ def summarize_log(log_lines, limit, show_all=False):
         print(f"{'%3dx ' % n if n > 1 else '     '}{k}")
 
 
+def build_bridge():
+    """Build tools/bthbridge if its jar is missing or older than its sources; return the jar path."""
+    root = os.path.join(REPO, "tools", "bthbridge")
+    srcs = [os.path.join(d, f) for d, _, fs in os.walk(os.path.join(root, "src")) for f in fs]
+    srcs.append(os.path.join(root, "build.sh"))
+    jars = [os.path.join(root, "build", f) for f in os.listdir(os.path.join(root, "build"))
+            if f.endswith(".jar")] if os.path.isdir(os.path.join(root, "build")) else []
+    if not jars or max(map(os.path.getmtime, srcs)) > os.path.getmtime(jars[0]):
+        subprocess.run([os.path.join(root, "build.sh")], check=True, stdout=subprocess.DEVNULL)
+        jars = [os.path.join(root, "build", f) for f in os.listdir(os.path.join(root, "build")) if f.endswith(".jar")]
+    return jars[0]
+
+
 def cmd_test(args):
     if not args.no_sync:
         cmd_sync(argparse.Namespace(clean=args.clean))
@@ -526,7 +540,10 @@ def cmd_test(args):
     restore_world(args.fresh, args.template)
     install_options(keep=args.keep_options, sound=args.sound)
     # Extra jars (diagnostic mods etc.) live only for this run; the next sync prunes them.
-    for jar in args.extra_mod or []:
+    extra = list(args.extra_mod or [])
+    if args.bridge:
+        extra.append(build_bridge())
+    for jar in extra:
         shutil.copy2(jar, os.path.join(mc_dir(), "mods", os.path.basename(jar)))
         print(f"extra mod: {os.path.basename(jar)}")
 
@@ -587,7 +604,10 @@ def cmd_test(args):
         if screenshot_game(shot):
             detail += f"\nscreenshot: {shot}"
     time.sleep(3)  # let crash reports finish writing
-    kill_game()
+    if args.keep and status == "OK":
+        print("game left running (--keep); stop it with tools/bthbridge/bridge.py quit")
+    else:
+        kill_game()
 
     print(f"\n===== RESULT: {status} ({time.time() - start:.0f}s) =====")
     if detail:
@@ -701,6 +721,8 @@ def main():
     s.add_argument("--keep-options", action="store_true", help="don't reset options.txt to pack defaults")
     s.add_argument("--sound", action="store_true", help="don't mute master volume or disable voice chat (mic)")
     s.add_argument("--play", type=int, default=90, help="seconds to stay in world after joining")
+    s.add_argument("--bridge", action="store_true", help="add BTH Bridge (tools/bthbridge) for remote control")
+    s.add_argument("--keep", action="store_true", help="leave the game running after a successful join")
     s.add_argument("--load-timeout", type=int, default=600)
     s.add_argument("--max-lines", type=int, default=60)
     s.add_argument("--all", action="store_true", help="don't filter against baseline")
