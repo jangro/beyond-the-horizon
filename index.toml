@@ -1407,6 +1407,10 @@ file = "kubejs/data/bth/tags/worldgen/structure_set/camps_avoid.json"
 hash = "c26085fc5824d1855602509cf2188015f48b6f14d110d0c40a3107f809a2619c"
 
 [[files]]
+file = "kubejs/data/bth/tags/worldgen/structure_set/citadel_avoid.json"
+hash = "e649605469e690d21aed68a1b118678f50ecf3302d04fc6e614be470aa4f133c"
+
+[[files]]
 file = "kubejs/data/bth/tags/worldgen/structure_set/common_avoid.json"
 hash = "67b5d055ffe3728e1354a1b899202d562dd6e2ab6a0b0ab36e8059c65f115d55"
 
@@ -3809,6 +3813,10 @@ hash = "6cb4a70b3739be09fcfcec8cf759b49a0a0b1d02fbdd7cc0acc34fd9581452cd"
 [[files]]
 file = "kubejs/data/incendium/loot_tables/entity/dune_blaze.json"
 hash = "7a4bfa0812db4a7b91f1347928565b02dd664d1ae75e334e82d8bd5400fa37d2"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/citadel.json"
+hash = "977fa0d680513e0414800b11d12fbbca07b83b25a410c53c9efef4301bd1e163"
 
 [[files]]
 file = "kubejs/data/irons_spellbooks/worldgen/structure_set/evoker_fort.json"

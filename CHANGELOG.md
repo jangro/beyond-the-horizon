@@ -9,6 +9,7 @@ All notable changes to this project will be documented in this file.
 
 ### Fixed
 - Server lag and crashes near Incendium pipeline sentries
+- Iron's Spells citadels no longer generate on top of Nether fortresses, bastions or Incendium's large structures
 
 ## [1.13.2] - 2026-12-20
 
