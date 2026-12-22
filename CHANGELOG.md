@@ -13,6 +13,7 @@ All notable changes to this project will be documented in this file.
 - Server lag and crashes near Incendium pipeline sentries
 - Iron's Spells citadels no longer generate on top of Nether fortresses, bastions or Incendium's large structures
 - Squids killed without a knife drop tentacles, and squids killed with a knife no longer sometimes drop two whole squids
+- End's Phantasm crystalline knife and pream cabinet have their textures
 
 ## [1.13.2] - 2026-12-20
 

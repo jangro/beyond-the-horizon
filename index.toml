@@ -959,6 +959,50 @@ file = "kubejs/assets/perfectplushies/lang/en_us.json"
 hash = "b8142d9f263d85748eb79d2a5faa45f80f7f6b028e82fa297e34dbeedc399893"
 
 [[files]]
+file = "kubejs/assets/phantasm/blockstates/pream_cabinet.json"
+hash = "cfcb1e33f19787389daccadf57ac8552381870b7a3468ed739bd4aa909276ce6"
+
+[[files]]
+file = "kubejs/assets/phantasm/models/block/pream_cabinet.json"
+hash = "77c7d310ae4d6f4333dd0101b2705bb2f4f9412097be3404423d0c0d88ddd2e4"
+
+[[files]]
+file = "kubejs/assets/phantasm/models/block/pream_cabinet_open.json"
+hash = "bb249954dd4f1fec67f5daae5da1a648ed3cf6d223aa3706f005fd20244c6f02"
+
+[[files]]
+file = "kubejs/assets/phantasm/models/item/crystalline_knife.json"
+hash = "6411764a8b07849313f52ab04c88c891ee6ee12d8ca3edb611d200ebcfb57c98"
+
+[[files]]
+file = "kubejs/assets/phantasm/models/item/crystalline_knife_throwing.json"
+hash = "9dd4a97e11ef09559a5c6aea3a8f3b165349ceb44591ae55c53e9a7e0decb78f"
+
+[[files]]
+file = "kubejs/assets/phantasm/models/item/pream_cabinet.json"
+hash = "5c5e16697cc285788745b2abcd4b9239a3e4c11cdeba36540bc1a18b7b430758"
+
+[[files]]
+file = "kubejs/assets/phantasm/textures/block/pream_cabinet_front.png"
+hash = "d762ee22710bbedaf2857515f06fffe8e5a580f1dc5e32c41dc2cb5b4805cabf"
+
+[[files]]
+file = "kubejs/assets/phantasm/textures/block/pream_cabinet_front_open.png"
+hash = "ba78cf0e69d30b44a7c206ff89cfc52c505585abedc178fee7e647191d14e145"
+
+[[files]]
+file = "kubejs/assets/phantasm/textures/block/pream_cabinet_side.png"
+hash = "99fff1a57ff7b0806f734ad377e6f5f440d28b6ef48a36aca55853fd1919f8a8"
+
+[[files]]
+file = "kubejs/assets/phantasm/textures/block/pream_cabinet_top.png"
+hash = "70c65e50b389761e0024eb183c4408c7a974b7ded596bb8be608e80a4c9f939a"
+
+[[files]]
+file = "kubejs/assets/phantasm/textures/item/crystalline_knife.png"
+hash = "58e2084ee320a221168f645ed1489755fbbdbe43b51d6d2bad8e06943d2b6d12"
+
+[[files]]
 file = "kubejs/assets/plushie_buddies/lang/en_us.json"
 hash = "e215c8e70d5e6585f3b982a455a41ecd916695ecacbd97efb89e7670ea24e600"
 
