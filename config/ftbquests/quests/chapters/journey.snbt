@@ -272,7 +272,7 @@
 		{
 			dependencies: ["3E0593DD6366F6F5"]
 			description: [
-				"Pick a path: magic or machines. Any &6one&r of these completes the Act, and nothing stops you from doing more."
+				"Pick a path: magic, machines, exploring or running a colony. Any &6one&r of these completes the Act, and nothing stops you from doing more."
 				"Each mod has a full guide book in the &aEccentric Tome&r."
 			]
 			icon: "minecraft:enchanting_table"
@@ -322,7 +322,7 @@
 			rewards: [{ count: 20, id: "38764AF5F0AABE1F", item: "rats:tiny_coin", type: "item" }]
 			size: 0.8d
 			subtitle: "Botania"
-			tasks: [{ id: "255DAE0AE50D637E", criterion: "", advancement: "botania:main/rune_pickup", type: "advancement" }]
+			tasks: [{ icon: "botania:rune_mana", id: "255DAE0AE50D637E", criterion: "", advancement: "botania:main/rune_pickup", type: "advancement" }]
 			title: "Botanist"
 			x: 7.2d
 			y: 2.6499999999999995d
@@ -384,6 +384,42 @@
 			y: 3.0999999999999996d
 		}
 		{
+			dependencies: ["7021C9F1F782BD8D"]
+			description: [
+				"No need to master a mod: see the world instead. Visit any &6two&r of these &6Beyond the Horizon&r structures to complete this quest: a &aTinkerer's House&r, a &aMagician's House&r and a &aRuined Hangar&r."
+				""
+				"Hint: the chest at the top of an &9Ancient Tower&r, found on mountains, can hold a map to one of them."
+				""
+				"[\"\", {\"text\": \"Finding structures with maps\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0F989BD0FF381412\"}}]"
+			]
+			icon: "minecraft:compass"
+			id: "6D26AE30B372EAFE"
+			rewards: [{ count: 20, id: "3973ADA172413887", item: "rats:tiny_coin", type: "item" }]
+			size: 0.8d
+			subtitle: "Beyond the Horizon"
+			tasks: [{ icon: "minecraft:compass", id: "747A530CC1408F77", criterion: "", advancement: "bth:exploration/explorer", type: "advancement" }]
+			title: "Explorer"
+			x: 10.4d
+			y: 2.6499999999999995d
+		}
+		{
+			dependencies: ["7021C9F1F782BD8D"]
+			description: [
+				"Found a colony and let your citizens do the work. Place a &aSupply Camp&r or &aSupply Ship&r, then a &aTown Hall&r, and have your builder finish the Town Hall to complete this quest."
+				""
+				"[\"\", {\"text\": \"More about MineColonies\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3DDB0E8EC34244D1\"}}]"
+			]
+			icon: "minecolonies:blockhuttownhall"
+			id: "77622EF812C14AE1"
+			rewards: [{ count: 20, id: "2A4A55AA5C715B0F", item: "rats:tiny_coin", type: "item" }]
+			size: 0.8d
+			subtitle: "MineColonies"
+			tasks: [{ id: "4E2B7D91A6C35F08", criterion: "", advancement: "minecolonies:minecolonies/build_town_hall", type: "advancement" }]
+			title: "Mayor"
+			x: 10.4d
+			y: 3.55d
+		}
+		{
 			dependency_requirement: "one_completed"
 			dependencies: [
 				"33CBC4D14CDF5A2A"
@@ -393,6 +429,8 @@
 				"11D035A9357D63E1"
 				"4C908D5A875CA35F"
 				"5C18848F5EF51A8B"
+				"6D26AE30B372EAFE"
+				"77622EF812C14AE1"
 			]
 			icon: "minecraft:experience_bottle"
 			id: "76E96728250C727B"

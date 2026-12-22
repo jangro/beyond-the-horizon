@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Added
+- The Journey's Act II has two new paths: Explorer (visit BTH structures) and Mayor (build a MineColonies Town Hall)
+
 ### Changed
 - Food recipes that used wheat (cakes, cookies, breads, pies) now take wheat flour
 - Backpacks can be crafted with canvas as well as leather

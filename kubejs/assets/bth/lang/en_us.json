@@ -6,6 +6,7 @@
   "bth.advancements.exploration.root.title": "Beyond The Horizon",
   "bth.advancements.exploration.tiny_coin.title": "The Road to Ratlantis",
   "bth.advancements.exploration.tower.title": "I can see my house from here!",
+  "bth.advancements.exploration.explorer.title": "Off the Beaten Path",
   "bth.advancements.exploration.plushies.title": "Gotta Craft 'Em All!",
   "bth.advancements.exploration.slow_boat.title": "There Are Faster Ships",
 
@@ -15,6 +16,7 @@
   "bth.advancements.exploration.root.description": "Your adventure starts here!",
   "bth.advancements.exploration.tiny_coin.description": "Start collecting coins for the portal to Ratlantis.",
   "bth.advancements.exploration.tower.description": "Find your first ancient tower.",
+  "bth.advancements.exploration.explorer.description": "Visit two of these: a Tinkerer's House, a Magician's House and a Ruined Hangar.",
   "bth.advancements.exploration.plushies.description": "Craft all the plushies.",
   "bth.advancements.exploration.slow_boat.description": "Vanilla boats are slow. Small Ships has faster sailing ships: see Travel and Exploration in the quest book.",
 

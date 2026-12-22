@@ -428,7 +428,7 @@ hash = "f3ae0016929b8a7f55083ff88ecf3ff090730a5e793058f20d69b7cdba616287"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/journey.snbt"
-hash = "0351d59263ccb92793efaa82f394330221a15011cde1ae20e2d736ff9b28a0db"
+hash = "f64bf52d86d2fd3375bdb67d21959851f66cf05cc759d12f222c8d198f7c564c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/power_generation.snbt"
@@ -776,7 +776,7 @@ hash = "881f55ebce51aa8bfdb75469cafa7857101c8f481cac5413462b6993d5ac6ba1"
 
 [[files]]
 file = "kubejs/assets/bth/lang/en_us.json"
-hash = "c359fd0a663165fec0f3ebde1faa4fba71635340170ef925f5f3e651ad3cecdf"
+hash = "0545662ac5606b69561a5de5ef62206b80812ef252faae2069a176c6a47514b0"
 
 [[files]]
 file = "kubejs/assets/bth/models/item/adventurers_spell_book.json"
@@ -1225,6 +1225,10 @@ hash = "57eaa19fa979ddc4969b43d5b939b5ee44b35343fc7594ba34c86ba8d2ac8b1c"
 [[files]]
 file = "kubejs/data/bth/advancements/exploration/chunky_cheese_token.json"
 hash = "cac68233f25d85c3b4f633af1b78e7d43259586ff516b98b0f1d81161a218eef"
+
+[[files]]
+file = "kubejs/data/bth/advancements/exploration/explorer.json"
+hash = "f165eadb3541ccfb2f947f4ca20baa67dd0eaddc90e246181aa3220d2bdf36e6"
 
 [[files]]
 file = "kubejs/data/bth/advancements/exploration/plushies.json"

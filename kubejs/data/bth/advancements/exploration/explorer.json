@@ -1,0 +1,82 @@
+{
+  "parent": "bth:exploration/root",
+  "criteria": {
+    "tinkerer_house": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bth_structures:tinkerer_house"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    },
+    "magician_house": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bth_structures:magician_house"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    },
+    "ruined_hangar": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bth_structures:ruined_hangar"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "bth.advancements.exploration.explorer.title"
+    },
+    "description": {
+      "translate": "bth.advancements.exploration.explorer.description"
+    },
+    "announce_to_chat": true,
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "minecraft:compass"
+    },
+    "show_toast": false
+  },
+  "requirements": [
+    [
+      "tinkerer_house",
+      "magician_house"
+    ],
+    [
+      "tinkerer_house",
+      "ruined_hangar"
+    ],
+    [
+      "magician_house",
+      "ruined_hangar"
+    ]
+  ]
+}
