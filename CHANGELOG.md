@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [Unreleased]
+## [1.14] - 2026-12-22
 
 ### Added
 - The Journey's Act II has two new paths: Explorer (visit BTH structures) and Mayor (build a MineColonies Town Hall)
