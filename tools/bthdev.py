@@ -5,7 +5,7 @@ Keeps a dedicated Prism Launcher instance ("bth-dev") in sync with the packwiz
 repo, launches it straight into a test world and reports whether it got there.
 
   tools/bthdev.py setup  [--world-from <instance>/<world>]   create instance + world template
-  tools/bthdev.py sync   [--clean] [--no-bridge]             mirror the repo into the instance (+ BTH Bridge)
+  tools/bthdev.py sync   [--clean] [--no-bridge]             mirror the repo into the instance (+ BTH Bridge, tools/devmods)
   tools/bthdev.py test   [--fresh] [--no-sync] [--play N]    sync, launch, auto-join, report
                          [--no-bridge] [--keep]              leave out BTH Bridge, leave the game running
   tools/bthdev.py configdiff [--diff] [--all]                repo configs the game rewrote
@@ -206,6 +206,12 @@ def cmd_sync(args):
         changed += copy_if_changed(jar, os.path.join(mc, rel))
         expected[rel] = sha1(jar)
 
+    # Dev-only mods (tools/devmods/*.pw.toml, e.g. a world map) are always installed and are
+    # never part of the pack itself.
+    for rel, src, want in dev_mods():
+        changed += copy_if_changed(src, os.path.join(mc, rel))
+        expected[rel] = want
+
     # Drop any jar in mods/ the pack no longer lists, plus anything else a previous
     # sync installed that is gone now (mods generate files like resourcepacks too).
     removed = 0
@@ -380,7 +386,7 @@ def _nbt_write(t, v):
 
 
 def freeze_world_clock(world):
-    """Noon, clear weather, and no day/night or weather cycle in the test world."""
+    """Noon, clear weather, no day/night or weather cycle, creative with cheats in the test world."""
     path = os.path.join(world, "level.dat")
     b = gzip.decompress(open(path, "rb").read())
     root_name, i = _nbt_read(b, 1, 8)
@@ -395,6 +401,12 @@ def freeze_world_clock(world):
     for k in ("rainTime", "thunderTime"):
         data[k] = (3, 0)
     data["clearWeatherTime"] = (3, 1000000)
+    # Creative with cheats on, so testing doesn't need "Open to LAN" (which also stops the
+    # game from pausing). The singleplayer host's own mode lives in Data.Player.
+    data["allowCommands"] = (1, 1)
+    data["GameType"] = (3, 1)
+    if "Player" in data:
+        data["Player"][1]["playerGameType"] = (3, 1)
     out = bytes([10]) + _nbt_write(8, root_name) + _nbt_write(10, root)
     with open(path, "wb") as f:
         f.write(gzip.compress(out))
@@ -470,6 +482,9 @@ def install_options(keep=False, sound=False):
     # Keep running when the window loses focus (switching to the terminal or editor mid-test).
     lines = [l for l in lines if not l.startswith("pauseOnLostFocus:")]
     lines.append("pauseOnLostFocus:false")
+    # Xaero's World Map (tools/devmods) defaults to M, which FTB Chunks' map already uses.
+    lines = [l for l in lines if not l.startswith("key_gui.xaero_open_map:")]
+    lines.append("key_gui.xaero_open_map:key.keyboard.comma")
     with open(dst, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
     if not sound:
@@ -537,14 +552,29 @@ def build_bridge():
     return jars[0]
 
 
+def dev_mods():
+    """Dev-only mods: [(instance-relative path, cached jar, sha1)] from tools/devmods/*.pw.toml."""
+    root = os.path.join(REPO, "tools", "devmods")
+    out = []
+    for n in sorted(os.listdir(root)) if os.path.isdir(root) else []:
+        if n.endswith(".pw.toml"):
+            meta = load_toml(os.path.join(root, n))
+            out.append((os.path.join("mods", meta["filename"]), fetch(meta), meta["download"]["hash"]))
+    return out
+
+
 def cmd_test(args):
     if not args.no_sync:
         cmd_sync(argparse.Namespace(clean=args.clean, no_bridge=args.no_bridge))
-    elif args.no_bridge:
-        for n in os.listdir(os.path.join(mc_dir(), "mods")):
-            if n.startswith("bthbridge-") and n.endswith(".jar"):
-                os.remove(os.path.join(mc_dir(), "mods", n))
-                print(f"  removed mods/{n} (--no-bridge)")
+    else:
+        for rel, src, _ in dev_mods():
+            if copy_if_changed(src, os.path.join(mc_dir(), rel)):
+                print(f"  installed {rel} (dev mod)")
+        if args.no_bridge:
+            for n in os.listdir(os.path.join(mc_dir(), "mods")):
+                if n.startswith("bthbridge-") and n.endswith(".jar"):
+                    os.remove(os.path.join(mc_dir(), "mods", n))
+                    print(f"  removed mods/{n} (--no-bridge)")
     if game_pids():
         print("game already running for this instance; killing it")
         kill_game()
