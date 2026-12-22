@@ -205,21 +205,20 @@ ServerEvents.recipes(event => {
 
   // Squid tentacles: Miner's Delight tentacles are the only raw tentacle. Forbidden & Arcanus and
   // Ocean's Delight no longer drop theirs (see kubejs/data overrides); their tentacles convert,
-  // and Ocean's Delight recipes take Miner's Delight tentacles.
+  // and Ocean's Delight recipes take Miner's Delight tentacles. Ocean's Delight cut tentacles are
+  // dropped too: squid rings take raw tentacles, and old cut tentacles convert back (3 -> 1).
   event.remove({id: 'forbidden_arcanus:cooked_tentacle'});
   event.remove({id: 'forbidden_arcanus:cooked_tentacle_from_smoking'});
   event.remove({id: 'forbidden_arcanus:cooked_tentacle_from_campfire_cooking'});
   event.remove({id: 'enderio:smelting/forbidden_arcanus/cooked_tentacle'});
+  event.remove({id: 'oceansdelight:cutting/tentacles'});
   event.shapeless('miners_delight:tentacles', 'forbidden_arcanus:tentacle').id('bth:crafting/tentacles_from_forbidden_arcanus');
   event.shapeless('miners_delight:tentacles', 'oceansdelight:tentacles').id('bth:crafting/tentacles_from_oceansdelight');
+  event.shapeless('miners_delight:tentacles', ['3x oceansdelight:cut_tentacles']).id('bth:crafting/tentacles_from_cut_tentacles');
   event.replaceInput({id: 'oceansdelight:tentacle_on_a_stick'}, 'oceansdelight:tentacles', 'miners_delight:tentacles');
-  event.remove({id: 'oceansdelight:cutting/tentacles'});
-  event.custom({
-    type: 'farmersdelight:cutting',
-    ingredients: [{ item: 'miners_delight:tentacles' }],
-    result: [{ item: 'oceansdelight:cut_tentacles', count: 3 }],
-    tool: { tag: 'forge:tools/knives' },
-  }).id('bth:cutting/cut_tentacles');
+  cookingPot('oceansdelight:cooking/squid_rings',
+    [{ item: 'miners_delight:tentacles' }, { tag: 'forge:dough' }],
+    'oceansdelight:squid_rings', 'minecraft:bowl', { experience: 0.35 });
 
   // Glass Compatibility
   replaceInputID([

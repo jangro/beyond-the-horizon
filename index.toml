@@ -980,7 +980,7 @@ hash = "52e388a6fbaa726f0f7f32c85f6188e7376f665560c26d96da250fb76cd338ac"
 
 [[files]]
 file = "kubejs/client_scripts/src/jei_blacklist.js"
-hash = "d5c78e6869b860b4bd963f13ee29ccd356ccb37ad2ca1d5714f7059940c581e4"
+hash = "dfbe407cec40914441e38eef2cd3aaffd0001b53c391e69ea0d01841e389e6f7"
 
 [[files]]
 file = "kubejs/client_scripts/src/jei_create_fix.js"
@@ -4356,7 +4356,7 @@ hash = "9ef16acb231b574c9b447faea3fd6c756cd62720eab0f1ce53791f1ecc9884c8"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/replace.js"
-hash = "ca6a492807290fdf3120223e999de0e58761ed8a776d70b8e8e6be9707f7956f"
+hash = "8b22e6e147d14e7e29181361667ad6d800ba9a950e3986bc3b944b75dad6c951"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/shaped.js"

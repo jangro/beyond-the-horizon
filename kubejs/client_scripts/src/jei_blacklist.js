@@ -96,6 +96,7 @@ JEIEvents.hideItems(event => {
     'moreminecarts:minecart_with_chunk_loader',
     'neapolitan:milk_bottle',
     'nethersdelight:blackstone_furnace',
+    'oceansdelight:cut_tentacles',
     'oceansdelight:tentacles',
     'paraglider:spirit_orb',
     'paraglider:anti_vessel',
