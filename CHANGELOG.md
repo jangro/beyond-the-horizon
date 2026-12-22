@@ -11,6 +11,8 @@ All notable changes to this project will be documented in this file.
 - Food recipes that used wheat (cakes, cookies, breads, pies) now take wheat flour
 - Backpacks can be crafted with canvas as well as leather
 - Squids drop one kind of tentacle (Miner's Delight); Forbidden & Arcanus and Ocean's Delight tentacles convert to it, and Ocean's Delight recipes use it
+- Overworld structures are about twice as common, and pillager outposts are no longer rare
+- Ancient Towers stand on mountain peaks about 1000 blocks apart, on flat ground, and no longer generate in meadows or cherry groves
 
 ### Fixed
 - Server lag and crashes near Incendium pipeline sentries

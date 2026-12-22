@@ -15,12 +15,8 @@
   ],
   "placement": {
     "salt": 44805996,
-    "spacing": 30,
-    "separation": 15,
-    "type": "integrated_api:advanced_random_spread",
-    "super_exclusion_zone": {
-      "chunk_count": 10,
-      "other_set": "#bth:towers_avoid"
-    }
+    "spacing": 12,
+    "separation": 4,
+    "type": "minecraft:random_spread"
   }
 }

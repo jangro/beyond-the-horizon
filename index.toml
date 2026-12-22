@@ -1452,7 +1452,7 @@ hash = "442e2f11e8ef57efa75b7d795e3eebc14f645f9630ad7005151ced78c2daf328"
 
 [[files]]
 file = "kubejs/data/bth/tags/worldgen/structure_set/camps_avoid.json"
-hash = "c26085fc5824d1855602509cf2188015f48b6f14d110d0c40a3107f809a2619c"
+hash = "a38a8940b41323574d575768991313b8b79a5170ba4e210a20f3376abe186627"
 
 [[files]]
 file = "kubejs/data/bth/tags/worldgen/structure_set/citadel_avoid.json"
@@ -1460,23 +1460,19 @@ hash = "e649605469e690d21aed68a1b118678f50ecf3302d04fc6e614be470aa4f133c"
 
 [[files]]
 file = "kubejs/data/bth/tags/worldgen/structure_set/common_avoid.json"
-hash = "67b5d055ffe3728e1354a1b899202d562dd6e2ab6a0b0ab36e8059c65f115d55"
+hash = "5abc80be88de7f3a5b8290942ec11c601fd2d3e2daea560d6626430015467c4d"
 
 [[files]]
 file = "kubejs/data/bth/tags/worldgen/structure_set/pillager_outposts_avoid.json"
-hash = "27835dc38bc6881ad8706422e9749711a82b2663fd38f9356fc537d2c0466e1b"
+hash = "d88a34f99941bfa9feba0a6daf3c7c3fc13a7fceac1cc3e9ac57e8404fecea9c"
 
 [[files]]
 file = "kubejs/data/bth/tags/worldgen/structure_set/rare_avoid.json"
-hash = "689983c57121886e8e0818bbf59196061ba35a6d6081eec1f0cd1eccbf23fb08"
+hash = "8cc2463f8c466b51ac096abf6b69a040ebe5754a5df4a62e003596eb0f6bd818"
 
 [[files]]
 file = "kubejs/data/bth/tags/worldgen/structure_set/submerged_avoid.json"
 hash = "3b7718db35e559d9f3c420786779ffa91a4334440a4b85d0ae40fb4d2e4461a3"
-
-[[files]]
-file = "kubejs/data/bth/tags/worldgen/structure_set/towers_avoid.json"
-hash = "8cc2463f8c466b51ac096abf6b69a040ebe5754a5df4a62e003596eb0f6bd818"
 
 [[files]]
 file = "kubejs/data/bth/tags/worldgen/structure_set/villages_avoid.json"
@@ -1536,11 +1532,11 @@ hash = "eb0e80111bf0281e498128af79aff56e4ed877e014dc21f8bdb73c5dea52932d"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/common.json"
-hash = "eec51f20ae97f2e912073576cdac458bcc47d76edc4d1b56b36acc8e8ab4579e"
+hash = "1dfb494375c26f24c6a33cd74e57be3402aad410ee077439f04ab94a142f24b4"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/pillager_outposts.json"
-hash = "59210ab0badfa9554048f4fffd90e11d8e56f9b6c0e47b97cfa6df99a5657161"
+hash = "ddc5f56851f9c6d437f34bb806bdc01399f32d152ccbc7c68b94741991bf133f"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/rare.json"
@@ -1556,7 +1552,7 @@ hash = "78dd02d4ac2cc426f1830d16943b5b63ce505311193291a3ecc998a22cb912dc"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/towers.json"
-hash = "081c835353d7b76d99f5b2e142b7853f763eeb4fedcccbc590959d4610176e03"
+hash = "dd0d554ec648bcce3b9f066fe9e8c2f135e72e2ada13cc7a14d5624a00d86fdb"
 
 [[files]]
 file = "kubejs/data/bth/worldgen/structure_set/villages.json"
@@ -4432,7 +4428,7 @@ hash = "060857de5040a372d8e892423b597093b7d1e79cb9d52b59b29d36cf2d661e14"
 
 [[files]]
 file = "kubejs/server_scripts/src/tags/biome.js"
-hash = "10a80f794d13d554975c88b28e3a0a475bcb5605eade335d41f18c3f31e25e23"
+hash = "b17ad1db2f5f41bdd22a8e99e9e9bbebcf82a71fdf818f0e5f02a7b0addd0783"
 
 [[files]]
 file = "kubejs/server_scripts/src/tags/block.js"
