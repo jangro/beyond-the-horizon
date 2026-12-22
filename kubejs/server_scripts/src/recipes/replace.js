@@ -203,6 +203,24 @@ ServerEvents.recipes(event => {
     [flour, flour, { tag: 'forge:nuts' }],
     'cosmopolitan:farina', 'minecraft:bowl');
 
+  // Squid tentacles: Miner's Delight tentacles are the only raw tentacle. Forbidden & Arcanus and
+  // Ocean's Delight no longer drop theirs (see kubejs/data overrides); their tentacles convert,
+  // and Ocean's Delight recipes take Miner's Delight tentacles.
+  event.remove({id: 'forbidden_arcanus:cooked_tentacle'});
+  event.remove({id: 'forbidden_arcanus:cooked_tentacle_from_smoking'});
+  event.remove({id: 'forbidden_arcanus:cooked_tentacle_from_campfire_cooking'});
+  event.remove({id: 'enderio:smelting/forbidden_arcanus/cooked_tentacle'});
+  event.shapeless('miners_delight:tentacles', 'forbidden_arcanus:tentacle').id('bth:crafting/tentacles_from_forbidden_arcanus');
+  event.shapeless('miners_delight:tentacles', 'oceansdelight:tentacles').id('bth:crafting/tentacles_from_oceansdelight');
+  event.replaceInput({id: 'oceansdelight:tentacle_on_a_stick'}, 'oceansdelight:tentacles', 'miners_delight:tentacles');
+  event.remove({id: 'oceansdelight:cutting/tentacles'});
+  event.custom({
+    type: 'farmersdelight:cutting',
+    ingredients: [{ item: 'miners_delight:tentacles' }],
+    result: [{ item: 'oceansdelight:cut_tentacles', count: 3 }],
+    tool: { tag: 'forge:tools/knives' },
+  }).id('bth:cutting/cut_tentacles');
+
   // Glass Compatibility
   replaceInputID([
     'minecraft:beacon',

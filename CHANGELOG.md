@@ -7,10 +7,12 @@ All notable changes to this project will be documented in this file.
 ### Changed
 - Food recipes that used wheat (cakes, cookies, breads, pies) now take wheat flour
 - Backpacks can be crafted with canvas as well as leather
+- Squids drop one kind of tentacle (Miner's Delight); Forbidden & Arcanus and Ocean's Delight tentacles convert to it, and Ocean's Delight recipes use it
 
 ### Fixed
 - Server lag and crashes near Incendium pipeline sentries
 - Iron's Spells citadels no longer generate on top of Nether fortresses, bastions or Incendium's large structures
+- Squids killed without a knife drop tentacles, and squids killed with a knife no longer sometimes drop two whole squids
 
 ## [1.13.2] - 2026-12-20
 

@@ -1,0 +1,14 @@
+{
+  "type": "valhelsia_core:append_loot",
+  "conditions": [
+    {
+      "chance": 0.0,
+      "condition": "minecraft:random_chance"
+    },
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:entities/squid"
+    }
+  ],
+  "loot_addition": "forbidden_arcanus:entities/additions/squid_additions"
+}

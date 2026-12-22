@@ -980,7 +980,7 @@ hash = "52e388a6fbaa726f0f7f32c85f6188e7376f665560c26d96da250fb76cd338ac"
 
 [[files]]
 file = "kubejs/client_scripts/src/jei_blacklist.js"
-hash = "38c366b4e4a39adcd381c85dcca492b29138dd49a8cd09f3e65b8ddb0a1b6b73"
+hash = "d5c78e6869b860b4bd963f13ee29ccd356ccb37ad2ca1d5714f7059940c581e4"
 
 [[files]]
 file = "kubejs/client_scripts/src/jei_create_fix.js"
@@ -3347,6 +3347,10 @@ file = "kubejs/data/enhancedcelestials/enhancedcelestials/lunar/event/super_moon
 hash = "ef56b8045530919d61766c6b0b3000452283f92ad81245ed2f2d4a985a50aff8"
 
 [[files]]
+file = "kubejs/data/farmersdelight/loot_modifiers/cut_tentacles_squid.json"
+hash = "7a5ad95d4c96c0e6528135140098e85cf186317bc3b0274108571143d9b83492"
+
+[[files]]
 file = "kubejs/data/farmersrespite/worldgen/configured_feature/patch_wild_coffee_bush.json"
 hash = "cd4560994de8fb003830f5ea4dc6ee06ed757e937a945f46848e4c6e570c8c47"
 
@@ -3357,6 +3361,10 @@ hash = "6b2ea2cef89102c9d8bda6f1e96eb4eb469fc93595d82d462342923a58f38f17"
 [[files]]
 file = "kubejs/data/farmersrespite/worldgen/placed_feature/patch_wild_tea_bush.json"
 hash = "a156d78c6365dc5568ae1ddc3fef99cf1af247f7f40e4e06e8a228ba7608e3bd"
+
+[[files]]
+file = "kubejs/data/forbidden_arcanus/loot_modifiers/squid_additions.json"
+hash = "f70f6430b69529b7c8960c480991112a94ac9b0f31549cd4f021b278c8d6f900"
 
 [[files]]
 file = "kubejs/data/forbidden_arcanus/worldgen/structure_set/nipas.json"
@@ -3971,6 +3979,10 @@ file = "kubejs/data/minecraft/worldgen/structure_set/woodland_mansions.json"
 hash = "5f5a981e7f164aa796f608af9490d19ecf254848e0d61bc3711a52c4d3d97728"
 
 [[files]]
+file = "kubejs/data/miners_delight/loot_modifiers/scavenging_tentacles.json"
+hash = "46668d819d5d6628cf3075b508bb526aca3c3b2630e7e276c93861da761666c0"
+
+[[files]]
 file = "kubejs/data/nebulusoaktree/worldgen/structure/oak_tree.json"
 hash = "0f3930b47301c034feada713cda8477ec02f8f53bfa6736cdf70bf67d0d582ad"
 
@@ -4344,7 +4356,7 @@ hash = "9ef16acb231b574c9b447faea3fd6c756cd62720eab0f1ce53791f1ecc9884c8"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/replace.js"
-hash = "48d7d237c36b1cf0ddacae048ca07f38ccae8ed2077b60369a0c2d7161edae50"
+hash = "ca6a492807290fdf3120223e999de0e58761ed8a776d70b8e8e6be9707f7956f"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/shaped.js"
