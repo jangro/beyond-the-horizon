@@ -55,5 +55,5 @@ Each step runs without prompts.
 1. Set the version in `pack.toml` and `config/bcc-common.toml`, date the changelog section, commit, tag `v<version>` and push.
 2. `./build_pack.sh` builds the client zip (`bth-<v>.zip`) and the CurseForge server zip (`bth-<v>-server.zip`) with packwiz.
 3. `./build_server_pack.sh` builds the full server pack (`bth-<v>-server-full.zip`): it downloads every mod in the server zip's manifest (checked against the pack's hashes) and adds the overrides. No Prism Launcher needed.
-4. `python3 tools/cf_release.py --title "<title>" --upload` uploads the client zip to CurseForge with the changelog (needs `CURSEFORGE_TOKEN`). The server zip is too large for the API: upload it on the website as an additional file named "BTH <v> - SERVER", marked as server pack.
+4. `python3 tools/cf_release.py --title "<title>" --upload` uploads the client zip to CurseForge with the changelog (needs `CURSEFORGE_TOKEN`), then tries the full server zip as an additional file. That one is usually too large for the API (HTTP 413); the script then says so, and you upload it on the website as an additional file named "BTH <v> - SERVER", marked as server pack.
 5. Stop the server, `bth-deploy -y bth-<v>-server-full.zip`, start the server.

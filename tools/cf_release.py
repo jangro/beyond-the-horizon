@@ -77,13 +77,18 @@ def changelog_html(version, title, items):
             f"<ul>\n{lis}\n</ul>\n<h3>Full changelog</h3>\n<p>{link}</p>")
 
 
-def upload(token, path, metadata):
+def upload(token, path, metadata, required=True):
+    """The new file's id; on failure exit, or return None when not required."""
     out = subprocess.run(
         ["curl", "-sS", "--fail-with-body", "-H", f"X-Api-Token: {token}",
          "--form-string", f"metadata={json.dumps(metadata)}", "-F", f"file=@{path}", UPLOAD_URL],
         capture_output=True, text=True)
     if out.returncode != 0:
-        sys.exit(f"upload of {os.path.basename(path)} failed: {out.stdout or out.stderr}")
+        msg = f"upload of {os.path.basename(path)} failed: {(out.stdout or out.stderr).strip()[:300]}"
+        if required:
+            sys.exit(msg)
+        print(msg)
+        return None
     return json.loads(out.stdout)["id"]
 
 
@@ -144,9 +149,15 @@ def main():
 
     main_id = upload(token, client, main_meta)
     print(f"uploaded {os.path.basename(client)} -> file {main_id}")
-    server_id = upload(token, server, dict(server_meta, parentFileID=main_id))
+    page = f"https://www.curseforge.com/minecraft/modpacks/bth-beyond-the-horizon/files/{main_id}"
+    # The full server zip (~1 GB) is usually over the upload size limit (HTTP 413); try anyway.
+    server_id = upload(token, server, dict(server_meta, parentFileID=main_id), required=False)
+    if server_id is None:
+        print(f"\nUPLOAD THE SERVER PACK MANUALLY: on {page}, add {os.path.basename(server)} as an "
+              f"additional file named \"BTH {version} - SERVER\" and mark it as the server pack.")
+        return
     print(f"uploaded {os.path.basename(server)} -> file {server_id} (additional file of {main_id})")
-    print(f"https://www.curseforge.com/minecraft/modpacks/bth-beyond-the-horizon/files/{main_id}")
+    print(page)
 
     # Earlier server packs show as hasServerPack on the parent; flag it if the API upload didn't.
     try:
