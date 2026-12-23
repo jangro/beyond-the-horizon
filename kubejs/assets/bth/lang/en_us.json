@@ -148,6 +148,7 @@
 
   "bth.comment.chat": "-----Chat Messages-----",
   "bth.chat.first_start_message": "Welcome to Beyond the Horizon! Press 'J' to open the quest book.",
+  "bth.chat.radial_menu_message": "Tip: hold %s (the key left of 1) to open a quick-access menu for the things you use most.",
   "bth.chat.no_bounty": "You don't have an active bounty in your inventory for capturing this entity.",
 
   "bth.comment.bountiful": "-----Bountiful-----",	

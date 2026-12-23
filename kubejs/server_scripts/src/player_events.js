@@ -34,6 +34,14 @@ PlayerEvents.loggedIn(event => {
     event.player.give('3x bth:ancient_cookie');
   }
 
+  if (!event.player.stages.has('first_start_v3')) {
+    event.player.stages.add('first_start_v3');
+
+    // Point out the Keybind Bundles radial menu; the key shows as the player's own binding
+    event.player.tell(Text.translate('bth.chat.radial_menu_message',
+      Text.keybind('key.keybindbundles.bundle_5f1c2a7e-8b3d-4c6a-9e21-b7d4f0a3c915').yellow()));
+  }
+
   // Note: If added to in the future, creating multiple stages would allow players updating the pack to receive any new
   // "first start" items / settings / whatever.
   // eg. instead of 'first_start', use 'first_start_v2', 'first_start_v3' to allow versioning the first start script.

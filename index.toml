@@ -784,7 +784,7 @@ hash = "3c8be7f6a4abe58da668683b50d9185dd17fdff32e5f008cc9decd56ea22a59c"
 
 [[files]]
 file = "kubejs/assets/bth/lang/en_us.json"
-hash = "0545662ac5606b69561a5de5ef62206b80812ef252faae2069a176c6a47514b0"
+hash = "55ca8e6df1b372e96de72aa885d2d44fddfaa1d562b91c06146680b56ea85aa2"
 
 [[files]]
 file = "kubejs/assets/bth/models/item/adventurers_spell_book.json"
@@ -4352,7 +4352,7 @@ hash = "7501799916df6d1e0fc2a3caae68668fb53bec4c831175e853c87eb8be130e20"
 
 [[files]]
 file = "kubejs/server_scripts/src/player_events.js"
-hash = "c07dbebddbf4fe726015c00dff8ba45d967c6aa40812a35d838e87874a3ec620"
+hash = "2d4bf2773f054286973f905b6ba8ad3225f4e87de00176b9398ed46540ca894a"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/arsnouveau.js"

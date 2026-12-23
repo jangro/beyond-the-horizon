@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Added
+- A one-time chat tip about the quick-access menu on the ` key
+
 ### Changed
 - Lightman's Currency seasonal events are off: no holiday gifts or chocolate coins, and no ancient coins on its birthday
 - Mod updates: Iron's Spells 3.16.5, Carry On 2.1.6, Rechiseled 1.3.0 (weathered and waxed copper variants), Joy of Painting 3.0 (larger canvases and wall painting), MineColonies, Collective and others
