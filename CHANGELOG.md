@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Fixed
+- Iron's Spells trial spawners (like the Ice Spider Den's) spawn mobs in lit rooms
+
 ## [1.14] - 2026-12-22
 
 ### Added
