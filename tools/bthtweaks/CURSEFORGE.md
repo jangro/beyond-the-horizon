@@ -33,6 +33,7 @@ It currently adds no content and has no config, and it needs nothing besides For
 - **Armored horses crash the game.** With Galosphere installed, Icy's Better Horses checks a horse's armor for an attached banner using code that only newer Galosphere versions have. With an older Galosphere, seeing a horse with armor and no banner crashed the game. BTH Tweaks skips that check when Galosphere doesn't have it. Banners in the horse's own banner slot still show.
 - **Enchant Filter log spam.** Enchant Filter writes a line to the log on every anvil update, even with its debug logging turned off, which added hundreds of thousands of lines. BTH Tweaks removes that line.
 - **Iron's Spells trial spawners spawn nothing in lit rooms.** Iron's Spells backports 1.21 trial spawners, but checks each spawn with normal monster rules, which in 1.20.1 need complete darkness. Spawners in lit rooms, like the Ice Spider Den's, never spawned anything. BTH Tweaks makes them ignore light level, as trial spawners do in 1.21. If Iron's Spells changes or fixes this itself, the tweak stays out of the way.
+- **Ancient coins vanish into your wallet.** Lightman's Currency wallets that collect coins also grab ancient coins, which in this pack are a collectible from structures rather than money. BTH Tweaks keeps ancient coins out of the wallet, so they go to your inventory like any other item. Normal coins still go to the wallet.
 
 ## Tweaks
 

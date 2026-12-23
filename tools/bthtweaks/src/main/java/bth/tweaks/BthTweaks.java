@@ -2,8 +2,10 @@ package bth.tweaks;
 
 import bth.tweaks.compat.AlexsCavesCompat;
 import bth.tweaks.compat.DesertTemplesCompat;
+import bth.tweaks.compat.LightmansCurrencyCompat;
 import bth.tweaks.compat.NomadicTentsCompat;
 import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.fml.ModList;
 import net.minecraftforge.fml.common.Mod;
 
@@ -16,6 +18,10 @@ public class BthTweaks {
         }
         if (ModList.get().isLoaded("betterdeserttemples")) {
             MinecraftForge.EVENT_BUS.addListener(DesertTemplesCompat::onEntityLeave);
+        }
+        if (ModList.get().isLoaded("lightmanscurrency")) {
+            // Must run before Lightman's own pickup handler (normal priority).
+            MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, LightmansCurrencyCompat::onItemPickup);
         }
         if (ModList.get().isLoaded("nomadictents")) {
             MinecraftForge.EVENT_BUS.addListener(NomadicTentsCompat::onPlayerTick);
