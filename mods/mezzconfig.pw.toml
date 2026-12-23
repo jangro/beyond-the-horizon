@@ -1,13 +1,13 @@
 name = "MezzConfig"
-filename = "mezz_config-1.20.1-forge-0.7.3.jar"
+filename = "mezz_config-1.20.1-forge-0.7.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "343f826f385ba3b2cddf77a4ecff964dc142fc9b"
+hash = "e41e9c7399c6ea24e3766f7c9f33f6e0711e2783"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10160437
+file-id = 10459375
 project-id = 1689768

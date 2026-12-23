@@ -1,0 +1,26 @@
+[riding]
+	#Top speed of a bike, in blocks per second.
+	#Range: 1.0 ~ 40.0
+	topSpeed = 10.0
+	#Top speed while the rider is too hungry to sprint (food 6 or less), in blocks per second.
+	#Range: 0.0 ~ 40.0
+	hungryTopSpeed = 7.0
+	#With Paragliders installed, sprinting on a bike multiplies its top speed by this and uses stamina.
+	#Range: 1.0 ~ 3.0
+	sprintSpeed = 1.3
+	#Seconds of pedaling to reach top speed from a standstill.
+	#Range: 0.1 ~ 20.0
+	accelerationSeconds = 5.0
+	#Hunger used per block pedaled, as a fraction of sprinting's (sprinting = 1.0).
+	#Range: 0.0 ~ 2.0
+	pedalHunger = 0.5
+	#Hunger used per block pedaled with a paraglider fitted, as a fraction of sprinting's.
+	#Range: 0.0 ~ 2.0
+	gliderPedalHunger = 0.25
+	#With Spice of Life: Valheim (Edition, Updated or Reforged), how fast its food timers run while pedaling on the
+	#ground at top speed (1.0 = their normal speed, no extra cost). Slower pedaling costs less; coasting costs nothing extra.
+	#Range: 1.0 ~ 10.0
+	pedalFoodTime = 1.0
+	#The same, with a paraglider fitted.
+	#Range: 1.0 ~ 10.0
+	gliderPedalFoodTime = 1.0

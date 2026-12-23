@@ -1,13 +1,13 @@
 name = "Fusion (Connected Textures)"
-filename = "fusion-1.3.17-forge-mc1.20.1.jar"
+filename = "fusion-1.3.18-forge-mc1.20.1.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "b39e99583d30acf9fabf72b74915c052094ff3ad"
+hash = "3668624aeef11db3764572744e22bfe6ceade2aa"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10039996
+file-id = 10397087
 project-id = 854949

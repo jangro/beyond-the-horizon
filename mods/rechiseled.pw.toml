@@ -1,13 +1,13 @@
 name = "Rechiseled"
-filename = "rechiseled-1.2.6-forge-mc1.20.1.jar"
+filename = "rechiseled-1.3.0-forge-mc1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "21d490e6aa8ba2ac7fad315d937b0b8f21b8c639"
+hash = "98020da5dfe9c63a9b2875fa0f81a44ccc2ec9ed"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8875661
+file-id = 10294051
 project-id = 558998

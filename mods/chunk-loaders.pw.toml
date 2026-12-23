@@ -1,13 +1,13 @@
 name = "Chunk Loaders"
-filename = "chunkloaders-1.2.9-forge-mc1.20.1.jar"
+filename = "chunkloaders-1.3.0-forge-mc1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c93eaf927fc3cc83e951712949ea97cd29a748f0"
+hash = "e291850901a322269d91886ecfebc92166af2eb6"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6832591
+file-id = 10457604
 project-id = 402924

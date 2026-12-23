@@ -1,13 +1,13 @@
 name = "Bareback Horse Riding"
-filename = "barebackhorseriding-1.20.1-2.5.jar"
+filename = "barebackhorseriding-1.20.1-2.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8d342e46788430786806a47515dc521a6ac0057c"
+hash = "5160bf30a1da1170084a8295f1fca2c8e2ed610e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9034960
+file-id = 10486279
 project-id = 949932

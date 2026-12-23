@@ -1,13 +1,13 @@
 name = "[ETF] Entity Texture Features - [Fabric & Forge]"
-filename = "entity_texture_features-7.2.9-1.20.1-forge.jar"
+filename = "entity_texture_features-7.2.11-1.20.1-forge.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "c5b919fcd5fff1ef5aa9e83d0a8824c24332a81a"
+hash = "0a45d98560bad81d92bdb1049a6c7ea6c55919c3"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10151966
+file-id = 10460474
 project-id = 568563

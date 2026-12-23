@@ -32,7 +32,7 @@
     # Allowed range: 1 ~ 6 - Default: 4
     ultimateChunkLoaderRadius = 4
 
-    # Should chunk loaders do random ticks in loaded chunks?
+    # Should chunk loaders do random ticks and mob spawning in loaded chunks? Applies after a world reload
     # Allowed values: true, false - Default: true
     doRandomTicks = true
 

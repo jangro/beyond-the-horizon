@@ -1,13 +1,13 @@
 name = "Sophisticated Core"
-filename = "sophisticatedcore-1.20.1-1.5.47.2523.jar"
+filename = "sophisticatedcore-1.20.1-1.5.50.2543.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "2c3febca1b152c49f842c4ee4a4be33f9afd3e83"
+hash = "a83b3af76413d712a1189e678e721e004d1667c0"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10158083
+file-id = 10466961
 project-id = 618298

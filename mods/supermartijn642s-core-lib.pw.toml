@@ -1,13 +1,13 @@
 name = "SuperMartijn642's Core Lib"
-filename = "supermartijn642corelib-1.1.27-forge-mc1.20.1.jar"
+filename = "supermartijn642corelib-1.1.29-forge-mc1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e2218c2f3381f395149f40a72aa8598a3c6f70e6"
+hash = "745ea853245c8629f74575ceed84634229a7001e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10099173
+file-id = 10414028
 project-id = 454372

@@ -1,13 +1,13 @@
 name = "Moonlight Lib"
-filename = "moonlight-1.20-2.16.39-forge.jar"
+filename = "moonlight-1.20-2.16.40-forge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "12405de298c0d6c8ba53effdc5c8f28edee3aadc"
+hash = "4d136d57ce5f7903eba6b4d8e7cd21bf20e00962"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9493250
+file-id = 10493645
 project-id = 499980
