@@ -567,6 +567,10 @@ file = "config/lightmanscurrency/PersistentTraders.json"
 hash = "95e8f6a7f8690592aef9cd84ce5d9b10ccd245ccf8e8e8ed5701c3aff7ca9fb8"
 
 [[files]]
+file = "config/lightmanscurrency/SeasonalEvents.json"
+hash = "8cc4e22e686bb0dff9f03c309d599b72b3d53fdb5bd47052fc5a143505039e3b"
+
+[[files]]
 file = "config/limitedchunks.json"
 hash = "a963a32e070230c255b91c1636f406147cbd2ad79466143874ae161ceb0fed5e"
 

@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Changed
+- Lightman's Currency seasonal events are off: no holiday gifts or chocolate coins, and no ancient coins on its birthday
+
 ### Fixed
 - Iron's Spells trial spawners (like the Ice Spider Den's) spawn mobs in lit rooms
 
