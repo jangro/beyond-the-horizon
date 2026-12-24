@@ -2,18 +2,19 @@
 
 All notable changes to this project will be documented in this file.
 
-## [Unreleased]
+## [1.15] - 2026-12-24
 
 ### Added
-- A one-time chat tip about the quick-access menu on the ` key
+- One-time chat tip about the quick-access menu on the ` key
 
 ### Changed
-- Lightman's Currency seasonal events are off: no holiday gifts or chocolate coins, and no ancient coins on its birthday
-- Mod updates: Iron's Spells 3.16.5, Carry On 2.1.6, Rechiseled 1.3.0 (weathered and waxed copper variants), Joy of Painting 3.0 (larger canvases and wall painting), MineColonies, Collective and others
-- Pedaling a Vulcan's Bike no longer speeds up Sol Valheim food timers
+- Distant Horizons 3.5 (your DH settings are reset to the pack's once)
+- Mod updates: Iron's Spells 3.16.5, Rechiseled 1.3.0, Joy of Painting 3.0, MineColonies, Carry On and others
+- Quieter Aether, End, Alex's Caves and Galosphere biome music
 - Ancient coins go to your inventory instead of your wallet
-- Aether, End, Alex's Caves and Galosphere biome music is quieter, closer to the volume of vanilla music
-- Distant Horizons 3.5. Your Distant Horizons settings are reset to the pack's once
+- The Eccentric Tome includes Icy's Better Horses' Stable Handbook
+- Pedaling a Vulcan's Bike no longer drains Sol Valheim food faster
+- Lightman's Currency seasonal events are off
 
 ### Fixed
 - Iron's Spells trial spawners (like the Ice Spider Den's) spawn mobs in lit rooms
