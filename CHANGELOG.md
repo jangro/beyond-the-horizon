@@ -13,6 +13,7 @@ All notable changes to this project will be documented in this file.
 - Pedaling a Vulcan's Bike no longer speeds up Sol Valheim food timers
 - Ancient coins go to your inventory instead of your wallet
 - Aether music is quieter, closer to the volume of vanilla music
+- Distant Horizons 3.5. Your Distant Horizons settings are reset to the pack's once
 
 ### Fixed
 - Iron's Spells trial spawners (like the Ice Spider Den's) spawn mobs in lit rooms
