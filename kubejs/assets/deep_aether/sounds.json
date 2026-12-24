@@ -1,0 +1,37 @@
+{
+  "music.deep_aether": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "deep_aether:wooshwoosh",
+        "stream": true,
+        "volume": 0.5
+      },
+      {
+        "name": "aether:music/aether1",
+        "stream": true,
+        "volume": 0.5
+      },
+      {
+        "name": "aether:music/aether2",
+        "stream": true,
+        "volume": 0.5
+      },
+      {
+        "name": "aether:music/aether3",
+        "stream": true,
+        "volume": 0.5
+      },
+      {
+        "name": "aether:music/aether4",
+        "stream": true,
+        "volume": 0.5
+      },
+      {
+        "name": "aether:music/aether5",
+        "stream": true,
+        "volume": 0.5
+      }
+    ]
+  }
+}

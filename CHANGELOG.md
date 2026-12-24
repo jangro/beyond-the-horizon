@@ -12,6 +12,7 @@ All notable changes to this project will be documented in this file.
 - Mod updates: Iron's Spells 3.16.5, Carry On 2.1.6, Rechiseled 1.3.0 (weathered and waxed copper variants), Joy of Painting 3.0 (larger canvases and wall painting), MineColonies, Collective and others
 - Pedaling a Vulcan's Bike no longer speeds up Sol Valheim food timers
 - Ancient coins go to your inventory instead of your wallet
+- Aether music is quieter, closer to the volume of vanilla music
 
 ### Fixed
 - Iron's Spells trial spawners (like the Ice Spider Den's) spawn mobs in lit rooms

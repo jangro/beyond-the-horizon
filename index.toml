@@ -16,7 +16,7 @@ hash = "bdc53953e8bf37d8b715be9d3d188adaecc95d71b6c605987da91999da41d5f9"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "ffe1925478c72995afe768f28ec6546051a14eac9e016a1c4dc9407ce9a57a1a"
+hash = "c9a8c366c1a8243174cca651b05fb563c20181a399c5b8e15bf6aff568fb2b2d"
 
 [[files]]
 file = "config/PeacefulSurface_Rules/DefaultRule.json"
@@ -783,6 +783,10 @@ file = "defaultconfigs/vb-server.toml"
 hash = "3c8be7f6a4abe58da668683b50d9185dd17fdff32e5f008cc9decd56ea22a59c"
 
 [[files]]
+file = "kubejs/assets/aether/sounds.json"
+hash = "a20afc5790b3313e88435fc2c59c5f44197c439e94a1bbef235bb71dad39443b"
+
+[[files]]
 file = "kubejs/assets/bth/lang/en_us.json"
 hash = "55ca8e6df1b372e96de72aa885d2d44fddfaa1d562b91c06146680b56ea85aa2"
 
@@ -949,6 +953,10 @@ hash = "d0412ed150c71720e106ac009a43fd1f011cbd914023d985641ddb84292b7c5d"
 [[files]]
 file = "kubejs/assets/bth/textures/item/terminus.png"
 hash = "aadee2369bf21188b17c00d0c3c3820f64091fb0fc534502ae7199f239aa270a"
+
+[[files]]
+file = "kubejs/assets/deep_aether/sounds.json"
+hash = "88ebc4acbcd1356d78c2f15bd9b34bc51c08f67de8e0df9e5c1e69b07c10cfe8"
 
 [[files]]
 file = "kubejs/assets/enderio/lang/en_us.json"
@@ -5055,7 +5063,7 @@ metafile = true
 
 [[files]]
 file = "mods/distant-horizons.pw.toml"
-hash = "55b9e2a40d9c854416ba01d636342b54c0a5f980682f347736890f7bd64c25f9"
+hash = "77f252be5c13b9caa4479105b3041b59e95f168b4df1f47aaa29031e04656a6c"
 metafile = true
 
 [[files]]
