@@ -595,6 +595,15 @@
 									id: "eidolon:codex"
 								}
 							}
+							icys_better_horses: {
+								0: {
+									Count: 1b
+									id: "patchouli:guide_book"
+									tag: {
+										"patchouli:book": "icys_better_horses:stable_handbook"
+									}
+								}
+							}
 							immersiveengineering: {
 								0: {
 									Count: 1b

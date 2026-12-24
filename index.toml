@@ -388,7 +388,7 @@ hash = "ffda4fab8753cb4ece05f3c0055898b20ba254f64f475b866a25bd8bbed05a86"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/beyond_the_horizon.snbt"
-hash = "4fe6193abf170fb39abfa7b1d6c483e6870a56d6248ea1664782d75318c83602"
+hash = "9a0f09b1fb7a912ef1f744dbaf413584736ae3b9f80875a83719ee0f46945904"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bounty_hunter.snbt"
@@ -4308,7 +4308,7 @@ hash = "cb62289acacc3ad060cfd2058289d826d72b9530aad25189c9069ef3911dbe0d"
 
 [[files]]
 file = "kubejs/server_scripts/src/constants.js"
-hash = "bf046b66b6af2d89315643bc1bd6dd45e30da581581679ee391db3cca1392406"
+hash = "d366d722af95ca020420568bd15a4dad6a53ecf65a3aeb6e812e3236f6476df3"
 
 [[files]]
 file = "kubejs/server_scripts/src/dev/commands.js"

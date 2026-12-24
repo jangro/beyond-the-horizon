@@ -12,6 +12,7 @@ const ECCENTRIC_TOME_NBT = '{"eccentrictome:version":1,"eccentrictome:mods":{\
   botania:{0:{Count:1b,id:"botania:lexicon"}},\
   buildinggadgets2:{0:{Count:1b,id:"patchouli:guide_book",tag:{"patchouli:book":"buildinggadgets2:buildinggadgets2book"}}},\
   eidolon:{0:{Count:1b,id:"eidolon:codex"}},\
+  icys_better_horses:{0:{Count:1b,id:"patchouli:guide_book",tag:{"patchouli:book":"icys_better_horses:stable_handbook"}}},\
   immersiveengineering:{0:{Count:1b,id:"immersiveengineering:manual"}},\
   integrateddynamics:{0:{Count:1b,id:"integrateddynamics:on_the_dynamics_of_integration"}},\
   irons_spellbooks:{0:{Count:1b,id:"patchouli:guide_book",tag:{"patchouli:book":"irons_spellbooks:iss_guide_book"}}},\
