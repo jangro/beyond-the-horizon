@@ -4,6 +4,6 @@
   "package": "bth.tweaks.mixin",
   "compatibilityLevel": "JAVA_17",
   "mixins": ["ComposterBlockMixin", "BlockEntitySetChangedMixin", "PharaohNoConversionMixin", "McreatorHarvestMixin", "TowerSpacingMixin", "JigsawStructureAccessor", "MonsterDarknessMixin"],
-  "client": ["NullModelRegisterMixin", "NullModelHooksMixin", "RiddenMountGlowMixin", "BundleKeyModifierMixin"],
+  "client": ["NullModelRegisterMixin", "NullModelHooksMixin", "RiddenMountGlowMixin", "BundleKeyModifierMixin", "MacCtrlClickMixin"],
   "injectors": { "defaultRequire": 1 }
 }
