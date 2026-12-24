@@ -35,6 +35,7 @@ It currently adds no content and has no config, and it needs nothing besides For
 - **Iron's Spells trial spawners spawn nothing in lit rooms.** Iron's Spells backports 1.21 trial spawners, but checks each spawn with normal monster rules, which in 1.20.1 need complete darkness. Spawners in lit rooms, like the Ice Spider Den's, never spawned anything. BTH Tweaks makes them ignore light level, as trial spawners do in 1.21. If Iron's Spells changes or fixes this itself, the tweak stays out of the way.
 - **Ancient coins vanish into your wallet.** Lightman's Currency wallets that collect coins also grab ancient coins, which in this pack are a collectible from structures rather than money. BTH Tweaks keeps ancient coins out of the wallet, so they go to your inventory like any other item. Normal coins still go to the wallet.
 - **Ctrl+click acts as a right click on macOS.** On a Mac, Minecraft turns a left click with Ctrl held into a right click. If you sneak on Ctrl (or on Caps Lock mapped to Ctrl), attacking or breaking while sneaking could place or use things instead. BTH Tweaks keeps Ctrl+left click a left click. Sneaking and Ctrl key bindings work as before.
+- **Kettle doesn't start brewing.** Farmer's Respite's kettle only checked for a recipe when its ingredients changed, so if you put the tea leaves in before the water, it sat idle until you took the leaves out and put them back. BTH Tweaks has it check again when the water changes too.
 
 ## Tweaks
 
