@@ -1,0 +1,22 @@
+{
+  "music.regret": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "enlightened_end:regret_2",
+        "stream": true,
+        "volume": 0.5
+      }
+    ]
+  },
+  "music.seer": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "enlightened_end:seer_2",
+        "stream": true,
+        "volume": 0.5
+      }
+    ]
+  }
+}

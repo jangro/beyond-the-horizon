@@ -1,0 +1,57 @@
+{
+  "primordial_caves_music": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "alexscaves:music/paleoverdant",
+        "stream": true,
+        "volume": 0.5
+      },
+      {
+        "name": "alexscaves:music/pristine_dawnrise",
+        "stream": true,
+        "volume": 0.5
+      }
+    ]
+  },
+  "candy_cavity_music": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "alexscaves:music/dulcet",
+        "stream": true,
+        "volume": 0.5
+      }
+    ]
+  },
+  "forlorn_hollows_music": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "alexscaves:music/arid_reverie",
+        "stream": true,
+        "volume": 0.5
+      }
+    ]
+  },
+  "magnetic_caves_music": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "alexscaves:music/alloy_allure",
+        "stream": true,
+        "volume": 0.5
+      }
+    ]
+  },
+  "abyssal_chasm_music": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "alexscaves:music/forgotten_tides",
+        "stream": true,
+        "volume": 0.5
+      }
+    ]
+  }
+}
