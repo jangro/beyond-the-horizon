@@ -6,10 +6,13 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 - Elytra firework boosting no longer requires killing the dragon
+- Mount controls are the same everywhere: Alt+R dismounts anything, sneak descends on flying mounts, double-tap W for auto-forward
+- Riding anything shows its controls
 
 ### Fixed
 - End City ships have their elytra again (no more challenge rune)
 - The Elven Gateway map shows its name
+- You now face into the tent when entering and back out the way you came when leaving
 
 ## [1.15] - 2026-12-24
 

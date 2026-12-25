@@ -1,0 +1,13 @@
+{
+  "key.bthtweaks.dismount": "Dismount",
+  "message.bthtweaks.dismount_confirm": "Press %s again to dismount in mid-air",
+  "message.bthtweaks.auto_forward_on": "Auto-forward on (press forward or back to stop)",
+  "message.bthtweaks.auto_forward_off": "Auto-forward off",
+  "tips.bthtweaks.dismount": "Dismount",
+  "tips.bthtweaks.ascend": "Ascend",
+  "tips.bthtweaks.descend": "Descend",
+  "tips.bthtweaks.throttle": "Throttle Up / Down",
+  "tips.bthtweaks.auto_forward": "Auto-forward (double-tap)",
+  "tips.bthtweaks.ability": "Special Ability",
+  "tips.bthtweaks.turn": "Turn"
+}

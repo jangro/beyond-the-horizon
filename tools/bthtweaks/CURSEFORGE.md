@@ -9,7 +9,7 @@ Categories: Bug Fixes, Miscellaneous. Game version: 1.20.1. Loader: Forge. Licen
 
 The companion mod for the [BTH - Beyond the Horizon](https://www.curseforge.com/minecraft/modpacks/bth-beyond-the-horizon) modpack. It holds the fixes and tweaks to other mods that the pack can't do with configs, datapacks or KubeJS scripts.
 
-It currently adds no content and has no config, and it needs nothing besides Forge. Each fix only applies when the mod it targets is installed, so it is harmless in other Forge 1.20.1 packs too.
+It adds no content and has no config (only one key binding, Dismount), and it needs nothing besides Forge. Each fix only applies when the mod it targets is installed, so it is harmless in other Forge 1.20.1 packs too.
 
 ## Fixes
 
@@ -35,6 +35,7 @@ It currently adds no content and has no config, and it needs nothing besides For
 - **Iron's Spells trial spawners spawn nothing in lit rooms.** Iron's Spells backports 1.21 trial spawners, but checks each spawn with normal monster rules, which in 1.20.1 need complete darkness. Spawners in lit rooms, like the Ice Spider Den's, never spawned anything. BTH Tweaks makes them ignore light level, as trial spawners do in 1.21. If Iron's Spells changes or fixes this itself, the tweak stays out of the way.
 - **Ancient coins vanish into your wallet.** Lightman's Currency wallets that collect coins also grab ancient coins, which in this pack are a collectible from structures rather than money. BTH Tweaks keeps ancient coins out of the wallet, so they go to your inventory like any other item. Normal coins still go to the wallet.
 - **Ctrl+click acts as a right click on macOS.** On a Mac, Minecraft turns a left click with Ctrl held into a right click. If you sneak on Ctrl (or on Caps Lock mapped to Ctrl), attacking or breaking while sneaking could place or use things instead. BTH Tweaks keeps Ctrl+left click a left click. Sneaking and Ctrl key bindings work as before.
+- **Facing the wrong way in and out of Nomadic Tents.** On a server, walking through a tent door kept the direction you were walking in, so inside you often faced a wall and coming out you always faced west. BTH Tweaks puts you facing into the tent when you enter, and facing back out the way you came when you leave.
 - **Kettle doesn't start brewing.** Farmer's Respite's kettle only checked for a recipe when its ingredients changed, so if you put the tea leaves in before the water, it sat idle until you took the leaves out and put them back. BTH Tweaks has it check again when the water changes too.
 
 ## Tweaks
@@ -47,6 +48,14 @@ It currently adds no content and has no config, and it needs nothing besides For
 - **Building Wands into your inventory instead of your backpack.** Building Wands puts the blocks it mines straight into any Sophisticated Backpack you carry, with no setting to turn that off. BTH Tweaks adds a "Mined items to backpack" toggle to the wand menu's Backpack section (under Tools). Turned off, mined items go to your inventory and backpacks only take what doesn't fit. It is saved on each wand, like the wand's own settings, and is on by default.
 - **Herbal cookies take wheat flour.** In BTH, food recipes use wheat flour instead of wheat. Cosmopolitan's herbal cookie recipe is built into the mod, so the pack's scripts can't change it. BTH Tweaks makes it take wheat flour (`#forge:flour/wheat`) in place of wheat, in crafting and in JEI.
 - **No bell over the End island.** YUNG's Better End Island rings a bell over the main End island until the dragon is summoned. In this pack you usually explore the End long before fighting the dragon, so the bell went on for hours. BTH Tweaks silences it. The dragon fight is otherwise unchanged.
+
+- **The same mount controls everywhere.** Every mod's mounts and vehicles had their own controls, and on flying mounts sneaking to go down threw you off. BTH Tweaks makes them work alike:
+  - **Alt+R dismounts anything** (the Dismount key under Movement). In mid-air it asks for a second press, like Immersive Aircraft, whose own dismount key the pack also puts on Alt+R. On a Create train it also lets go of the controls. Sneaking still gets you off land mounts.
+  - **Flying and diving mounts:** Space goes up and sneak goes down, and sneaking no longer dismounts. This covers Dragon Mounts dragons, the Alex's Caves Subterranodon and submarine (which already went down on sprint), the Rustic Engineer airship, dragonfly and submarine, the Happy Ghast and the Alex's Mobs Endergrade (which only went up and down where you looked). Immersive Aircraft already works this way.
+  - **Double-tap forward for auto-forward,** which keeps going until you press forward or back again. On mounts and vehicles that need forward held: Vulcan's Bikes, Immersive Aircraft helicopters and airships, Immersive Machinery, Rustic Engineer vehicles, the Happy Ghast, More Minecarts pushcarts, dragons, camels and the rideable mobs of Alex's Mobs, Alex's Caves and the Aether. Horses already have this from Icy's Better Horses; planes, ships, carts and trains keep their own throttle or sails.
+  - **Controls on screen.** When you get on anything, a short list of its controls appears above the hotbar, with your own key bindings, in place of vanilla's "Press Shift to Dismount" and the mods' own one-line hints, which used to overlap. Small Ships keeps its own list, with a dismount line added.
+
+  These need BTH Tweaks on both the server and your client. With it on only one side, sneaking dismounts as before, so nobody gets stuck on a mount.
 
 ## Compatibility
 

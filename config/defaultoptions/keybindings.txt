@@ -197,7 +197,7 @@ key_key.immersive_aircraft.fallback_control_down:key.keyboard.unknown:NONE
 key_key.immersive_aircraft.fallback_control_pull:key.keyboard.unknown:NONE
 key_key.immersive_aircraft.fallback_control_push:key.keyboard.unknown:NONE
 key_key.immersive_aircraft.fallback_use:key.keyboard.unknown:NONE
-key_key.immersive_aircraft.dismount:key.keyboard.r:NONE
+key_key.immersive_aircraft.dismount:key.keyboard.r:ALT
 key_key.immersive_aircraft.boost:key.keyboard.b:NONE
 key_placebo.toggleTrails:key.keyboard.keypad.9:NONE
 key_placebo.toggleWings:key.keyboard.keypad.8:NONE

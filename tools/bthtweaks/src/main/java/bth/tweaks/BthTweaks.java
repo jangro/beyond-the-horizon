@@ -2,12 +2,17 @@ package bth.tweaks;
 
 import bth.tweaks.compat.AlexsCavesCompat;
 import bth.tweaks.compat.DesertTemplesCompat;
+import bth.tweaks.compat.MountControls;
+import bth.tweaks.compat.MountControlsClient;
 import bth.tweaks.compat.LightmansCurrencyCompat;
 import bth.tweaks.compat.NomadicTentsCompat;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.fml.ModList;
+import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import net.minecraftforge.fml.loading.FMLEnvironment;
 
 /** Pack-specific fixes and tweaks for Beyond the Horizon; most logic lives in the mixins. */
 @Mod("bthtweaks")
@@ -23,9 +28,14 @@ public class BthTweaks {
             // Must run before Lightman's own pickup handler (normal priority).
             MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, LightmansCurrencyCompat::onItemPickup);
         }
+        MountControls.register();
+        if (FMLEnvironment.dist == Dist.CLIENT) {
+            MountControlsClient.register(FMLJavaModLoadingContext.get().getModEventBus());
+        }
         if (ModList.get().isLoaded("nomadictents")) {
             MinecraftForge.EVENT_BUS.addListener(NomadicTentsCompat::onPlayerTick);
             MinecraftForge.EVENT_BUS.addListener(NomadicTentsCompat::onServerTick);
+            MinecraftForge.EVENT_BUS.addListener(NomadicTentsCompat::onChangedDimension);
         }
     }
 }

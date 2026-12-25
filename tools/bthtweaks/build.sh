@@ -14,6 +14,7 @@ CP="$CP:$LIBS/net/minecraftforge/fmlcore/1.20.1-$FORGE/fmlcore-1.20.1-$FORGE.jar
 CP="$CP:$LIBS/net/minecraftforge/javafmllanguage/1.20.1-$FORGE/javafmllanguage-1.20.1-$FORGE.jar"
 CP="$CP:$LIBS/net/minecraftforge/eventbus/6.0.5/eventbus-6.0.5.jar"
 CP="$CP:$LIBS/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar"
+CP="$CP:$LIBS/net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5-api.jar"  # Dist
 CP="$CP:$LIBS/org/apache/logging/log4j/log4j-api/2.19.0/log4j-api-2.19.0.jar"
 CP="$CP:$LIBS/it/unimi/dsi/fastutil/8.5.9/fastutil-8.5.9.jar"
 CP="$CP:$LIBS/net/minecraftforge/fmlloader/1.20.1-$FORGE/fmlloader-1.20.1-$FORGE.jar"
@@ -37,6 +38,7 @@ CP="$CP:$(ls "$MODS_DIR"/FarmersDelight-1.20.1-*.jar | head -1)"
 CP="$CP:$LIBS/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar"
 CP="$CP:$LIBS/com/mojang/brigadier/1.1.8/brigadier-1.1.8.jar"  # Component extends brigadier Message
 CP="$CP:$LIBS/com/mojang/datafixerupper/6.0.8/datafixerupper-6.0.8.jar"  # Registry extends Keyable
+CP="$CP:$LIBS/com/google/guava/guava/31.1-jre/guava-31.1-jre.jar"  # ImmutableMap (Forge ConnectionData)
 rm -rf build && mkdir -p build/classes
 "$JAVA_HOME/bin/javac" --release 17 -proc:none -cp "$CP" -d build/classes $(find src/main/java -name '*.java')
 cp -R src/main/resources/. build/classes/
