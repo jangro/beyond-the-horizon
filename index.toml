@@ -624,7 +624,7 @@ hash = "962a75fcbbf80341800a32869e359d22b2a7a28a231506a1b9a65a4e58625456"
 
 [[files]]
 file = "config/phantasm.json"
-hash = "365567bdcb451a356eb55489e81d6fdb036c41a34f7b2e13bba515d7da0864c9"
+hash = "3b5b12291b49ac31737119c79a6f9d7b3db523bb09a61013418cceb2ed706218"
 
 [[files]]
 file = "config/pneumaticcraft-common.toml"

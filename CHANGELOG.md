@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Changed
+- Elytra firework boosting no longer requires killing the dragon
+
+### Fixed
+- End City ships have their elytra again (no more challenge rune)
+
 ## [1.15] - 2026-12-24
 
 ### Added
