@@ -72,7 +72,7 @@ hash = "c838b961f260f8b13664634ebf91b77de8b5b08dbd46b419d16d2a022f158769"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "0f90cef96837ca0de4b28bb954a9758839ba7c14e896b775021e15e486866653"
+hash = "58da7c1d67475a51dabc235b6d183f2646a59b9f816207538d1216b34127255b"
 
 [[files]]
 file = "config/betterdays-common.toml"

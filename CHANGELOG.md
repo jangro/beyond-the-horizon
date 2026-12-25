@@ -4,15 +4,21 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [1.16] - 2026-12-25
+
 ### Changed
 - Elytra firework boosting no longer requires killing the dragon
 - Mount controls are the same everywhere: Alt+R dismounts anything, sneak descends on flying mounts, double-tap W for auto-forward
 - Riding anything shows its controls
+- No more endless bell over the main End island
 
 ### Fixed
 - End City ships have their elytra again (no more challenge rune)
 - The Elven Gateway map shows its name
 - You now face into the tent when entering and back out the way you came when leaving
+- Enlightened End biome music follows the music volume slider
+- Tea kettles start brewing when the water goes in last
+- Ctrl+click no longer acts as a right click on macOS
 
 ## [1.15] - 2026-12-24
 
