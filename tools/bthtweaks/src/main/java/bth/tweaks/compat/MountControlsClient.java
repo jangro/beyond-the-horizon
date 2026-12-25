@@ -51,6 +51,7 @@ public final class MountControlsClient {
         modBus.addListener(MountControlsClient::onRegisterKeys);
         MinecraftForge.EVENT_BUS.addListener(MountControlsClient::onClientTick);
         MountTips.register();
+        KeyMigrations.register();
     }
 
     private static void onRegisterKeys(RegisterKeyMappingsEvent event) {
