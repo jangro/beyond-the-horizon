@@ -9,6 +9,7 @@ All notable changes to this project will be documented in this file.
 
 ### Fixed
 - End City ships have their elytra again (no more challenge rune)
+- The Elven Gateway map shows its name
 
 ## [1.15] - 2026-12-24
 
