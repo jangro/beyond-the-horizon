@@ -68,13 +68,6 @@
   "requirements": [
     [
       "tinkerer_house",
-      "magician_house"
-    ],
-    [
-      "tinkerer_house",
-      "ruined_hangar"
-    ],
-    [
       "magician_house",
       "ruined_hangar"
     ]

@@ -298,7 +298,7 @@
 			subtitle: "Iron's Spells 'n Spellbooks"
 			tasks: [{ id: "3076CB69A7A7DC06", criterion: "", advancement: "irons_spellbooks:irons_spellbooks/make_scroll_forge", type: "advancement" }]
 			title: "Spellcaster"
-			x: 8.8d
+			x: 8.0d
 			y: 2.6499999999999995d
 		}
 		{
@@ -311,7 +311,7 @@
 			subtitle: "Ars Nouveau"
 			tasks: [{ id: "05203A60466ABFF5", criterion: "", advancement: "ars_nouveau:enchanting_apparatus", type: "advancement" }]
 			title: "Arcanist"
-			x: 8.8d
+			x: 8.0d
 			y: 3.55d
 		}
 		{
@@ -324,7 +324,7 @@
 			subtitle: "Botania"
 			tasks: [{ icon: "botania:rune_mana", id: "255DAE0AE50D637E", criterion: "", advancement: "botania:main/rune_pickup", type: "advancement" }]
 			title: "Botanist"
-			x: 7.2d
+			x: 6.4d
 			y: 2.6499999999999995d
 		}
 		{
@@ -337,7 +337,7 @@
 			subtitle: "Create"
 			tasks: [{ id: "08EC8B829741CAC5", criterion: "", advancement: "create:mechanical_mixer", type: "advancement" }]
 			title: "Engineer"
-			x: 7.2d
+			x: 6.4d
 			y: 3.55d
 		}
 		{
@@ -350,7 +350,7 @@
 			subtitle: "Immersive Engineering"
 			tasks: [{ id: "037C4422C8D6EB30", criterion: "", advancement: "immersiveengineering:main/make_steel", type: "advancement" }]
 			title: "Industrialist"
-			x: 5.6d
+			x: 4.8d
 			y: 2.6499999999999995d
 		}
 		{
@@ -367,7 +367,7 @@
 			subtitle: "Ender IO"
 			tasks: [{ id: "7516CE3251D20F17", criterion: "", advancement: "enderio:place_capacitor_bank", type: "advancement" }]
 			title: "Machinist"
-			x: 5.6d
+			x: 4.8d
 			y: 3.55d
 		}
 		{
@@ -380,13 +380,13 @@
 			subtitle: "PneumaticCraft: Repressurized"
 			tasks: [{ id: "101FCDEE7B2A55CC", criterion: "", advancement: "pneumaticcraft:pressure_chamber", type: "advancement" }]
 			title: "Pressure Engineer"
-			x: 4.0d
+			x: 3.2d
 			y: 3.0999999999999996d
 		}
 		{
 			dependencies: ["7021C9F1F782BD8D"]
 			description: [
-				"No need to master a mod: see the world instead. Visit any &6two&r of these &6Beyond the Horizon&r structures to complete this quest: a &aTinkerer's House&r, a &aMagician's House&r and a &aRuined Hangar&r."
+				"No need to master a mod: see the world instead. Visit any &6one&r of these &6Beyond the Horizon&r structures to complete this quest: a &aTinkerer's House&r, a &aMagician's House&r or a &aRuined Hangar&r."
 				""
 				"Hint: the chest at the top of an &9Ancient Tower&r, found on mountains, can hold a map to one of them."
 				""
@@ -399,7 +399,7 @@
 			subtitle: "Beyond the Horizon"
 			tasks: [{ icon: "minecraft:compass", id: "747A530CC1408F77", criterion: "", advancement: "bth:exploration/explorer", type: "advancement" }]
 			title: "Explorer"
-			x: 10.4d
+			x: 9.6d
 			y: 2.6499999999999995d
 		}
 		{
@@ -416,7 +416,7 @@
 			subtitle: "MineColonies"
 			tasks: [{ id: "4E2B7D91A6C35F08", criterion: "", advancement: "minecolonies:minecolonies/build_town_hall", type: "advancement" }]
 			title: "Mayor"
-			x: 10.4d
+			x: 9.6d
 			y: 3.55d
 		}
 		{
@@ -539,7 +539,7 @@
 			subtitle: "Stop a raid"
 			tasks: [{ id: "0AA52A96CC72C525", criterion: "", advancement: "minecraft:adventure/hero_of_the_village", type: "advancement" }]
 			title: "Hero of the Village"
-			x: 8.0d
+			x: 8.8d
 			y: 8.85d
 		}
 		{
@@ -552,7 +552,7 @@
 			subtitle: "Clear a desert temple"
 			tasks: [{ id: "5D5CFD003578173A", criterion: "", advancement: "betterdeserttemples:temple_clear", type: "advancement" }]
 			title: "The Pharaoh's Curse"
-			x: 8.0d
+			x: 8.8d
 			y: 9.749999999999998d
 		}
 		{
@@ -564,44 +564,57 @@
 			subtitle: "Summon and defeat it"
 			tasks: [{ id: "75A7949069C7053B", criterion: "", advancement: "minecraft:nether/summon_wither", type: "advancement" }]
 			title: "The Wither"
-			x: 6.4d
+			x: 7.2d
 			y: 8.85d
 		}
 		{
 			dependencies: ["19BC836E98069718"]
-			icon: "minecraft:gold_block"
+			icon: "lost_aether_content:platinum_key"
 			id: "43BB84E1C0A7F8FB"
 			rewards: [{ count: 50, id: "6DC3E878DF52CA40", item: "rats:tiny_coin", type: "item" }]
 			size: 0.8d
 			subtitle: "The deepest Aether dungeon"
 			tasks: [{ id: "092155FF6199400B", criterion: "", advancement: "lost_aether_content:platinum_dungeon", type: "advancement" }]
 			title: "Platinum Dungeon"
-			x: 6.4d
+			x: 7.2d
 			y: 9.749999999999998d
 		}
 		{
 			dependencies: ["19BC836E98069718"]
-			icon: "minecraft:blue_ice"
-			id: "48D4A1C11E21E4C2"
-			rewards: [{ count: 50, id: "2B73632802CDF3E3", item: "rats:tiny_coin", type: "item" }]
+			icon: "aquamirae:shell_horn"
+			id: "81766540571BBBC2"
+			rewards: [{ count: 50, id: "3D08381BC44704E4", item: "rats:tiny_coin", type: "item" }]
 			size: 0.8d
-			subtitle: "Ice Maze treasure"
-			tasks: [{ id: "796CE9760EDF03D6", criterion: "", advancement: "aquamirae:adventure/obtain_frozen_key", type: "advancement" }]
-			title: "The Frozen Key"
-			x: 4.8d
+			subtitle: "Defeat the Aquamirae boss"
+			tasks: [{ id: "1A07072F7A7EF733", criterion: "", advancement: "aquamirae:adventure/obtain_shell_horn", type: "advancement" }]
+			title: "Captain Cornelia"
+			x: 5.6d
 			y: 8.85d
 		}
 		{
 			dependencies: ["19BC836E98069718"]
-			icon: "minecraft:netherrack"
-			id: "5839B84105FBF7C4"
-			rewards: [{ count: 50, id: "2A9504367807C6F2", item: "rats:tiny_coin", type: "item" }]
+			icon: "ars_nouveau:wilden_tribute"
+			id: "C58CC0D6DA3AF790"
+			rewards: [{ count: 50, id: "EDDF0CC2EB085638", item: "rats:tiny_coin", type: "item" }]
 			size: 0.8d
-			subtitle: "A demonic rat upgrade"
-			tasks: [{ id: "58A8990B2387A79F", criterion: "", advancement: "rats:rat_upgrade_demon", type: "advancement" }]
-			title: "Rat Demon"
-			x: 4.8d
+			subtitle: "Defeat the Ars Nouveau boss"
+			tasks: [{ id: "54CC81B482460B4F", criterion: "", advancement: "ars_nouveau:wilden_tribute", type: "advancement" }]
+			title: "Wilden Chimera"
+			x: 5.6d
 			y: 9.749999999999998d
+		}
+		{
+			dependencies: ["19BC836E98069718"]
+			description: ["Photograph every mob, hostile ones included, and craft all the plushies."]
+			icon: "perfectplushies:bear_plushie"
+			id: "9140B0553B2E8727"
+			rewards: [{ count: 50, id: "2936640C6E129C73", item: "rats:tiny_coin", type: "item" }]
+			size: 0.8d
+			subtitle: "Craft every plushie"
+			tasks: [{ id: "774661D27A3B0FD9", criterion: "", advancement: "bth:exploration/plushies", type: "advancement" }]
+			title: "Gotta Craft 'Em All"
+			x: 4.0d
+			y: 9.299999999999999d
 		}
 		{
 			dependencies: [
@@ -609,8 +622,9 @@
 				"0762E574603AB88F"
 				"11CE79DC5A2E4843"
 				"43BB84E1C0A7F8FB"
-				"48D4A1C11E21E4C2"
-				"5839B84105FBF7C4"
+				"81766540571BBBC2"
+				"C58CC0D6DA3AF790"
+				"9140B0553B2E8727"
 			]
 			description: ["Every great deed gives a Heart Container."]
 			icon: "minecraft:experience_bottle"

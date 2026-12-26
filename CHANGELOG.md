@@ -11,6 +11,8 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 - Farmland can no longer be trampled
+- Heroic Deeds quests now all give a Heart Container: Captain Cornelia, the Wilden Chimera and crafting every plushie replace the Frozen Key and Rat Demon
+- The Journey's Explorer quest now needs only one BTH structure instead of two
 
 ### Fixed
 - JEI no longer shows rats dropping Chunky Cheese Token parts

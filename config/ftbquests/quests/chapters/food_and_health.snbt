@@ -278,15 +278,15 @@
 					type: "advancement"
 				}
 				{
-					advancement: "aquamirae:adventure/obtain_frozen_key"
+					advancement: "aquamirae:adventure/obtain_shell_horn"
 					criterion: ""
-					id: "2EFC8D3074CC153B"
+					id: "497DFD4755F2B62A"
 					type: "advancement"
 				}
 				{
-					advancement: "rats:rat_upgrade_demon"
+					advancement: "bth:exploration/chunky_cheese_token"
 					criterion: ""
-					id: "77DA9206B5326EF1"
+					id: "0F612B05B33D0AC0"
 					type: "advancement"
 				}
 				{

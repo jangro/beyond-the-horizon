@@ -408,7 +408,7 @@ hash = "ff92c0b9673d55ac89af3fe61798474121a6ac960a17069a28e49819869c539b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/food_and_health.snbt"
-hash = "a6927500bfa688356490170ad6cea04c234fe7c014d3e45c50c4bd9ec9a120f3"
+hash = "66ce30ff4869ca90b5736cb6b9974e5d88d6ee17f6b6397234edfcc3387217e6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/forbidden_arcanus.snbt"
@@ -428,7 +428,7 @@ hash = "f3ae0016929b8a7f55083ff88ecf3ff090730a5e793058f20d69b7cdba616287"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/journey.snbt"
-hash = "f64bf52d86d2fd3375bdb67d21959851f66cf05cc759d12f222c8d198f7c564c"
+hash = "5615ad001eb64b98c121e603eebecf391da513c2a44180d5c59c3e2f34a1d2a0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/power_generation.snbt"
@@ -796,7 +796,7 @@ hash = "e822a30892fb97422b7f621be47406ec2c22d2879d3aec479b27e2a9fb2e85b1"
 
 [[files]]
 file = "kubejs/assets/bth/lang/en_us.json"
-hash = "eb128da34f4493aad81f81f6f7c0cf662b4c0d46dbb423ca8ce027c7ec212288"
+hash = "49a3f72b6a063e3739876c578f68a9be04bb7be282d44dfbb1b3c0a5ec7a334b"
 
 [[files]]
 file = "kubejs/assets/bth/models/item/adventurers_spell_book.json"
@@ -1388,7 +1388,7 @@ hash = "cac68233f25d85c3b4f633af1b78e7d43259586ff516b98b0f1d81161a218eef"
 
 [[files]]
 file = "kubejs/data/bth/advancements/exploration/explorer.json"
-hash = "f165eadb3541ccfb2f947f4ca20baa67dd0eaddc90e246181aa3220d2bdf36e6"
+hash = "17d0af22f97da1cd9a3365e398314de2c12897e1a41d09ee4cadcf010caab4d1"
 
 [[files]]
 file = "kubejs/data/bth/advancements/exploration/plushies.json"
