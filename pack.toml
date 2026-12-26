@@ -1,12 +1,12 @@
 name = "Beyond the Horizon"
 author = "BTH Team"
-version = "1.16"
+version = "1.17"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "031ace2808cff0562b34ac84201d9d03f14d2559521a24180be4717381eb3339"
+hash = "d6d5520d64b4a773fa7fb1515f3703d97b6a7d72b36524036c1dfb4d5d0f9537"
 
 [versions]
 forge = "47.4.29"

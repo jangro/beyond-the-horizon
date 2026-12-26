@@ -2,23 +2,26 @@
 
 All notable changes to this project will be documented in this file.
 
-## [Unreleased]
+## [1.17] - 2026-12-26
 
 ### Added
 - Colorwheel: Create machines and trains render much faster with shaders
 - Purescale: upscaling and frame generation (F9 for settings)
 - Tips on the main menu, loading and pause screens about BTH features and hidden mechanics
 - FTB XMod Compat: waystones you've activated show on the map
-- Structures and other markers from explorer and locator maps show on the FTB Chunks minimap and large map, with their map icons and names; right-click one for an in-world waypoint, Shift+click to focus it and hide the rest, Shift+right-click to hide it, Shift+click the new map button to hide them all
+- Markers from explorer and locator maps show on the minimap and large map; right-click one for a waypoint
 
 ### Changed
 - Farmland can no longer be trampled
 - Heroic Deeds quests now all give a Heart Container: Captain Cornelia, the Wilden Chimera and crafting every plushie replace the Frozen Key and Rat Demon
 - The Journey's Explorer quest now needs only one BTH structure instead of two
+- If you use the ZGC garbage collector, switch to G1: Colorwheel can crash the game with ZGC
 
 ### Fixed
 - Immersive Engineering windmills and other moving parts render again with shaders
 - JEI no longer shows rats dropping Chunky Cheese Token parts
+- Fixed a server crash when a pet with no owner unloaded
+- Your food slots no longer empty when you leave the End through the exit portal
 
 ## [1.16] - 2026-12-25
 
