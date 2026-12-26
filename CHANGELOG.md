@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Added
+- Colorwheel: Create machines and trains render much faster with shaders
+
 ### Fixed
 - JEI no longer shows rats dropping Chunky Cheese Token parts
 

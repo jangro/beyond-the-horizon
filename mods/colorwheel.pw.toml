@@ -1,0 +1,13 @@
+name = "Colorwheel"
+filename = "colorwheel-forge-1.3.3-mc1.20.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "193a56b83ae4b8edb06443018d9f8c8fabc90f39"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10058295
+project-id = 1254143

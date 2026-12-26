@@ -4930,6 +4930,11 @@ hash = "d398f8bed91bb94f6cac8128e7894df7cb9db1016fe3f6bb5f6a402b1af38be7"
 metafile = true
 
 [[files]]
+file = "mods/colorwheel.pw.toml"
+hash = "7365b26f6eee514d01992182ed1e60455f00152a962f98382731aca45023a8ef"
+metafile = true
+
+[[files]]
 file = "mods/common-capabilities.pw.toml"
 hash = "28ce51413cf71482c76526c8413732077bf9bcd0d1ebcf3264781632b3b1e971"
 metafile = true
