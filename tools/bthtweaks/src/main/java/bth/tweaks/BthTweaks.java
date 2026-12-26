@@ -6,6 +6,7 @@ import bth.tweaks.compat.MountControls;
 import bth.tweaks.compat.MountControlsClient;
 import bth.tweaks.compat.LightmansCurrencyCompat;
 import bth.tweaks.compat.NomadicTentsCompat;
+import bth.tweaks.compat.SolValheimCompat;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.fml.ModList;
@@ -36,6 +37,9 @@ public class BthTweaks {
             MinecraftForge.EVENT_BUS.addListener(NomadicTentsCompat::onPlayerTick);
             MinecraftForge.EVENT_BUS.addListener(NomadicTentsCompat::onServerTick);
             MinecraftForge.EVENT_BUS.addListener(NomadicTentsCompat::onChangedDimension);
+        }
+        if (ModList.get().isLoaded("sol_valheim")) {
+            MinecraftForge.EVENT_BUS.addListener(SolValheimCompat::onClone);
         }
     }
 }

@@ -38,6 +38,7 @@ It adds no content and has no config (only one key binding, Dismount), and it ne
 - **Facing the wrong way in and out of Nomadic Tents.** On a server, walking through a tent door kept the direction you were walking in, so inside you often faced a wall and coming out you always faced west. BTH Tweaks puts you facing into the tent when you enter, and facing back out the way you came when you leave.
 - **Kettle doesn't start brewing.** Farmer's Respite's kettle only checked for a recipe when its ingredients changed, so if you put the tea leaves in before the water, it sat idle until you took the leaves out and put them back. BTH Tweaks has it check again when the water changes too.
 - **Server crash saving a pet with no owner.** Domestication Innovation remembers tamed mobs that unload so the Wayward Lantern can call them back. A mob that counted as tamed but had no owner was remembered without one, and the next world save crashed the server. BTH Tweaks skips such mobs, since there is no owner to call them back for. Your own pets are remembered as before.
+- **Food slots emptied when leaving the End.** Going home through the End exit portal gives you a new player, the same way respawning does. Minecraft copies your inventory, experience and hunger over, but Spice of Life: Valheim Edition doesn't copy its food slots, so they came back empty. BTH Tweaks copies them over. Dying still clears them, as before.
 
 ## Tweaks
 
