@@ -8,6 +8,7 @@ All notable changes to this project will be documented in this file.
 - Colorwheel: Create machines and trains render much faster with shaders
 - Purescale: upscaling and frame generation (F9 for settings)
 - Tips on the main menu, loading and pause screens about BTH features and hidden mechanics
+- FTB XMod Compat: waystones you've activated show on the map
 
 ### Changed
 - Farmland can no longer be trampled
