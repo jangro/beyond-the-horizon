@@ -9,7 +9,7 @@ Categories: Bug Fixes, Miscellaneous. Game version: 1.20.1. Loader: Forge. Licen
 
 The companion mod for the [BTH - Beyond the Horizon](https://www.curseforge.com/minecraft/modpacks/bth-beyond-the-horizon) modpack. It holds the fixes and tweaks to other mods that the pack can't do with configs, datapacks or KubeJS scripts.
 
-It adds no content and has no config (only one key binding, Dismount), and it needs nothing besides Forge. Each fix only applies when the mod it targets is installed, so it is harmless in other Forge 1.20.1 packs too.
+It adds no content and needs nothing besides Forge. It has one key binding (Dismount) and one small client config (`bthtweaks-client.toml`, for the map markers). Each fix only applies when the mod it targets is installed, so it is harmless in other Forge 1.20.1 packs too.
 
 ## Fixes
 
@@ -58,6 +58,14 @@ It adds no content and has no config (only one key binding, Dismount), and it ne
   - **Controls on screen.** When you get on anything, a short list of its controls appears above the hotbar, with your own key bindings, in place of vanilla's "Press Shift to Dismount" and the mods' own one-line hints, which used to overlap. Small Ships keeps its own list, with a dismount line added.
 
   These need BTH Tweaks on both the server and your client. With it on only one side, sneaking dismounts as before, so nobody gets stuck on a mount.
+
+- **Paper map markers on the FTB Chunks map.** Explorer and locator maps (Supplementaries, Moonlight) mark structures and other places, but the FTB Chunks minimap and large map showed none of it. BTH Tweaks remembers the markers of every map you have looked at, held or seen in an item frame, and draws them on both FTB maps with the same icons. A place is named after its map, so a "Dungeon Explorer Map" marks a "Dungeon"; markers that carry their own name, such as named banners, keep it. Banners and other markers update when the map does. Waystones are added by FTB XMod Compat. On the large map:
+  - **Right-click** a marker to turn its in-world waypoint on or off: an icon on the horizon in its direction, no beacon. It then also stays on the minimap's rim.
+  - **Shift+click** to focus a marker: every other marker and waypoint is hidden until you Shift+click it again, which brings back exactly what was showing before. Markers you hid yourself stay hidden.
+  - **Shift+right-click** to hide a marker. Hiding the focused marker leaves everything hidden.
+  - **The markers button**, under the map's left-hand buttons: click it to show hidden markers (dimmed) while the map is open, so you can bring one back with Shift+right-click. Shift+click it to hide all markers and waypoints, or to show them again.
+
+  The markers are kept per server or world in `bthtweaks/map_markers`, and only on your client: the server needs nothing. The client config can turn them off on the minimap, the large map or in the world.
 
 ## Compatibility
 

@@ -9,6 +9,7 @@ All notable changes to this project will be documented in this file.
 - Purescale: upscaling and frame generation (F9 for settings)
 - Tips on the main menu, loading and pause screens about BTH features and hidden mechanics
 - FTB XMod Compat: waystones you've activated show on the map
+- Structures and other markers from explorer and locator maps show on the FTB Chunks minimap and large map, with their map icons and names; right-click one for an in-world waypoint, Shift+click to focus it and hide the rest, Shift+right-click to hide it, Shift+click the new map button to hide them all
 
 ### Changed
 - Farmland can no longer be trampled
