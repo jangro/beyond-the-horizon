@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "On any mount or vehicle, sneak descends and Alt+R dismounts."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

@@ -945,6 +945,44 @@ vanilla_button {
   nine_slice_slider_handle_border_y = 5
 }
 
+element {
+  interactable = false
+  source = |||%n%Forge {"placeholder":"loaderver"}%n%Minecraft {"placeholder":"mcversion"}%n%{"placeholder":"loadedmods"} mods loaded%n%|||
+  source_mode = direct
+  shadow = true
+  scale = 1.0
+  base_color = #FFFFFF
+  text_border = 0
+  line_spacing = 1
+  enable_scrolling = false
+  auto_line_wrapping = false
+  remove_html_breaks = true
+  parse_markdown = true
+  element_type = text_v2
+  instance_identifier = bth-version-text-0001
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 2560
+  auto_sizing_base_screen_height = 1389
+  sticky_anchor = false
+  anchor_point = bottom-right
+  x = -162
+  y = -46
+  width = 160
+  height = 34
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = bth-version-text-req-0001
+  [loading_requirement_container_meta:bth-version-text-req-0001] = [groups:][instances:]
+}
+
 deep_element {
   element_type = title_screen_logo
   instance_identifier = deep:title_screen_logo
@@ -996,7 +1034,7 @@ deep_element {
   stay_on_screen = true
   element_loading_requirement_container_identifier = 22091fd1-8695-45fd-885e-e341137ea4eb-1737752968746
   [loading_requirement_container_meta:22091fd1-8695-45fd-885e-e341137ea4eb-1737752968746] = [groups:][instances:]
-  is_hidden = false
+  is_hidden = true
 }
 
 deep_element {

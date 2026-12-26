@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Put a skeleton, zombie or creeper head on a fence. Monsters nearby will run from it."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

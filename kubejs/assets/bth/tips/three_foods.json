@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Eat three different foods. Each one adds hearts and regeneration while it lasts, and better food gives more."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

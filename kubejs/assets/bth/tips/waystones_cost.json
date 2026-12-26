@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Waystones cost money, not XP."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

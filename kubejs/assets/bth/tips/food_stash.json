@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Before a dungeon, leave some food in a chest outside. A few extra hearts help a lot when you go back for your stuff."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Building Wands can vein mine. Press Y to open the wand and put tools in it."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

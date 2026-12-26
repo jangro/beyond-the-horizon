@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Without any active food you can't sprint. Any three different foods give you a speed boost."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

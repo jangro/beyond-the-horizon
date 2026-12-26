@@ -1,0 +1,13 @@
+{
+  "defaultCycleTime": 7000,
+  "ignoredNamespaces": [
+    "tipsmod",
+    "aether"
+  ],
+  "ignoredTips": [],
+  "hideUnlocalizedTips": false,
+  "tipRenderWidthPercent": 0.35,
+  "defaultTitle": {
+    "translate": "tipsmod.title.default"
+  }
+}

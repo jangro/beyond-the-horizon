@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "A Crab Claw works as shears."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

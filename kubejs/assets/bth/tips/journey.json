@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Not sure what to do next? The Journey chapter in the quest book suggests a path through the pack."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

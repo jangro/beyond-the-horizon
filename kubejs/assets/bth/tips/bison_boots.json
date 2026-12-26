@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Craft your boots with a Block of Bison Fur to walk on powdered snow."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

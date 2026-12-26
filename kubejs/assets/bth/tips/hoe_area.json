@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Hoes break grass and crops in a 3x3 area, and a Diamond Hoe does 5x5."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

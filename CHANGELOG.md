@@ -6,6 +6,8 @@ All notable changes to this project will be documented in this file.
 
 ### Added
 - Colorwheel: Create machines and trains render much faster with shaders
+- Purescale: upscaling and frame generation (F9 for settings)
+- Tips on the main menu, loading and pause screens about BTH features and hidden mechanics
 
 ### Changed
 - Farmland can no longer be trampled

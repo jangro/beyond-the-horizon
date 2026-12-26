@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Mining with a Gavel has a chance of extra drops. A Gold Gavel adds Fortune II on top, making it the best early tool for rare ores."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

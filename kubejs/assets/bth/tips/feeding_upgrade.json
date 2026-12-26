@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "A Feeding Upgrade in your backpack eats for you when you get hurt."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

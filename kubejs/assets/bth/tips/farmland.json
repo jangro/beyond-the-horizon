@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Farmland can't be trampled, so walk through your crops as much as you like."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

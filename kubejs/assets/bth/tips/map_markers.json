@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Right-click beds, beacons, bells, campfires, lodestones and more with a map to add markers."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

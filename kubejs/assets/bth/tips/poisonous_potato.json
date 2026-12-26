@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Feed a Poisonous Potato to a young animal to keep it small forever. It works on dragons too."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

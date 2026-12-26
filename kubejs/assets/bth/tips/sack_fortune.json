@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Fortune gives you more from sacks."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

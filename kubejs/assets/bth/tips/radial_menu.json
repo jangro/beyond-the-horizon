@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Hold ` (the key left of 1) to open the radial menu with quests, Curios, waypoints, claims, your wallet and more."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

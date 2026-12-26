@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "The Eccentric Tome holds every guide book in the pack. Lost it? Grab another from the quest book."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

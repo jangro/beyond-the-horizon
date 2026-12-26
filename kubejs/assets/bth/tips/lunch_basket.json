@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "A Lunch Basket holds 6 stacks of food. Hold right-click to eat, sneak and right-click to switch food."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

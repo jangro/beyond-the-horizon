@@ -312,7 +312,7 @@ hash = "a165591010020699375b72d87dd5357081558a5f4ab15c2d6a4780855ba16099"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "4fd2cb5a46ce51eddc1b0963d7e08bcb2f8765b25d49507d1ca788da7ce7f39a"
+hash = "91e50eee4ea3e57ce3d1274a6702d61a90e02d63e0e56d5ccda4419fff6774c3"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
@@ -715,6 +715,10 @@ file = "config/tectonic.json"
 hash = "ab8bae6adcfae9a959a6028d148554b5ce1a61cdee6950671c1e096dd6f5daab"
 
 [[files]]
+file = "config/tips.json"
+hash = "2cebd92cb3cd95efdba30ddbc2fc05759be39c120f58d38e52ac50260508b0fa"
+
+[[files]]
 file = "config/treechop-common.toml"
 hash = "4333407620c09603733eec367d72b5ea1ed56f8b2dcdd516b2ad99f2411f3d7a"
 
@@ -957,6 +961,134 @@ hash = "d0412ed150c71720e106ac009a43fd1f011cbd914023d985641ddb84292b7c5d"
 [[files]]
 file = "kubejs/assets/bth/textures/item/terminus.png"
 hash = "aadee2369bf21188b17c00d0c3c3820f64091fb0fc534502ae7199f239aa270a"
+
+[[files]]
+file = "kubejs/assets/bth/tips/advanced_feeding_upgrade.json"
+hash = "e8c371da1d678b82843aa078b223517b03b6ca15e9c2128115eadb4c8310d9e4"
+
+[[files]]
+file = "kubejs/assets/bth/tips/archaeology.json"
+hash = "b8d25d32a430ffaa3ca1bb74638aba55b8c9d247a790a31affbd9b123ba1daac"
+
+[[files]]
+file = "kubejs/assets/bth/tips/auto_walk.json"
+hash = "b888cf4a07ee3ed192dc7fbc48b61a8f6adc4732bbde59bbbddd07fde2f2534b"
+
+[[files]]
+file = "kubejs/assets/bth/tips/bison_boots.json"
+hash = "f3cba7f0f04aafdff879e209d8a13374ccacd6823f0444d0c5bbb0b571f979f0"
+
+[[files]]
+file = "kubejs/assets/bth/tips/building_wand.json"
+hash = "ced887292acfe492196f15a05ff8251de4017863a10963c07df17223d5d055d0"
+
+[[files]]
+file = "kubejs/assets/bth/tips/crab_claw_shears.json"
+hash = "e10d1177da51481d3311b04b13d8119ab69453c8e5cb036eacd961cbf0c2455d"
+
+[[files]]
+file = "kubejs/assets/bth/tips/eccentric_tome.json"
+hash = "5e26cf5ac10c583848d6e466f2a11ef89cf891ea80168c4bd6c6310ae11026b1"
+
+[[files]]
+file = "kubejs/assets/bth/tips/farmland.json"
+hash = "19b486885b864fc5ef3dd2a85a7d95127dbedea8d85b031eeaa3d3b205656818"
+
+[[files]]
+file = "kubejs/assets/bth/tips/feeding_upgrade.json"
+hash = "17e2c8e6b3cdbeafda6b4189225d56ed37585317eca81fe3aa08ecdcc4bc90d0"
+
+[[files]]
+file = "kubejs/assets/bth/tips/food_stash.json"
+hash = "9f905dfd5b1c9cce42a17af24e0b3de2a16e68885669f289f72b911eef32a27d"
+
+[[files]]
+file = "kubejs/assets/bth/tips/gold_gavel.json"
+hash = "465543beaeb8c09f4f5f97ac231777ab0a98aba5609770f0a30b75375a6820ad"
+
+[[files]]
+file = "kubejs/assets/bth/tips/golden_tools.json"
+hash = "22a29f5ab210df9e251d668547227c4210bae576733c9a532d7fc1a80bd9d9d2"
+
+[[files]]
+file = "kubejs/assets/bth/tips/heart_containers.json"
+hash = "6cd90be8516e43546c5c1c3067f91979d8ba1c364ae3245a71cb0a06dcf2a778"
+
+[[files]]
+file = "kubejs/assets/bth/tips/hoe_area.json"
+hash = "d9fe185593b8f485c7012651618c0517fc43bd3f589683e176fd95fed8cb86fb"
+
+[[files]]
+file = "kubejs/assets/bth/tips/holosphere.json"
+hash = "2f27d3d7a678701038fa3f5c8cefeb494008ee4327179081b8bacf4e433ffd03"
+
+[[files]]
+file = "kubejs/assets/bth/tips/journey.json"
+hash = "19c4dd42f3844d4e04f56d24d45271ab2689a127a953ee1b0013ea799f9e47a4"
+
+[[files]]
+file = "kubejs/assets/bth/tips/lava_bucket_trash.json"
+hash = "7d1403ca67c3377b4f1ce288b77a4b4de763b4e56ad6ec579310a16ca6412710"
+
+[[files]]
+file = "kubejs/assets/bth/tips/link_item.json"
+hash = "212174fa6a5b9e328b6f50a15d6f6549940ea91388af14d074d466968cd86041"
+
+[[files]]
+file = "kubejs/assets/bth/tips/lootr.json"
+hash = "d2dcfc8cd02a05999c3e13610d7afd62a2e52832676e4427ab755c7dc3e4e063"
+
+[[files]]
+file = "kubejs/assets/bth/tips/lunch_basket.json"
+hash = "37646b90496360887d7a2307bd41b333f9737c2944e21ee560302a67710e2a85"
+
+[[files]]
+file = "kubejs/assets/bth/tips/map_markers.json"
+hash = "75558c91cd2b98c42e3f346948aa2c45b2d5c1ce68a213f122c5a1c4e9914741"
+
+[[files]]
+file = "kubejs/assets/bth/tips/mount_controls.json"
+hash = "7fefa41ed0000d36ba5bae4c0404143263a436bfdccdb52201a3a3622f53d52f"
+
+[[files]]
+file = "kubejs/assets/bth/tips/nether_compass.json"
+hash = "f631310f9d73b7ed50ef8e90da2b46ff7d37067dacae74896a73eba0dd8fcff8"
+
+[[files]]
+file = "kubejs/assets/bth/tips/no_food_no_sprint.json"
+hash = "47eeffe6f00074389b44a737cfb3f0d9e3b53c077ef4af9a3d23fbc71131694a"
+
+[[files]]
+file = "kubejs/assets/bth/tips/packing_tape.json"
+hash = "e13dcb83d75939497806bb0fa2c015d7be7ca1227b04164c631efaa04c16fd9d"
+
+[[files]]
+file = "kubejs/assets/bth/tips/poisonous_potato.json"
+hash = "c700ea77aad9f3e0a1c6356c3be926670163a18e6574e7e7da31f7e1c7c301f8"
+
+[[files]]
+file = "kubejs/assets/bth/tips/radial_menu.json"
+hash = "53d19889ef518c6a0313cc9107b67a388f58d52dfefda94ebb385dc596a9f293"
+
+[[files]]
+file = "kubejs/assets/bth/tips/sack_fortune.json"
+hash = "3432f23f2e398684acbfe3fde88610de876f384de67252626776eab9707b031c"
+
+[[files]]
+file = "kubejs/assets/bth/tips/skull_pikes.json"
+hash = "651c73a8d93b9393aa65dea068e4100063283bef73cedfd4c90dc0e4568b1f9a"
+
+[[files]]
+file = "kubejs/assets/bth/tips/team_claims.json"
+hash = "2713e95ff8f923a6713f838ffc2780a46fcb542301a861793f91a82f736520ba"
+
+[[files]]
+file = "kubejs/assets/bth/tips/three_foods.json"
+hash = "25805208d62d0a1d7e6e8ea4c571e5419fcbbb3d6e01656148bd701e62d7a06d"
+
+[[files]]
+file = "kubejs/assets/bth/tips/waystones_cost.json"
+hash = "0ad49ca85f449666d1730551a07814b91041dff97f4df78454fbb603b851debb"
 
 [[files]]
 file = "kubejs/assets/deep_aether/sounds.json"
@@ -6222,6 +6354,11 @@ metafile = true
 [[files]]
 file = "mods/the-lost-castle.pw.toml"
 hash = "93b1ca1569798d90a02b411f5287ae3cc6fdf0d36e152d05618ce349d00e5fc5"
+metafile = true
+
+[[files]]
+file = "mods/tips.pw.toml"
+hash = "e6101d08000017b2fcf6140225ba08927e0070054c4bc51989c58be585dc6bad"
 metafile = true
 
 [[files]]

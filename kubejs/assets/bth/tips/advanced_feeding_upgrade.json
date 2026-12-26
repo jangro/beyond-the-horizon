@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "The Advanced Feeding Upgrade can eat as soon as a food slot is free, not only when you're hurt, and you can choose which foods it uses."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Heart Containers raise your base health. You get them for completing great achievements."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

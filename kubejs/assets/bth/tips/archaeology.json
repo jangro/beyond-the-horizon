@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Some BTH structures hide Suspicious Gravel. Brush it, don't mine it."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

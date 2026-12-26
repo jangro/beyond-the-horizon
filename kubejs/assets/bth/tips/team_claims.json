@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Press P to manage your team and let friends use things in your claimed chunks."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

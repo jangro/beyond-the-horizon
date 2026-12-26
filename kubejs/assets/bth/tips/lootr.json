@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Structure chests have separate loot for each player, so arriving second doesn't mean an empty chest."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

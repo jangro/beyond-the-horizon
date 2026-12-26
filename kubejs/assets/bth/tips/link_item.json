@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Hover over an item and press Shift+T to link it in chat."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

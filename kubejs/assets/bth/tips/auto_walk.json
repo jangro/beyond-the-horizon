@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "You can bind a key to walk automatically in Controls."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

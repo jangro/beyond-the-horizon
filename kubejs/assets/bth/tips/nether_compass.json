@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "In the Nether, a compass points to the portal you came through."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

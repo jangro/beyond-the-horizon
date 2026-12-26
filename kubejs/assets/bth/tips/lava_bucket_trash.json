@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Right-click an item onto a Lava Bucket in your inventory to destroy it."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

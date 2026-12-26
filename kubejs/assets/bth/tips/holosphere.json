@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "The Tetra Holosphere's scanner finds rare ores, even ores from other mods."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}
