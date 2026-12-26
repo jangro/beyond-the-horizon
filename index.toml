@@ -492,7 +492,7 @@ hash = "a4546968a83d42206d8663f8d3d357708eb909a4e7e087352a2048d147beeb62"
 
 [[files]]
 file = "config/immersiveengineering-client.toml"
-hash = "d43f72f04db9e4e10f20b9351e9e40baebd342097feff54ee85a5ba59ffa9f95"
+hash = "c34c235fb00182c13121ba7bd91bb1d7a17c9b09713c3e5dd3a6898646c6f96d"
 
 [[files]]
 file = "config/immersiveengineering-common.toml"

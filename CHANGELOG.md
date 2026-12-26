@@ -16,6 +16,7 @@ All notable changes to this project will be documented in this file.
 - The Journey's Explorer quest now needs only one BTH structure instead of two
 
 ### Fixed
+- Immersive Engineering windmills and other moving parts render again with shaders
 - JEI no longer shows rats dropping Chunky Cheese Token parts
 
 ## [1.16] - 2026-12-25
