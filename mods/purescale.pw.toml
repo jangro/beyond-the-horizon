@@ -1,0 +1,13 @@
+name = "Purescale"
+filename = "purescale-normal-1.4.0-forge-mc1.20.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "474448087fba9dca5c90051ed855620ed712e275"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10455556
+project-id = 1598887

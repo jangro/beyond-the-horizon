@@ -5920,6 +5920,11 @@ hash = "af5609cb556864d12aa1c3c0441c166aff61e7d567b9d3960159ed4c0a6cff82"
 metafile = true
 
 [[files]]
+file = "mods/purescale.pw.toml"
+hash = "78ab494ba7b0ba91d1321a04444ccbdf648d1fb049112fb31fb6da9a69da4adc"
+metafile = true
+
+[[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "940024d6bd348d64bccb44b4af0aca29d375f4842728e8394982754edd0b68d7"
 metafile = true
