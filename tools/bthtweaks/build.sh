@@ -35,6 +35,7 @@ CP="$CP:$(ls "$MODS_DIR"/lootr-forge-*.jar | head -1)"
 CP="$CP:$(ls "$MODS_DIR"/icys-better-horses-*.jar | head -1)"
 CP="$CP:$(ls "$MODS_DIR"/farmersrespite-1.20.1-*.jar | head -1)"
 CP="$CP:$(ls "$MODS_DIR"/FarmersDelight-1.20.1-*.jar | head -1)"
+CP="$CP:$(ls "$MODS_DIR"/domesticationinnovation-*.jar | head -1)"
 CP="$CP:$LIBS/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar"
 CP="$CP:$LIBS/com/mojang/brigadier/1.1.8/brigadier-1.1.8.jar"  # Component extends brigadier Message
 CP="$CP:$LIBS/com/mojang/datafixerupper/6.0.8/datafixerupper-6.0.8.jar"  # Registry extends Keyable

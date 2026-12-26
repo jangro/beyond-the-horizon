@@ -3,7 +3,7 @@ loaderVersion="[47,)"
 license="GPL-3.0"
 [[mods]]
 modId="bthtweaks"
-version="1.2.6"
+version="1.2.7"
 displayName="BTH Tweaks"
 logoFile="bthtweaks_logo.png"
 logoBlur=false
