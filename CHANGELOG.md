@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Fixed
+- JEI no longer shows rats dropping Chunky Cheese Token parts
+
 ## [1.16] - 2026-12-25
 
 ### Changed

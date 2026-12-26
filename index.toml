@@ -4095,6 +4095,22 @@ file = "kubejs/data/rats/loot_tables/christmas_rat_gifts.json"
 hash = "d3c1e345cb735d43967e9d452230e39ecf03151207a93c20f3f612e08d1dceb4"
 
 [[files]]
+file = "kubejs/data/rats/loot_tables/entities/black_death.json"
+hash = "9c7b986f8140b76cc594a98b202deba2a219ae726fd6ed9a65e6b7a31a60b4f0"
+
+[[files]]
+file = "kubejs/data/rats/loot_tables/entities/pied_piper.json"
+hash = "7af6e5da9702029f7e60bcdff2f5bea026ba72c6aac479d7d58d1d5d6842b514"
+
+[[files]]
+file = "kubejs/data/rats/loot_tables/entities/rat.json"
+hash = "07a169c1ae9653b5414714ec6d0f1274ffff9f5c30901c70de40beba38a7a292"
+
+[[files]]
+file = "kubejs/data/rats/loot_tables/entities/rat_king.json"
+hash = "4f2f809d2010c06066902230aa43fd6204a3deb4c665bc84a7bd3320ca534032"
+
+[[files]]
 file = "kubejs/data/rats/loot_tables/gameplay/hero_of_the_village/pet_shop_owner.json"
 hash = "fa35b5eddb0d36ec3e748cf5b409a8b97119ca4a47149e106f1be0b6da18efa4"
 
