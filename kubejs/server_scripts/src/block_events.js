@@ -174,3 +174,8 @@ BlockEvents.leftClicked(event => {
     return;
   }
 });
+
+// Farmland is never trampled, by players or mobs
+BlockEvents.farmlandTrampled(event => {
+  event.cancel();
+});

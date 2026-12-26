@@ -7,6 +7,9 @@ All notable changes to this project will be documented in this file.
 ### Added
 - Colorwheel: Create machines and trains render much faster with shaders
 
+### Changed
+- Farmland can no longer be trampled
+
 ### Fixed
 - JEI no longer shows rats dropping Chunky Cheese Token parts
 

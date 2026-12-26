@@ -4320,7 +4320,7 @@ hash = "cee68bf039758094c8dee61b383f61f295258fd5d7cdf2106d8368738b285f99"
 
 [[files]]
 file = "kubejs/server_scripts/src/block_events.js"
-hash = "cb62289acacc3ad060cfd2058289d826d72b9530aad25189c9069ef3911dbe0d"
+hash = "4a2538f69eb16138318ec139844dbb39465eafb6702373697e8f4b9a0f129e60"
 
 [[files]]
 file = "kubejs/server_scripts/src/constants.js"
