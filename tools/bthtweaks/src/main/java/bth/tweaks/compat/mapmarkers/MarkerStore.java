@@ -18,12 +18,13 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.decoration.ItemFrame;
 import net.minecraft.world.entity.player.Inventory;
-import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.MapItem;
+import net.minecraft.world.level.Level;
 import net.minecraft.world.level.saveddata.maps.MapDecoration;
 import net.minecraft.world.level.saveddata.maps.MapItemSavedData;
+import net.minecraft.world.level.storage.LevelResource;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -38,15 +39,16 @@ import java.nio.file.StandardCopyOption;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
 /**
- * Remembers the markers of every map whose data reached this client, per server and per map id, in
- * bthtweaks/map_markers/<server>.json. A map's entry is replaced whenever the server sends that map
- * again, so removed banners/markers disappear too. Client-only.
+ * Remembers the markers of every map the player has carried or been near in an item frame, per server
+ * and per map id, in bthtweaks/map_markers/<server>.json. A map's entry is replaced when it has changed
+ * and the player is near it again, so removed banners/markers disappear too. Client-only.
  */
 public final class MarkerStore {
     private static final Logger LOG = LoggerFactory.getLogger("bthtweaks/map_markers");
@@ -93,8 +95,9 @@ public final class MarkerStore {
     private static boolean hideAll;
     /** Hidden markers drawn dimmed on the maps; only for as long as the large map is open. */
     private static boolean showHidden;
-    /** Map id -> its useful item name ("" when it has none), found in the inventory or an item frame. */
-    private static final Map<Integer, String> TITLE_CACHE = new HashMap<>();
+    /** Maps with data newer than what was recorded; see recordNearbyMaps. */
+    private static final Set<Integer> PENDING = new HashSet<>();
+    private static boolean warned;
     private static boolean dirty;
     private static int version;
     private static final Map<String, ResourceLocation> TEXTURE_CACHE = new HashMap<>();
@@ -102,15 +105,47 @@ public final class MarkerStore {
 
     private MarkerStore() {}
 
-    /** Called by Moonlight every time a map update packet has been applied on this client. */
-    public static void onMapData(int mapId, MapItemSavedData data) {
-        if (!MapMarkersConfig.ENABLED.get() || data == null || data.f_77887_ == null) return;
-        if (!ensureLoaded()) return;
+    /** A map's data changed on this client; it is recorded once the player is near the map itself. */
+    public static void markUpdated(int mapId) {
+        PENDING.add(mapId);
+    }
+
+    /**
+     * Records the updated maps that the player carries or that hang in an item frame loaded on this
+     * client. The server sends framed maps to everyone in the dimension, however far away, and often
+     * only once, so updates of maps that aren't nearby wait here until the player gets to them.
+     */
+    public static void recordNearbyMaps() {
+        if (PENDING.isEmpty() || !MapMarkersConfig.ENABLED.get()) return;
+        Minecraft mc = Minecraft.m_91087_();
+        if (mc.f_91074_ == null || mc.f_91073_ == null || !ensureLoaded()) return;
+        Inventory inv = mc.f_91074_.m_150109_();
+        for (int i = 0; i < inv.m_6643_(); i++) recordIfUpdated(inv.m_8020_(i), mc.f_91073_);
+        for (Entity e : mc.f_91073_.m_104735_()) {
+            if (PENDING.isEmpty()) return;
+            if (e instanceof ItemFrame frame) recordIfUpdated(frame.m_31822_(), mc.f_91073_);
+        }
+    }
+
+    private static void recordIfUpdated(ItemStack stack, Level level) {
+        if (stack.m_41720_() != Items.f_42573_) return;
+        Integer id = MapItem.m_151131_(stack);
+        if (id == null || !PENDING.remove(id)) return;
+        MapItemSavedData data = MapItem.m_151128_(id, level);
+        if (data == null || data.f_77887_ == null) return;
+        try {
+            record(id, data, usefulTitle(stack));
+        } catch (Exception e) {
+            if (!warned) LOG.warn("Could not read the markers of map {} (further failures are not logged)", id, e);
+            warned = true;
+        }
+    }
+
+    private static void record(int mapId, MapItemSavedData data, String mapTitle) {
         String dim = data.f_77887_.m_135782_().toString();
         int step = 1 << data.f_77890_;
         String key = dim + "|" + mapId;
         List<Marker> old = byMap.get(key);
-        String mapTitle = titleOfMap(mapId);
         List<Marker> found = new ArrayList<>();
         for (MapDecoration d : data.m_164811_()) {
             MapDecoration.Type type = d.m_77803_();
@@ -212,7 +247,7 @@ public final class MarkerStore {
         hidden = new ArrayList<>();
         clearFocus();
         hideAll = false;
-        TITLE_CACHE.clear();
+        PENDING.clear();
         version++;
     }
 
@@ -344,7 +379,6 @@ public final class MarkerStore {
         hidden = new ArrayList<>();
         clearFocus();
         hideAll = false;
-        TITLE_CACHE.clear();
         dirty = false;
         version++;
         Path file = fileFor(key);
@@ -373,18 +407,18 @@ public final class MarkerStore {
         return true;
     }
 
-    /** One file per server address, or per singleplayer world name. */
+    /** One file per server address, or per singleplayer save folder (world names are not unique). */
     private static String currentKey() {
         Minecraft mc = Minecraft.m_91087_();
         if (mc.f_91073_ == null) return null;
         IntegratedServer local = mc.m_91092_();
-        if (local != null) return "sp_" + local.m_129910_().m_5462_();
+        if (local != null) return "sp_" + local.m_129843_(LevelResource.f_78182_).toAbsolutePath().normalize().getFileName();
         ServerData server = mc.m_91089_();
         return server != null ? "mp_" + server.f_105363_ : null;
     }
 
     private static Path fileFor(String key) {
-        String safe = key.replaceAll("[^A-Za-z0-9._-]", "_");
+        String safe = key.replaceAll("[\\\\/:*?\"<>|\\p{Cntrl}]", "_");
         return Minecraft.m_91087_().f_91069_.toPath().resolve("bthtweaks").resolve("map_markers").resolve(safe + ".json");
     }
 
@@ -433,40 +467,6 @@ public final class MarkerStore {
     }
 
     /**
-     * The useful name of the map item with this id, e.g. "Dungeon Explorer Map" becomes "Dungeon".
-     * Looks in the player's inventory every time (cheap; it may have been renamed), and once per map
-     * in the item frames this client knows about. Null when there is no such map or it is a plain "Map".
-     */
-    private static String titleOfMap(int mapId) {
-        Minecraft mc = Minecraft.m_91087_();
-        Player player = mc.f_91074_;
-        if (player != null) {
-            Inventory inv = player.m_150109_();
-            for (int i = 0; i < inv.m_6643_(); i++) {
-                ItemStack stack = inv.m_8020_(i);
-                if (isMap(stack, mapId)) return remember(mapId, usefulTitle(stack));
-            }
-        }
-        String cached = TITLE_CACHE.get(mapId);
-        if (cached != null) return cached.isEmpty() ? null : cached;
-        if (mc.f_91073_ != null) {
-            for (Entity e : mc.f_91073_.m_104735_()) {
-                if (e instanceof ItemFrame frame && isMap(frame.m_31822_(), mapId)) {
-                    return remember(mapId, usefulTitle(frame.m_31822_()));
-                }
-            }
-        }
-        TITLE_CACHE.put(mapId, "");
-        return null;
-    }
-
-    private static boolean isMap(ItemStack stack, int mapId) {
-        if (stack.m_41720_() != Items.f_42573_) return false;
-        Integer id = MapItem.m_151131_(stack);
-        return id != null && id == mapId;
-    }
-
-    /**
      * The map's name without "Explorer Map" and the like; the whole name when what is left says nothing
      * ("Adventurer Map" stays "Adventurer Map"). Null only for a plain, unnamed "Map".
      */
@@ -489,12 +489,7 @@ public final class MarkerStore {
         return own.startsWith(mapTitle) ? own : mapTitle;
     }
 
-    private static String remember(int mapId, String title) {
-        TITLE_CACHE.put(mapId, title == null ? "" : title);
-        return title;
-    }
-
-    /** The map isn't in hand right now: keep the better name we read while it was. */
+    /** This copy of the map has no name of its own: keep the better name read from another copy. */
     private static Marker keepOldName(Marker m, List<Marker> old) {
         if (old == null) return m;
         for (Marker o : old) {
