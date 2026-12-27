@@ -1,0 +1,26 @@
+{
+  "parent": "bth:exploration/root",
+  "criteria": {
+    "apply_eternal": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "forbidden_arcanus:smithing/apply_eternal_modifier"
+      }
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "bth.advancements.exploration.eternal.title"
+    },
+    "description": {
+      "translate": "bth.advancements.exploration.eternal.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "forbidden_arcanus:eternal_stella"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "parent": "bth:exploration/root",
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "bth.advancements.exploration.elven_heart.title"
+    },
+    "description": {
+      "translate": "bth.advancements.exploration.elven_heart.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "lightmanscurrency:coin_ancient",
+      "nbt": "{CoinType:\"DIAMOND\"}"
+    }
+  }
+}

@@ -432,7 +432,7 @@ hash = "f3ae0016929b8a7f55083ff88ecf3ff090730a5e793058f20d69b7cdba616287"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/journey.snbt"
-hash = "4009279d4ad25bbc7645886558ba817819c7c716275536b90deb9b82e7c3faad"
+hash = "583a7ac25ae3812b11d1a2a486dc4c7db1e15a4cf053b73d806bf9aa05add84d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/power_generation.snbt"
@@ -472,7 +472,7 @@ hash = "e8fc223e5480aed5a90dcc905ca0de3327c8f3d4d51a34c850fdadfbfd03bd88"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/travelling.snbt"
-hash = "daedeeaa06dc145fc596465e7f39c3eef7536e8371707821b8527c192f26eb0d"
+hash = "25abc8b526564653f2299b6920efa54cba15da31a5bf4b4f1fe0736173d8bbbf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/weapons.snbt"
@@ -800,7 +800,7 @@ hash = "e822a30892fb97422b7f621be47406ec2c22d2879d3aec479b27e2a9fb2e85b1"
 
 [[files]]
 file = "kubejs/assets/bth/lang/en_us.json"
-hash = "49a3f72b6a063e3739876c578f68a9be04bb7be282d44dfbb1b3c0a5ec7a334b"
+hash = "97894d7128e52fae3fd7e9f4cec1bc50957b3d44eb2498f1870a1c56a2265349"
 
 [[files]]
 file = "kubejs/assets/bth/models/item/adventurers_spell_book.json"
@@ -1397,6 +1397,14 @@ hash = "57eaa19fa979ddc4969b43d5b939b5ee44b35343fc7594ba34c86ba8d2ac8b1c"
 [[files]]
 file = "kubejs/data/bth/advancements/exploration/chunky_cheese_token.json"
 hash = "cac68233f25d85c3b4f633af1b78e7d43259586ff516b98b0f1d81161a218eef"
+
+[[files]]
+file = "kubejs/data/bth/advancements/exploration/elven_heart.json"
+hash = "83a76cb75f0cabe0556213288642622f6dea7877a38e7416467e093d201c9989"
+
+[[files]]
+file = "kubejs/data/bth/advancements/exploration/eternal.json"
+hash = "1e18948cb93dbf3635045f70bd1e93d45c667830c45956f6c741531811f671b0"
 
 [[files]]
 file = "kubejs/data/bth/advancements/exploration/explorer.json"
@@ -4481,6 +4489,10 @@ hash = "a5904ee2aca7a37b71251bb424dc5f5049ee4ed2e4e0cf657019d2d58d7ed6bf"
 [[files]]
 file = "kubejs/server_scripts/src/dev/info.js"
 hash = "082807fad33ef4738bffc2844974617d9da2685162578e7caeb57423b674f5ae"
+
+[[files]]
+file = "kubejs/server_scripts/src/elven_heart.js"
+hash = "14fae6380556b9e0fd5a3451369d92f5884f67a24bd2db201451106666093402"
 
 [[files]]
 file = "kubejs/server_scripts/src/entity.js"

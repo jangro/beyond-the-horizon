@@ -11,6 +11,9 @@ All notable changes to this project will be documented in this file.
 - Flying dragons steer like planes: A/D turn, Space and sneak go up and down, and you can look around freely. F7 switches back to flying where you look
 - Feeding upgrades wait until a food has less than a minute left before eating again, so less food is wasted
 - Feeding upgrades never eat rotten flesh, which clears your food slots
+- Journey Act VII is now about endgame goals: make an item Eternal, trade an Ancient Diamond Coin for a Heart Container, visit Ratlantis, forge the Terminus and make NanoBot Soda
+- The Guardian of Gaia is now one of the Heroic Deeds in Act VI
+- Dragon quests explain hatching, calling and what each dragon is good at
 
 ## [1.17.1] - 2026-12-27
 

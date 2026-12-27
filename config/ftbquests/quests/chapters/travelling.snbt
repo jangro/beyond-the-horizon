@@ -91,7 +91,11 @@
 			y: -13.5d
 		}
 		{
-			description: ["Rumors say it flies faster than other dragons."]
+			description: [
+				"The fastest dragon: it flies over &a20% faster&r than any other."
+				""
+				"It can be called to the &bAether&r from any dimension."
+			]
 			id: "69428975C73FD77D"
 			subtitle: "Place the egg in the Aether dimension."
 			tasks: [{
@@ -113,6 +117,11 @@
 			y: -13.0d
 		}
 		{
+			description: [
+				"The toughest dragon, with &a25% more health&r than any other."
+				""
+				"It can be called to the &dEnd&r from any dimension."
+			]
 			id: "092E550A6E2D1783"
 			subtitle: "Defeat the Ender Dragon to obtain its egg. Convert other breeds of egg to End eggs by surrounding them with Dragon's Breath."
 			tasks: [{
@@ -134,6 +143,11 @@
 			y: -13.5d
 		}
 		{
+			description: [
+				"Immune to fire and lava."
+				""
+				"Its hot feet burn away grass, flowers and &ccrops&r, so keep it off your farm."
+			]
 			id: "5299590EAB306EE7"
 			subtitle: "Place the egg adjacent to lava or magma blocks."
 			tasks: [{
@@ -155,6 +169,7 @@
 			y: -13.0d
 		}
 		{
+			description: ["Plants grow where it walks: dirt turns to grass, flowers sprout, and crops and saplings grow faster."]
 			id: "6967D1E14FFDC359"
 			subtitle: "Place the egg in a forest biome, or adjacent to leaf blocks."
 			tasks: [{
@@ -176,6 +191,11 @@
 			y: -12.0d
 		}
 		{
+			description: [
+				"It can't drown."
+				""
+				"The land dies where it walks: plants and &ccrops&r wither, sand turns to soul sand and dirt to soul soil. Now and then it leaves a Wither Rose."
+			]
 			id: "54C54AD77F75E2CA"
 			subtitle: "Place the egg below y-level 0 and in complete darkness."
 			tasks: [{
@@ -197,6 +217,11 @@
 			y: -11.0d
 		}
 		{
+			description: [
+				"It can't drown or freeze."
+				""
+				"Water turns to ice under it, even when it flies low, and it leaves a trail of snow in cold places."
+			]
 			id: "51D920C52C7DC153"
 			subtitle: "Place the egg in a cold biome, or adjacent to snow or ice blocks."
 			tasks: [{
@@ -218,6 +243,11 @@
 			y: -10.5d
 		}
 		{
+			description: [
+				"The only dragon with &anatural armor&r. It is also immune to fire and lava."
+				""
+				"It can be called to the &cNether&r from any dimension."
+			]
 			id: "2F60A94264EE2797"
 			subtitle: "Place the egg in the Nether, or adjacent to black stone or soul soil blocks."
 			tasks: [{
@@ -239,7 +269,11 @@
 			y: -11.0d
 		}
 		{
-			description: ["Can swim."]
+			description: [
+				"It can't drown."
+				""
+				"It waters farmland and puts out fires as it walks."
+			]
 			id: "03EB66929B4A2B3F"
 			subtitle: "Place the egg adjacent to water or coral blocks."
 			tasks: [{
@@ -262,7 +296,7 @@
 		}
 		{
 			description: [
-				"Once the &aDragon Egg&r is placed, it takes approximately one in-game day for it to hatch."
+				"Place the &aDragon Egg&r, then &bright-click&r it to start hatching. It takes around 45 minutes to hatch, and only while you stay nearby."
 				"During this time, ensure the &aDragon Egg&r is safe from any disturbances."
 				""
 				"After hatching, it is crucial to tame the &eDragon&r by feeding it &aFish&r."
@@ -270,6 +304,10 @@
 				"&eTamed Dragons&r will obey commands and defend you against hostile mobs."
 				""
 				"To ride a grown &eDragon&r, use a &aSaddle&r on it."
+				""
+				"Press &bAlt+Y&r to call your &eDragon&r, or pick &bCall Dragon&r in the quick-access menu. The one you rode last comes to you, no matter how far away it is."
+				""
+				"Any &eDragon&r can be called back to the &aOverworld&r. To other dimensions, only their own dragons can be called: &cNether&r Dragons to the Nether, &dEnd&r Dragons to the End and &bAether&r Dragons to the Aether."
 				""
 				"Dragons, like other tamed mobs, can wear &benchanted collars&r from &9Domestication Innovation&r to gain special abilities and properties."
 			]

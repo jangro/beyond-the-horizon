@@ -614,7 +614,24 @@
 			tasks: [{ id: "774661D27A3B0FD9", criterion: "", advancement: "bth:exploration/plushies", type: "advancement" }]
 			title: "Gotta Craft 'Em All"
 			x: 4.0d
-			y: 9.299999999999999d
+			y: 8.85d
+		}
+		{
+			dependencies: ["19BC836E98069718"]
+			description: [
+				"Reach Alfheim, then defeat the &aGuardian of Gaia&r for &aGaia Spirit&r. You will need it for the Terminus."
+				""
+				"[\"\", {\"text\": \"Gaia ingot\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7F8CB882DF4C28E8\"}}]"
+			]
+			icon: "botania:gaia_head"
+			id: "5C52165BA5CA8FC3"
+			rewards: [{ count: 50, id: "26153F1DC83E137F", item: "rats:tiny_coin", type: "item" }]
+			size: 0.8d
+			subtitle: "Botania's final test"
+			tasks: [{ id: "5E86794BA98C092E", criterion: "", advancement: "botania:main/gaia_guardian_kill", type: "advancement" }]
+			title: "Guardian of Gaia"
+			x: 4.0d
+			y: 9.749999999999998d
 		}
 		{
 			dependencies: [
@@ -625,6 +642,7 @@
 				"3664CDF4D16B0D47"
 				"341E338C9868BAE1"
 				"65DB8A335E6098AA"
+				"5C52165BA5CA8FC3"
 			]
 			description: ["Every great deed gives a Heart Container."]
 			icon: "minecraft:experience_bottle"
@@ -717,7 +735,7 @@
 		}
 		{
 			dependencies: ["72257393246F176B"]
-			description: ["The pack's biggest goals. The &bTerminus&r, the Blade of the Dimensional Master, is forged from four legendary swords: the Forge, mithril, Gaia and Ratlantis each lead to one of its parts. Last comes &bNanoBot Soda&r, the ultimate food and the pack's hardest recipe."]
+			description: ["The best things you can make in the pack: gear that never breaks, a heart bought from the elves, and the &bTerminus&r, the Blade of the Dimensional Master. Last comes &bNanoBot Soda&r, the ultimate food and the pack's hardest recipe."]
 			icon: "minecraft:beacon"
 			id: "601E3E14CF51A756"
 			shape: "gear"
@@ -729,20 +747,8 @@
 		}
 		{
 			dependencies: ["6418FE2CD857FB49"]
-			description: ["High above the outer End islands lies the &eUpper End&r, where &7bismuth&r is found."]
-			icon: "enlightened_end:bismuth_block"
-			id: "755B6DDFB1785201"
-			rewards: [{ count: 50, id: "3E348830C6C18EBC", item: "rats:tiny_coin", type: "item" }]
-			subtitle: "Enter the Upper End"
-			tasks: [{ id: "0CAB748334C1A04B", criterion: "", advancement: "enlightened_end:upper_end_advancement", type: "advancement" }]
-			title: "Don't Look Down"
-			x: 9.6d
-			y: 10.949999999999998d
-		}
-		{
-			dependencies: ["755B6DDFB1785201"]
 			description: [
-				"The final challenge. Bismuth, nanobots and a lot of work: the longest lasting food in the pack, with hours of regeneration and sprint. Make it and you've truly gone Beyond the Horizon."
+				"The final challenge. &7Bismuth&r from the &eUpper End&r, high above the outer End islands, nanobots and a lot of work: the longest lasting food in the pack, with hours of regeneration and sprint. Make it and you've truly gone Beyond the Horizon."
 				""
 				"[\"\", {\"text\": \"The NanoBot Bottle\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"14476DDFB123C7CE\"}}]"
 				"[\"\", {\"text\": \"NanoBot Soda\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"76577007D1E3111C\"}}]"
@@ -752,58 +758,48 @@
 			subtitle: "The ultimate food"
 			tasks: [{ id: "2B89904F1F5891E1", item: "bth:nanobot_soda_bottle", type: "item" }]
 			title: "NanoBot Soda"
-			x: 11.2d
+			x: 10.67d
 			y: 10.949999999999998d
 		}
 		{
 			dependencies: ["601E3E14CF51A756"]
 			description: [
-				"The Forge runs the rituals of Forbidden and Arcanus. Combine its magic with &aDragon Scales&r to make the &aDraco Arcanus&r sword."
+				"Create an &aEternal Stella&r in a tier 3 Hephaestus Forge, then use it with a &aDarkstone Upgrade&r at a smithing table to make a tool, weapon or piece of armor unbreakable."
+				""
+				"It can't go on an item with Unbreaking or Mending."
 				""
 				"[\"\", {\"text\": \"Building the Forge\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2D3B7BBCA8BA2E62\"}}]"
-				"[\"\", {\"text\": \"Draco Arcanus sword\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2A8B702A83DDF1C5\"}}]"
+				"[\"\", {\"text\": \"Eternal modifier\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"68EA9C8B49049DEA\"}}]"
 			]
-			id: "4B9E7F5AF0214936"
-			rewards: [{ count: 50, id: "08C3C926073D3A12", item: "rats:tiny_coin", type: "item" }]
-			subtitle: "Forbidden rituals"
-			tasks: [{ id: "3BDAA5664BBD1F44", item: "forbidden_arcanus:hephaestus_forge", type: "item" }]
-			title: "The Hephaestus Forge"
-			x: 1.6d
+			icon: "forbidden_arcanus:eternal_stella"
+			id: "2C71E5A94D08B36F"
+			rewards: [{ count: 50, id: "31F8A60D7B92C4E5", item: "rats:tiny_coin", type: "item" }]
+			subtitle: "Make an item unbreakable"
+			tasks: [{ id: "5A3D9E1762C4F08B", criterion: "", advancement: "bth:exploration/eternal", type: "advancement" }]
+			title: "Eternal"
+			x: 2.13d
 			y: 10.949999999999998d
 		}
 		{
-			dependencies: ["4B9E7F5AF0214936"]
+			dependencies: ["2C71E5A94D08B36F"]
 			description: [
-				"&aMithril&r and arcane ingots make the &aWeapon Parts&r at the heart of the Terminus."
+				"The elves of Alfheim collect relics of the Ancients, and pay well for the rarest. Throw an &aAncient Diamond Coin&r into the Alfheim portal and they'll trade you a &aHeart Container&r for it."
 				""
-				"[\"\", {\"text\": \"Weapon Parts\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"76A556399F80D429\"}}]"
+				"The coins are rare. Look in the chests of Ancient Cities, and brush the suspicious blocks in Ancient Towers."
+				""
+				"[\"\", {\"text\": \"Ancient Diamond Coin\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3216E6F09031BDAC\"}}]"
 			]
-			id: "214EABD4BBFFF645"
-			rewards: [{ count: 50, id: "253FCAA9AD10A2CE", item: "rats:tiny_coin", type: "item" }]
-			subtitle: "The rarest metal"
-			tasks: [{ id: "75584E77DA89AB3D", item: "irons_spellbooks:mithril_ingot", type: "item" }]
-			title: "Mithril"
-			x: 3.2d
+			icon: "paraglider:heart_container"
+			id: "47B0D2F86E135CA9"
+			rewards: [{ count: 50, id: "16E94C7BA25F803D", item: "rats:tiny_coin", type: "item" }]
+			subtitle: "Trade with the elves"
+			tasks: [{ id: "639F1B58C7D0E24A", criterion: "", advancement: "bth:exploration/elven_heart", type: "advancement" }]
+			title: "A Heart for a Coin"
+			x: 4.27d
 			y: 10.949999999999998d
 		}
 		{
-			dependencies: ["214EABD4BBFFF645"]
-			description: [
-				"Reach Alfheim, then defeat the &aGuardian of Gaia&r for &aGaia Spirit&r and its ingots."
-				""
-				"[\"\", {\"text\": \"Gaia ingot\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7F8CB882DF4C28E8\"}}]"
-			]
-			icon: "botania:gaia_ingot"
-			id: "5C52165BA5CA8FC3"
-			rewards: [{ count: 50, id: "26153F1DC83E137F", item: "rats:tiny_coin", type: "item" }]
-			subtitle: "Botania's final test"
-			tasks: [{ id: "5E86794BA98C092E", criterion: "", advancement: "botania:main/gaia_guardian_kill", type: "advancement" }]
-			title: "Guardian of Gaia"
-			x: 4.8d
-			y: 10.949999999999998d
-		}
-		{
-			dependencies: ["5C52165BA5CA8FC3"]
+			dependencies: ["47B0D2F86E135CA9"]
 			description: [
 				"Pay the way with Tiny Coins and Chunky Cheese Tokens. The &aRatlantis Sword&r is forged from what you find there."
 				""
@@ -830,7 +826,7 @@
 			subtitle: "Blade of the Dimensional Master"
 			tasks: [{ id: "277201A91E79ACE5", item: "bth:terminus", type: "item" }]
 			title: "Terminus"
-			x: 8.0d
+			x: 8.53d
 			y: 10.949999999999998d
 		}
 		{
