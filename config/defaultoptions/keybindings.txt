@@ -216,7 +216,7 @@ key_railways.keyinfo.bogey_menu:key.keyboard.left.alt:NONE
 key_railways.keyinfo.cycle_menu:key.keyboard.left.alt:NONE
 key_key.carry.desc:key.keyboard.left.shift:NONE
 key_key.dragonmounts.flight_descent:key.keyboard.z:NONE
-key_key.dragonmounts.camera_flight:key.keyboard.f6:NONE
+key_key.dragonmounts.camera_flight:key.keyboard.f7:NONE
 key_key.ftbteams.open_gui:key.keyboard.p:NONE
 key_key.wands.m_dec:key.keyboard.left:NONE
 key_key.wands.inc_sel_block:key.keyboard.unknown:NONE

@@ -1,5 +1,6 @@
 package bth.tweaks.compat;
 
+import com.mojang.blaze3d.platform.InputConstants;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -25,6 +26,8 @@ import org.apache.logging.log4j.Logger;
 public final class KeyMigrations {
     private static final Logger LOG = LogManager.getLogger("BTH-Tweaks");
     private static final int GLFW_KEY_R = 82;
+    private static final int GLFW_KEY_F6 = 295;
+    private static final int GLFW_KEY_F7 = 296;
     private static boolean done;
 
     private KeyMigrations() {}
@@ -56,6 +59,12 @@ public final class KeyMigrations {
             applied.add("immersive_aircraft_dismount_alt_r");
             write(file, applied);
         }
+        // 1.2.9: Purescale also uses F6; the dragon steering toggle moved to F7.
+        if (!applied.contains("dragon_steering_f7")) {
+            changed |= moveKey("key.dragonmounts.camera_flight", GLFW_KEY_F6, GLFW_KEY_F7);
+            applied.add("dragon_steering_f7");
+            write(file, applied);
+        }
         if (changed) {
             KeyMapping.m_90854_();
             Minecraft.m_91087_().f_91066_.m_92169_();
@@ -69,6 +78,21 @@ public final class KeyMigrations {
                 if (mapping.getKey().m_84873_() == key && mapping.getKeyModifier() == KeyModifier.NONE) {
                     mapping.setKeyModifierAndCode(KeyModifier.ALT, mapping.getKey());
                     LOG.info("Moved key binding {} to Alt+{} (the pack's new default)", name, mapping.getKey().m_84875_().getString());
+                    return true;
+                }
+                return false;
+            }
+        }
+        return false;
+    }
+
+    /** Moves a binding still on the given plain key to another key; any other binding is the player's choice. */
+    private static boolean moveKey(String name, int from, int to) {
+        for (KeyMapping mapping : Minecraft.m_91087_().f_91066_.f_92059_) {
+            if (mapping.m_90860_().equals(name)) {
+                if (mapping.getKey().m_84873_() == from && mapping.getKeyModifier() == KeyModifier.NONE) {
+                    mapping.setKeyModifierAndCode(KeyModifier.NONE, InputConstants.Type.KEYSYM.m_84895_(to));
+                    LOG.info("Moved key binding {} to {} (the pack's new default)", name, mapping.getKey().m_84875_().getString());
                     return true;
                 }
                 return false;

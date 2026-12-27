@@ -64,6 +64,9 @@ public final class MountTips {
             lines.add(tip(jump, "tips.bthtweaks.ascend"));
             lines.add(tip(sneak, "tips.bthtweaks.descend"));
         }
+        if (Mounts.isDragon(vehicle) && DragonFlight.freeLook()) {
+            lines.add(tip(key(options.f_92086_) + " / " + key(options.f_92088_), "tips.bthtweaks.turn"));
+        }
         if (Mounts.canCruise(vehicle) || vehicle instanceof AbstractHorse && !id.equals("minecraft:camel")) {
             // Horses: Icy's Better Horses has the same double-tap.
             lines.add(tip(forward + ", " + forward, "tips.bthtweaks.auto_forward"));

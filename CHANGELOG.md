@@ -8,6 +8,7 @@ All notable changes to this project will be documented in this file.
 - Call your dragon with Alt+Y: the one you rode last comes to you, no matter how far away it is. Any dragon can be called back to the Overworld; only Nether, End and Aether dragons can be called to their own dimension
 
 ### Changed
+- Flying dragons steer like planes: A/D turn, Space and sneak go up and down, and you can look around freely. F7 switches back to flying where you look
 - Feeding upgrades wait until a food has less than a minute left before eating again, so less food is wasted
 - Feeding upgrades never eat rotten flesh, which clears your food slots
 

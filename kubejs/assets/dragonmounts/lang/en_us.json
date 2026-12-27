@@ -1,0 +1,5 @@
+{
+  "key.dragonmounts.camera_flight": "Dragon Flight: Toggle Steering by Looking",
+  "mount.dragon.camera_controls.enabled": "%s now flies where you look",
+  "mount.dragon.camera_controls.disabled": "%s now steers with left and right, so you can look around"
+}

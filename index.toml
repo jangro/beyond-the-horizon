@@ -152,11 +152,15 @@ hash = "cd12b522b11b431583b31d358015768c3468b752126cd6999279c26e91e4f615"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "4db9a5f4d3d653e34bf58d72c9c66e067548225393053030b0732cb5fc0232e4"
+hash = "9283fec03ec2aebbddf3099de1537c0443917d3b2922090bd4f795604d6493b4"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
 hash = "8ff3beb866fd7a8cbeca37381754387943b722b126b3e87854dfc3fbfd077d97"
+
+[[files]]
+file = "config/dragonmounts-client.toml"
+hash = "1be4b303171af958f7c56f9e35f23054084d09155929c65d63bcc97fa67f9924"
 
 [[files]]
 file = "config/dungeonconfig/dungeonconfig.json5"
@@ -1097,6 +1101,10 @@ hash = "0ad49ca85f449666d1730551a07814b91041dff97f4df78454fbb603b851debb"
 [[files]]
 file = "kubejs/assets/deep_aether/sounds.json"
 hash = "88ebc4acbcd1356d78c2f15bd9b34bc51c08f67de8e0df9e5c1e69b07c10cfe8"
+
+[[files]]
+file = "kubejs/assets/dragonmounts/lang/en_us.json"
+hash = "5b7bd84eeb2e79dfb37c7e02b56fabc21b66d16bbbd1df83756200e07697071b"
 
 [[files]]
 file = "kubejs/assets/enderio/lang/en_us.json"
