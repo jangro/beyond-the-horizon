@@ -582,7 +582,7 @@
 		{
 			dependencies: ["19BC836E98069718"]
 			icon: "aquamirae:shell_horn"
-			id: "81766540571BBBC2"
+			id: "3664CDF4D16B0D47"
 			rewards: [{ count: 50, id: "3D08381BC44704E4", item: "rats:tiny_coin", type: "item" }]
 			size: 0.8d
 			subtitle: "Defeat the Aquamirae boss"
@@ -594,8 +594,8 @@
 		{
 			dependencies: ["19BC836E98069718"]
 			icon: "ars_nouveau:wilden_tribute"
-			id: "C58CC0D6DA3AF790"
-			rewards: [{ count: 50, id: "EDDF0CC2EB085638", item: "rats:tiny_coin", type: "item" }]
+			id: "341E338C9868BAE1"
+			rewards: [{ count: 50, id: "500B795F38141B06", item: "rats:tiny_coin", type: "item" }]
 			size: 0.8d
 			subtitle: "Defeat the Ars Nouveau boss"
 			tasks: [{ id: "54CC81B482460B4F", criterion: "", advancement: "ars_nouveau:wilden_tribute", type: "advancement" }]
@@ -607,7 +607,7 @@
 			dependencies: ["19BC836E98069718"]
 			description: ["Photograph every mob, hostile ones included, and craft all the plushies."]
 			icon: "perfectplushies:bear_plushie"
-			id: "9140B0553B2E8727"
+			id: "65DB8A335E6098AA"
 			rewards: [{ count: 50, id: "2936640C6E129C73", item: "rats:tiny_coin", type: "item" }]
 			size: 0.8d
 			subtitle: "Craft every plushie"
@@ -622,9 +622,9 @@
 				"0762E574603AB88F"
 				"11CE79DC5A2E4843"
 				"43BB84E1C0A7F8FB"
-				"81766540571BBBC2"
-				"C58CC0D6DA3AF790"
-				"9140B0553B2E8727"
+				"3664CDF4D16B0D47"
+				"341E338C9868BAE1"
+				"65DB8A335E6098AA"
 			]
 			description: ["Every great deed gives a Heart Container."]
 			icon: "minecraft:experience_bottle"
