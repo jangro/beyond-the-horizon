@@ -48,6 +48,9 @@ CP="$CP:$LIBS/com/mojang/brigadier/1.1.8/brigadier-1.1.8.jar"  # Component exten
 CP="$CP:$LIBS/com/mojang/datafixerupper/6.0.8/datafixerupper-6.0.8.jar"  # Registry extends Keyable
 CP="$CP:$LIBS/com/google/guava/guava/31.1-jre/guava-31.1-jre.jar"  # ImmutableMap (Forge ConnectionData)
 rm -rf build && mkdir -p build/classes
+# Flywheel (backend API) is nested inside Create's jar.
+unzip -qoj "$(ls "$MODS_DIR"/create-1.20.1-*.jar | head -1)" 'META-INF/jarjar/flywheel-forge-*.jar' -d build/nested
+CP="$CP:$(ls build/nested/flywheel-forge-*.jar | head -1)"
 "$JAVA_HOME/bin/javac" --release 17 -proc:none -cp "$CP" -d build/classes $(find src/main/java -name '*.java')
 cp -R src/main/resources/. build/classes/
 "$JAVA_HOME/bin/jar" --create --file "build/bthtweaks-$VERSION.jar" \

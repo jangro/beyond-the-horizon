@@ -12,6 +12,7 @@ All notable changes to this project will be documented in this file.
 ### Fixed
 - Journey: Captain Cornelia, Wilden Chimera and Gotta Craft 'Em All now count towards finishing Act VI
 - Killing the Pharaoh, Slider, Aerwhale King or Ender Dragon as a group now counts for everyone in the fight, not just one player
+- Fixed frequent crashes on Macs with Colorwheel, by using a more stable renderer
 
 ## [1.17] - 2026-12-26
 
