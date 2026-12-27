@@ -58,9 +58,9 @@ import org.apache.logging.log4j.Logger;
  * Dragon Mounts: Legacy has no way to call a dragon that is not already close by. A key calls the dragon
  * you rode last (or saw last), wherever it is.
  *
- * <p>The server remembers where each tamed dragon was last seen. A loaded dragon is teleported at once. For
- * any other, its chunks are loaded for a few seconds and the dragon itself is teleported when it appears.
- * It is never recreated from a copy, so it can't be duplicated.
+ * <p>The server remembers where each tamed dragon was last seen. Once the whistle has sounded, a loaded dragon
+ * is teleported. For any other, its chunks are loaded for a few seconds and the dragon itself is teleported
+ * when it appears. It is never recreated from a copy, so it can't be duplicated.
  */
 public final class DragonCall {
     private static final Logger LOG = LogManager.getLogger("BTH-Tweaks");
@@ -71,6 +71,8 @@ public final class DragonCall {
 
     private static final ResourceLocation WHISTLE = new ResourceLocation("icys-better-horses", "call_whistle");
 
+    /** Ticks between the whistle and the dragon's arrival, so the whistle is heard first. */
+    private static final int WHISTLE_TICKS = 50;
     private static final int LOAD_TIMEOUT = 400;
     /** Chunks around the last known one whose entities get loaded, in case the dragon moved on after it was recorded. */
     private static final int SEARCH_CHUNKS = 2;
@@ -83,6 +85,7 @@ public final class DragonCall {
     private static final TicketType<ChunkPos> TICKET = TicketType.m_9465_("bthtweaks:dragon_call",
         Comparator.comparingLong(ChunkPos::m_45588_), LOAD_TIMEOUT + 40);
 
+    /** Dragons whose position is recorded regularly. May hold some that aren't in the world right now, see onLeave. */
     private static final Set<TamableAnimal> LOADED = Collections.newSetFromMap(new IdentityHashMap<>());
     /** By player. */
     private static final Map<UUID, Pending> PENDING = new HashMap<>();
@@ -90,8 +93,8 @@ public final class DragonCall {
 
     private static final class Pending {
         final UUID dragon;
-        final ServerLevel level;
-        final ChunkPos chunk;
+        ServerLevel level;
+        ChunkPos chunk;
         int ticks;
         int loadedTicks;
 
@@ -133,10 +136,16 @@ public final class DragonCall {
 
     private static void onLeave(EntityLeaveLevelEvent event) {
         if (!(event.getLevel() instanceof ServerLevel level) || !(event.getEntity() instanceof TamableAnimal dragon)
-            || !LOADED.remove(dragon)) {
+            || !LOADED.contains(dragon)) {
             return;
         }
         Entity.RemovalReason reason = dragon.m_146911_();
+        if (reason == null) {
+            // Its chunk went out of range but is still in memory. There is no join event if it comes back in range.
+            record(dragon);
+            return;
+        }
+        LOADED.remove(dragon);
         if (reason == Entity.RemovalReason.KILLED || reason == Entity.RemovalReason.DISCARDED) {
             DragonRecords.get(level.m_7654_()).forget(dragon.m_20148_());
         } else if (reason != Entity.RemovalReason.CHANGED_DIMENSION) {
@@ -164,6 +173,7 @@ public final class DragonCall {
     }
 
     private static void recordLoaded() {
+        LOADED.removeIf(Entity::m_213877_);
         for (TamableAnimal dragon : LOADED) {
             if (dragon.m_6084_()) {
                 record(dragon);
@@ -225,12 +235,11 @@ public final class DragonCall {
             tell(player, Component.m_237115_("message.bthtweaks.dragon_none"));
             return;
         }
-        TamableAnimal loaded = findLoaded(id);
-        if (loaded != null) {
-            bring(player, loaded);
+        TamableAnimal loaded = findLoaded(server, id);
+        if (loaded != null && !canCome(player, loaded)) {
             return;
         }
-        DragonRecords.Seen seen = records.seen(id);
+        DragonRecords.Seen seen = records.seen(id); // Up to date for a loaded dragon, see recordLoaded above.
         if (!checkDimension(player, seen.breed(), seen.dimension())) {
             return;
         }
@@ -241,7 +250,6 @@ public final class DragonCall {
             return;
         }
         ChunkPos chunk = new ChunkPos(seen.pos());
-        level.m_7726_().m_8387_(TICKET, chunk, SEARCH_CHUNKS, chunk);
         PENDING.put(playerId, new Pending(id, level, chunk));
         startCooldown(player);
         tell(player, Component.m_237115_("message.bthtweaks.dragon_coming"));
@@ -266,13 +274,27 @@ public final class DragonCall {
                 it.remove();
                 continue;
             }
-            TamableAnimal dragon = findLoaded(pending.dragon);
+            if (++pending.ticks < WHISTLE_TICKS) {
+                continue;
+            }
+            TamableAnimal dragon = findLoaded(server, pending.dragon);
             if (dragon != null) {
                 it.remove();
-                if (player.m_6084_()) {
+                if (player.m_6084_() && canCome(player, dragon)) {
                     bring(player, dragon);
                 }
                 continue;
+            }
+            if (pending.ticks == WHISTLE_TICKS) {
+                // Not before the whistle has sounded: a standing dragon teleports to its owner by itself once loaded.
+                // It may have moved or unloaded since the call.
+                DragonRecords.Seen seen = DragonRecords.get(server).seen(pending.dragon);
+                ServerLevel level = seen == null ? null : server.m_129880_(seen.dimension());
+                if (level != null) {
+                    pending.level = level;
+                    pending.chunk = new ChunkPos(seen.pos());
+                }
+                pending.level.m_7726_().m_8387_(TICKET, pending.chunk, SEARCH_CHUNKS, pending.chunk);
             }
             if (entitiesLoaded(pending)) {
                 pending.loadedTicks++;
@@ -284,7 +306,7 @@ public final class DragonCall {
                     player.m_7755_().getString(), pending.chunk, pending.level.m_46472_().m_135782_());
                 DragonRecords.get(server).forget(pending.dragon);
                 tell(player, Component.m_237115_("message.bthtweaks.dragon_lost"));
-            } else if (++pending.ticks > LOAD_TIMEOUT) {
+            } else if (pending.ticks > WHISTLE_TICKS + LOAD_TIMEOUT) {
                 it.remove();
                 tell(player, Component.m_237115_("message.bthtweaks.dragon_timeout"));
             }
@@ -302,9 +324,9 @@ public final class DragonCall {
         return true;
     }
 
-    private static TamableAnimal findLoaded(UUID id) {
-        for (TamableAnimal dragon : LOADED) {
-            if (dragon.m_20148_().equals(id) && dragon.m_6084_()) {
+    private static TamableAnimal findLoaded(MinecraftServer server, UUID id) {
+        for (ServerLevel level : server.m_129785_()) {
+            if (level.m_8791_(id) instanceof TamableAnimal dragon && dragon.m_6084_()) {
                 return dragon;
             }
         }
@@ -357,28 +379,34 @@ public final class DragonCall {
         return name.toString();
     }
 
-    private static void bring(ServerPlayer player, TamableAnimal dragon) {
+    /** Whether a loaded dragon may come to the player now; tells the player if not. */
+    private static boolean canCome(ServerPlayer player, TamableAnimal dragon) {
         if (!player.m_20148_().equals(dragon.m_21805_())) {
             tell(player, Component.m_237115_("message.bthtweaks.dragon_none"));
-            return;
+            return false;
         }
         if (player.m_20201_() == dragon.m_20201_()) {
-            return; // Already riding it.
+            return false; // Already riding it.
         }
         if (!checkDimension(player, breed(dragon), dragon.m_9236_().m_46472_())) {
-            return;
+            return false;
         }
         for (Entity passenger : dragon.m_146897_()) {
             if (passenger instanceof Player) {
                 tell(player, Component.m_237110_("message.bthtweaks.dragon_ridden", dragon.m_5446_(), passenger.m_5446_()));
-                return;
+                return false;
             }
         }
+        return true;
+    }
+
+    private static void bring(ServerPlayer player, TamableAnimal dragon) {
         ServerLevel target = player.m_284548_();
         boolean sameLevel = dragon.m_9236_() == target;
         if (!sameLevel || dragon.m_20280_(player) > ALREADY_HERE * ALREADY_HERE) {
             Vec3 spot = findSpot(player, target, dragon);
             if (spot == null) {
+                READY_AT.put(player.m_20148_(), player.f_8924_.m_129921_() + REFUSED_COOLDOWN);
                 tell(player, Component.m_237110_("message.bthtweaks.dragon_no_room", dragon.m_5446_()));
                 return;
             }
@@ -396,7 +424,7 @@ public final class DragonCall {
                 UUID id = dragon.m_20148_();
                 dragon.m_264318_(target, spot.f_82479_, spot.f_82480_, spot.f_82481_, Set.of(),
                     dragon.m_146908_(), dragon.m_146909_());
-                dragon = findLoaded(id); // Changing dimension makes a new entity.
+                dragon = findLoaded(player.f_8924_, id); // Changing dimension makes a new entity.
                 if (dragon == null) {
                     LOG.error("Dragon {} did not arrive in {}", id, target.m_46472_().m_135782_());
                     return;

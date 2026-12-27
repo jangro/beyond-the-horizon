@@ -15,6 +15,9 @@ All notable changes to this project will be documented in this file.
 - The Guardian of Gaia is now one of the Heroic Deeds in Act VI
 - Dragon quests explain hatching, calling and what each dragon is good at
 
+### Fixed
+- Pressing Alt while moving forward no longer opens the wallet
+
 ## [1.17.1] - 2026-12-27
 
 ### Changed

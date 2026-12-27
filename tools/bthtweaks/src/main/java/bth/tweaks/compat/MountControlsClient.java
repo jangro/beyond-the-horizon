@@ -29,6 +29,7 @@ public final class MountControlsClient {
     private static final int CONFIRM_TICKS = 20;
     private static final int GLFW_RELEASE = 0;
     private static final int GLFW_PRESS = 1;
+    private static final int GLFW_REPEAT = 2;
 
     public static final KeyMapping DISMOUNT = new KeyMapping(
         "key.bthtweaks.dismount", KeyConflictContext.IN_GAME, KeyModifier.ALT,
@@ -91,7 +92,7 @@ public final class MountControlsClient {
                 stopCruise(player);
             } else {
                 // Opening or closing a screen lets go of every key; hold forward again.
-                KeyMapping.m_90837_(mc.f_91066_.f_92085_.getKey(), true);
+                setForwardDown(mc.f_91066_, true);
             }
         }
     }
@@ -208,6 +209,10 @@ public final class MountControlsClient {
         boolean forward = options.f_92085_.m_90832_(key, scancode);
         boolean back = options.f_92087_.m_90832_(key, scancode);
 
+        if (forward && action == GLFW_REPEAT) {
+            // Forward is already down. With Alt pressed since, Forge would take the repeat for Alt+W (the wallet).
+            return true;
+        }
         if (cruising) {
             if (forward && action == GLFW_RELEASE) {
                 return true;
@@ -248,6 +253,20 @@ public final class MountControlsClient {
             && mapping.getKeyModifier() == KeyModifier.NONE && mapping.getKey().equals(forward.getKey()));
     }
 
+    /**
+     * Presses or releases every in-game binding on the plain forward key. Not KeyMapping.set: while Alt is
+     * held, that presses the bindings on Alt+W instead, which opened the Lightman's Currency wallet.
+     */
+    private static void setForwardDown(Options options, boolean down) {
+        InputConstants.Key key = options.f_92085_.getKey();
+        for (KeyMapping mapping : options.f_92059_) {
+            if (mapping.getKeyModifier() == KeyModifier.NONE && mapping.getKey().equals(key)
+                && (!down || mapping.getKeyConflictContext().isActive())) {
+                mapping.m_7249_(down);
+            }
+        }
+    }
+
     /** Ends auto-forward and lets go of the forward key unless it is physically held. */
     private static void stopCruise(LocalPlayer player) {
         if (!cruising) {
@@ -257,7 +276,7 @@ public final class MountControlsClient {
         Minecraft mc = Minecraft.m_91087_();
         InputConstants.Key key = mc.f_91066_.f_92085_.getKey();
         if (!InputConstants.m_84830_(mc.m_91268_().m_85439_(), key.m_84873_())) {
-            KeyMapping.m_90837_(key, false);
+            setForwardDown(mc.f_91066_, false);
         }
     }
 

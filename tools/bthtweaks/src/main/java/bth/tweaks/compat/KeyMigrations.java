@@ -13,6 +13,7 @@ import net.minecraft.client.Minecraft;
 import net.minecraftforge.client.settings.KeyModifier;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.TickEvent;
+import net.minecraftforge.fml.ModList;
 import net.minecraftforge.fml.loading.FMLPaths;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -63,6 +64,13 @@ public final class KeyMigrations {
         if (!applied.contains("dragon_steering_f7")) {
             changed |= moveKey("key.dragonmounts.camera_flight", GLFW_KEY_F6, GLFW_KEY_F7);
             applied.add("dragon_steering_f7");
+            write(file, applied);
+        }
+        // 1.2.9: the Call Dragon entry in the pack's wheel, which Default Options also only gives new players.
+        if (!applied.contains("wheel_call_dragon") && ModList.get().isLoaded("keybindbundles")
+            && ModList.get().isLoaded("dragonmounts")) {
+            WheelMigration.addCallDragon();
+            applied.add("wheel_call_dragon");
             write(file, applied);
         }
         if (changed) {
