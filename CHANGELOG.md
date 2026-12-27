@@ -7,6 +7,10 @@ All notable changes to this project will be documented in this file.
 ### Added
 - Call your dragon with Alt+Y: the one you rode last comes to you, no matter how far away it is. Any dragon can be called back to the Overworld; only Nether, End and Aether dragons can be called to their own dimension
 
+### Changed
+- Feeding upgrades wait until a food has less than a minute left before eating again, so less food is wasted
+- Feeding upgrades never eat rotten flesh, which clears your food slots
+
 ## [1.17.1] - 2026-12-27
 
 ### Changed

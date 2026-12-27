@@ -3,6 +3,8 @@ package bth.tweaks.compat;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.UseAnim;
 import net.minecraftforge.event.entity.player.PlayerEvent;
 import net.minecraftforge.fml.ModList;
 import vice.sol_valheim.ValheimFoodData;
@@ -29,9 +31,14 @@ public final class SolValheimCompat {
         return loaded;
     }
 
-    /** True when a free (or expiring) Spice of Life food slot would accept this item. */
-    public static boolean canEat(Player player, Item item) {
-        return Access.canEat(player, item);
+    /**
+     * Whether an automatic feeder should eat this now: there is a free slot for it, or the food it would
+     * replace has less than a minute left. Spice of Life itself already allows eating again at 20% of a
+     * food's time, which is minutes early, and a food gives its full effect until it runs out. Never rotten
+     * flesh, which clears all food slots.
+     */
+    public static boolean shouldAutoFeed(Player player, Item item) {
+        return Access.shouldAutoFeed(player, item);
     }
 
     /** PlayerEvent.Clone listener, only registered when Spice of Life is loaded. */
@@ -43,8 +50,30 @@ public final class SolValheimCompat {
 
     /** Kept in its own class so Spice of Life classes are only loaded when the mod is present. */
     private static final class Access {
-        static boolean canEat(Player player, Item item) {
-            return ((PlayerEntityMixinDataAccessor) player).sol_valheim$getFoodData().canEat(item);
+        private static final int LAST_MINUTE = 1200;
+
+        static boolean shouldAutoFeed(Player player, Item item) {
+            ValheimFoodData food = ((PlayerEntityMixinDataAccessor) player).sol_valheim$getFoodData();
+            if (item == Items.f_42583_ || !food.canEat(item)) {
+                return false;
+            }
+            // The same slot choice as ValheimFoodData.eatItem.
+            if (item.m_7968_().m_41780_() == UseAnim.DRINK) {
+                return food.DrinkSlot == null || food.DrinkSlot.ticksLeft < LAST_MINUTE;
+            }
+            ValheimFoodData.EatenFoodItem same = food.getEatenFood(item);
+            if (same != null) {
+                return same.ticksLeft < LAST_MINUTE;
+            }
+            if (food.ItemEntries.size() < food.MaxItemSlots) {
+                return true;
+            }
+            for (ValheimFoodData.EatenFoodItem eaten : food.ItemEntries) {
+                if (eaten.canEatEarly()) {
+                    return eaten.ticksLeft < LAST_MINUTE; // eatItem replaces the first one that qualifies.
+                }
+            }
+            return false;
         }
 
         private static java.lang.reflect.Field foodField;

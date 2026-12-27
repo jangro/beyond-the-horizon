@@ -17,8 +17,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
  * Edition. The upgrade decides when to feed from the vanilla hunger bar, which Spice of Life does
  * not use, so it effectively only fed the player when hurt. With Spice of Life loaded:
  * <ul>
- *   <li>a food is only eaten when Spice of Life has a free (or expiring) slot for it, including
- *       foods vanilla lets you eat at any time (chorus fruit, golden apples);</li>
+ *   <li>a food is only eaten when Spice of Life has a free slot for it, or one with less than a
+ *       minute left, including foods vanilla lets you eat at any time (chorus fruit, golden apples);</li>
  *   <li>"Feed immediately when hurt" (the default, and the basic upgrade): feed only when hurt;</li>
  *   <li>"Do not consider health" (advanced upgrade): feed whenever a food slot is free.</li>
  * </ul>
@@ -43,11 +43,11 @@ public abstract class SophisticatedFeedingMixin {
         }
     }
 
-    /** Skip foods Spice of Life would not accept right now. */
+    /** Skip foods that have no free or nearly expired slot. */
     @Inject(method = "tryFeedingStack", at = @At("HEAD"), cancellable = true, remap = false)
     private void bth$onlyFoodWithFreeSlot(Level level, int hungerLevel, Player player, Integer slot, ItemStack stack,
                                           ITrackedContentsItemHandler inventory, CallbackInfoReturnable<Boolean> cir) {
-        if (SolValheimCompat.isLoaded() && stack.m_41614_() && !SolValheimCompat.canEat(player, stack.m_41720_())) {
+        if (SolValheimCompat.isLoaded() && stack.m_41614_() && !SolValheimCompat.shouldAutoFeed(player, stack.m_41720_())) {
             cir.setReturnValue(false);
         }
     }
