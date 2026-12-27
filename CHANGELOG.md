@@ -25,7 +25,7 @@ All notable changes to this project will be documented in this file.
 - Farmland can no longer be trampled
 - Heroic Deeds quests now all give a Heart Container: Captain Cornelia, the Wilden Chimera and crafting every plushie replace the Frozen Key and Rat Demon
 - The Journey's Explorer quest now needs only one BTH structure instead of two
-- If you use the ZGC garbage collector, switch to G1: Colorwheel can crash the game with ZGC
+- Known issue: Colorwheel can crash the game on Macs. Setting `backend = "colorwheel:instancing"` in `config/flywheel-client.toml` seems to help; switching garbage collector does not
 
 ### Fixed
 - Immersive Engineering windmills and other moving parts render again with shaders
