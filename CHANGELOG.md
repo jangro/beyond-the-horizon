@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [1.17.1] - 2026-12-27
+
 ### Changed
 - Map markers are bigger and have a light outline, so they stand out on unexplored areas
 - A chat message tells you when a new marker is added to your map
