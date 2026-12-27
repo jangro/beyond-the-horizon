@@ -676,7 +676,7 @@ hash = "b4fec1812d899206dacb6cb437cd137b5b4d6ab41bea98b3e33b56f43f7db4d4"
 
 [[files]]
 file = "config/sol_valheim/client.json5"
-hash = "db4168068578ba4097ce47d5a6f9c6c7d35d886e7f2c8772a8741bbd4e60486f"
+hash = "0eca252c1a073726563b1e4e65cfc5b252ce188a01a019e970437415eaee53b4"
 
 [[files]]
 file = "config/sol_valheim/common.json5"
