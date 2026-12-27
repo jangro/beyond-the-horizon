@@ -5,6 +5,7 @@ import dev.ftb.mods.ftbchunks.api.client.icon.MapIcon;
 import dev.ftb.mods.ftbchunks.api.client.icon.MapType;
 import dev.ftb.mods.ftbchunks.client.gui.LargeMapScreen;
 import dev.ftb.mods.ftblibrary.ui.BaseScreen;
+import dev.ftb.mods.ftblibrary.ui.ScreenWrapper;
 import dev.ftb.mods.ftblibrary.ui.input.Key;
 import dev.ftb.mods.ftblibrary.ui.input.MouseButton;
 import dev.ftb.mods.ftblibrary.util.TooltipList;
@@ -12,6 +13,7 @@ import net.mehvahdjukaar.moonlight.api.map.client.MapDecorationClientManager;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.client.renderer.texture.TextureAtlasSprite;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Player;
@@ -63,7 +65,14 @@ public final class MarkerIcon implements MapIcon {
 
     @Override
     public double getIconScale(MapType type) {
-        return type.isLargeMap() && MarkerStore.isPinned(marker) ? 1.5 : 1;
+        boolean pinned = MarkerStore.isPinned(marker);
+        if (!type.isLargeMap()) return 1;
+        // FTB shrinks icons to 6 pixels when zoomed out, too small to notice on an unexplored area.
+        double scale = pinned ? 1.5 : 1;
+        if (Minecraft.m_91087_().f_91080_ instanceof ScreenWrapper w && w.getGui() instanceof LargeMapScreen map) {
+            scale = Math.max(scale, (pinned ? 14 : 10) * 128.0 / map.getRegionTileSize());
+        }
+        return scale;
     }
 
     @Override
@@ -130,9 +139,12 @@ public final class MarkerIcon implements MapIcon {
         float alpha = iconAlpha / 255F * (MarkerStore.isHidden(marker) ? 0.35F : 1F);
         g.m_280246_(1F, 1F, 1F, alpha);
         if (sprite != null) {
-            g.m_280159_(x, y, 0, w, h, MapDecorationClientManager.getAtlasSprite(sprite));
+            TextureAtlasSprite s = MapDecorationClientManager.getAtlasSprite(sprite);
+            MarkerOutline.ofSprite(sprite, s).draw(g, x, y, w, h);
+            g.m_280159_(x, y, 0, w, h, s);
         } else {
             int icon = marker.icon();
+            MarkerOutline.ofVanilla(VANILLA_ICONS, icon).draw(g, x, y, w, h);
             g.m_280411_(VANILLA_ICONS, x, y, w, h, (icon % 16) * 8F, (icon / 16) * 8F, 8, 8, 128, 128);
         }
         g.m_280246_(1F, 1F, 1F, 1F);

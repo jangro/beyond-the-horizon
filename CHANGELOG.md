@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Changed
+- Map markers are bigger and have a light outline, so they stand out on unexplored areas
+- A chat message tells you when a new marker is added to your map
+- Auto-forward on mounts keeps going while you look at the map, inventory or chat
+
 ### Fixed
 - Journey: Captain Cornelia, Wilden Chimera and Gotta Craft 'Em All now count towards finishing Act VI
 

@@ -86,8 +86,13 @@ public final class MountControlsClient {
         }
         bridgeRusticSneak(mc, vehicle, controls);
 
-        if (cruising && (!Mounts.canCruise(vehicle) || mc.f_91080_ != null || !mc.f_91066_.f_92085_.m_90857_())) {
-            stopCruise(player);
+        if (cruising) {
+            if (!Mounts.canCruise(vehicle)) {
+                stopCruise(player);
+            } else {
+                // Opening or closing a screen lets go of every key; hold forward again.
+                KeyMapping.m_90837_(mc.f_91066_.f_92085_.getKey(), true);
+            }
         }
     }
 
@@ -190,7 +195,8 @@ public final class MountControlsClient {
      * Called for every key event before Minecraft handles it. Double-tapping forward on a cruise mount
      * keeps forward held by swallowing its release, so every mod sees forward held, whether it reads the
      * vanilla input, the forward key mapping, or its own key mapping on the same key. Forward or back
-     * stops it. Returns true to swallow the event.
+     * stops it; opening a screen (the map, inventory, chat) does not, and keys pressed there are ignored.
+     * Returns true to swallow the event.
      */
     public static boolean onKey(int key, int scancode, int action) {
         Minecraft mc = Minecraft.m_91087_();
@@ -225,6 +231,21 @@ public final class MountControlsClient {
             }
         }
         return false;
+    }
+
+    public static boolean isCruising() {
+        return cruising;
+    }
+
+    /**
+     * While cruising: whether this mapping counts as held although a screen is open. The forward key always
+     * does; so do mods' own mappings on the same key, once auto-forward has pressed them.
+     */
+    public static boolean holdsForward(KeyMapping mapping, boolean pressed) {
+        Minecraft mc = Minecraft.m_91087_();
+        KeyMapping forward = mc.f_91066_.f_92085_;
+        return mapping == forward || (pressed && mc.f_91080_ != null
+            && mapping.getKeyModifier() == KeyModifier.NONE && mapping.getKey().equals(forward.getKey()));
     }
 
     /** Ends auto-forward and lets go of the forward key unless it is physically held. */

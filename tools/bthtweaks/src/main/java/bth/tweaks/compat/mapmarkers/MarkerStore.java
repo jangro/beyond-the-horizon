@@ -18,6 +18,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.decoration.ItemFrame;
 import net.minecraft.world.entity.player.Inventory;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.MapItem;
@@ -173,10 +174,40 @@ public final class MarkerStore {
             }
         }
         if (found.isEmpty() ? old == null : found.equals(old)) return;
+        announceNew(found);
         if (found.isEmpty()) byMap.remove(key); else byMap.put(key, found);
         dirty = true;
         version++;
         MapMarkersClient.refreshMinimap();
+    }
+
+    /** Tells the player about places that no recorded map had yet: by name, or just how many when it's a lot. */
+    private static void announceNew(List<Marker> found) {
+        Player player = Minecraft.m_91087_().f_91074_;
+        if (player == null || !MapMarkersConfig.ANNOUNCE_NEW.get()) return;
+        List<Marker> fresh = new ArrayList<>();
+        for (Marker m : found) if (!isRecorded(m)) fresh.add(m);
+        if (fresh.size() > 3) {
+            player.m_5661_(Component.m_237113_("\u00a7e" + fresh.size() + " new markers\u00a7r added to your map"), false);
+            return;
+        }
+        for (Marker m : fresh) {
+            player.m_5661_(Component.m_237113_("\u00a7e" + m.name() + "\u00a7r added to your map \u00a77(X " + m.x() + ", Z " + m.z() + ")"), false);
+        }
+    }
+
+    private static boolean isRecorded(Marker m) {
+        for (List<Marker> list : byMap.values()) {
+            for (Marker k : list) if (samePlace(k, m)) return true;
+        }
+        return false;
+    }
+
+    /** The same landmark, allowing for the coarser of the two maps. */
+    private static boolean samePlace(Marker a, Marker b) {
+        int slack = Math.max(a.prec(), b.prec());
+        return a.dim().equals(b.dim()) && a.kind().equals(b.kind()) && a.tex().equals(b.tex())
+            && Math.abs(a.x() - b.x()) <= slack && Math.abs(a.z() - b.z()) <= slack;
     }
 
     /**
@@ -201,11 +232,7 @@ public final class MarkerStore {
         List<Marker> kept = new ArrayList<>();
         outer:
         for (Marker m : all) {
-            for (Marker k : kept) {
-                int slack = Math.max(m.prec(), k.prec());
-                if (k.kind().equals(m.kind()) && k.tex().equals(m.tex())
-                    && Math.abs(k.x() - m.x()) <= slack && Math.abs(k.z() - m.z()) <= slack) continue outer;
-            }
+            for (Marker k : kept) if (samePlace(k, m)) continue outer;
             kept.add(m);
         }
         return kept;
@@ -248,6 +275,7 @@ public final class MarkerStore {
         clearFocus();
         hideAll = false;
         PENDING.clear();
+        MarkerOutline.clearCache();
         version++;
     }
 
