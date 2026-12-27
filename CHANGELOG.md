@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file.
 
 ### Added
 - Call your dragon with Alt+Y: the one you rode last comes to you, no matter how far away it is. Any dragon can be called back to the Overworld; only Nether, End and Aether dragons can be called to their own dimension
+- Forbidden and Arcanus has a "Start Here" quest that leads you to the Hephaestus Forge
 
 ### Changed
 - Flying dragons steer like planes: A/D turn, Space and sneak go up and down, and you can look around freely. F7 switches back to flying where you look

@@ -524,6 +524,56 @@
 	quests: [
 		{
 			description: [
+				"Forbidden and Arcanus is about dark rituals, and they all happen at the &6Hephaestus Forge&r. This is how you get there."
+				""
+				"&e&l1. Mine two things underground&r"
+				"• &aArcane Crystal Ore&r: between Y 14 and Y -40, most common around Y -13."
+				"• &aDarkstone&r: at the very bottom of the world, just above bedrock. Bring home about 100."
+				""
+				"&e&l2. Make Mundabitur Dust&r"
+				"Smelt Arcane Crystals into &aArcane Crystal Dust&r. Craft it with redstone, blaze powder, bone meal, gunpowder and a phantom membrane into &aMundabitur Dust&r, the magic powder that brings structures to life."
+				""
+				"&e&l3. Craft your first Deorum Ingot&r"
+				"&aDeorum&r turns plain Darkstone into the arcane kind. Make the first ingot in a crafting table: 1 gold ingot, 2 Arcane Crystal Dust, 2 Mundabitur Dust and 4 charcoal."
+				"{@pagebreak}"
+				"&e&l4. Grow more Deorum&r"
+				"• Find a &aYellow Orchid&r in a flower forest, or buy one from a wandering trader. Craft it with your Deorum Ingot into &aGolden Orchid Seeds&r."
+				"• Craft &aArcane Bone Meal&r from bone meal and Arcane Crystal Dust. Use it on farmland to make &aMagical Farmland&r."
+				"• Plant the seeds there and use Arcane Bone Meal again: the orchid is ripe at once."
+				"• Harvest it for &aDeorum Nuggets&r. You get the seeds back, so just repeat. Nine nuggets make an ingot."
+				""
+				"[\"\", {\"text\": \"Golden Orchid\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"35CBFFC5D0A234F7\"}}]"
+				"[\"\", {\"text\": \"Magical Farmland\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"494820FDAD5F9081\"}}]"
+				""
+				"&e&l5. Build the Forge&r"
+				"Two Deorum Ingots are enough for the Forge's base. You will need about two more for the first six Pedestals."
+				""
+				"[\"\", {\"text\": \"Building the Forge\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2D3B7BBCA8BA2E62\"}}]"
+				"[\"\", {\"text\": \"Pedestals\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"09E727E5B1CDB91F\"}}]"
+				""
+				"The four quests in the corners around the Forge show how to fill it with Aureal, Souls, Blood and Experience."
+				""
+				"&eWhat you get:&r tools that smelt what they mine, items that never break, and more."
+			]
+			icon: "forbidden_arcanus:arcane_crystal"
+			id: "06D3B8F4C17A2E95"
+			min_width: 400
+			shape: "gear"
+			size: 1.25d
+			subtitle: "From your first crystal to the Hephaestus Forge"
+			tasks: [
+				{ id: "1B7C40E96A25D3F8", item: "forbidden_arcanus:arcane_crystal", type: "item" }
+				{ id: "2D95F3A1087E6CB4", item: "forbidden_arcanus:darkstone", type: "item" }
+				{ id: "3A60BD17E4C2985F", item: "forbidden_arcanus:mundabitur_dust", type: "item" }
+				{ id: "4FE2816C5B09A7D3", item: "forbidden_arcanus:deorum_ingot", type: "item" }
+				{ id: "51C9A7043DE8F62B", item: "forbidden_arcanus:golden_orchid_seeds", optional_task: true, type: "item" }
+			]
+			title: "Start Here"
+			x: 1.0d
+			y: -9.25d
+		}
+		{
+			description: [
 				"To get started you will have to obtain the following materials: "
 				""
 				"48 &aPolished Darkstone&r"
@@ -1259,7 +1309,11 @@
 			y: -8.0d
 		}
 		{
-			description: ["It stores blood from entities killed with a &aMystical Dagger&r."]
+			description: [
+				"The easiest way is to fight next to the Forge: any damage dealt to mobs within 5 blocks of it fills the bar."
+				""
+				"You can also collect blood elsewhere: carry a &aTest Tube&r and hit mobs with a &aMystical Dagger&r, then put the tube in the blood slot."
+			]
 			icon: {
 				Count: 1
 				id: "ftbquests:custom_icon"
