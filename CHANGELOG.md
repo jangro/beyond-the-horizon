@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Added
+- Call your dragon with Alt+Y: the one you rode last comes to you, no matter how far away it is. Any dragon can be called back to the Overworld; only Nether, End and Aether dragons can be called to their own dimension
+
 ## [1.17.1] - 2026-12-27
 
 ### Changed

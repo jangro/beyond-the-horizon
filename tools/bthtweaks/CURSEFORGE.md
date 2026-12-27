@@ -9,7 +9,7 @@ Categories: Bug Fixes, Miscellaneous. Game version: 1.20.1. Loader: Forge. Licen
 
 The companion mod for the [BTH - Beyond the Horizon](https://www.curseforge.com/minecraft/modpacks/bth-beyond-the-horizon) modpack. It holds the fixes and tweaks to other mods that the pack can't do with configs, datapacks or KubeJS scripts.
 
-It adds no content and needs nothing besides Forge. It has one key binding (Dismount) and one small client config (`bthtweaks-client.toml`, for the map markers). Each fix only applies when the mod it targets is installed, so it is harmless in other Forge 1.20.1 packs too.
+It adds no content and needs nothing besides Forge. It has two key bindings (Dismount and Call Dragon) and two small configs (`bthtweaks-client.toml` for the map markers, `bthtweaks-common.toml` for calling dragons). Each fix only applies when the mod it targets is installed, so it is harmless in other Forge 1.20.1 packs too.
 
 ## Fixes
 
@@ -58,6 +58,8 @@ It adds no content and needs nothing besides Forge. It has one key binding (Dism
   - **Controls on screen.** When you get on anything, a short list of its controls appears above the hotbar, with your own key bindings, in place of vanilla's "Press Shift to Dismount" and the mods' own one-line hints, which used to overlap. Small Ships keeps its own list, with a dismount line added.
 
   These need BTH Tweaks on both the server and your client. With it on only one side, sneaking dismounts as before, so nobody gets stuck on a mount.
+
+- **Call your dragon.** Dragon Mounts: Legacy dragons only follow you while they are close by, so one you left behind had to be fetched. Alt+Y (Call Dragon, under Movement) brings the dragon you rode last to you, or the one last seen if you haven't ridden any. It works however far away the dragon is, also when its chunks aren't loaded, and it is the dragon itself that comes, not a copy. A sitting dragon gets up, and a leashed one comes along with its lead. It stays put if another player is riding it or there is no safe spot for it. A dragon has to have been loaded once with this version before it can be called. In `bthtweaks-common.toml` on the server, `cross_dimension` sets what happens across dimensions: with `HOME` (the default) any dragon can be called back to the Overworld, but only Nether dragons to the Nether, End dragons to the End and Aether dragons to the Aether (`home_dimensions` lists them); `OFF` and `ANY` allow none or all. If the dragon you rode last can't come, one that can comes instead. `cooldown_seconds` sets the time between calls (10). Restart after changing them. Needs BTH Tweaks on both the server and your client.
 
 - **Paper map markers on the FTB Chunks map.** Explorer and locator maps (Supplementaries, Moonlight) mark structures and other places, but the FTB Chunks minimap and large map showed none of it. BTH Tweaks remembers the markers of every map you have looked at, held or seen in an item frame, and draws them on both FTB maps with the same icons. A place is named after its map, so a "Dungeon Explorer Map" marks a "Dungeon"; markers that carry their own name, such as named banners, keep it. Banners and other markers update when the map does. Waystones are added by FTB XMod Compat. Icons have a light outline so they stand out on unexplored parts of the map, and a chat message names each new marker with its coordinates. On the large map:
   - **Right-click** a marker to turn its in-world waypoint on or off: an icon on the horizon in its direction, no beacon. It then also stays on the minimap's rim.

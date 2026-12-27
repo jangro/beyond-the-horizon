@@ -7,6 +7,8 @@ import bth.tweaks.compat.MountControlsClient;
 import bth.tweaks.compat.LightmansCurrencyCompat;
 import bth.tweaks.compat.NomadicTentsCompat;
 import bth.tweaks.compat.SolValheimCompat;
+import bth.tweaks.compat.dragoncall.DragonCall;
+import bth.tweaks.compat.dragoncall.DragonCallClient;
 import bth.tweaks.compat.mapmarkers.MapMarkersClient;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.eventbus.api.EventPriority;
@@ -35,6 +37,12 @@ public class BthTweaks {
             MountControlsClient.register(FMLJavaModLoadingContext.get().getModEventBus());
             if (ModList.get().isLoaded("ftbchunks") && ModList.get().isLoaded("moonlight")) {
                 MapMarkersClient.register();
+            }
+        }
+        if (ModList.get().isLoaded("dragonmounts")) {
+            DragonCall.register();
+            if (FMLEnvironment.dist == Dist.CLIENT) {
+                DragonCallClient.register(FMLJavaModLoadingContext.get().getModEventBus());
             }
         }
         if (ModList.get().isLoaded("nomadictents")) {

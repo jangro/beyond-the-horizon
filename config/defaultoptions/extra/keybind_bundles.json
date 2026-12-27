@@ -113,6 +113,14 @@
           "id": "minecraft:minecart",
           "Count": 1
         }
+      },
+      {
+        "key": "key.bthtweaks.call_dragon",
+        "title": "Call Dragon",
+        "icon": {
+          "id": "minecraft:dragon_head",
+          "Count": 1
+        }
       }
     ]
   }

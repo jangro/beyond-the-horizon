@@ -1,0 +1,11 @@
+{
+  "tip": {
+    "text": "Alt+Y calls the dragon you rode last, even from far away."
+  },
+  "conditions": {
+    "screens": [
+      "tipsmod:built-in",
+      "minecraft:title_screen"
+    ]
+  }
+}

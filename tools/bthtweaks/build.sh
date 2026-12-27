@@ -36,6 +36,7 @@ CP="$CP:$(ls "$MODS_DIR"/icys-better-horses-*.jar | head -1)"
 CP="$CP:$(ls "$MODS_DIR"/farmersrespite-1.20.1-*.jar | head -1)"
 CP="$CP:$(ls "$MODS_DIR"/FarmersDelight-1.20.1-*.jar | head -1)"
 CP="$CP:$(ls "$MODS_DIR"/domesticationinnovation-*.jar | head -1)"
+CP="$CP:$(ls "$MODS_DIR"/dragonmounts-*.jar | head -1)"
 # Map markers on the FTB Chunks map (client): Moonlight map data, FTB Chunks/Library icon API, Architectury events.
 CP="$CP:$(ls "$MODS_DIR"/moonlight-1.20-*.jar | head -1)"
 CP="$CP:$(ls "$MODS_DIR"/ftb-chunks-forge-*.jar | head -1)"
