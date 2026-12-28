@@ -39,6 +39,9 @@ It adds no content and needs nothing besides Forge. It has two key bindings (Dis
 - **Kettle doesn't start brewing.** Farmer's Respite's kettle only checked for a recipe when its ingredients changed, so if you put the tea leaves in before the water, it sat idle until you took the leaves out and put them back. BTH Tweaks has it check again when the water changes too.
 - **Server crash saving a pet with no owner.** Domestication Innovation remembers tamed mobs that unload so the Wayward Lantern can call them back. A mob that counted as tamed but had no owner was remembered without one, and the next world save crashed the server. BTH Tweaks skips such mobs, since there is no owner to call them back for. Your own pets are remembered as before.
 - **Food slots emptied when leaving the End.** Going home through the End exit portal gives you a new player, the same way respawning does. Minecraft copies your inventory, experience and hunger over, but Spice of Life: Valheim Edition doesn't copy its food slots, so they came back empty. BTH Tweaks copies them over. Dying still clears them, as before.
+- **Crashes on Macs with Colorwheel.** With Colorwheel installed, Flywheel's default renderer could crash the game on Macs. BTH Tweaks makes the more stable instancing renderer the default there. A backend you've set yourself is kept.
+- **Teleporting while riding.** Some teleports, like Iron's Spells' Recall, didn't take you off your mount first. The server still counted you as riding it, while your game stayed behind and fell through the world. BTH Tweaks dismounts you before you teleport away or change dimension, whatever you ride.
+- **Fruit of Grisaia in feeding upgrades.** Sophisticated Backpacks' feeding upgrades didn't recognize Botania's Fruit of Grisaia as food. With Spice of Life: Valheim Edition installed, BTH Tweaks lets them feed it to you like any other food. It uses mana, as when you eat it yourself, and has to be bound to you.
 
 ## Tweaks
 

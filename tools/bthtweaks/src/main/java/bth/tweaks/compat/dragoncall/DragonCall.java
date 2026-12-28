@@ -82,6 +82,8 @@ public final class DragonCall {
     private static final int REFUSED_COOLDOWN = 20;
     private static final int RECORD_INTERVAL = 100;
     private static final double ALREADY_HERE = 8;
+    /** Farther from the dragon than this, a player isn't really riding it, even if the server thinks so. */
+    private static final double STALE_RIDE = 16;
     private static final TicketType<ChunkPos> TICKET = TicketType.m_9465_("bthtweaks:dragon_call",
         Comparator.comparingLong(ChunkPos::m_45588_), LOAD_TIMEOUT + 40);
 
@@ -386,7 +388,11 @@ public final class DragonCall {
             return false;
         }
         if (player.m_20201_() == dragon.m_20201_()) {
-            return false; // Already riding it.
+            if (player.m_9236_() == dragon.m_9236_() && player.m_20280_(dragon) <= STALE_RIDE * STALE_RIDE) {
+                tell(player, Component.m_237110_("message.bthtweaks.dragon_riding", dragon.m_5446_()));
+                return false;
+            }
+            player.m_8127_(); // Something moved the player away without dismounting them.
         }
         if (!checkDimension(player, breed(dragon), dragon.m_9236_().m_46472_())) {
             return false;
