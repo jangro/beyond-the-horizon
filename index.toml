@@ -6589,9 +6589,9 @@ hash = "b44eefe75256ad5b333d2769da616c1942d8753563230724564718752f93bec8"
 metafile = true
 
 [[files]]
-file = "shaderpacks/ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.7.txt"
-hash = "b01fa3a0a77867f35671beb4ba818637c3868f5624669ee2d23d2318efa217f5"
+file = "shaderpacks/ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8.txt"
+hash = "7072862ddb7f40d5641bc2a9b9e2f88bf5f0b1ee902c2f1de203ae7dd346400b"
 
 [[files]]
-file = "shaderpacks/ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.7.txt"
-hash = "4e9d80d6a2adb740abe39f4e4572900e360a536742d1b1cf5546212d6beeb65a"
+file = "shaderpacks/ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.8.txt"
+hash = "1b6cdb1da2b6c92b64fd799473c975f746276b535129e0f7d9455fdbe2fb612a"

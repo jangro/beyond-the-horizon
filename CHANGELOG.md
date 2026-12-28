@@ -15,6 +15,7 @@ All notable changes to this project will be documented in this file.
 - Journey Act VII is now about endgame goals: make an item Eternal, trade an Ancient Diamond Coin for a Heart Container, visit Ratlantis, forge the Terminus and make NanoBot Soda
 - The Guardian of Gaia is now one of the Heroic Deeds in Act VI
 - Dragon quests explain hatching, calling and what each dragon is good at
+- Fewer clouds with shaders on
 
 ### Fixed
 - Pressing Alt while moving forward no longer opens the wallet
