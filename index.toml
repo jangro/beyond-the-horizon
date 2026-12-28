@@ -72,7 +72,7 @@ hash = "c838b961f260f8b13664634ebf91b77de8b5b08dbd46b419d16d2a022f158769"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "2a6ff816cee8fd6cef001dbda48dfbd173d1ef9d7a22b3569e56a7e87b431546"
+hash = "43c274989b0b9d25d73dd36c66e425dad4fa1d03535d2713ee54ab03474cd9bc"
 
 [[files]]
 file = "config/betterdays-common.toml"
@@ -4962,7 +4962,7 @@ metafile = true
 
 [[files]]
 file = "mods/bth-tweaks.pw.toml"
-hash = "108b57d93f2f3242ccd8ef9e6045c9dba63736e97beb2062bafa0fd4248963fe"
+hash = "6fb706188b887c885bd1c62d25c698e8ee1dfa7d1048f67c9704fa6a1b609d42"
 metafile = true
 
 [[files]]
