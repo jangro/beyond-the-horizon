@@ -21,6 +21,7 @@ All notable changes to this project will be documented in this file.
 ### Fixed
 - Pressing Alt while moving forward no longer opens the wallet
 - The Fruit of Grisaia now works with feeding upgrades
+- Ender IO's Alloy Smelter can make dark matter from edelwood logs, and 11 other furnace recipes it was missing
 
 ## [1.17.1] - 2026-12-27
 

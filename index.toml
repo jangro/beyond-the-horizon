@@ -4576,7 +4576,7 @@ hash = "6e716c7d149f7527d6a9d521ec3e75297e67ec0ec4f330dde1f97197879b6d49"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/enderio.js"
-hash = "8813edffa2b2d08cc7fc4db7eae20a806a96f332a5b22f9b23dcfd052cc6ce31"
+hash = "9f174d53b1cf37e0ae770d87bb90ffd245a4b4f6161fdf932c27d2b15abecef6"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/exposure.js"

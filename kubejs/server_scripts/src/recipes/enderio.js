@@ -73,6 +73,32 @@ ServerEvents.recipes(event => {
     }
   }).id(`${ID_PREFIX}alloy_smelting/uranium`);
 
+  // Ender IO copies furnace recipes to its smelters, but skips those that are conditional, added by a script or
+  // have their type written as "smelting" instead of "minecraft:smelting". Add the ones it misses.
+  [
+    ['forbidden_arcanus:edelwood_log', 'forbidden_arcanus:dark_matter', 0.4],
+    ['forbidden_arcanus:rotten_leather', 'minecraft:leather', 0],
+    ['irons_spellbooks:arcane_debris', 'irons_spellbooks:arcane_salvage', 0.1],
+    ['minecraft:terracotta', 'clayworks:glazed_terracotta', 0.1],
+    ['oceansdelight:elder_guardian_slice', 'oceansdelight:cooked_elder_guardian_slice', 0.65],
+    ['oceansdelight:guardian_tail', 'oceansdelight:cooked_guardian_tail', 0.45],
+    ['oceansdelight:stuffed_cod', 'oceansdelight:cooked_stuffed_cod', 0.35],
+    ['oceansdelight:tentacle_on_a_stick', 'oceansdelight:baked_tentacle_on_a_stick', 0.35],
+    ['sullysmod:deepslate_jade_ore', 'sullysmod:rough_jade', 0.7],
+    ['sullysmod:jade_ore', 'sullysmod:rough_jade', 0.7],
+    ['sullysmod:lanternfish', 'sullysmod:cooked_lanternfish', 0.35],
+    ['sullysmod:piranha', 'sullysmod:cooked_piranha', 0.35],
+  ].forEach(([input, output, experience]) => {
+    event.custom({
+      "type": "enderio:alloy_smelting",
+      "energy": 1500,
+      "experience": experience,
+      "inputs": [{ "count": 1, "ingredient": { "item": input } }],
+      "is_smelting": true,
+      "result": { "item": output }
+    }).id(`${ID_PREFIX}smelting/${input.replace(':', '/')}`);
+  });
+
   // Electrum
   event.custom({
     "type": "enderio:alloy_smelting",
