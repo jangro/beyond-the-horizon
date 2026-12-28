@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [Unreleased]
+## [1.18.1] - 2026-12-28
 
 ### Fixed
 - Flying a dragon down out of the Aether no longer throws you off when you arrive in the Overworld

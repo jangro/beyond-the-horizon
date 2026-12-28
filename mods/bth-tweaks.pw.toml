@@ -1,13 +1,13 @@
 name = "BTH Tweaks"
-filename = "bthtweaks-1.2.10.jar"
+filename = "bthtweaks-1.2.11.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f444c73b285d325774141187338a0cbff9e18b86"
+hash = "bc4f91437a4dabc15ec5b91bd624fd330df6adbf"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10690852
+file-id = 10691882
 project-id = 1877677
