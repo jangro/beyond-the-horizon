@@ -7,6 +7,7 @@ import bth.tweaks.compat.MountControlsClient;
 import bth.tweaks.compat.LightmansCurrencyCompat;
 import bth.tweaks.compat.NomadicTentsCompat;
 import bth.tweaks.compat.SolValheimCompat;
+import bth.tweaks.compat.TeleportDismount;
 import bth.tweaks.compat.dragoncall.DragonCall;
 import bth.tweaks.compat.dragoncall.DragonCallClient;
 import bth.tweaks.compat.mapmarkers.MapMarkersClient;
@@ -33,6 +34,8 @@ public class BthTweaks {
             MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, LightmansCurrencyCompat::onItemPickup);
         }
         MountControls.register();
+        MinecraftForge.EVENT_BUS.addListener(TeleportDismount::onServerTick);
+        MinecraftForge.EVENT_BUS.addListener(TeleportDismount::onServerStopped);
         if (FMLEnvironment.dist == Dist.CLIENT) {
             MountControlsClient.register(FMLJavaModLoadingContext.get().getModEventBus());
             if (ModList.get().isLoaded("ftbchunks") && ModList.get().isLoaded("moonlight")) {

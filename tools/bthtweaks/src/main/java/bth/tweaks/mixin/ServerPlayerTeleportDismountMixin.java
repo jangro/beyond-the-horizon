@@ -1,5 +1,6 @@
 package bth.tweaks.mixin;
 
+import bth.tweaks.compat.TeleportDismount;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.Entity;
@@ -18,16 +19,9 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
  */
 @Mixin(ServerPlayer.class)
 abstract class ServerPlayerTeleportDismountMixin {
-    /** Shorter teleports are left alone; mods use them to adjust a rider's position. */
-    private static final double BTHTWEAKS$MAX_DISTANCE = 16;
-
     @Inject(method = "m_6021_(DDD)V", at = @At("HEAD"), remap = false)
-    private void bthtweaks$dismountBeforeTeleport(double x, double y, double z, CallbackInfo ci) {
-        ServerPlayer self = (ServerPlayer) (Object) this;
-        Entity vehicle = self.m_20202_();
-        if (vehicle != null && vehicle.m_20275_(x, y, z) > BTHTWEAKS$MAX_DISTANCE * BTHTWEAKS$MAX_DISTANCE) {
-            self.m_8127_();
-        }
+    private void bthtweaks$checkMountAfterTeleport(double x, double y, double z, CallbackInfo ci) {
+        TeleportDismount.onTeleport((ServerPlayer) (Object) this, x, y, z);
     }
 
     @Inject(method = "changeDimension(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraftforge/common/util/ITeleporter;)Lnet/minecraft/world/entity/Entity;",

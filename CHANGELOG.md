@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Fixed
+- Flying a dragon down out of the Aether no longer throws you off when you arrive in the Overworld
+- Ars Nouveau warp portals can no longer separate you from your mount
+
 ## [1.18] - 2026-12-28
 
 ### Added
