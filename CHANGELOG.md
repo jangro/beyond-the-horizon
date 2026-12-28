@@ -16,9 +16,11 @@ All notable changes to this project will be documented in this file.
 - The Guardian of Gaia is now one of the Heroic Deeds in Act VI
 - Dragon quests explain hatching, calling and what each dragon is good at
 - Fewer clouds with shaders on
+- The Fruit of Grisaia's tooltip shows its food stats
 
 ### Fixed
 - Pressing Alt while moving forward no longer opens the wallet
+- The Fruit of Grisaia now works with feeding upgrades
 
 ## [1.17.1] - 2026-12-27
 

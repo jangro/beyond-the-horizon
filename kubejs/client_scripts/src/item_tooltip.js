@@ -5,6 +5,9 @@
  * 
  */
 
+const $SolValheim = Java.loadClass('vice.sol_valheim.SOLValheim');
+const $FruitTooltipFlag = Java.loadClass('net.minecraft.world.item.TooltipFlag');
+
 /**
  * Event handler for adding tooltips.
  */
@@ -120,4 +123,10 @@ ItemEvents.tooltip(event => {
   addTooltip('alexscaves:biome_treat', 'tooltip.bth.alexscaves.biome_treat');
 
   addTooltip('supplementaries:lunch_basket', 'tooltip.bth.supplementaries.lunch_basket');
+
+  // The Fruit of Grisaia is not a food item, so SoL: Valheim doesn't show what it gives. Show the stats of
+  // the food it fills the slot with (see server_scripts/src/item_events.js).
+  event.addAdvanced('botania:infinite_fruit', (stack, advanced, text) => {
+    $SolValheim.addTooltip(Item.of('bth:fruit_of_grisaia'), $FruitTooltipFlag.NORMAL, text);
+  });
 });

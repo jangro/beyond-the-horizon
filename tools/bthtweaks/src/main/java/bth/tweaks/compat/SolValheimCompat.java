@@ -41,6 +41,11 @@ public final class SolValheimCompat {
         return Access.shouldAutoFeed(player, item);
     }
 
+    /** Puts the food in a food slot without using up an item. */
+    public static void eat(Player player, Item item) {
+        Access.eat(player, item);
+    }
+
     /** PlayerEvent.Clone listener, only registered when Spice of Life is loaded. */
     public static void onClone(PlayerEvent.Clone event) {
         if (!event.isWasDeath() && !event.getEntity().m_9236_().f_46443_) {
@@ -74,6 +79,10 @@ public final class SolValheimCompat {
                 }
             }
             return false;
+        }
+
+        static void eat(Player player, Item item) {
+            ((PlayerEntityMixinDataAccessor) player).sol_valheim$getFoodData().eatItem(item);
         }
 
         private static java.lang.reflect.Field foodField;

@@ -1188,7 +1188,7 @@ hash = "8c5be2f9d00bca5bb38d1458cd12be9a457b4da9e85571ace17ed69da8515604"
 
 [[files]]
 file = "kubejs/client_scripts/src/item_tooltip.js"
-hash = "efdb5558b86756a3f777d54a84fa66cccf4d780c9ca09c4a00221934fa7916a2"
+hash = "3e7da2e160310eec76f118a046e80de2a389310753be43a4a04d113440b9a780"
 
 [[files]]
 file = "kubejs/client_scripts/src/jei_add_plushies.js"
