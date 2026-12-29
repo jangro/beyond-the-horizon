@@ -1,7 +1,21 @@
 {
-  "parent": "minecraft:block/template_daylight_detector",
+  "parent": "minecraft:block/thin_block",
+  "loader": "forge:composite",
   "textures": {
-    "side": "bthtweaks:block/blood_moon_dial_side",
-    "top": "bthtweaks:block/blood_moon_dial_5"
+    "particle": "bthtweaks:block/blood_moon_dial_side"
+  },
+  "children": {
+    "dial": {
+      "parent": "bthtweaks:block/blood_moon_dial",
+      "render_type": "minecraft:solid",
+      "textures": {
+        "side": "bthtweaks:block/blood_moon_dial_side",
+        "top": "bthtweaks:block/blood_moon_dial_5"
+      }
+    },
+    "glass": {
+      "parent": "bthtweaks:block/blood_moon_dial_glass",
+      "render_type": "minecraft:translucent"
+    }
   }
 }
