@@ -4,7 +4,11 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Added
+- Blood Moon Dial: shows the chance of a blood moon tonight and gives a matching redstone signal
+
 ### Changed
+- Blood moons are no longer tied to the full moon. They come at random, about every 11 nights, and get more likely each night without one
 - The Guardian of Gaia quest explains how to unlock the ritual in the Lexica Botania
 
 ### Fixed
