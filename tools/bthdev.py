@@ -386,7 +386,8 @@ def _nbt_write(t, v):
 
 
 def freeze_world_clock(world):
-    """Noon, clear weather, no day/night or weather cycle, creative with cheats in the test world."""
+    """Noon, clear weather, no day/night or weather cycle, creative with cheats, and a new player
+    in the test world."""
     path = os.path.join(world, "level.dat")
     b = gzip.decompress(open(path, "rb").read())
     root_name, i = _nbt_read(b, 1, 8)
@@ -406,7 +407,13 @@ def freeze_world_clock(world):
     data["allowCommands"] = (1, 1)
     data["GameType"] = (3, 1)
     if "Player" in data:
-        data["Player"][1]["playerGameType"] = (3, 1)
+        # A new player at the template's position, so the pack hands out its starter items again
+        # instead of everything the template's player had picked up.
+        keep = ("DataVersion", "UUID", "Dimension", "Pos", "Rotation")
+        player = {k: v for k, v in data["Player"][1].items() if k in keep}
+        player["playerGameType"] = (3, 1)
+        data["Player"] = (10, player)
+    shutil.rmtree(os.path.join(world, "playerdata"), ignore_errors=True)
     out = bytes([10]) + _nbt_write(8, root_name) + _nbt_write(10, root)
     with open(path, "wb") as f:
         f.write(gzip.compress(out))
@@ -490,6 +497,26 @@ def install_options(keep=False, sound=False):
     if not sound:
         disable_voice_chat()
     toggle_voice_chat_jar(enabled=sound)
+
+
+def set_lod_generation(enabled):
+    """Distant Horizons generates LODs for the whole render distance, which keeps the CPU busy and
+    slows tests down. Off, it only makes LODs of chunks that are loaded."""
+    path = os.path.join(mc_dir(), "config", "DistantHorizons.toml")
+    if not os.path.exists(path):
+        return
+    plan = "DISABLED"
+    if enabled:
+        with open(os.path.join(REPO, "config", "DistantHorizons.toml"), encoding="utf-8") as f:
+            plan = re.search(r'^\s*generatorPlan = "(\w+)"', f.read(), re.M).group(1)
+    with open(path, encoding="utf-8") as f:
+        text = f.read()
+    text, n = re.subn(r'^(\s*generatorPlan = )"\w+"', rf'\g<1>"{plan}"', text, flags=re.M)
+    if n != 1:
+        print("warning: generatorPlan not found in DistantHorizons.toml; LOD generation unchanged")
+        return
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text)
 
 
 def toggle_voice_chat_jar(enabled):
@@ -582,6 +609,7 @@ def cmd_test(args):
     subprocess.run(["pkill", "-f", f"prismlauncher --launch {INSTANCE_ID} "], capture_output=True)
     restore_world(args.fresh, args.template)
     install_options(keep=args.keep_options, sound=args.sound)
+    set_lod_generation(args.lods)
     # Extra jars (diagnostic mods etc.) live only for this run; the next sync prunes them.
     for jar in args.extra_mod or []:
         shutil.copy2(jar, os.path.join(mc_dir(), "mods", os.path.basename(jar)))
@@ -761,6 +789,7 @@ def main():
     s.add_argument("--offline", action="store_true", help="launch offline (player 'Dev')")
     s.add_argument("--keep-options", action="store_true", help="don't reset options.txt to pack defaults")
     s.add_argument("--sound", action="store_true", help="don't mute master volume or disable voice chat (mic)")
+    s.add_argument("--lods", action="store_true", help="let Distant Horizons generate LODs like in the pack")
     s.add_argument("--play", type=int, default=90, help="seconds to stay in world after joining")
     s.add_argument("--no-bridge", action="store_true", help="leave out BTH Bridge (installed by default)")
     s.add_argument("--keep", action="store_true", help="leave the game running after a successful join")
