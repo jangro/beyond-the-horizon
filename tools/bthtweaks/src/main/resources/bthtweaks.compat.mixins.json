@@ -4,6 +4,6 @@
   "package": "bth.tweaks.mixin.compat",
   "compatibilityLevel": "JAVA_17",
   "mixins": ["EnderIOSoulEngineMixin", "IEWireCollisionsMixin", "SophisticatedFeedingMixin", "BarebackSaddleMixin", "RatsHatMixin", "RatLumberjackMixin", "RatQuarryMixin", "WandsBackpackMixin", "WandsCopyPropsMixin", "LootrTickerMixin", "EnchantFilterLogMixin", "HerbalCookieFlourMixin", "IronsTrialSpawnerMixin", "BetterEndIslandBellMixin", "KettleAccessor", "KettleTankRecipeMixin", "HappyGhastClimbMixin", "EndergradeClimbMixin", "DomesticationLanternMixin", "DragonFreeLookMixin"],
-  "client": ["RusticEngineerKeyMixin", "DefaultOptionsModifierMixin", "BundleReleaseSelectMixin", "WandScreenBackpackMixin", "HorseBannerLayerMixin", "HerbalCookieJeiFlourMixin", "DragonSneakDescendMixin", "AlexsCavesSneakDescendMixin", "SmallShipsTipsMixin", "DragonControlsMessageMixin", "FtbLargeMapMarkersButtonMixin", "MapDataAppliedMixin", "FlywheelMacBackendMixin"],
+  "client": ["RusticEngineerKeyMixin", "DefaultOptionsModifierMixin", "BundleReleaseSelectMixin", "WandScreenBackpackMixin", "HorseBannerLayerMixin", "HerbalCookieJeiFlourMixin", "DragonSneakDescendMixin", "AlexsCavesSneakDescendMixin", "SmallShipsTipsMixin", "DragonControlsMessageMixin", "FtbLargeMapMarkersButtonMixin", "MapDataAppliedMixin", "FlywheelMacBackendMixin", "JadeOverlayAccessor", "TetraScannerPositionMixin", "TetraScannerSoundMixin"],
   "injectors": { "defaultRequire": 1 }
 }

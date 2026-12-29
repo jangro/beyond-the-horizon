@@ -13,9 +13,11 @@ All notable changes to this project will be documented in this file.
 - Ore processing is more even between machines: Integrated Dynamics' squeezers give less from most ores, and the Sag Mill gives less diamond, emerald and redstone
 - Create's Crushing Wheels give more coal, and Immersive Engineering's Crusher gives more copper
 - The Orechid makes mithril ore instead of arcane debris
+- The Holosphere's scanner bar sits below the box that shows what you're looking at
 
 ### Fixed
 - JEI shows where to find mithril ore
+- The Holosphere's scanner no longer goes silent after changing dimension or rejoining a server
 
 ## [1.18.1] - 2026-12-28
 
