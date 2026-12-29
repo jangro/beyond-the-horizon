@@ -124,6 +124,8 @@ ItemEvents.tooltip(event => {
 
   addTooltip('supplementaries:lunch_basket', 'tooltip.bth.supplementaries.lunch_basket');
 
+  addTooltip('bthtweaks:blood_moon_dial', 'tooltip.bth.blood_moon_dial');
+
   // The Fruit of Grisaia is not a food item, so SoL: Valheim doesn't show what it gives. Show the stats of
   // the food it fills the slot with (see server_scripts/src/item_events.js).
   event.addAdvanced('botania:infinite_fruit', (stack, advanced, text) => {

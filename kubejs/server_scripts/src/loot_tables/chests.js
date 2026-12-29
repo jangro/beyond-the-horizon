@@ -204,6 +204,9 @@ ServerEvents.chestLootTables(event => {
       pool.addItem('bth:adventurers_spell_book').randomChance(0.8);
     });
     table.addPool(pool => {
+      pool.addItem('bthtweaks:blood_moon_dial').randomChance(0.4);
+    });
+    table.addPool(pool => {
       pool.addItem(BTH_RUINED_HANGAR_MAP);
       pool.addItem(BTH_TINKERER_HOUSE_MAP);
       pool.addItem(BTH_BATTLE_GROUNDS_MAP);
@@ -328,6 +331,9 @@ ServerEvents.chestLootTables(event => {
     });
     table.addPool(pool => {
       pool.addItem('minecraft:spyglass').randomChance(0.5);
+    });
+    table.addPool(pool => {
+      pool.addItem('bthtweaks:blood_moon_dial').randomChance(0.1);
     });
     table.addPool(pool => {
       pool.rolls = [1, 4];
@@ -490,6 +496,22 @@ ServerEvents.chestLootTables(event => {
       pool.addItem('irons_spellbooks:gold_spell_book', 10);
       pool.addItem('irons_spellbooks:diamond_spell_book', 5);
       pool.addItem('forbidden_arcanus:corrupt_soul', 5);
+    });
+    table.addPool(pool => {
+      pool.addItem('bthtweaks:blood_moon_dial').randomChance(0.2);
+    });
+  });
+
+  // Blood Moon Dial in chests that belong to witches, wizards and cartographers
+  [
+    ['idas:wizardtower/wizardtower_top', 0.2],
+    ['idas:witches_treestump/witches_treestump', 0.2],
+    ['minecraft:village/village_cartographer', 0.05],
+  ].forEach(function (entry) {
+    event.modify(entry[0], table => {
+      table.addPool(pool => {
+        pool.addItem('bthtweaks:blood_moon_dial').randomChance(entry[1]);
+      });
     });
   });
 

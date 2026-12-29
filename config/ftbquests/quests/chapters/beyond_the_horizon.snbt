@@ -911,6 +911,27 @@
 			x: 10.0d
 			y: -4.5d
 		}
+		{
+			description: [
+				"Blood moons come at random. After one there are a few quiet nights, then the chance goes up every night until the next one."
+				""
+				"Monsters spawn on the surface during a blood moon and you can't sleep through it, so it helps to know when one is likely."
+				""
+				"The &aBlood Moon Dial&r shows the chance for tonight. &6Right-Click&r it to see the exact number."
+				""
+				"It also gives a redstone signal that gets stronger as the chance goes up. Full strength (15) means the blood moon is up right now."
+			]
+			id: "2E4EA0100437308D"
+			subtitle: "Know when the next one is coming."
+			tasks: [{
+				id: "530B7A43EA98AED6"
+				item: "bthtweaks:blood_moon_dial"
+				type: "item"
+			}]
+			title: "Blood Moons"
+			x: 11.0d
+			y: -4.5d
+		}
 	]
 	title: "Tips and Hints"
 }

@@ -120,6 +120,7 @@ MoreJSEvents.wandererTrades((event) => {
   // Rare
   event.addTrade(1, TradeItem.of('createdeco:copper_coin', 1, 2), 'minecraft:slime_ball');
   event.addTrade(1, TradeItem.of('createdeco:copper_coin', 2, 6), 'supplementaries:globe');
+  event.addTrade(1, TradeItem.of('createdeco:copper_coin', 4, 8), 'bthtweaks:blood_moon_dial');
   event.addTrade(1, TradeItem.of('createdeco:copper_coin', 2, 6), 'botania:white_mystical_flower');
   event.addTrade(1, TradeItem.of('createdeco:copper_coin', 2, 6), 'forbidden_arcanus:yellow_orchid');
   event.addTrade(1, TradeItem.of('createdeco:copper_coin', 6, 9), 'forbidden_arcanus:nipa');
