@@ -1,0 +1,18 @@
+{
+  "type": "immersiveengineering:crusher",
+  "energy": 6000,
+  "input": {
+    "item": "forbidden_arcanus:stella_arcanum"
+  },
+  "result": {
+    "item": "forbidden_arcanus:stellarite_piece"
+  },
+  "secondaries": [
+    {
+      "chance": 0.5,
+      "output": {
+        "item": "forbidden_arcanus:stellarite_piece"
+      }
+    }
+  ]
+}

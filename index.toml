@@ -1627,6 +1627,14 @@ file = "kubejs/data/bth/loot_tables/stamina_vessel.json"
 hash = "3974b3e1e8cf8a052bdc35723f92faba3ab37fa0f1b5c1acce1d8a66318b9520"
 
 [[files]]
+file = "kubejs/data/bth/recipes/ore_processing/crusher/forbidden_arcanus/stella_arcanum.json"
+hash = "da4788ee801f8e473debc897d94355b8a9c99217c39b2fdda4716c76653a8786"
+
+[[files]]
+file = "kubejs/data/bth/recipes/ore_processing/crusher/minecraft/ancient_debris.json"
+hash = "d980fcb6b7e495500130bee0704fc2c7e45910defa55d946695e30642672c045"
+
+[[files]]
 file = "kubejs/data/bth/recipes/plastic.json"
 hash = "442e2f11e8ef57efa75b7d795e3eebc14f645f9630ad7005151ced78c2daf328"
 
@@ -4593,6 +4601,10 @@ hash = "84d9c297e65941bd7c7dacb1389aca5a73eb8d0fcb9156661e3fb861a2b688c5"
 [[files]]
 file = "kubejs/server_scripts/src/recipes/integrateddynamics.js"
 hash = "708c3d425930a2638e7eda490baf9e9a09a923a7af3577ca78d53e50a99e0f12"
+
+[[files]]
+file = "kubejs/server_scripts/src/recipes/ore_processing.js"
+hash = "d6c6dfecafd928376339f37a2c2770754d1d52a646973104ad8990514ca0da6b"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/pneumaticcraft.js"

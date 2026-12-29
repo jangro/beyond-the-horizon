@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file.
 
 ### Added
 - Mithril ore can be processed in Ender IO's Sag Mill and Create's Crushing Wheels
+- 11 more ores can be processed in the ore machines, including xpetrified, arcane crystal, skyjade, jade and Enlightened End's ores, and the machines now support nearly all of the pack's ores
 - Raw mithril can be smelted in a regular furnace and Ender IO's Alloy Smelter
 - Tetra's Holosphere scanner detects mithril ore
 
