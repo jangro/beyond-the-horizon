@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [Unreleased]
+## [1.19] - 2026-12-29
 
 ### Added
 - Mithril ore can be processed in Ender IO's Sag Mill and Create's Crushing Wheels
