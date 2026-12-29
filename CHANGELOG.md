@@ -7,6 +7,9 @@ All notable changes to this project will be documented in this file.
 ### Changed
 - The Guardian of Gaia quest explains how to unlock the ritual in the Lexica Botania
 
+### Fixed
+- The Graveyard quests explain correctly how to fill the Vial of Blood and summon the Corrupted Champion
+
 ## [1.19] - 2026-12-29
 
 ### Added

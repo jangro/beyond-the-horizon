@@ -86,7 +86,7 @@
 		}
 		{
 			dependencies: ["5D1DD8AFBFDEEB84"]
-			description: ["Craft a &aBone Dagger&r and collect blood from villagers with an empty glass bottle."]
+			description: ["Craft a &aBone Dagger&r and hold an empty glass bottle in your &6off hand&r. Each villager you kill with the dagger adds blood. The ritual needs a &6full vial, 8 villagers&r."]
 			id: "3FE31FF174F08B7E"
 			subtitle: "A Vial of Blood"
 			tasks: [{ id: "416B0426F3353389", item: "graveyard:vial_of_blood", type: "item" }]
@@ -101,7 +101,7 @@
 				"3FE31FF174F08B7E"
 			]
 			description: [
-				"Stack the three pieces on the altar, &6lower, middle, upper&r. Then use the Vial of Blood on it &6at night&r."
+				"Place the three pieces on the three stone circles in front of the altar: &6middle&r in the center, &6lower&r and &6upper&r on either side. Then use a full Vial of Blood on the altar &6at night&r."
 				""
 				"The Corrupted Champion fights in three forms and summons corpses to help it. Defeat it for one of five &5bone staffs&r."
 			]
