@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "power=0": {
+      "model": "bthtweaks:block/blood_moon_dial_0"
+    },
+    "power=1": {
+      "model": "bthtweaks:block/blood_moon_dial_1"
+    },
+    "power=2": {
+      "model": "bthtweaks:block/blood_moon_dial_1"
+    },
+    "power=3": {
+      "model": "bthtweaks:block/blood_moon_dial_2"
+    },
+    "power=4": {
+      "model": "bthtweaks:block/blood_moon_dial_2"
+    },
+    "power=5": {
+      "model": "bthtweaks:block/blood_moon_dial_2"
+    },
+    "power=6": {
+      "model": "bthtweaks:block/blood_moon_dial_3"
+    },
+    "power=7": {
+      "model": "bthtweaks:block/blood_moon_dial_3"
+    },
+    "power=8": {
+      "model": "bthtweaks:block/blood_moon_dial_3"
+    },
+    "power=9": {
+      "model": "bthtweaks:block/blood_moon_dial_3"
+    },
+    "power=10": {
+      "model": "bthtweaks:block/blood_moon_dial_4"
+    },
+    "power=11": {
+      "model": "bthtweaks:block/blood_moon_dial_4"
+    },
+    "power=12": {
+      "model": "bthtweaks:block/blood_moon_dial_4"
+    },
+    "power=13": {
+      "model": "bthtweaks:block/blood_moon_dial_4"
+    },
+    "power=14": {
+      "model": "bthtweaks:block/blood_moon_dial_4"
+    },
+    "power=15": {
+      "model": "bthtweaks:block/blood_moon_dial_5"
+    }
+  }
+}

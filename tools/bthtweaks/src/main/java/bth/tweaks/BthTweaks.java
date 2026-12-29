@@ -8,6 +8,7 @@ import bth.tweaks.compat.LightmansCurrencyCompat;
 import bth.tweaks.compat.NomadicTentsCompat;
 import bth.tweaks.compat.SolValheimCompat;
 import bth.tweaks.compat.TeleportDismount;
+import bth.tweaks.compat.bloodmoon.BloodMoon;
 import bth.tweaks.compat.dragoncall.DragonCall;
 import bth.tweaks.compat.dragoncall.DragonCallClient;
 import bth.tweaks.compat.mapmarkers.MapMarkersClient;
@@ -33,6 +34,7 @@ public class BthTweaks {
             // Must run before Lightman's own pickup handler (normal priority).
             MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, LightmansCurrencyCompat::onItemPickup);
         }
+        BloodMoon.register(FMLJavaModLoadingContext.get().getModEventBus());
         MountControls.register();
         MinecraftForge.EVENT_BUS.addListener(TeleportDismount::onServerTick);
         MinecraftForge.EVENT_BUS.addListener(TeleportDismount::onServerStopped);

@@ -119,6 +119,10 @@ file = "config/bth.json"
 hash = "f26331d2a119362cb1d02e25cbbcacd6d9aedd450aa743ffb725e98f8c05101c"
 
 [[files]]
+file = "config/bthtweaks-blood-moon.toml"
+hash = "0594dc90a8f903547614ea5c950bd6243eade87272e946d631b8a8c0ba565e1a"
+
+[[files]]
 file = "config/c2me.toml"
 hash = "afe6bf58dc2c5ce4a36ecd5547742962de724e3f20895a4aff607c2e32823edc"
 

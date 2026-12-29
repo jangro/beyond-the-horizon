@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_daylight_detector",
+  "textures": {
+    "side": "bthtweaks:block/blood_moon_dial_side",
+    "top": "bthtweaks:block/blood_moon_dial_5"
+  }
+}

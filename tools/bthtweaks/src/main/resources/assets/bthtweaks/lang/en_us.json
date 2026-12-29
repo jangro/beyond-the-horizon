@@ -22,5 +22,10 @@
   "tips.bthtweaks.throttle": "Throttle Up / Down",
   "tips.bthtweaks.auto_forward": "Auto-forward (double-tap)",
   "tips.bthtweaks.ability": "Special Ability",
-  "tips.bthtweaks.turn": "Turn"
+  "tips.bthtweaks.turn": "Turn",
+  "block.bthtweaks.blood_moon_dial": "Blood Moon Dial",
+  "message.bthtweaks.blood_moon_tonight": "Blood moon tonight: %s%%",
+  "message.bthtweaks.blood_moon_tomorrow": "Blood moon tomorrow night: %s%%",
+  "message.bthtweaks.blood_moon_now": "Blood moon now!",
+  "config.jade.plugin_bthtweaks.blood_moon_dial": "Blood Moon Dial"
 }
