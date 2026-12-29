@@ -120,7 +120,7 @@ hash = "f26331d2a119362cb1d02e25cbbcacd6d9aedd450aa743ffb725e98f8c05101c"
 
 [[files]]
 file = "config/bthtweaks-blood-moon.toml"
-hash = "0594dc90a8f903547614ea5c950bd6243eade87272e946d631b8a8c0ba565e1a"
+hash = "3b85a40290140c942a40bf76aef8a02281b87e1d259b63ff4af771da2bba5a0b"
 
 [[files]]
 file = "config/c2me.toml"
@@ -396,7 +396,7 @@ hash = "ffda4fab8753cb4ece05f3c0055898b20ba254f64f475b866a25bd8bbed05a86"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/beyond_the_horizon.snbt"
-hash = "0cfb70eb4bf3d8003984646c7d93df7e7a1fc7897e535f4137890579517fc8fe"
+hash = "a4720cea3aade07856942d40e93a1f83bb22a1944ccd1d0e622565350ab8ffde"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bounty_hunter.snbt"

@@ -14,6 +14,8 @@ public final class BloodMoonState extends SavedData {
 
     /** Counted nights without a blood moon; starts below zero in a new world for the grace period. */
     private int nights;
+    /** The world is new and hasn't had its first blood moon, which is guaranteed after the grace period. */
+    private boolean firstPending;
     private long lastRollDay = -1;
     private long bloodMoonDay = -1;
 
@@ -26,6 +28,7 @@ public final class BloodMoonState extends SavedData {
         int grace = BloodMoonConfig.GRACE_DAYS.get();
         if (day < grace) {
             state.nights = BloodMoonConfig.QUIET_NIGHTS.get() - grace + (int) day;
+            state.firstPending = true;
         }
         return state;
     }
@@ -33,6 +36,7 @@ public final class BloodMoonState extends SavedData {
     private static BloodMoonState load(CompoundTag tag) {
         BloodMoonState state = new BloodMoonState();
         state.nights = tag.m_128451_("Nights");
+        state.firstPending = tag.m_128471_("FirstPending");
         state.lastRollDay = tag.m_128454_("LastRollDay");
         state.bloodMoonDay = tag.m_128454_("BloodMoonDay");
         return state;
@@ -41,6 +45,7 @@ public final class BloodMoonState extends SavedData {
     @Override
     public CompoundTag m_7176_(CompoundTag tag) {
         tag.m_128405_("Nights", nights);
+        tag.m_128379_("FirstPending", firstPending);
         tag.m_128356_("LastRollDay", lastRollDay);
         tag.m_128356_("BloodMoonDay", bloodMoonDay);
         return tag;
@@ -58,7 +63,7 @@ public final class BloodMoonState extends SavedData {
         if (bloodMoonDay == day) { // already started by a command
             return Roll.NONE;
         }
-        boolean hit = random.m_188501_() * 100 < chance(nights);
+        boolean hit = random.m_188501_() * 100 < chance();
         nights++;
         if (!hit) {
             return Roll.NONE;
@@ -71,6 +76,7 @@ public final class BloodMoonState extends SavedData {
     public void startedOn(long day) {
         bloodMoonDay = day;
         nights = 0;
+        firstPending = false;
         m_77762_();
     }
 
@@ -98,11 +104,14 @@ public final class BloodMoonState extends SavedData {
         if (bloodMoonDay == day(overworld) && mode(overworld) == TONIGHT) {
             return 100;
         }
-        return BloodMoonConfig.ENABLED.get() ? chance(nights) : 0;
+        return BloodMoonConfig.ENABLED.get() ? chance() : 0;
     }
 
-    private static int chance(int quietNightsSoFar) {
-        long counted = Math.max(0, quietNightsSoFar + 1 - BloodMoonConfig.QUIET_NIGHTS.get());
+    private int chance() {
+        long counted = Math.max(0, nights + 1 - BloodMoonConfig.QUIET_NIGHTS.get());
+        if (firstPending && counted > 0 && BloodMoonConfig.GUARANTEED_FIRST.get()) {
+            return 100;
+        }
         return (int) Math.min(100, counted * (counted + 1) / 2 * BloodMoonConfig.CHANCE_GROWTH.get());
     }
 

@@ -7,6 +7,7 @@ public final class BloodMoonConfig {
     public static final ForgeConfigSpec SPEC;
     public static final ForgeConfigSpec.BooleanValue ENABLED;
     public static final ForgeConfigSpec.IntValue GRACE_DAYS;
+    public static final ForgeConfigSpec.BooleanValue GUARANTEED_FIRST;
     public static final ForgeConfigSpec.IntValue QUIET_NIGHTS;
     public static final ForgeConfigSpec.IntValue CHANCE_GROWTH;
     public static final ForgeConfigSpec.IntValue SUPER_PERCENT;
@@ -20,6 +21,9 @@ public final class BloodMoonConfig {
             .define("enabled", false);
         GRACE_DAYS = b.comment("Days before the first blood moon can happen in a new world.")
             .defineInRange("grace_days", 8, 0, 1000);
+        GUARANTEED_FIRST = b.comment("The first night after the grace days is always a blood moon, unless a command started one before.",
+            "With 8 grace days that is the first full moon.")
+            .define("guaranteed_first", true);
         QUIET_NIGHTS = b.comment("Nights without any chance after a blood moon.")
             .defineInRange("quiet_nights", 4, 0, 1000);
         CHANCE_GROWTH = b.comment("After the quiet nights the chance rises by this many percent more every night: with 1 it is 1, 3, 6, 10, 15...",

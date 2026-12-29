@@ -7,6 +7,9 @@
 	#Days before the first blood moon can happen in a new world.
 	#Range: 0 ~ 1000
 	grace_days = 8
+	#The first night after the grace days is always a blood moon, unless a command started one before.
+	#With 8 grace days that is the first full moon.
+	guaranteed_first = true
 	#Nights without any chance after a blood moon.
 	#Range: 0 ~ 1000
 	quiet_nights = 4
