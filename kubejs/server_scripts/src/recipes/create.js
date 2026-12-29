@@ -18,6 +18,10 @@ ServerEvents.recipes(event => {
   // Crushing
   event.recipes.create.crushing(Item.of('rats:plastic_waste').withChance(0.5), 'rats:garbage_pile').id(`${ID_PREFIX}crushing/plastic_waste_from_garbage_pile`);
   event.recipes.create.crushing('enderio:powdered_quartz', 'minecraft:quartz').id(`${ID_PREFIX}crushing/powdered_quartz_from_quartz`);
+  event.recipes.create.crushing(['3x minecraft:coal', Item.of('minecraft:coal').withChance(0.75), Item.of('create:experience_nugget').withChance(0.75), Item.of('minecraft:cobblestone').withChance(0.125)], 'minecraft:coal_ore').processingTime(150).id(`${ID_PREFIX}crushing/coal_ore`);
+  event.recipes.create.crushing(['4x minecraft:coal', Item.of('minecraft:coal').withChance(0.25), Item.of('create:experience_nugget').withChance(0.75), Item.of('minecraft:cobbled_deepslate').withChance(0.125)], 'minecraft:deepslate_coal_ore').processingTime(300).id(`${ID_PREFIX}crushing/deepslate_coal_ore`);
+  event.recipes.create.crushing(['irons_spellbooks:raw_mithril', Item.of('irons_spellbooks:raw_mithril').withChance(0.75), Item.of('create:experience_nugget').withChance(0.75), Item.of('minecraft:cobblestone').withChance(0.125)], 'irons_spellbooks:mithril_ore').processingTime(400).id(`${ID_PREFIX}crushing/mithril_ore`);
+  event.recipes.create.crushing(['2x irons_spellbooks:raw_mithril', Item.of('irons_spellbooks:raw_mithril').withChance(0.25), Item.of('create:experience_nugget').withChance(0.75), Item.of('minecraft:cobbled_deepslate').withChance(0.125)], 'irons_spellbooks:deepslate_mithril_ore').processingTime(400).id(`${ID_PREFIX}crushing/deepslate_mithril_ore`);
 
   // Filling
   event.recipes.create.filling('bth:nanobot_soda_bottle', [Fluid.of('bth:nanobot_soda 125'), 'bth:nanobot_soda_bottle_empty']).id(`${ID_PREFIX}filling/nanobot_soda_filling`);

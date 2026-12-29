@@ -2,6 +2,21 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Added
+- Mithril ore can be processed in Ender IO's Sag Mill and Create's Crushing Wheels
+- Raw mithril can be smelted in a regular furnace and Ender IO's Alloy Smelter
+- Tetra's Holosphere scanner detects mithril ore
+
+### Changed
+- Ore processing is more even between machines: Integrated Dynamics' squeezers give less from most ores, and the Sag Mill gives less diamond, emerald and redstone
+- Create's Crushing Wheels give more coal, and Immersive Engineering's Crusher gives more copper
+- The Orechid makes mithril ore instead of arcane debris
+
+### Fixed
+- JEI shows where to find mithril ore
+
 ## [1.18.1] - 2026-12-28
 
 ### Fixed

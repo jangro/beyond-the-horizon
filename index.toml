@@ -736,7 +736,7 @@ hash = "dcc8f874decbe4dc0286cde2d95608beed70fff5805e76ae9ba0abcb009cc885"
 
 [[files]]
 file = "config/world-gen.json"
-hash = "ae20481964b28b32d99bf67ecb8bdde881031b66a8d95a8ee594152b480153af"
+hash = "e8f8eddef456e75e1cd5a04c679837ff6a1be4e96eb856e01bab94730ff2e628"
 
 [[files]]
 file = "defaultconfigs/aether-server.toml"
@@ -1208,7 +1208,7 @@ hash = "5078b2d71793a316e4a68bc25e19fc2c85170c1067338c8427d1423cab0d8ca1"
 
 [[files]]
 file = "kubejs/client_scripts/src/jei_information.js"
-hash = "6a934f22217f6ddd3fdc0b82a0c07beaf26ecae48aede947f7fbb88f46e23ca9"
+hash = "1e1f17421bb9e24e6aecf705c2ab5412da994a444104b882502dd1a5cd9776f0"
 
 [[files]]
 file = "kubejs/client_scripts/src/jei_remove_recipes.js"
@@ -4556,7 +4556,7 @@ hash = "0049bd1c4d3f113d788d0572a464ca966ef33ae3082421bf3cb754113a5f97a1"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/botania.js"
-hash = "e3a232388e2abceb7725eeaf2c695bf2ec09426c2ccf16e99632d6a924b2b939"
+hash = "2057c5d1765278abb499cad5aad68393cf8408b9be1507c1f17f3cf1dd2daf11"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/clayworks.js"
@@ -4564,7 +4564,7 @@ hash = "802193397a95e6a9de4f2cc32ab1cf9cddf5c7bf16ef12022d60a976918603ad"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/create.js"
-hash = "9ce6b451c2a9388066fbad0765c1d7c76cf6abe01a46e23f90aa47c5901f43aa"
+hash = "d8889cbe5a88adc688e8d75c0f8fb0af380b4e1ca4c6970ab5135d7003363f14"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/createaddition.js"
@@ -4576,7 +4576,7 @@ hash = "6e716c7d149f7527d6a9d521ec3e75297e67ec0ec4f330dde1f97197879b6d49"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/enderio.js"
-hash = "9f174d53b1cf37e0ae770d87bb90ffd245a4b4f6161fdf932c27d2b15abecef6"
+hash = "091136f996c057e67a62f1c6fe40aa44eb0a646f31b8b713401c455282fe8c41"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/exposure.js"
@@ -4588,11 +4588,11 @@ hash = "a8b4cfb9e979d7b53577b45480994988f618d6162ca26b3ba149e018172e683f"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/immersiveengineering.js"
-hash = "096707fcf335b8b665fc3595a6a8f339f1d952752136f7d4ab299fdc8a56831b"
+hash = "84d9c297e65941bd7c7dacb1389aca5a73eb8d0fcb9156661e3fb861a2b688c5"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/integrateddynamics.js"
-hash = "1563258d72699ff0698c017a3366e6242297098fb9c8cb001060414f699c9178"
+hash = "708c3d425930a2638e7eda490baf9e9a09a923a7af3577ca78d53e50a99e0f12"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/pneumaticcraft.js"
@@ -4600,7 +4600,7 @@ hash = "8adbe71202b6d13b780759e110627870bfbd6d492cfa3a0a6ac2d7cb2347c603"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/remove.js"
-hash = "9ef16acb231b574c9b447faea3fd6c756cd62720eab0f1ce53791f1ecc9884c8"
+hash = "fd0b59c6b765fe9f69f3d4428f26252e1c0a3f9714b740391016b05e66ef26b3"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/replace.js"
@@ -4616,7 +4616,7 @@ hash = "4d08c2a6293884cedbdba2039adc8ea6dae03d64a3cd5d2ea7420086efff5e22"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/smelting.js"
-hash = "3727d0c0de3c81dbc4b4b387bff8c4ca57df51d59147237501d6dd1e401ca8ec"
+hash = "cd505701d1269383222f013a3c0fb1c7a107fa147a3c36daf5e8d96b2a2bcf08"
 
 [[files]]
 file = "kubejs/server_scripts/src/recipes/smithing.js"
@@ -4636,7 +4636,7 @@ hash = "b17ad1db2f5f41bdd22a8e99e9e9bbebcf82a71fdf818f0e5f02a7b0addd0783"
 
 [[files]]
 file = "kubejs/server_scripts/src/tags/block.js"
-hash = "dabccfd7c72ef1f7fbdd8bd91a9bf3c1237fc335337a786c49423998b9b7d8a1"
+hash = "cad8bb96d44537a2af5b9af562b8c5d068aab8851208010ab89088ab33727f66"
 
 [[files]]
 file = "kubejs/server_scripts/src/tags/block_entity_type.js"

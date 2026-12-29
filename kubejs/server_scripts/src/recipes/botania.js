@@ -42,7 +42,7 @@ ServerEvents.recipes(event => {
   event.recipes.botania.orechid('immersiveengineering:deepslate_ore_aluminum', 'minecraft:deepslate', 75).id(`${ID_PREFIX}orechid/deepslate_bauxite_ore`);
   event.recipes.botania.orechid('immersiveengineering:deepslate_ore_nickel', 'minecraft:deepslate', 100).id(`${ID_PREFIX}orechid/deepslate_nickel_ore`);
   event.recipes.botania.orechid('immersiveengineering:deepslate_ore_uranium', 'minecraft:deepslate', 150).id(`${ID_PREFIX}orechid/deepslate_uranium_ore`);
-  event.recipes.botania.orechid('irons_spellbooks:arcane_debris', 'minecraft:deepslate', 10).id(`${ID_PREFIX}orechid/arcane_debris`);
+  event.recipes.botania.orechid('irons_spellbooks:deepslate_mithril_ore', 'minecraft:deepslate', 10).id(`${ID_PREFIX}orechid/deepslate_mithril_ore`);
 
   // Orechid - End Stone
   event.recipes.botania.orechid('enlightened_end:bismuth_ore', 'minecraft:end_stone', 900).id(`${ID_PREFIX}orechid/bismuth_ore`);

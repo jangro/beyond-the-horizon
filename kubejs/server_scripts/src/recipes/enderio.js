@@ -79,6 +79,7 @@ ServerEvents.recipes(event => {
     ['forbidden_arcanus:edelwood_log', 'forbidden_arcanus:dark_matter', 0.4],
     ['forbidden_arcanus:rotten_leather', 'minecraft:leather', 0],
     ['irons_spellbooks:arcane_debris', 'irons_spellbooks:arcane_salvage', 0.1],
+    ['irons_spellbooks:raw_mithril', 'irons_spellbooks:mithril_scrap', 40],
     ['minecraft:terracotta', 'clayworks:glazed_terracotta', 0.1],
     ['oceansdelight:elder_guardian_slice', 'oceansdelight:cooked_elder_guardian_slice', 0.65],
     ['oceansdelight:guardian_tail', 'oceansdelight:cooked_guardian_tail', 0.45],
@@ -668,6 +669,61 @@ ServerEvents.recipes(event => {
       }
     ]
   }).id(`${ID_PREFIX}sag_milling/arcane_debris`);
+
+  // Sag mill recipes for diamond, emerald and redstone
+  // Lowered to match the other ores and machines (they gave 2.25x diamond/emerald and 8.2x redstone)
+  [
+    ['diamond', 'minecraft:diamond', 1, 0.33, ['enderio:powdered_coal', 0.1]],
+    ['emerald', 'minecraft:emerald', 1, 0.33, null],
+    ['redstone', 'minecraft:redstone', 6, 0.2, ['enderio:silicon', 0.8]],
+  ].forEach(([ore, output, count, extraChance, byproduct]) => {
+    const outputs = [
+      { "chance": 1.0, "item": { "count": count, "item": output }, "optional": false },
+      { "chance": extraChance, "item": { "item": output }, "optional": false },
+    ];
+    if (byproduct) {
+      outputs.push({ "chance": byproduct[1], "item": { "item": byproduct[0] }, "optional": false });
+    }
+    outputs.push({ "chance": 0.15, "item": { "item": "minecraft:cobblestone" }, "optional": false });
+    event.custom({
+      "type": "enderio:sag_milling",
+      "energy": 2400,
+      "input": { "tag": `forge:ores/${ore}` },
+      "outputs": outputs
+    }).id(`${ID_PREFIX}sag_milling/${ore}`);
+  });
+
+  // Sag mill recipe for mithril
+  event.custom({
+    "type": "enderio:sag_milling",
+    "energy": 2400,
+    "input": {
+      "tag": "forge:ores/mithril"
+    },
+    "outputs": [
+      {
+        "chance": 1.0,
+        "item": {
+          "item": "irons_spellbooks:raw_mithril"
+        },
+        "optional": false
+      },
+      {
+        "chance": 0.33,
+        "item": {
+          "item": "irons_spellbooks:raw_mithril"
+        },
+        "optional": false
+      },
+      {
+        "chance": 0.15,
+        "item": {
+          "item": "minecraft:cobblestone"
+        },
+        "optional": false
+      }
+    ]
+  }).id(`${ID_PREFIX}sag_milling/mithril`);
 
   // Sag mill recipe for stella arcanum
   // Base multiplier 1.3x

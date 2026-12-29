@@ -156,6 +156,8 @@ ServerEvents.tags('block', event => {
   event.add('forbidden_arcanus:blacksmith_gavel_unaffected', [
     'aether:gravitite_ore',
     'irons_spellbooks:arcane_debris',
+    'irons_spellbooks:deepslate_mithril_ore',
+    'irons_spellbooks:mithril_ore',
     'rats:oratchalcum_ore',
   ]);
 
@@ -164,6 +166,8 @@ ServerEvents.tags('block', event => {
     'aether:gravitite_ore',
     'forbidden_arcanus:stella_arcanum',
     'irons_spellbooks:arcane_debris',
+    'irons_spellbooks:deepslate_mithril_ore',
+    'irons_spellbooks:mithril_ore',
     'rats:oratchalcum_ore',
   ]);
 

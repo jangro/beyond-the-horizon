@@ -144,7 +144,8 @@ ServerEvents.recipes(event => {
     ).id(`${ID_PREFIX}crusher/ingot_${material}`);
 
     event.recipes.immersiveengineering.crusher(
-      `2x create:crushed_raw_${material}`,
+      // Copper ore drops several raw copper, so it gives more
+      `${material === 'copper' ? 6 : 2}x create:crushed_raw_${material}`,
       `#forge:ores/${material}`
     ).id(`${ID_PREFIX}crusher/ore_${material}`);
 

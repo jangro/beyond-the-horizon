@@ -66,7 +66,7 @@ JEIEvents.information(event => {
   addInfo('supplementaries:urn', 'bth.information.supplementaries.urn');
 
   // Tetra
-  addInfo(['minecraft:ancient_debris', 'aether:gravitite_ore', 'irons_spellbooks:arcane_debris', 'forbidden_arcanus:stella_arcanum', 'rats:oratchalcum_ore'], 'bth.information.tetra.scannable_blocks');
+  addInfo(['minecraft:ancient_debris', 'aether:gravitite_ore', 'irons_spellbooks:arcane_debris', 'irons_spellbooks:mithril_ore', 'irons_spellbooks:deepslate_mithril_ore', 'forbidden_arcanus:stella_arcanum', 'rats:oratchalcum_ore'], 'bth.information.tetra.scannable_blocks');
 
   // Waystones
   addInfo('waystones:waystone', 'bth.information.waystones.waystone');
