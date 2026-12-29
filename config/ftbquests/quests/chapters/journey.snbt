@@ -619,7 +619,7 @@
 		{
 			dependencies: ["19BC836E98069718"]
 			description: [
-				"Reach Alfheim, then defeat the &aGuardian of Gaia&r for &aGaia Spirit&r. You will need it for the Terminus."
+				"Open the &aAlfheim portal&r and throw your &aLexica Botania&r into it. The elves will return it with new pages, including the &aRitual of Gaia&r. Follow it to summon and defeat the &aGuardian of Gaia&r for &aGaia Spirit&r. You will need it for the Terminus."
 				""
 				"[\"\", {\"text\": \"Gaia ingot\", \"underlined\": \"true\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7F8CB882DF4C28E8\"}}]"
 			]

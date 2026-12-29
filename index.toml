@@ -432,7 +432,7 @@ hash = "f3ae0016929b8a7f55083ff88ecf3ff090730a5e793058f20d69b7cdba616287"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/journey.snbt"
-hash = "583a7ac25ae3812b11d1a2a486dc4c7db1e15a4cf053b73d806bf9aa05add84d"
+hash = "1f520b95efbb3680abf4553f534358fb3d75bebed501fc3aa6b89da1b7fefac9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/power_generation.snbt"

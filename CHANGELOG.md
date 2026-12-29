@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Changed
+- The Guardian of Gaia quest explains how to unlock the ritual in the Lexica Botania
+
 ## [1.19] - 2026-12-29
 
 ### Added
