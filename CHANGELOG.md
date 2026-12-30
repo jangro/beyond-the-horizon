@@ -13,6 +13,7 @@ All notable changes to this project will be documented in this file.
 
 ### Fixed
 - The Graveyard quests explain correctly how to fill the Vial of Blood and summon the Corrupted Champion
+- Redstone ore gives AE2 silicon in the Sag Mill again, instead of Ender IO's
 
 ## [1.19] - 2026-12-29
 

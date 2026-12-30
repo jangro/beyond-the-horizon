@@ -675,7 +675,7 @@ ServerEvents.recipes(event => {
   [
     ['diamond', 'minecraft:diamond', 1, 0.33, ['enderio:powdered_coal', 0.1]],
     ['emerald', 'minecraft:emerald', 1, 0.33, null],
-    ['redstone', 'minecraft:redstone', 6, 0.2, ['enderio:silicon', 0.8]],
+    ['redstone', 'minecraft:redstone', 6, 0.2, ['ae2:silicon', 0.8]],
   ].forEach(([ore, output, count, extraChance, byproduct]) => {
     const outputs = [
       { "chance": 1.0, "item": { "count": count, "item": output }, "optional": false },
