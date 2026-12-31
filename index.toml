@@ -6306,6 +6306,11 @@ hash = "e55a2c810db11022efc092ab7f2215e23145ee8d2a0bddc60980f9fd04f80d6c"
 metafile = true
 
 [[files]]
+file = "mods/structblend.pw.toml"
+hash = "5836f04162de70ce619b6a37c5d811505658961f392b878bad75ef47bea3e88d"
+metafile = true
+
+[[files]]
 file = "mods/structure-gel-api.pw.toml"
 hash = "5dfd5e42573659ad84a5d870082aae38aaa8469aba2655e5b2cb14de4ca4cbdd"
 metafile = true

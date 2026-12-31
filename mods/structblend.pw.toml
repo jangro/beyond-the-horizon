@@ -1,0 +1,13 @@
+name = "StructBlend"
+filename = "structblend-1.1.1-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "440ce8356d20cf4eee8fc1ea90206384c697c15f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10763583
+project-id = 1718901

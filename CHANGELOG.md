@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file.
 
 ### Added
 - Blood Moon Dial: shows the chance of a blood moon tonight and gives a matching redstone signal. Craft it, find it in witch, wizard and cartographer chests, or buy it from the wandering trader
+- StructBlend: the ground around many structures now blends into the terrain, so fewer of them float or stand on square platforms (new chunks only)
 
 ### Changed
 - Blood moons are no longer tied to the full moon. In a new world the first one comes on day 8, then they come at random, about every 11 nights, and get more likely each night without one
