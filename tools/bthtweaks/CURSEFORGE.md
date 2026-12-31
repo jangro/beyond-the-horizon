@@ -9,7 +9,7 @@ Categories: Bug Fixes, Miscellaneous. Game version: 1.20.1. Loader: Forge. Licen
 
 The companion mod for the [BTH - Beyond the Horizon](https://www.curseforge.com/minecraft/modpacks/bth-beyond-the-horizon) modpack. It holds the fixes and tweaks to other mods that the pack can't do with configs, datapacks or KubeJS scripts.
 
-It adds no content and needs nothing besides Forge. It has two key bindings (Dismount and Call Dragon) and two small configs (`bthtweaks-client.toml` for the map markers, `bthtweaks-common.toml` for calling dragons). Each fix only applies when the mod it targets is installed, so it is harmless in other Forge 1.20.1 packs too.
+It adds a single block, the Blood Moon Dial, and needs nothing besides Forge. It has two key bindings (Dismount and Call Dragon) and three small configs (`bthtweaks-client.toml` for the map markers, `bthtweaks-common.toml` for calling dragons, `bthtweaks-blood-moon.toml` for random blood moons). Each fix only applies when the mod it targets is installed, so it is harmless in other Forge 1.20.1 packs too.
 
 ## Fixes
 
@@ -82,7 +82,7 @@ It adds no content and needs nothing besides Forge. It has two key bindings (Dis
 ## Compatibility
 
 - Minecraft 1.20.1, Forge 47.x
-- Needed on the client for the first two fixes and on the server for the wire fix; safe to install on both.
+- Install the same version on both the server and the client.
 
 ## Source
 
