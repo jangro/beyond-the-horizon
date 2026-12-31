@@ -8,6 +8,7 @@
   "hideUnlocalizedTips": false,
   "tipRenderWidthPercent": 0.35,
   "defaultTitle": {
-    "translate": "tipsmod.title.default"
+    "text": "BTH Tip",
+    "color": "yellow"
   }
 }
