@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [Unreleased]
+## [1.20] - 2026-12-31
 
 ### Added
 - Blood Moon Dial: shows the chance of a blood moon tonight and gives a matching redstone signal. Craft it, find it in witch, wizard and cartographer chests, or buy it from the wandering trader
