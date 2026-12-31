@@ -233,6 +233,7 @@ def cmd_sync(args):
 
     with open(state_path, "w") as f:
         json.dump(expected, f, indent=1, sort_keys=True)
+    disable_dynamic_fps()
     print(f"sync: {len(expected)} files, {changed} updated, {removed} removed")
 
 
@@ -519,6 +520,19 @@ def set_lod_generation(enabled):
         f.write(text)
 
 
+def disable_dynamic_fps():
+    """Keep the full frame rate when the window isn't focused; the pack lets Dynamic FPS lower it."""
+    path = os.path.join(mc_dir(), "config", "dynamic_fps.json")
+    if not os.path.exists(path):
+        return
+    with open(path, encoding="utf-8") as f:
+        cfg = json.load(f)
+    cfg["enabled"] = False
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(cfg, f, indent=2)
+        f.write("\n")
+
+
 def toggle_voice_chat_jar(enabled):
     """Voice chat 2.6 still starts its MicrophoneThread on singleplayer join with disabled=true,
     so muted runs don't load the mod at all. Nothing depends on it (only optional compat)."""
@@ -610,6 +624,7 @@ def cmd_test(args):
     restore_world(args.fresh, args.template)
     install_options(keep=args.keep_options, sound=args.sound)
     set_lod_generation(args.lods)
+    disable_dynamic_fps()
     # Extra jars (diagnostic mods etc.) live only for this run; the next sync prunes them.
     for jar in args.extra_mod or []:
         shutil.copy2(jar, os.path.join(mc_dir(), "mods", os.path.basename(jar)))
