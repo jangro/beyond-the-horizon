@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Fixed
+- Carrying a Create minecart contraption (or another item with a lot of data) no longer lowers the frame rate
+
 ## [1.20] - 2026-12-31
 
 ### Added
